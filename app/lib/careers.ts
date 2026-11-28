@@ -269,6 +269,7 @@ export const CAREER_POSITIONS: CareerPosition[] = [
         "看護記録（電子カルテへの記録）",
         "検査（採血・心電図・内視鏡・エコー等）の補助",
         "患者さん・ご家族への説明、医師・事務との連携",
+        "院内感染対策の担当（地域の病院や医師会が開く感染対策の会議・訓練への参加。年に数回、オンラインも可・勤務時間として扱います）",
       ],
       requirements: [
         "看護師免許（正看護師・准看護師）をお持ちの方",
@@ -314,6 +315,7 @@ export const CAREER_POSITIONS: CareerPosition[] = [
         "Nursing documentation (in the electronic medical record)",
         "Assisting with blood tests, ECG, endoscopy, ultrasound, etc.",
         "Patient communication; coordination with physicians and admin staff",
+        "Infection control duties (attending infection-control conferences and drills held by local hospitals or the medical association, a few times a year; online participation possible; counted as working hours)",
       ],
       requirements: [
         "Valid nursing license (RN or LPN)",
