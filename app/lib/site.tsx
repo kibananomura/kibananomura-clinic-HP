@@ -1250,7 +1250,7 @@ const ja: SiteDict = {
       "お車でお待ちの間にトイレに行きたくなったときは、院内に入らずにお使いいただける**発熱の方専用の屋外トイレ**をご利用ください（設置予定）。ほかの患者さんと顔を合わせずに済みます。",
       "お車でお待ちの間に具合が悪くなった場合は、__お連れの方が正面玄関のインターホンを鳴らして、職員にお伝えください__。",
       "お一人でお車でお越しの方には、__車内から院内にお電話いただける発熱外来専用の番号__をご案内します。",
-      "**歩いてお越しの方**も、同じようにご予約のうえ、ご来院の前に当院へご連絡ください（連絡の方法は開院までにご案内します）。ご到着後は正面玄関ではなく、__発熱の方専用の入口（勝手口）のインターホン__でお知らせください。ほかの患者さんと顔を合わせずに、発熱の方専用の診察室へご案内します。",
+      "**歩いてお越しの方**も、同じようにご予約のうえ、ご来院の前に当院へ__お電話__ください（発熱外来専用の番号は開院までにご案内します）。ご到着後は正面玄関ではなく、__発熱の方専用の入口（勝手口）のインターホン__でお知らせください。ほかの患者さんと顔を合わせずに、発熱の方専用の診察室へご案内します。",
     ],
   },
   faq: {
@@ -2174,7 +2174,7 @@ const en: SiteDict = {
       "If you need the toilet while waiting in your car, please use the **outdoor toilet reserved for patients with a fever** (planned), so you don't have to come inside or meet other patients.",
       "If you start to feel worse while waiting in your car, __please have the person accompanying you ring the intercom at the main entrance and let our staff know__.",
       "If you come alone by car, we will give you __a dedicated fever-outpatient phone number to call the clinic from your car__.",
-      "**If you come on foot**, please also book a slot and contact the clinic before you arrive (we will explain how before opening). When you arrive, please use __the intercom at the separate entrance for patients with a fever__, not the main entrance. We will take you to a dedicated examination room without meeting other patients.",
+      "**If you come on foot**, please also book a slot and __call the clinic__ before you arrive (we will announce the dedicated fever-outpatient number before opening). When you arrive, please use __the intercom at the separate entrance for patients with a fever__, not the main entrance. We will take you to a dedicated examination room without meeting other patients.",
     ],
   },
   faq: {
