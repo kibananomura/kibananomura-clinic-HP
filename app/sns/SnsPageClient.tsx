@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { SURVEY_FORM_URL } from "../lib/survey";
 import { useEffect, useState } from "react";
 import SectionHeading from "../components/SectionHeading";
 import { useSite } from "../lib/site";
@@ -55,8 +56,18 @@ export default function SnsPageClient() {
           </p>
         </div>
 
+        {/* 診療時間・曜日アンケート（2026-12-01 リールでお願いするため、いちばん上に） */}
+        <a
+          href={SURVEY_FORM_URL}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="mx-auto mt-6 block max-w-3xl rounded-2xl border-2 border-primary bg-surface px-4 py-4 text-center text-[15px] font-bold text-primary-dark shadow-soft transition-transform hover:-translate-y-0.5"
+        >
+          {ja ? "開院準備アンケート：通いやすい曜日・時間を教えてください（30秒）" : "Opening survey: which days and times work for you? (30 sec)"}
+        </a>
+
         {/* Instagram から来た人がよく見ている2ページ（2026-11-27 Vercel の数字より）を、いちばん上に */}
-        <div className="mx-auto mt-6 grid max-w-3xl grid-cols-2 gap-3">
+        <div className="mx-auto mt-3 grid max-w-3xl grid-cols-2 gap-3">
           <Link
             href={track("/director", "director")}
             className="rounded-2xl bg-primary px-4 py-4 text-center text-[15px] font-bold text-white shadow-soft transition-transform hover:-translate-y-0.5"
