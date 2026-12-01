@@ -246,6 +246,12 @@ export default function BlogArticle({ relatedDiseases = [] }: { relatedDiseases?
                       {lang === "en" ? "Coming soon" : "近日公開"}
                     </span>
                     <span className="jp-wrap">{withWbr(lang === "en" ? u.en : u.ja)}</span>
+                    <Link
+                      href={u.slug ? `/blog/upcoming#${u.slug}` : "/blog/upcoming"}
+                      className="mt-1 text-xs font-bold text-primary hover:text-primary-dark"
+                    >
+                      {lang === "en" ? "Want to read it sooner? →" : "早く読みたい方はこちら →"}
+                    </Link>
                   </li>
                 ))}
               </ul>
@@ -253,7 +259,7 @@ export default function BlogArticle({ relatedDiseases = [] }: { relatedDiseases?
                 <p className="mt-3 text-xs leading-relaxed text-ink/45">
                   {lang === "en"
                     ? "Upcoming posts and their order may change."
-                    : "公開予定の記事や順番は、変わることがあります。"}
+                    : "公開予定の記事や順番は、変わることがあります。リクエストの多い記事は、公開を早めることがあります。"}
                 </p>
               )}
             </div>

@@ -378,6 +378,11 @@ export default function BlogPageClient() {
 
         <FadeIn delay={0.06}>
           <BlogRequestNote className="mx-auto mt-6 max-w-xl" />
+          <p className="mx-auto mt-3 max-w-xl text-center text-sm">
+            <Link href="/blog/upcoming" className="font-bold text-primary hover:text-primary-dark">
+              {lang === "en" ? "Upcoming posts — tell us which to publish first →" : "近日公開の記事一覧（早く読みたい記事を教えてください）→"}
+            </Link>
+          </p>
         </FadeIn>
 
         {/* 記事検索 */}

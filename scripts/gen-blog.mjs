@@ -162,6 +162,10 @@ function readStock() {
         date: String(data.date ?? ""),
         titleJa: data.title_ja,
         titleEn: data.title_en,
+        excerptJa: data.excerpt_ja || "",
+        excerptEn: data.excerpt_en || "",
+        subcategoryJa: data.subcategory_ja || data.category_ja || "",
+        subcategoryEn: data.subcategory_en || data.category_en || "",
         links: collectLinks(data, content),
       };
     })
@@ -208,7 +212,7 @@ function attachRelated(posts, rawLinks) {
       .map((s) => stockBySlug.get(s))
       .sort((a, b) => a.date.localeCompare(b.date))
       .slice(0, 2)
-      .map((p) => ({ ja: p.titleJa, en: p.titleEn }));
+      .map((p) => ({ slug: p.slug, ja: p.titleJa, en: p.titleEn }));
     if (upcoming.length > 0) post.upcoming = upcoming;
   }
 }
@@ -290,11 +294,22 @@ function generate() {
   const banner = `// このファイルは自動生成です。手で編集しないでください。
 // 元データ: content/blog/*.md （npm run blog:gen で再生成）
 `;
-  const body = `${banner}\nimport type { BlogPost } from "./blog";\n\nexport const generatedPosts: BlogPost[] = ${JSON.stringify(
+  // 予約公開待ちの記事の一覧（/blog/upcoming の「早く読みたい」ページ用。公開済みのものは除く）
+  const published = new Set(posts.map((p) => p.slug));
+  const upcomingAll = readStock()
+    .filter((p) => !published.has(p.slug))
+    .sort((a, b) => a.date.localeCompare(b.date))
+    .map((p) => ({
+      slug: p.slug,
+      date: p.date,
+      ja: { title: p.titleJa, excerpt: p.excerptJa, subcategory: p.subcategoryJa },
+      en: { title: p.titleEn, excerpt: p.excerptEn, subcategory: p.subcategoryEn },
+    }));
+  const body = `${banner}\nimport type { BlogPost, UpcomingPost } from "./blog";\n\nexport const generatedPosts: BlogPost[] = ${JSON.stringify(
     posts,
     null,
     2
-  )};\n`;
+  )};\n\nexport const generatedUpcoming: UpcomingPost[] = ${JSON.stringify(upcomingAll, null, 2)};\n`;
 
   fs.writeFileSync(outFile, body, "utf8");
   log(`generated ${posts.length} post(s) → ${path.relative(projectRoot, outFile)}`);

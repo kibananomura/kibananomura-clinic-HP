@@ -1,5 +1,5 @@
 import type { Lang } from "./site";
-import { generatedPosts } from "./blog-data.generated";
+import { generatedPosts, generatedUpcoming } from "./blog-data.generated";
 
 export type BlogBlock =
   | { kind: "text"; text: string }
@@ -28,7 +28,7 @@ export type BlogPost = {
   youtube?: string; // YouTubeショートの動画ID（記事の内容を院長が話した動画。記事の中に埋め込む）
   sources?: { label: string; url?: string }[]; // 参考にした資料（記事末尾に表示）
   related?: { slug: string; ja: string; en: string }[]; // 関連する院長ブログ（記事末尾に表示、生成時に自動計算）
-  upcoming?: { ja: string; en: string }[]; // 関連する「近日公開予定」の記事（予約公開待ち）
+  upcoming?: { slug?: string; ja: string; en: string }[]; // 関連する「近日公開予定」の記事（予約公開待ち）
   ja: BlogContent;
   en: BlogContent;
 };
@@ -40,6 +40,16 @@ export type BlogPost = {
  * （`npm run dev` / `npm run build` 実行時にも自動で再生成されます）。
  */
 export const posts: BlogPost[] = generatedPosts;
+
+/** 予約公開待ちの記事（/blog/upcoming で「早く読みたい」を集める。公開日は変わることがある） */
+export type UpcomingPost = {
+  slug: string;
+  date: string;
+  ja: { title: string; excerpt: string; subcategory: string };
+  en: { title: string; excerpt: string; subcategory: string };
+};
+export const upcomingPosts: UpcomingPost[] = generatedUpcoming;
+export const getUpcoming = (slug: string) => upcomingPosts.find((p) => p.slug === slug);
 
 export function getPost(slug: string): BlogPost | undefined {
   return posts.find((p) => p.slug === slug);

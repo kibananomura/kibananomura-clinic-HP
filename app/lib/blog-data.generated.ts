@@ -1,7 +1,7 @@
 // このファイルは自動生成です。手で編集しないでください。
 // 元データ: content/blog/*.md （npm run blog:gen で再生成）
 
-import type { BlogPost } from "./blog";
+import type { BlogPost, UpcomingPost } from "./blog";
 
 export const generatedPosts: BlogPost[] = [
   {
@@ -2425,6 +2425,7 @@ export const generatedPosts: BlogPost[] = [
     ],
     "upcoming": [
       {
+        "slug": "tannouen-gimon",
         "ja": "胆のう炎は自然に治る？ 手術しないとだめ？——よく調べられている7つの疑問に、医師が答えます",
         "en": "Does cholecystitis heal on its own? Do I need surgery? A doctor answers 7 common questions"
       }
@@ -2855,10 +2856,12 @@ export const generatedPosts: BlogPost[] = [
     ],
     "upcoming": [
       {
+        "slug": "benpi-nannichi-kiken",
         "ja": "便が何日出なかったら危ない？——日数よりも大切な、腸閉塞のサイン",
         "en": "How many days without a bowel movement is dangerous? The signs of bowel obstruction matter more than the count"
       },
       {
+        "slug": "tannouen-gimon",
         "ja": "胆のう炎は自然に治る？ 手術しないとだめ？——よく調べられている7つの疑問に、医師が答えます",
         "en": "Does cholecystitis heal on its own? Do I need surgery? A doctor answers 7 common questions"
       }
@@ -3846,10 +3849,12 @@ export const generatedPosts: BlogPost[] = [
     ],
     "upcoming": [
       {
+        "slug": "koureisha-ketsuatsu-mokuhyou",
         "ja": "年をとったら、血圧は少し高めでいい？——「下げるとふらつく」が心配な方へ",
         "en": "Is slightly high blood pressure fine as you get older? — For those worried that lowering it will make them unsteady"
       },
       {
+        "slug": "kouatsu-kusuri-fueru",
         "ja": "薬を飲んでいるのに、血圧が目標に届かないのはなぜ？——薬が増えるのは「悪化」ではありません",
         "en": "Why isn't my blood pressure reaching the target even with medicine? — More medicine doesn't mean you're getting worse"
       }
@@ -6065,10 +6070,12 @@ export const generatedPosts: BlogPost[] = [
     ],
     "upcoming": [
       {
+        "slug": "ketsuatsu-130-asa",
         "ja": "痛くもかゆくもないから、血圧はまだ大丈夫？——40代・50代からの「130」と「朝の1回」",
         "en": "No pain, no problem? Blood pressure in your 40s and 50s — starting with \"130\" and \"one morning reading\""
       },
       {
+        "slug": "katei-ketsuatsu-issho-ni",
         "ja": "「病院では緊張するだけ。家では低い日もあるから大丈夫」？——家の血圧を味方にして、治療を「一緒に決める」",
         "en": "\"I'm just nervous at the clinic — it's sometimes low at home, so I'm fine\"? Making home blood pressure your ally, and deciding treatment together"
       }
@@ -7827,6 +7834,7 @@ export const generatedPosts: BlogPost[] = [
     ],
     "upcoming": [
       {
+        "slug": "obaachan-chie-hifu",
         "ja": "アロエ、卵の薄皮、きゅうりパック——肌とけがの「おばあちゃんの知恵」を医師が確かめました",
         "en": "Aloe, eggshell membrane, cucumber packs — a doctor checks grandma's remedies for skin and minor injuries"
       }
@@ -8581,10 +8589,12 @@ export const generatedPosts: BlogPost[] = [
     ],
     "upcoming": [
       {
+        "slug": "chokatsu-asa-tanpaku",
         "ja": "朝から体が重いのは、朝ごはんのせい？——「腸活」と「たんぱく質」を一緒にとる朝の習慣",
         "en": "Feeling heavy every morning? Pair gut-friendly foods with protein at breakfast"
       },
       {
+        "slug": "taiju-yori-condition",
         "ja": "体重計の数字に、一喜一憂していませんか？——体重より「体の調子」で考える、姿勢・筋力・日々の動き",
         "en": "Riding the ups and downs of the scale? Think in terms of how your body feels — posture, strength and everyday movement"
       }
@@ -9543,10 +9553,12 @@ export const generatedPosts: BlogPost[] = [
     ],
     "upcoming": [
       {
+        "slug": "shippu-i-arenai",
         "ja": "「貼り薬だから安心」は本当？——湿布で胃が悪くなる理由と、正しい使い方",
         "en": "Is a pain patch always safe? Why patches can upset your stomach, and how to use them properly"
       },
       {
+        "slug": "benpi-nannichi-kiken",
         "ja": "便が何日出なかったら危ない？——日数よりも大切な、腸閉塞のサイン",
         "en": "How many days without a bowel movement is dangerous? The signs of bowel obstruction matter more than the count"
       }
@@ -10637,10 +10649,12 @@ export const generatedPosts: BlogPost[] = [
     ],
     "upcoming": [
       {
+        "slug": "koureisha-ketsuatsu-mokuhyou",
         "ja": "年をとったら、血圧は少し高めでいい？——「下げるとふらつく」が心配な方へ",
         "en": "Is slightly high blood pressure fine as you get older? — For those worried that lowering it will make them unsteady"
       },
       {
+        "slug": "ketsuatsu-130-asa",
         "ja": "痛くもかゆくもないから、血圧はまだ大丈夫？——40代・50代からの「130」と「朝の1回」",
         "en": "No pain, no problem? Blood pressure in your 40s and 50s — starting with \"130\" and \"one morning reading\""
       }
@@ -10962,6 +10976,7 @@ export const generatedPosts: BlogPost[] = [
     ],
     "upcoming": [
       {
+        "slug": "ketsuatsu-tashizan-kintore",
         "ja": "減塩ばかりで、食べる楽しみがなくなった？——血圧のための「足し算」の習慣と、おうちでできる筋トレ",
         "en": "Has cutting salt taken the joy out of eating? — \"Adding\" habits for blood pressure, and strength training at home"
       }
@@ -11496,10 +11511,12 @@ export const generatedPosts: BlogPost[] = [
     ],
     "upcoming": [
       {
+        "slug": "koureisha-ketsuatsu-mokuhyou",
         "ja": "年をとったら、血圧は少し高めでいい？——「下げるとふらつく」が心配な方へ",
         "en": "Is slightly high blood pressure fine as you get older? — For those worried that lowering it will make them unsteady"
       },
       {
+        "slug": "ketsuatsu-130-asa",
         "ja": "痛くもかゆくもないから、血圧はまだ大丈夫？——40代・50代からの「130」と「朝の1回」",
         "en": "No pain, no problem? Blood pressure in your 40s and 50s — starting with \"130\" and \"one morning reading\""
       }
@@ -12946,6 +12963,7 @@ export const generatedPosts: BlogPost[] = [
     ],
     "upcoming": [
       {
+        "slug": "ai-shirabete-jushin",
         "ja": "「AIに聞いてきたんですが…」大歓迎です——血圧やお薬をAIで調べたあとに、診察室でしてほしいこと",
         "en": "\"I asked an AI before coming...\" — Welcome! What to do in the exam room after looking up your blood pressure or medicine with AI"
       }
@@ -14070,10 +14088,12 @@ export const generatedPosts: BlogPost[] = [
     ],
     "upcoming": [
       {
+        "slug": "shippu-i-arenai",
         "ja": "「貼り薬だから安心」は本当？——湿布で胃が悪くなる理由と、正しい使い方",
         "en": "Is a pain patch always safe? Why patches can upset your stomach, and how to use them properly"
       },
       {
+        "slug": "obaachan-chie-kaze",
         "ja": "はちみつ大根、焼きネギ、卵酒——風邪のときの「おばあちゃんの知恵」を医師が確かめました",
         "en": "Honey-soaked radish, roasted leeks, egg sake — a doctor checks grandma's cold remedies"
       }
@@ -15284,10 +15304,12 @@ export const generatedPosts: BlogPost[] = [
     ],
     "upcoming": [
       {
+        "slug": "ganbaranai-yojo",
         "ja": "「これくらい大丈夫」と後回しにしていませんか？——忙しい人のための「頑張らない養生」",
         "en": "Putting off \"it's nothing\"? Effortless self-care for busy people"
       },
       {
+        "slug": "fuyu-bate-suibun-tanpaku",
         "ja": "寒くなってから、なんだか疲れやすい？——冬のだるさを防ぐ「水分」と「たんぱく質」、コンビニでもできる工夫",
         "en": "More tired since it got cold? Water and protein for winter fatigue — easy fixes, even from the convenience store"
       }
@@ -15508,6 +15530,7 @@ export const generatedPosts: BlogPost[] = [
     ],
     "upcoming": [
       {
+        "slug": "chokatsu-asa-tanpaku",
         "ja": "朝から体が重いのは、朝ごはんのせい？——「腸活」と「たんぱく質」を一緒にとる朝の習慣",
         "en": "Feeling heavy every morning? Pair gut-friendly foods with protein at breakfast"
       }
@@ -16099,6 +16122,7 @@ export const generatedPosts: BlogPost[] = [
     ],
     "upcoming": [
       {
+        "slug": "obaachan-chie-kaze",
         "ja": "はちみつ大根、焼きネギ、卵酒——風邪のときの「おばあちゃんの知恵」を医師が確かめました",
         "en": "Honey-soaked radish, roasted leeks, egg sake — a doctor checks grandma's cold remedies"
       }
@@ -17078,10 +17102,12 @@ export const generatedPosts: BlogPost[] = [
     ],
     "upcoming": [
       {
+        "slug": "chokatsu-asa-tanpaku",
         "ja": "朝から体が重いのは、朝ごはんのせい？——「腸活」と「たんぱく質」を一緒にとる朝の習慣",
         "en": "Feeling heavy every morning? Pair gut-friendly foods with protein at breakfast"
       },
       {
+        "slug": "obaachan-chie-ichou",
         "ja": "梅干し、大根おろし、すりおろしりんご——お腹の不調の「おばあちゃんの知恵」を医師が確かめました",
         "en": "Pickled plums, grated radish, grated apple — a doctor checks grandma's tummy remedies"
       }
@@ -17323,10 +17349,12 @@ export const generatedPosts: BlogPost[] = [
     ],
     "upcoming": [
       {
+        "slug": "fuyu-bate-suibun-tanpaku",
         "ja": "寒くなってから、なんだか疲れやすい？——冬のだるさを防ぐ「水分」と「たんぱく質」、コンビニでもできる工夫",
         "en": "More tired since it got cold? Water and protein for winter fatigue — easy fixes, even from the convenience store"
       },
       {
+        "slug": "obaachan-chie-ichou",
         "ja": "梅干し、大根おろし、すりおろしりんご——お腹の不調の「おばあちゃんの知恵」を医師が確かめました",
         "en": "Pickled plums, grated radish, grated apple — a doctor checks grandma's tummy remedies"
       }
@@ -18273,10 +18301,12 @@ export const generatedPosts: BlogPost[] = [
     ],
     "upcoming": [
       {
+        "slug": "ganbaranai-yojo",
         "ja": "「これくらい大丈夫」と後回しにしていませんか？——忙しい人のための「頑張らない養生」",
         "en": "Putting off \"it's nothing\"? Effortless self-care for busy people"
       },
       {
+        "slug": "suimin-checklist-7",
         "ja": "眠りが浅い・途中で目が覚める方へ——国の睡眠ガイドから選んだ「今夜からの7つのチェックリスト」",
         "en": "Light sleep or waking at night? A 7-point checklist for tonight, based on Japan's national sleep guide"
       }
@@ -18577,13 +18607,340 @@ export const generatedPosts: BlogPost[] = [
     ],
     "upcoming": [
       {
+        "slug": "ganbaranai-yojo",
         "ja": "「これくらい大丈夫」と後回しにしていませんか？——忙しい人のための「頑張らない養生」",
         "en": "Putting off \"it's nothing\"? Effortless self-care for busy people"
       },
       {
+        "slug": "suimin-checklist-7",
         "ja": "眠りが浅い・途中で目が覚める方へ——国の睡眠ガイドから選んだ「今夜からの7つのチェックリスト」",
         "en": "Light sleep or waking at night? A 7-point checklist for tonight, based on Japan's national sleep guide"
       }
     ]
+  }
+];
+
+export const generatedUpcoming: UpcomingPost[] = [
+  {
+    "slug": "chokatsu-asa-tanpaku",
+    "date": "2026.12.02",
+    "ja": {
+      "title": "朝から体が重いのは、朝ごはんのせい？——「腸活」と「たんぱく質」を一緒にとる朝の習慣",
+      "excerpt": "パンとコーヒーだけの朝。そこに「もう一品」を足すだけで、変わることがあります。",
+      "subcategory": "食事・運動"
+    },
+    "en": {
+      "title": "Feeling heavy every morning? Pair gut-friendly foods with protein at breakfast",
+      "excerpt": "Just toast and coffee in the morning? Adding one more item can make a difference.",
+      "subcategory": "Diet & exercise"
+    }
+  },
+  {
+    "slug": "ganbaranai-yojo",
+    "date": "2026.12.03",
+    "ja": {
+      "title": "「これくらい大丈夫」と後回しにしていませんか？——忙しい人のための「頑張らない養生」",
+      "excerpt": "健康法が続かないのは、あなたのせいではありません。続く形が、まだ見つかっていないだけです。",
+      "subcategory": "睡眠・休養"
+    },
+    "en": {
+      "title": "Putting off \"it's nothing\"? Effortless self-care for busy people",
+      "excerpt": "If health routines never stick, it isn't your fault. You just haven't found a form that lasts yet.",
+      "subcategory": "Sleep & rest"
+    }
+  },
+  {
+    "slug": "fuyu-bate-suibun-tanpaku",
+    "date": "2026.12.04",
+    "ja": {
+      "title": "寒くなってから、なんだか疲れやすい？——冬のだるさを防ぐ「水分」と「たんぱく質」、コンビニでもできる工夫",
+      "excerpt": "冬は、のどが渇きにくい季節。でも、体の水分は夏と同じように失われています。",
+      "subcategory": "食事・運動"
+    },
+    "en": {
+      "title": "More tired since it got cold? Water and protein for winter fatigue — easy fixes, even from the convenience store",
+      "excerpt": "In winter you feel less thirsty — but your body loses water just as it does in summer.",
+      "subcategory": "Diet & exercise"
+    }
+  },
+  {
+    "slug": "suimin-checklist-7",
+    "date": "2026.12.05",
+    "ja": {
+      "title": "眠りが浅い・途中で目が覚める方へ——国の睡眠ガイドから選んだ「今夜からの7つのチェックリスト」",
+      "excerpt": "全部できなくて大丈夫。1つ✓が増えるだけでも、眠りは少しずつ変わります。",
+      "subcategory": "睡眠・休養"
+    },
+    "en": {
+      "title": "Light sleep or waking at night? A 7-point checklist for tonight, based on Japan's national sleep guide",
+      "excerpt": "You don't have to tick every box. Even one more tick can change your sleep, little by little.",
+      "subcategory": "Sleep & rest"
+    }
+  },
+  {
+    "slug": "taiju-yori-condition",
+    "date": "2026.12.06",
+    "ja": {
+      "title": "体重計の数字に、一喜一憂していませんか？——体重より「体の調子」で考える、姿勢・筋力・日々の動き",
+      "excerpt": "体重が1キロ減っても、疲れやすくなっていたら、それは前進でしょうか。",
+      "subcategory": "食事・運動"
+    },
+    "en": {
+      "title": "Riding the ups and downs of the scale? Think in terms of how your body feels — posture, strength and everyday movement",
+      "excerpt": "If you lose a kilo but tire more easily, is that really progress?",
+      "subcategory": "Diet & exercise"
+    }
+  },
+  {
+    "slug": "supplement-mae-kihon",
+    "date": "2026.12.07",
+    "ja": {
+      "title": "サプリを飲む前に、見直したい3つの土台——「睡眠・食事・軽い動き」",
+      "excerpt": "サプリは悪者ではありません。ただ、土台があってこそ生きる道具です。",
+      "subcategory": "食事・運動"
+    },
+    "en": {
+      "title": "Before you reach for supplements: three foundations to check first — sleep, meals and light movement",
+      "excerpt": "Supplements aren't the villain. But they work best on a solid foundation.",
+      "subcategory": "Diet & exercise"
+    }
+  },
+  {
+    "slug": "shippu-i-arenai",
+    "date": "2026.12.08",
+    "ja": {
+      "title": "「貼り薬だから安心」は本当？——湿布で胃が悪くなる理由と、正しい使い方",
+      "excerpt": "胃に触れない湿布でも、胃が荒れることがあります。カギは「血液」です。",
+      "subcategory": "胃腸・消化器"
+    },
+    "en": {
+      "title": "Is a pain patch always safe? Why patches can upset your stomach, and how to use them properly",
+      "excerpt": "Even a patch that never touches your stomach can irritate it. The key is your bloodstream.",
+      "subcategory": "Stomach & digestion"
+    }
+  },
+  {
+    "slug": "obaachan-chie-kaze",
+    "date": "2026.12.09",
+    "ja": {
+      "title": "はちみつ大根、焼きネギ、卵酒——風邪のときの「おばあちゃんの知恵」を医師が確かめました",
+      "excerpt": "はちみつ大根も卵酒も、薬のない時代に生まれた立派な工夫です。ただ、1つだけ「1歳未満には絶対にだめ」があります。",
+      "subcategory": "感染症・ワクチン"
+    },
+    "en": {
+      "title": "Honey-soaked radish, roasted leeks, egg sake — a doctor checks grandma's cold remedies",
+      "excerpt": "Honey radish and egg sake were clever ideas from a time without medicine. But one of them must never be given to babies under one.",
+      "subcategory": "Infections & vaccines"
+    }
+  },
+  {
+    "slug": "obaachan-chie-ichou",
+    "date": "2026.12.10",
+    "ja": {
+      "title": "梅干し、大根おろし、すりおろしりんご——お腹の不調の「おばあちゃんの知恵」を医師が確かめました",
+      "excerpt": "「胃もたれには冷やご飯」は、実は逆かもしれません。お腹の知恵の、すごいところと気をつけたいところ。",
+      "subcategory": "胃腸・消化器"
+    },
+    "en": {
+      "title": "Pickled plums, grated radish, grated apple — a doctor checks grandma's tummy remedies",
+      "excerpt": "\"Cold rice for an upset stomach\" may actually be the other way round. What grandma's tummy remedies got right — and what to watch.",
+      "subcategory": "Stomach & digestion"
+    }
+  },
+  {
+    "slug": "obaachan-chie-hirou",
+    "date": "2026.12.11",
+    "ja": {
+      "title": "お酢、あずき茶、しじみ汁、足裏ニンニク——疲れと二日酔いの「おばあちゃんの知恵」を医師が確かめました",
+      "excerpt": "しじみ汁が二日酔いに効く本当の理由は、もしかすると成分よりも「温かい汁物」そのものかもしれません。",
+      "subcategory": "食事・運動"
+    },
+    "en": {
+      "title": "Vinegar, azuki tea, clam soup, garlic on the soles — a doctor checks grandma's fatigue and hangover remedies",
+      "excerpt": "The real reason clam miso soup helps a hangover may be less about its nutrients and more about being a warm, salty soup.",
+      "subcategory": "Diet & exercise"
+    }
+  },
+  {
+    "slug": "obaachan-chie-hie",
+    "date": "2026.12.12",
+    "ja": {
+      "title": "ゆず湯、しょうが湿布、唐辛子の足湯——冷えとしもやけの「おばあちゃんの知恵」を医師が確かめました",
+      "excerpt": "冬至のゆず湯は、体を温める見事な知恵。ただ、しもやけに唐辛子は、少し待ってください。",
+      "subcategory": "足・腰・けが"
+    },
+    "en": {
+      "title": "Yuzu baths, ginger compresses, chili foot baths — a doctor checks grandma's remedies for cold hands, feet and chilblains",
+      "excerpt": "A winter-solstice yuzu bath is a wonderful way to warm up. But please hold off on chili peppers for chilblains.",
+      "subcategory": "Feet, back & injuries"
+    }
+  },
+  {
+    "slug": "obaachan-chie-itami",
+    "date": "2026.12.13",
+    "ja": {
+      "title": "里芋湿布、キャベツの葉、しゃっくり止め——体の痛みの「おばあちゃんの知恵」を医師が確かめました",
+      "excerpt": "歯が痛いとき、ほおの外から冷やすのは大正解。でも、温めるのは逆効果になることがあります。",
+      "subcategory": "足・腰・けが"
+    },
+    "en": {
+      "title": "Taro compresses, cabbage leaves, hiccup tricks — a doctor checks grandma's remedies for aches and pains",
+      "excerpt": "Cooling a toothache from outside the cheek is spot on. Warming it, though, can backfire.",
+      "subcategory": "Feet, back & injuries"
+    }
+  },
+  {
+    "slug": "obaachan-chie-hifu",
+    "date": "2026.12.14",
+    "ja": {
+      "title": "アロエ、卵の薄皮、きゅうりパック——肌とけがの「おばあちゃんの知恵」を医師が確かめました",
+      "excerpt": "傷に卵の薄皮を貼る知恵は、実は今の「乾かさない手当て」と同じ発想でした。ただし、そのまま真似するのは待ってください。",
+      "subcategory": "足・腰・けが"
+    },
+    "en": {
+      "title": "Aloe, eggshell membrane, cucumber packs — a doctor checks grandma's remedies for skin and minor injuries",
+      "excerpt": "Covering a cut with eggshell membrane follows the same idea as today's \"keep it moist\" wound care. But please don't copy it as is.",
+      "subcategory": "Feet, back & injuries"
+    }
+  },
+  {
+    "slug": "obaachan-chie-yojo",
+    "date": "2026.12.15",
+    "ja": {
+      "title": "朝の白湯、あずきカイロ、鼻血の止め方——毎日の養生の「おばあちゃんの知恵」を医師が確かめました",
+      "excerpt": "「鼻血が出たら上を向かない」。このおばあちゃんの知恵は、今の医学から見ても満点です。",
+      "subcategory": "睡眠・休養"
+    },
+    "en": {
+      "title": "Morning hot water, azuki bean warmers, stopping nosebleeds — a doctor checks grandma's everyday wisdom",
+      "excerpt": "\"Don't tilt your head back for a nosebleed.\" This piece of grandma's wisdom gets full marks from modern medicine.",
+      "subcategory": "Sleep & rest"
+    }
+  },
+  {
+    "slug": "benpi-nannichi-kiken",
+    "date": "2026.12.16",
+    "ja": {
+      "title": "便が何日出なかったら危ない？——日数よりも大切な、腸閉塞のサイン",
+      "excerpt": "「もう4日も出ていない」。その不安、日数だけで決めなくて大丈夫です。",
+      "subcategory": "胃腸・消化器"
+    },
+    "en": {
+      "title": "How many days without a bowel movement is dangerous? The signs of bowel obstruction matter more than the count",
+      "excerpt": "\"It's been four days.\" You don't need to judge the danger by the number of days alone.",
+      "subcategory": "Stomach & digestion"
+    }
+  },
+  {
+    "slug": "tannouen-gimon",
+    "date": "2026.12.17",
+    "ja": {
+      "title": "胆のう炎は自然に治る？ 手術しないとだめ？——よく調べられている7つの疑問に、医師が答えます",
+      "excerpt": "痛みが引いたから、もう大丈夫。実はそこが、胆のう炎でいちばん多い勘違いです。",
+      "subcategory": "胃腸・消化器"
+    },
+    "en": {
+      "title": "Does cholecystitis heal on its own? Do I need surgery? A doctor answers 7 common questions",
+      "excerpt": "\"The pain is gone, so I'm fine.\" That's actually the most common misunderstanding about cholecystitis.",
+      "subcategory": "Stomach & digestion"
+    }
+  },
+  {
+    "slug": "koureisha-ketsuatsu-mokuhyou",
+    "date": "2026.12.18",
+    "ja": {
+      "title": "年をとったら、血圧は少し高めでいい？——「下げるとふらつく」が心配な方へ",
+      "excerpt": "「年をとったら、血圧は高めのほうが安心なんですよね？」——実は、新しいガイドラインの答えは少し違います。",
+      "subcategory": "血圧"
+    },
+    "en": {
+      "title": "Is slightly high blood pressure fine as you get older? — For those worried that lowering it will make them unsteady",
+      "excerpt": "\"Isn't it safer for older people to keep their blood pressure a bit high?\" The new guideline actually gives a slightly different answer.",
+      "subcategory": "Blood pressure"
+    }
+  },
+  {
+    "slug": "ketsuatsu-130-asa",
+    "date": "2026.12.19",
+    "ja": {
+      "title": "痛くもかゆくもないから、血圧はまだ大丈夫？——40代・50代からの「130」と「朝の1回」",
+      "excerpt": "職場の血圧計で「ちょっと高いかも」。そのまま忘れてしまっていませんか？",
+      "subcategory": "血圧"
+    },
+    "en": {
+      "title": "No pain, no problem? Blood pressure in your 40s and 50s — starting with \"130\" and \"one morning reading\"",
+      "excerpt": "The blood pressure monitor at work said \"a bit high\" — and then you forgot about it?",
+      "subcategory": "Blood pressure"
+    }
+  },
+  {
+    "slug": "ai-shirabete-jushin",
+    "date": "2026.12.20",
+    "ja": {
+      "title": "「AIに聞いてきたんですが…」大歓迎です——血圧やお薬をAIで調べたあとに、診察室でしてほしいこと",
+      "excerpt": "AIの答えと医師の説明が違ったとき、どちらを信じればいいのでしょう。",
+      "subcategory": "血圧"
+    },
+    "en": {
+      "title": "\"I asked an AI before coming...\" — Welcome! What to do in the exam room after looking up your blood pressure or medicine with AI",
+      "excerpt": "When the AI's answer and your doctor's explanation differ, which should you trust?",
+      "subcategory": "Blood pressure"
+    }
+  },
+  {
+    "slug": "kouatsu-kusuri-fueru",
+    "date": "2026.12.21",
+    "ja": {
+      "title": "薬を飲んでいるのに、血圧が目標に届かないのはなぜ？——薬が増えるのは「悪化」ではありません",
+      "excerpt": "「薬が増える＝悪くなっている」。そう思って、ひそかに落ちこんでいませんか？",
+      "subcategory": "血圧"
+    },
+    "en": {
+      "title": "Why isn't my blood pressure reaching the target even with medicine? — More medicine doesn't mean you're getting worse",
+      "excerpt": "\"More medicine means I'm getting worse.\" Is that thought quietly getting you down?",
+      "subcategory": "Blood pressure"
+    }
+  },
+  {
+    "slug": "ketsuatsu-tashizan-kintore",
+    "date": "2026.12.22",
+    "ja": {
+      "title": "減塩ばかりで、食べる楽しみがなくなった？——血圧のための「足し算」の習慣と、おうちでできる筋トレ",
+      "excerpt": "「あれもダメ、これもダメ」に疲れたら、今日は「足すこと」から考えてみませんか。",
+      "subcategory": "血圧"
+    },
+    "en": {
+      "title": "Has cutting salt taken the joy out of eating? — \"Adding\" habits for blood pressure, and strength training at home",
+      "excerpt": "Tired of \"don't eat this, don't eat that\"? Today, let's start by thinking about what to add.",
+      "subcategory": "Blood pressure"
+    }
+  },
+  {
+    "slug": "katei-ketsuatsu-issho-ni",
+    "date": "2026.12.23",
+    "ja": {
+      "title": "「病院では緊張するだけ。家では低い日もあるから大丈夫」？——家の血圧を味方にして、治療を「一緒に決める」",
+      "excerpt": "高い日は「たまたま」、低い日は「やっぱり大丈夫」。その見方、少しもったいないかもしれません。",
+      "subcategory": "血圧"
+    },
+    "en": {
+      "title": "\"I'm just nervous at the clinic — it's sometimes low at home, so I'm fine\"? Making home blood pressure your ally, and deciding treatment together",
+      "excerpt": "High days are \"just a fluke,\" low days prove \"I'm fine.\" That way of looking at it may be a bit of a waste.",
+      "subcategory": "Blood pressure"
+    }
+  },
+  {
+    "slug": "ketsuatsu-kosodate-sedai",
+    "date": "2026.12.24",
+    "ja": {
+      "title": "血圧の話は、シニア世代だけのもの？——子育て世代こそ「気づいた今」がチャンスです",
+      "excerpt": "整形外科や婦人科で、思いがけず「血圧が高いですね」と言われたことはありませんか？",
+      "subcategory": "血圧"
+    },
+    "en": {
+      "title": "Is blood pressure only a concern for seniors? — For parents raising kids, \"now that you've noticed\" is your chance",
+      "excerpt": "Have you ever been told \"your blood pressure is high\" unexpectedly, at an orthopedic or gynecology visit?",
+      "subcategory": "Blood pressure"
+    }
   }
 ];
