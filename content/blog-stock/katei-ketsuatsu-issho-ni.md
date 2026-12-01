@@ -68,11 +68,11 @@ sources:
 
 たとえば「朝が早い仕事なので、朝の薬を飲み忘れやすい」と分かれば、飲む時間や薬の種類を一緒に考えられます。
 
-この二つをすり合わせて、目標と進め方を一緒に決めていく。そのほうが、ずっと続けやすい治療になります。「一度飲み始めたら一生やめられないのでは」という心配も、遠慮なく話してください（院長ブログ[「お薬は一生やめられない」は誤解です](/blog/kusuri-yamerarenai)もご覧ください）。
+この二つをすり合わせて、目標と進め方を一緒に決めていく。そのほうが、ずっと続けやすい治療になります。「一度飲み始めたら一生やめられないのでは」という心配も、主治医に遠慮なく伝えてください（院長ブログ[「お薬は一生やめられない」は誤解です](/blog/kusuri-yamerarenai)もご覧ください）。
 
 ### まとめ
 
-家の血圧は、ご自身の体の様子を知るいちばん身近な手がかりです。数字に振り回されるのではなく、数字を道しるべにして、自分に合った進め方を見つけていく。そのお手伝いをするのが、かかりつけ医の役目だと考えています。記録を味方にして、「どうしたら無理なく続けられるか」を診察室でぜひ一緒に話しましょう。いまお困りの方は、かかりつけ医などにご相談ください（2027年10月の開院後は、当院でもお待ちしています）。
+家の血圧は、ご自身の体の様子を知るいちばん身近な手がかりです。数字に振り回されるのではなく、数字を道しるべにして、自分に合った進め方を見つけていく。そのお手伝いをするのが、かかりつけ医の役目だと考えています。記録を味方にして、「どうしたら無理なく続けられるか」を、かかりつけ医と診察室でぜひ話してみてください。いまお困りの方は、かかりつけ医などにご相談ください（2027年10月の開院後は、当院でもお待ちしています）。
 
 ## en
 
@@ -119,8 +119,8 @@ The guideline also describes promoting **shared decision-making (SDM: doctor and
 
 For example, if we learn "my job starts early so I often forget my morning pill," we can think together about timing or the type of medicine.
 
-By bringing these together and deciding the goals and approach jointly, treatment becomes much easier to keep up. Feel free to share worries like "once I start medicine, will I never be able to stop?" (see also "[“You can never stop your medicine” is a misunderstanding](/blog/kusuri-yamerarenai)").
+By bringing these together and deciding the goals and approach jointly, treatment becomes much easier to keep up. Feel free to tell your doctor about worries like "once I start medicine, will I never be able to stop?" (see also "[“You can never stop your medicine” is a misunderstanding](/blog/kusuri-yamerarenai)").
 
 ### In summary
 
-Home blood pressure is the most accessible clue to how your body is doing. Not being pushed around by the numbers, but using them as a guide to find an approach that suits you — helping with that is, I believe, the role of a regular doctor. Make your records an ally, and let's talk together in the exam room about "how to keep this up without strain." If something is troubling you now, please talk with your regular doctor (after we open in October 2027, we'll be glad to see you here too).
+Home blood pressure is the most accessible clue to how your body is doing. Not being pushed around by the numbers, but using them as a guide to find an approach that suits you — helping with that is, I believe, the role of a regular doctor. Make your records an ally, and talk with your regular doctor in the exam room about "how to keep this up without strain." If something is troubling you now, please talk with your regular doctor (after we open in October 2027, we'll be glad to see you here too).

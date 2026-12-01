@@ -19,6 +19,8 @@ sources:
     url: "https://minds.jcqhc.or.jp/summary/c00890/"
   - label: "日本高血圧学会「高血圧管理・治療ガイドライン2025」"
     url: "https://www.jpnsh.jp/guideline.html"
+  - label: "厚生労働省「健康日本21（第三次）」（野菜摂取量の目標）"
+    url: "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kenkounippon21_00006.html"
   - label: "日本高血圧学会「高血圧の10のファクト〜国民の皆さんへ〜」"
     url: "https://www.jpnsh.jp/10_facts.html"
 ---

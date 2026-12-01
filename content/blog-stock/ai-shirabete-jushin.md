@@ -61,14 +61,14 @@ sources:
 
 ### AIを「賢い下調べ役」にするコツ
 
-- **疑問をメモして持ってくる**：「AIはこう言っていたけれど、私の場合は？」と聞いていただければ十分です
-- **AIの答えも見せてください**：画面やメモを一緒に見ながら、合っているところ、あなたには当てはまらないところを整理します
+- **疑問をメモして持っていく**：「AIはこう言っていたけれど、私の場合は？」と聞いていただければ十分です
+- **AIの答えも見せてみましょう**：画面やメモを医師と一緒に見ると、合っているところ、ご自身には当てはまらないところを整理しやすくなります
 - **自分の記録と一緒に**：家庭血圧の記録やお薬手帳があると、話がぐっと具体的になります
 - **AIの答えだけで、お薬をやめたり変えたりしない**：気になったら、まず相談を
 
 ### まとめ
 
-AIは、上手に使えば心強い下調べ役です。でも最後に「あなたにとっての答え」を決めるのは、あなた自身と、あなたを知るかかりつけ医との対話だと考えています。AIで調べたことも遠慮なく持ってきて、納得できる治療を一緒につくっていきましょう。
+AIは、上手に使えば心強い下調べ役です。でも最後に「あなたにとっての答え」を決めるのは、あなた自身と、あなたを知るかかりつけ医との対話だと考えています。AIで調べたことも遠慮なくかかりつけ医に伝えて、納得できる治療を一緒につくっていってください。
 
 いまお困りのことがあれば、かかりつけ医などにご相談ください（2027年10月の開院後は、当院でもお待ちしています）。血圧の目標の考え方は「[年をとったら、血圧は少し高めでいい？](/blog/koureisha-ketsuatsu-mokuhyou)」、診察室での対話の力については「[同じ言葉なのに、診察室だと心に届くのはなぜ？](/blog/shinsatsushitsu-no-chikara)」もご覧ください。
 
@@ -110,13 +110,13 @@ By actually examining you and talking these through, the "right treatment" for y
 
 ### Tips for making AI a smart research assistant
 
-- **Bring your questions written down**: Simply asking, "The AI said this — what about in my case?" is plenty
-- **Show us the AI's answer too**: Looking at the screen or notes together, we can sort out what's right and what doesn't apply to you
-- **Bring your own records**: Home blood pressure logs and your medicine notebook make the conversation much more concrete
-- **Don't stop or change medicine based on AI alone**: If something worries you, talk to us first
+- **Take your questions written down**: Simply asking, "The AI said this — what about in my case?" is plenty
+- **Try showing the AI's answer too**: Looking at the screen or notes together with your doctor makes it easier to sort out what's right and what doesn't apply to you
+- **Take your own records along**: Home blood pressure logs and your medicine notebook make the conversation much more concrete
+- **Don't stop or change medicine based on AI alone**: If something worries you, talk to your doctor first
 
 ### In summary
 
-Used well, AI is a reliable research assistant. But I believe the final "answer for you" comes from a conversation between you and a regular doctor who knows you. Feel free to bring what you found with AI, and let's build a treatment you're comfortable with together.
+Used well, AI is a reliable research assistant. But I believe the final "answer for you" comes from a conversation between you and a regular doctor who knows you. Feel free to share what you found with AI with your regular doctor, and build a treatment you're comfortable with together.
 
 If something is troubling you now, please talk with your regular doctor (after we open in October 2027, we'll be glad to see you here too). For how blood pressure targets work, see "[Is slightly high blood pressure fine as you get older?](/blog/koureisha-ketsuatsu-mokuhyou)", and on the power of conversation in the exam room, see "[Why do the same words reach the heart differently in the exam room?](/blog/shinsatsushitsu-no-chikara)".

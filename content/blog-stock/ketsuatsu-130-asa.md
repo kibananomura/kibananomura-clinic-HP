@@ -31,7 +31,7 @@ sources:
 
 後回しにしたくなる気持ちは、よく分かります。ただ、血圧はまさに「何も感じないうちに進む」ものです。今日は、忙しい方でも始めやすい**最初の一歩**をお伝えします。
 
-### 気づかないうちに進む、血圧の怖さ
+### 気づかないうちに進むのが、血圧の特徴
 
 高い血圧は、それだけではほとんど症状がありません。そのため「サイレントキラー（静かな殺し屋）」とも呼ばれます。日本高血圧学会は、次のようなことを伝えています。
 
@@ -77,7 +77,7 @@ Your checkup said your blood pressure was "slightly high." The monitor at work o
 
 I understand the urge to put it off. But blood pressure is exactly the kind of thing that progresses while you feel nothing. Today I'd like to share a **first step** that's easy to start even when you're busy.
 
-### What makes blood pressure dangerous: it progresses unnoticed
+### What sets blood pressure apart: it progresses unnoticed
 
 High blood pressure alone causes almost no symptoms, which is why it's called a "silent killer." The Japanese Society of Hypertension points out:
 

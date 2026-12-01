@@ -69,7 +69,7 @@ sources:
 
 ### ご自身のことも、ご家族のことも
 
-「自分のことは後回し」になりがちな世代だからこそ、ちょっとしたきっかけを大切にしてください。気になる数字があったとき、ご家族の血圧が心配なときは、かかりつけ医などに気軽にご相談ください（2027年10月の開院後は、当院でもお待ちしています。内科・外科・小児科で、ご家族まとめてご相談いただけます）。
+「自分のことは後回し」になりがちな世代だからこそ、ちょっとしたきっかけを大切にしてください。気になる数字があったとき、ご家族の血圧が心配なときは、かかりつけ医などに気軽にご相談ください（2027年10月の開院後は、当院でもお待ちしています。内科・外科・小児科で、ご家族まとめてご相談いただける予定です）。
 
 ## en
 
@@ -117,4 +117,4 @@ Just a few weeks of notes reveal your "usual" blood pressure. Being able to comp
 
 ### For yourself, and for your family
 
-This is a generation that tends to put itself last, so please value these small opportunities. If a number concerns you, or you're worried about a family member's blood pressure, feel free to talk with your regular doctor (after we open in October 2027, we'll be glad to see you here — with internal medicine, surgery and pediatrics, the whole family can consult together).
+This is a generation that tends to put itself last, so please value these small opportunities. If a number concerns you, or you're worried about a family member's blood pressure, feel free to talk with your regular doctor (after we open in October 2027, we'll be glad to see you here — with internal medicine, surgery and pediatrics, we plan to welcome the whole family together).
