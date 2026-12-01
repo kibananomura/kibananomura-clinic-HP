@@ -19,9 +19,9 @@ const ARRIVE_WORDS = ["発熱到着", "発熱で到着", "発熱到着しまし�
 const TEXT = {
   arrive:
     "到着のご連絡ありがとうございます。\n" +
-    "院内のフリーWi-Fiにつないでから、下のURLで「発熱外来 到着受付」を開き、駐車番号・お車のナンバー・受診される方の人数を送ってください。\n" +
+    "院内のフリーWi-Fiにつないでから、下のURLで「発熱の方 到着受付」を開き、駐車番号・お車のナンバー・受診される方の人数を送ってください。\n" +
     "お薬の準備ができたら、このLINEでもお知らせします。",
-  notReady: "発熱外来のLINE受付は準備中です。お手数ですが、駐車区画の看板のQRコードから到着受付を開くか、受付にお電話ください。",
+  notReady: "発熱の方のLINE受付は準備中です。お手数ですが、駐車区画の看板のQRコードから到着受付を開くか、受付にお電話ください。",
   ready: "調剤が済みました。薬局横の所定の位置まで進んで停車してください。\n\nお薬を受け取ったら、到着受付の画面を閉じてください。",
 };
 
@@ -45,7 +45,7 @@ export function feverArrivalMessages(userId: string, slot: string): LineMessage[
   const url = new URL("/api/line/fever-open", "https://www.kibananomura.jp");
   url.searchParams.set("lt", sealUser(userId));
   if (slot) url.searchParams.set("slot", slot);
-  return [{ type: "text", text: `${TEXT.arrive}\n\n▼発熱外来 到着受付\n${url.toString()}` }];
+  return [{ type: "text", text: `${TEXT.arrive}\n\n▼発熱の方 到着受付\n${url.toString()}` }];
 }
 
 /** 院内サイネージからの依頼で、目印の方にLINEを送る（今は「調剤済み」だけ） */
