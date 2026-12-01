@@ -12,7 +12,7 @@ excerpt_en: "“I started medicine to lower my uric acid, and then I had a gout 
 related: [purin-tai-yurai, mainichi-chigau-mono]
 seo_title_ja: 痛風発作は尿酸値が下がる時にも起きる？ 発作が起きやすい場面と、乗り切るコツ
 seo_description_ja: 痛風発作は、尿酸値が上がる時だけでなく、お薬などで急に下がる時にも起きやすくなります。カギは「急な変化」。発作が起きやすい場面と、今日からできる発作を乗り切るコツを医師が解説します。
-updated: 2026.11.27
+updated: 2026.12.01
 sources:
   - label: "日本痛風・尿酸核酸学会「高尿酸血症・痛風の治療ガイドライン第3版」"
     url: "https://minds.jcqhc.or.jp/summary/c00476/"
@@ -64,7 +64,7 @@ sources:
 
 **水分をこまめにとる**
 
-尿酸は、おもに尿と一緒に体の外へ出ていきます。一度にたくさんではなく、1日を通してこまめに水やお茶を飲み、尿の量をしっかり保ちましょう。ただし、心臓や腎臓の病気で水分を控えるよう言われている方は、主治医の指示を優先してください。
+尿酸は、おもに尿と一緒に体の外へ出ていきます。一度にたくさんではなく、1日を通してこまめに水やお茶を飲み、尿の量をしっかり保ちましょう。お茶は、麦茶・緑茶・ほうじ茶など、砂糖の入っていないものなら種類は問いません。一方、甘いジュースや清涼飲料水に多い果糖は尿酸値を上げるので、水分補給には向きません。お酒も、水分をとったことにはならないと考えてください。ただし、心臓や腎臓の病気で水分を控えるよう言われている方は、主治医の指示を優先してください。
 
 **「急にやりすぎない」**
 
@@ -121,7 +121,7 @@ That's why the standard approach is to start uric-acid-lowering medicine at a lo
 
 **Drink fluids regularly**
 
-Uric acid leaves the body mainly in urine. Rather than drinking a lot at once, sip water or tea throughout the day to keep your urine output up. If you've been told to limit fluids because of heart or kidney disease, follow your doctor's instructions first.
+Uric acid leaves the body mainly in urine. Rather than drinking a lot at once, sip water or tea throughout the day to keep your urine output up. Any kind of tea is fine — barley tea, green tea, roasted tea and so on — as long as it has no added sugar. On the other hand, the fructose in sweet juices and soft drinks raises uric acid, so they are not a good way to stay hydrated. And alcohol doesn't count as fluid intake. If you've been told to limit fluids because of heart or kidney disease, follow your doctor's instructions first.
 
 **Don't overdo it all at once**
 

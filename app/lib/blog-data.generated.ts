@@ -4259,29 +4259,14 @@ export const generatedPosts: BlogPost[] = [
     },
     "related": [
       {
-        "slug": "ldl-mokuhyou-nichibei",
-        "ja": "健診のコレステロール、アメリカならどう見られる？　日本と目標が違うわけ",
-        "en": "How would your checkup cholesterol be judged in the U.S.? Why the goals differ from Japan"
-      },
-      {
-        "slug": "purin-tai-yurai",
-        "ja": "プリン体って、あの「プリン」と関係あるの？〜名前の由来と、多い食べ物の意外な共通点〜",
-        "en": "Do purines have anything to do with pudding? — where the name comes from, and what purine-rich foods have in common"
-      },
-      {
-        "slug": "tsuufuu-hossa-timing",
-        "ja": "痛風発作は「尿酸値が上がる時」と「下がる時」、どっちに起きやすい？〜カギは“急な変化”でした〜",
-        "en": "Do gout attacks happen when uric acid goes up, or when it comes down? — the key turns out to be “sudden change”"
-      }
-    ],
-    "upcoming": [
-      {
-        "ja": "善玉コレステロールが高すぎるのは、良いこと？——健診で「HDLだけ高い」と言われた方へ（善玉コレステロール①）",
-        "en": "Is very high \"good\" cholesterol a good thing? For anyone told only their HDL is high"
-      },
-      {
+        "slug": "hdl-sagerukata",
         "ja": "高すぎる善玉コレステロール、下げたほうがいい？——タイプ別の向き合い方（善玉コレステロール②）",
         "en": "Should you lower very high \"good\" cholesterol? What to do for each type (Good cholesterol, part 2)"
+      },
+      {
+        "slug": "hdl-takasugi",
+        "ja": "善玉コレステロールが高すぎるのは、良いこと？——健診で「HDLだけ高い」と言われた方へ（善玉コレステロール①）",
+        "en": "Is very high \"good\" cholesterol a good thing? For anyone told only their HDL is high"
       }
     ]
   },
@@ -12449,7 +12434,7 @@ export const generatedPosts: BlogPost[] = [
   {
     "slug": "tsuufuu-hossa-timing",
     "date": "2026.11.11",
-    "updated": "2026.11.27",
+    "updated": "2026.12.01",
     "cover": "/blog/tsuufuu-hossa-timing.jpg",
     "coverVersion": "f9c78ed9",
     "coverWidth": 1600,
@@ -12546,7 +12531,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "尿酸は、おもに尿と一緒に体の外へ出ていきます。一度にたくさんではなく、1日を通してこまめに水やお茶を飲み、尿の量をしっかり保ちましょう。ただし、心臓や腎臓の病気で水分を控えるよう言われている方は、主治医の指示を優先してください。"
+          "text": "尿酸は、おもに尿と一緒に体の外へ出ていきます。一度にたくさんではなく、1日を通してこまめに水やお茶を飲み、尿の量をしっかり保ちましょう。お茶は、麦茶・緑茶・ほうじ茶など、砂糖の入っていないものなら種類は問いません。一方、甘いジュースや清涼飲料水に多い果糖は尿酸値を上げるので、水分補給には向きません。お酒も、水分をとったことにはならないと考えてください。ただし、心臓や腎臓の病気で水分を控えるよう言われている方は、主治医の指示を優先してください。"
         },
         {
           "kind": "text",
@@ -12654,7 +12639,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "Uric acid leaves the body mainly in urine. Rather than drinking a lot at once, sip water or tea throughout the day to keep your urine output up. If you've been told to limit fluids because of heart or kidney disease, follow your doctor's instructions first."
+          "text": "Uric acid leaves the body mainly in urine. Rather than drinking a lot at once, sip water or tea throughout the day to keep your urine output up. Any kind of tea is fine — barley tea, green tea, roasted tea and so on — as long as it has no added sugar. On the other hand, the fructose in sweet juices and soft drinks raises uric acid, so they are not a good way to stay hydrated. And alcohol doesn't count as fluid intake. If you've been told to limit fluids because of heart or kidney disease, follow your doctor's instructions first."
         },
         {
           "kind": "text",
@@ -14024,16 +14009,21 @@ export const generatedPosts: BlogPost[] = [
         "slug": "kansen-2026-11",
         "ja": "【続報】宮崎でインフルエンザが例年の約15倍に。RSウイルスも倍増、マダニの感染症にも注意を",
         "en": "[Update] Flu in Miyazaki is about 15 times the usual level — RSV has doubled, and watch out for tick-borne infections too"
+      },
+      {
+        "slug": "suimin-kaifukukan",
+        "ja": "たくさん寝たのに疲れが取れない？——大切なのは、睡眠の「長さ」より「翌朝の回復感」",
+        "en": "Slept plenty but still tired? What matters more than hours is how rested you feel the next morning"
       }
     ],
     "upcoming": [
       {
-        "ja": "たくさん寝たのに疲れが取れない？——大切なのは、睡眠の「長さ」より「翌朝の回復感」",
-        "en": "Slept plenty but still tired? What matters more than hours is how rested you feel the next morning"
-      },
-      {
         "ja": "「貼り薬だから安心」は本当？——湿布で胃が悪くなる理由と、正しい使い方",
         "en": "Is a pain patch always safe? Why patches can upset your stomach, and how to use them properly"
+      },
+      {
+        "ja": "はちみつ大根、焼きネギ、卵酒——風邪のときの「おばあちゃんの知恵」を医師が確かめました",
+        "en": "Honey-soaked radish, roasted leeks, egg sake — a doctor checks grandma's cold remedies"
       }
     ]
   },
@@ -15759,6 +15749,16 @@ export const generatedPosts: BlogPost[] = [
     },
     "related": [
       {
+        "slug": "hdl-sagerukata",
+        "ja": "高すぎる善玉コレステロール、下げたほうがいい？——タイプ別の向き合い方（善玉コレステロール②）",
+        "en": "Should you lower very high \"good\" cholesterol? What to do for each type (Good cholesterol, part 2)"
+      },
+      {
+        "slug": "hdl-takasugi",
+        "ja": "善玉コレステロールが高すぎるのは、良いこと？——健診で「HDLだけ高い」と言われた方へ（善玉コレステロール①）",
+        "en": "Is very high \"good\" cholesterol a good thing? For anyone told only their HDL is high"
+      },
+      {
         "slug": "seijou-no-jouge-fuan",
         "ja": "健診結果の「正常の上限」、どう考える？",
         "en": "Your checkup came back \"normal, but at the upper edge\" — what does that mean?"
@@ -15772,16 +15772,6 @@ export const generatedPosts: BlogPost[] = [
         "slug": "statin-kinniku-houkai",
         "ja": "コレステロールの薬で、筋肉が溶けるって本当？〜悪玉コレステロールを下げる薬（スタチン）の疑問と最新医学〜",
         "en": "Can cholesterol medicine really \"break down\" your muscles? Questions about statins and the latest evidence"
-      }
-    ],
-    "upcoming": [
-      {
-        "ja": "善玉コレステロールが高すぎるのは、良いこと？——健診で「HDLだけ高い」と言われた方へ（善玉コレステロール①）",
-        "en": "Is very high \"good\" cholesterol a good thing? For anyone told only their HDL is high"
-      },
-      {
-        "ja": "高すぎる善玉コレステロール、下げたほうがいい？——タイプ別の向き合い方（善玉コレステロール②）",
-        "en": "Should you lower very high \"good\" cholesterol? What to do for each type (Good cholesterol, part 2)"
       }
     ]
   },
@@ -17455,6 +17445,793 @@ export const generatedPosts: BlogPost[] = [
         "slug": "flu-vaccine-timing",
         "ja": "インフルエンザワクチン、いつ打つのが一番いい？〜受験や大切な日から「逆算」する接種スケジュール〜",
         "en": "When is the best time to get a flu shot? — planning backward from exams and other important days"
+      }
+    ]
+  },
+  {
+    "slug": "hdl-takasugi",
+    "date": "2026.11.28",
+    "cover": "/blog/hdl-takasugi.jpg",
+    "coverVersion": "7166131f",
+    "coverWidth": 1600,
+    "coverHeight": 900,
+    "sources": [
+      {
+        "label": "日本動脈硬化学会「動脈硬化性疾患予防ガイドライン2022年版」",
+        "url": "https://www.j-athero.org/jp/jas_gl2022/"
+      },
+      {
+        "label": "Hirata A, et al. Association of extremely high levels of HDL cholesterol with cardiovascular mortality: the EPOCH-JAPAN study. J Clin Lipidol. 2018",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29506864/"
+      },
+      {
+        "label": "Madsen CM, et al. Extreme high HDL cholesterol is paradoxically associated with high mortality in men and women. Eur Heart J. 2017",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28419274/"
+      },
+      {
+        "label": "Inazu A, et al. Increased HDL levels caused by a common cholesteryl-ester transfer protein gene mutation. N Engl J Med. 1990",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/2215607/"
+      }
+    ],
+    "ja": {
+      "category": "健康・予防の話",
+      "subcategory": "コレステロール・尿酸",
+      "title": "善玉コレステロールが高すぎるのは、良いこと？——健診で「HDLだけ高い」と言われた方へ（善玉コレステロール①）",
+      "excerpt": "「善玉は高いほど良い」と聞いていたのに、基準値を超えていた。そのわけを、お掃除トラックにたとえてお話しします。",
+      "seoTitle": "HDL（善玉）コレステロールが高すぎる原因は？ 悪玉は正常なのに高いときの3つの理由と注意点",
+      "seoDescription": "健診でHDL（善玉）コレステロールだけが高いと言われたら。運動、お酒、生まれつきの体質という3つの理由と、90mg/dL以上のとても高い値で分かってきた注意点、お酒の量や肝臓の数値とあわせた見方、首の血管の検査について医師が解説します。",
+      "body": [
+        {
+          "kind": "text",
+          "text": "「悪玉は正常なのに、善玉コレステロールだけが高いと書かれていました。善玉は高いほど良いと聞いていたのですが、大丈夫でしょうか？」。健診の結果を見て、こんなご質問をいただくことがあります。"
+        },
+        {
+          "kind": "text",
+          "text": "「善玉なのに、どうして印がつくの？」と、戸惑いますよね。"
+        },
+        {
+          "kind": "text",
+          "text": "先にお答えすると、**善玉が高いことの多くは心配いりません。** ただ、**とても高い場合（目安として90〜100mg/dL以上）には、いくつかの理由が考えられます。** その理由によって、気をつけることが変わってきます。"
+        },
+        {
+          "kind": "text",
+          "text": "### 善玉コレステロールは「お掃除トラック」"
+        },
+        {
+          "kind": "text",
+          "text": "HDL（善玉）コレステロールは、血管の中の余分なアブラ（コレステロール）を集めて、肝臓まで持ち帰ってくれる**「お掃除トラック」**のような役目をしています。"
+        },
+        {
+          "kind": "text",
+          "text": "血管の壁にアブラがたまるのを防いでくれるので、「善玉」と呼ばれているのですね。"
+        },
+        {
+          "kind": "text",
+          "text": "### 悪玉は正常なのに、善玉だけが高くなる3つの理由"
+        },
+        {
+          "kind": "text",
+          "text": "**① 運動の習慣がある（うれしい上がり方）**"
+        },
+        {
+          "kind": "text",
+          "text": "ウォーキングやランニングなど、息が少しはずむ運動を続けている方は、お掃除トラックが元気にたくさん作られて、数値が上がります。これは心配のいらない上がり方です。"
+        },
+        {
+          "kind": "text",
+          "text": "**② お酒をよく飲む（生活習慣による上がり方）**"
+        },
+        {
+          "kind": "text",
+          "text": "アルコールには、善玉を増やす働きがあります。ただ、この場合は**「お酒が多めですよ」というサイン**であることも少なくありません。肝臓の数値（γ-GTPなど）や中性脂肪とあわせて見ることが大切です。"
+        },
+        {
+          "kind": "text",
+          "text": "**③ 生まれつきの体質（日本人に意外と多いタイプ）**"
+        },
+        {
+          "kind": "text",
+          "text": "お掃除トラックが集めたアブラは、途中で別の車に「受け渡す」ことで、肝臓へ運ばれていきます。生まれつき、**この受け渡しがゆっくりな体質**の方がいて、日本人に比較的多いことが分かっています。"
+        },
+        {
+          "kind": "text",
+          "text": "すると、アブラをたっぷり積んだトラックが血液の中に渋滞して、**数値だけが高く見える**ことがあります。"
+        },
+        {
+          "kind": "text",
+          "text": "### 「高すぎる善玉」で分かってきたこと"
+        },
+        {
+          "kind": "text",
+          "text": "以前は「善玉は高ければ高いほど良い」と言われていました。ところが近年、日本人約4万人を調べた研究で、**善玉が90mg/dL以上ととても高い方では、動脈硬化による病気で亡くなる危険が、かえって高かった**と報告されています。お酒を飲む方で、その傾向がよりはっきりしていました。"
+        },
+        {
+          "kind": "text",
+          "text": "理由のひとつとして、**数は多いけれど、お掃除の働きが弱っているトラック**が混ざっている場合があると考えられています。トラックの台数は多くても、きちんと働いているとは限らない、ということですね。"
+        },
+        {
+          "kind": "text",
+          "text": "ただし、これは「善玉が高い人は危ない」という意味ではありません。運動で上がっている方まで心配する必要はありません。"
+        },
+        {
+          "kind": "text",
+          "text": "### 院長からのアドバイス"
+        },
+        {
+          "kind": "text",
+          "text": "善玉が高いと言われても、むやみにおそれる必要はありません。大切なのは、**数値ひとつだけで判断しないこと**です。"
+        },
+        {
+          "kind": "text",
+          "text": "- **お酒の量**：毎日飲んでいる方は、量や休肝日を見直すきっかけに\n- **ほかの数値**：中性脂肪、肝臓の数値（γ-GTPなど）、血糖、血圧\n- **ご家族のこと**：心臓や脳の血管の病気になった方がいるか"
+        },
+        {
+          "kind": "text",
+          "text": "気になる方は、**首の血管の超音波検査（けい動脈エコー）**で、実際の血管の壁の様子を確かめることもできます。痛みのない検査です。"
+        },
+        {
+          "kind": "text",
+          "text": "健診の結果を持って、かかりつけ医などに気軽にご相談ください（開院後は当院へ）。悪玉コレステロールの目安については「[健診のコレステロール、アメリカならどう見られる？](/blog/ldl-mokuhyou-nichibei)」もご覧ください。"
+        },
+        {
+          "kind": "text",
+          "text": "※この記事は一般的な情報で、個別の診断・治療ではありません。"
+        }
+      ]
+    },
+    "en": {
+      "category": "Health and prevention",
+      "subcategory": "Cholesterol & uric acid",
+      "title": "Is very high \"good\" cholesterol a good thing? For anyone told only their HDL is high",
+      "excerpt": "You'd heard \"good\" cholesterol is better the higher it is — yet yours was flagged. Here's why, explained with a garbage-truck analogy.",
+      "seoTitle": "Why is my HDL (good) cholesterol so high? Three reasons when LDL is normal, and what to watch for",
+      "seoDescription": "Told only your HDL is high at a checkup? A doctor explains three reasons (exercise, alcohol, inherited traits), what research shows about very high levels of 90 mg/dL or more, and how to read it alongside alcohol intake, liver tests and a neck artery scan.",
+      "body": [
+        {
+          "kind": "text",
+          "text": "\"My LDL was normal, but my HDL — the 'good' cholesterol — was flagged as high. I'd heard good cholesterol is better the higher it is. Is this okay?\" We hear questions like this after checkups."
+        },
+        {
+          "kind": "text",
+          "text": "\"Why would *good* cholesterol get flagged?\" It's understandably confusing."
+        },
+        {
+          "kind": "text",
+          "text": "Here's the short answer: **high HDL is usually nothing to worry about.** But **when it's very high (roughly 90–100 mg/dL or more), there are a few possible reasons,** and what to watch for depends on which one applies."
+        },
+        {
+          "kind": "text",
+          "text": "### Good cholesterol is a \"garbage truck\""
+        },
+        {
+          "kind": "text",
+          "text": "HDL (\"good\") cholesterol works like a **garbage truck**: it collects excess fat (cholesterol) from your blood vessels and carries it back to the liver."
+        },
+        {
+          "kind": "text",
+          "text": "Because it helps keep fat from building up in vessel walls, it's called \"good.\""
+        },
+        {
+          "kind": "text",
+          "text": "### Three reasons HDL alone can be high when LDL is normal"
+        },
+        {
+          "kind": "text",
+          "text": "**1. You exercise regularly (a welcome rise)**"
+        },
+        {
+          "kind": "text",
+          "text": "If you keep up activities that get you a little out of breath, like walking or running, your body makes plenty of healthy garbage trucks and the number goes up. This is nothing to worry about."
+        },
+        {
+          "kind": "text",
+          "text": "**2. You drink alcohol often (a lifestyle-related rise)**"
+        },
+        {
+          "kind": "text",
+          "text": "Alcohol raises HDL. But in this case, it's often **a sign that you're drinking a bit much.** It's important to look at it together with liver tests (such as γ-GTP) and triglycerides."
+        },
+        {
+          "kind": "text",
+          "text": "**3. An inherited trait (surprisingly common in Japanese people)**"
+        },
+        {
+          "kind": "text",
+          "text": "The fat collected by the garbage trucks is passed along to other vehicles on its way to the liver. Some people are born with **a slower handover,** and this is relatively common in Japanese people."
+        },
+        {
+          "kind": "text",
+          "text": "Trucks loaded with fat then back up in the bloodstream, and **only the number looks high.**"
+        },
+        {
+          "kind": "text",
+          "text": "### What we've learned about \"too-high\" HDL"
+        },
+        {
+          "kind": "text",
+          "text": "It used to be said that HDL is better the higher it is. But a recent study of about 40,000 Japanese people reported that **those with very high HDL, 90 mg/dL or more, actually had a higher risk of dying from diseases caused by hardened arteries.** The trend was clearer among people who drink."
+        },
+        {
+          "kind": "text",
+          "text": "One possible reason is that **some of the trucks may be plentiful but not cleaning very well.** Having many trucks doesn't always mean they're doing their job."
+        },
+        {
+          "kind": "text",
+          "text": "This doesn't mean \"high HDL is dangerous.\" If yours is high from exercise, there's no need to worry."
+        },
+        {
+          "kind": "text",
+          "text": "### Advice from the director"
+        },
+        {
+          "kind": "text",
+          "text": "There's no need to fear a high HDL result. What matters is **not judging by one number alone.**"
+        },
+        {
+          "kind": "text",
+          "text": "- **Alcohol**: if you drink daily, use this as a chance to review how much and add alcohol-free days\n- **Other numbers**: triglycerides, liver tests (such as γ-GTP), blood sugar, blood pressure\n- **Family history**: whether relatives have had heart or brain blood vessel disease"
+        },
+        {
+          "kind": "text",
+          "text": "If you're concerned, **an ultrasound of the neck arteries (carotid ultrasound)** can show what your artery walls actually look like. It's painless."
+        },
+        {
+          "kind": "text",
+          "text": "Please bring your checkup results to your regular doctor (after we open, you're welcome to see us). For LDL targets, see also \"[How would your checkup cholesterol be judged in the U.S.?](/blog/ldl-mokuhyou-nichibei)\""
+        },
+        {
+          "kind": "text",
+          "text": "*This article provides general information and is not an individual diagnosis or treatment."
+        }
+      ]
+    },
+    "related": [
+      {
+        "slug": "hdl-sagerukata",
+        "ja": "高すぎる善玉コレステロール、下げたほうがいい？——タイプ別の向き合い方（善玉コレステロール②）",
+        "en": "Should you lower very high \"good\" cholesterol? What to do for each type (Good cholesterol, part 2)"
+      },
+      {
+        "slug": "ldl-mokuhyou-nichibei",
+        "ja": "健診のコレステロール、アメリカならどう見られる？　日本と目標が違うわけ",
+        "en": "How would your checkup cholesterol be judged in the U.S.? Why the goals differ from Japan"
+      },
+      {
+        "slug": "tomato-juice-ryouba",
+        "ja": "毎日のトマトジュース、実は逆効果かもしれません",
+        "en": "Your daily tomato juice might be working against you"
+      }
+    ]
+  },
+  {
+    "slug": "hdl-sagerukata",
+    "date": "2026.11.29",
+    "cover": "/blog/hdl-sagerukata.jpg",
+    "coverVersion": "8b55dc23",
+    "coverWidth": 1600,
+    "coverHeight": 900,
+    "sources": [
+      {
+        "label": "日本動脈硬化学会「動脈硬化性疾患予防ガイドライン2022年版」",
+        "url": "https://www.j-athero.org/jp/jas_gl2022/"
+      },
+      {
+        "label": "Hirata A, et al. Association of extremely high levels of HDL cholesterol with cardiovascular mortality: the EPOCH-JAPAN study. J Clin Lipidol. 2018",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/29506864/"
+      }
+    ],
+    "ja": {
+      "category": "健康・予防の話",
+      "subcategory": "コレステロール・尿酸",
+      "title": "高すぎる善玉コレステロール、下げたほうがいい？——タイプ別の向き合い方（善玉コレステロール②）",
+      "excerpt": "「善玉を下げる薬はありますか？」。答えは、数値よりも「なぜ高いか」にあります。",
+      "seoTitle": "HDL（善玉）コレステロールが高すぎるときの下げ方は？ 薬は必要か、お酒・運動・体質のタイプ別の対処",
+      "seoDescription": "健診でHDL（善玉）コレステロールが90〜100mg/dL以上と高いとき、下げる薬はなく、無理に下げる必要もありません。お酒が原因なら節酒、運動なら続けてよし、体質なら禁煙や血圧・血糖・悪玉の管理で血管を守る。タイプ別の向き合い方を医師が解説します。",
+      "body": [
+        {
+          "kind": "text",
+          "text": "前回の「[善玉コレステロールが高すぎるのは、良いこと？](/blog/hdl-takasugi)」を読んだ方から、いちばん多くいただきそうなのが、この質問です。"
+        },
+        {
+          "kind": "text",
+          "text": "「じゃあ、高すぎる善玉は、どうやって下げればいいんですか？ 薬を飲んだほうがいいですか？」"
+        },
+        {
+          "kind": "text",
+          "text": "先にお答えすると、**善玉コレステロールの数値そのものを下げる飲み薬はありません。そして、お薬で無理に下げる必要もありません。**"
+        },
+        {
+          "kind": "text",
+          "text": "大切なのは、数値の見た目を下げることではなく、**「なぜ高くなっているか」に合わせて、血管の健康を守ること**です。タイプ別に見ていきましょう。"
+        },
+        {
+          "kind": "text",
+          "text": "### タイプ別・向き合い方"
+        },
+        {
+          "kind": "text",
+          "text": "**① お酒をよく飲む方 → 休肝日と節酒で、自然に下がってきます**"
+        },
+        {
+          "kind": "text",
+          "text": "お酒で善玉が上がっている場合は、お酒の量を減らすと、数か月の単位で数値が下がってくることが多いです。これが、いちばん確かな「下げる方法」ですね。"
+        },
+        {
+          "kind": "text",
+          "text": "肝臓をいたわることにもなるので、まずは次のことから始めてみてください。"
+        },
+        {
+          "kind": "text",
+          "text": "- 週に2日は、飲まない日をつくる\n- 1回に飲む量を、今より少し減らす\n- 次の健診で、善玉と肝臓の数値（γ-GTPなど）をあわせて見比べる"
+        },
+        {
+          "kind": "text",
+          "text": "**② 運動の習慣がある方 → 下げる必要はありません。そのまま続けてください**"
+        },
+        {
+          "kind": "text",
+          "text": "ウォーキングやジョギングで上がった善玉は、血管をきれいに保ってくれる**「働き者のお掃除トラック」**です。下げる必要はまったくありません。今のすばらしい習慣を、ぜひ続けてくださいね。"
+        },
+        {
+          "kind": "text",
+          "text": "**③ お酒も飲まず、激しい運動もしない方（体質タイプ） → 数値より「血管の守り」を固めましょう**"
+        },
+        {
+          "kind": "text",
+          "text": "生まれつきの体質で高い場合、体質そのものを変えることはできません。でも、おそれる必要はありません。"
+        },
+        {
+          "kind": "text",
+          "text": "お掃除トラックの回収が少しゆっくりな分、**血管にゴミ（アブラや傷）をためない暮らし**が大切になります。意識していただきたいのは、次の3つです。"
+        },
+        {
+          "kind": "text",
+          "text": "- **タバコを吸わない**：タバコは血管を傷つけ、善玉の働きも弱めてしまう、血管にとって最大の敵です\n- **血圧と血糖を良い状態に保つ**：健診で高めと言われたら、そのままにしない\n- **悪玉（LDL）コレステロールや中性脂肪を増やしすぎない食事**：青魚や野菜を意識して、揚げ物や甘いものはひかえめに"
+        },
+        {
+          "kind": "text",
+          "text": "### 気になるときに、確かめられること"
+        },
+        {
+          "kind": "text",
+          "text": "「私の善玉は、大丈夫なタイプかな？」と気になったら、医療機関で次のようなことを確かめられます。"
+        },
+        {
+          "kind": "text",
+          "text": "- **血液検査のバランス**：善玉だけでなく、悪玉、中性脂肪、肝臓の数値、血糖をあわせて見る\n- **首の血管の超音波検査（けい動脈エコー）**：血管の壁が厚くなっていないかを、直接見ることができます。痛みのない検査です"
+        },
+        {
+          "kind": "text",
+          "text": "### 院長からのメッセージ"
+        },
+        {
+          "kind": "text",
+          "text": "健診の数値は、体からの大切なサインです。ただ、数字が上がった、下がったということだけで、一喜一憂しなくて大丈夫ですよ。"
+        },
+        {
+          "kind": "text",
+          "text": "数値ひとつではなく、生活の様子や、ほかの数値とあわせた全体のバランスを見ることが大切です。気になる方は、健診の結果を持って、かかりつけ医などに気軽にご相談ください（開院後は当院へ）。一緒に見ていきましょう。"
+        },
+        {
+          "kind": "text",
+          "text": "※この記事は一般的な情報で、個別の診断・治療ではありません。"
+        }
+      ]
+    },
+    "en": {
+      "category": "Health and prevention",
+      "subcategory": "Cholesterol & uric acid",
+      "title": "Should you lower very high \"good\" cholesterol? What to do for each type (Good cholesterol, part 2)",
+      "excerpt": "\"Is there a medicine to lower my HDL?\" The answer lies less in the number and more in why it's high.",
+      "seoTitle": "How to lower very high HDL (good) cholesterol? Whether you need medicine, and what to do by type",
+      "seoDescription": "If your HDL is 90–100 mg/dL or higher, there's no medicine to lower it and no need to force it down. Cut back on alcohol if that's the cause, keep exercising if that's why, and protect your arteries if it's inherited. A doctor explains.",
+      "body": [
+        {
+          "kind": "text",
+          "text": "After reading our last article, \"[Is very high 'good' cholesterol a good thing?](/blog/hdl-takasugi)\", this is probably the question we'll hear most:"
+        },
+        {
+          "kind": "text",
+          "text": "\"So how do I bring down my too-high good cholesterol? Should I take medicine?\""
+        },
+        {
+          "kind": "text",
+          "text": "Here's the short answer: **there is no pill that lowers the HDL number itself, and there's no need to force it down with medicine.**"
+        },
+        {
+          "kind": "text",
+          "text": "What matters isn't making the number look lower. It's **protecting your blood vessels in a way that fits why your HDL is high.** Let's go through each type."
+        },
+        {
+          "kind": "text",
+          "text": "### What to do, by type"
+        },
+        {
+          "kind": "text",
+          "text": "**1. If you drink often → alcohol-free days and cutting back will bring it down naturally**"
+        },
+        {
+          "kind": "text",
+          "text": "When alcohol is what's raising your HDL, cutting back usually brings the number down over a few months. That's the most reliable \"way to lower it.\""
+        },
+        {
+          "kind": "text",
+          "text": "It's kind to your liver, too, so try starting with these:"
+        },
+        {
+          "kind": "text",
+          "text": "- Have at least two alcohol-free days a week\n- Drink a little less each time than you do now\n- At your next checkup, compare your HDL along with your liver tests (such as γ-GTP)"
+        },
+        {
+          "kind": "text",
+          "text": "**2. If you exercise regularly → no need to lower it. Keep it up**"
+        },
+        {
+          "kind": "text",
+          "text": "HDL that's risen from walking or jogging is a **hard-working garbage truck** that keeps your vessels clean. There's no need to bring it down at all. Please keep up your wonderful habit."
+        },
+        {
+          "kind": "text",
+          "text": "**3. If you don't drink or do intense exercise (the inherited type) → focus on protecting your arteries rather than the number**"
+        },
+        {
+          "kind": "text",
+          "text": "If your HDL is high because of an inherited trait, the trait itself can't be changed. But there's no need to be afraid."
+        },
+        {
+          "kind": "text",
+          "text": "Because the trucks collect a little more slowly, **a lifestyle that keeps \"trash\" (fat and damage) out of your arteries** becomes important. Keep these three in mind:"
+        },
+        {
+          "kind": "text",
+          "text": "- **Don't smoke**: smoking damages blood vessels and weakens HDL's work — it's the biggest enemy of your arteries\n- **Keep blood pressure and blood sugar in good shape**: if a checkup says they're high, don't leave it\n- **Eat in a way that doesn't push up LDL or triglycerides**: favor oily fish and vegetables, and go easy on fried foods and sweets"
+        },
+        {
+          "kind": "text",
+          "text": "### What can be checked if you're concerned"
+        },
+        {
+          "kind": "text",
+          "text": "If you're wondering, \"Is my HDL the harmless kind?\", a medical facility can check things like:"
+        },
+        {
+          "kind": "text",
+          "text": "- **The balance in your blood tests**: looking at HDL together with LDL, triglycerides, liver tests and blood sugar\n- **An ultrasound of the neck arteries (carotid ultrasound)**: a direct look at whether the artery walls have thickened. It's painless"
+        },
+        {
+          "kind": "text",
+          "text": "### A message from the director"
+        },
+        {
+          "kind": "text",
+          "text": "Your checkup numbers are important messages from your body. But there's no need to feel up or down over every rise and fall in a number."
+        },
+        {
+          "kind": "text",
+          "text": "What matters is looking at the whole picture, your daily life and your other numbers together, not one number alone. If you're concerned, bring your checkup results to your regular doctor (after we open, you're welcome to see us). Let's look at it together."
+        },
+        {
+          "kind": "text",
+          "text": "*This article provides general information and is not an individual diagnosis or treatment."
+        }
+      ]
+    },
+    "related": [
+      {
+        "slug": "hdl-takasugi",
+        "ja": "善玉コレステロールが高すぎるのは、良いこと？——健診で「HDLだけ高い」と言われた方へ（善玉コレステロール①）",
+        "en": "Is very high \"good\" cholesterol a good thing? For anyone told only their HDL is high"
+      },
+      {
+        "slug": "ldl-mokuhyou-nichibei",
+        "ja": "健診のコレステロール、アメリカならどう見られる？　日本と目標が違うわけ",
+        "en": "How would your checkup cholesterol be judged in the U.S.? Why the goals differ from Japan"
+      },
+      {
+        "slug": "tomato-juice-ryouba",
+        "ja": "毎日のトマトジュース、実は逆効果かもしれません",
+        "en": "Your daily tomato juice might be working against you"
+      }
+    ]
+  },
+  {
+    "slug": "suimin-kaifukukan",
+    "date": "2026.11.30",
+    "cover": "/blog/suimin-kaifukukan.jpg",
+    "coverVersion": "ca5bbb0e",
+    "coverWidth": 1600,
+    "coverHeight": 900,
+    "sources": [
+      {
+        "label": "厚生労働省「健康づくりのための睡眠ガイド2023」",
+        "url": "https://www.mhlw.go.jp/content/001305530.pdf"
+      },
+      {
+        "label": "Windred DP, et al. Sleep regularity is a stronger predictor of mortality risk than sleep duration: a prospective cohort study. Sleep. 2024",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37738616/"
+      },
+      {
+        "label": "Drake C, et al. Caffeine effects on sleep taken 0, 3, or 6 hours before going to bed. J Clin Sleep Med. 2013",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24235903/"
+      }
+    ],
+    "ja": {
+      "category": "健康・予防の話",
+      "subcategory": "睡眠・休養",
+      "title": "たくさん寝たのに疲れが取れない？——大切なのは、睡眠の「長さ」より「翌朝の回復感」",
+      "excerpt": "8時間寝たのに、朝からだるい。その答えは、時計の外にあるかもしれません。",
+      "seoTitle": "寝ても疲れが取れない原因は？ 睡眠の長さより大切な「休養感」と、起きる時刻・朝の光・カフェインの整え方",
+      "seoDescription": "しっかり寝ているのに疲れが取れない、朝スッキリ起きられない。厚生労働省の「健康づくりのための睡眠ガイド2023」は、睡眠時間だけでなく、朝目覚めたときの休養感を大切にしています。起きる時刻をそろえる、朝の光を浴びる、カフェインのとり方を見直すなど、今日からできる整え方を医師が解説します。",
+      "body": [
+        {
+          "kind": "text",
+          "text": "「ちゃんと7時間は寝ているはずなのに、朝から体が重い」「休みの日にたっぷり寝ても、疲れが抜けない」。そんなモヤモヤを抱えている方は、少なくないと思います。睡眠時間を確保しようと頑張っているのに報われないと、がっかりしますよね。"
+        },
+        {
+          "kind": "text",
+          "text": "先にお答えすると、**睡眠は「何時間寝たか」だけでは決まりません。**国の睡眠ガイドでも、**朝起きたときに「休めた」と感じられるか（休養感）**が、睡眠の質を表す大切な目安とされています。そして、その休養感を左右するのは、毎日の**生活のリズム**です。"
+        },
+        {
+          "kind": "text",
+          "text": "### 大切なのは「長さ」より「翌朝の回復感」"
+        },
+        {
+          "kind": "text",
+          "text": "厚生労働省の「健康づくりのための睡眠ガイド2023」は、成人では6時間以上を目安に睡眠時間を確保しつつ、**睡眠で休養がとれている感覚（睡眠休養感）を高めること**をすすめています。"
+        },
+        {
+          "kind": "text",
+          "text": "この休養感は、睡眠不足だけでなく、次のようなことでも下がると書かれています。"
+        },
+        {
+          "kind": "text",
+          "text": "- 仕事などによる日中のストレス\n- 寝る直前の夕食や夜食、朝食を抜く習慣\n- 運動不足\n- 寝室の環境や、カフェイン・お酒のとり方"
+        },
+        {
+          "kind": "text",
+          "text": "つまり、「長く寝ればいい」とは限らないのです。ガイドでは、高齢の方では、寝床で過ごす時間が8時間を超えるほど長すぎると、かえって眠りが浅くなり、健康にもよくない可能性があるとしています。"
+        },
+        {
+          "kind": "text",
+          "text": "### 「毎日そろっていること」も大切"
+        },
+        {
+          "kind": "text",
+          "text": "イギリスの約6万人を調べた研究では、**寝る時刻・起きる時刻が毎日そろっている人ほど**、睡眠時間の長さとは別に、亡くなる危険が低い傾向がありました。眠りの「長さ」に加えて、「規則正しさ」も体を支えていると考えられます。"
+        },
+        {
+          "kind": "text",
+          "text": "### 今日からできる、生活リズムの整え方"
+        },
+        {
+          "kind": "text",
+          "text": "**① 起きる時刻を先にそろえる**"
+        },
+        {
+          "kind": "text",
+          "text": "寝る時刻より、まず起きる時刻を決めましょう。平日も休日も、差は1〜2時間までにするのが目安です。休日の寝だめは、月曜日のだるさにつながりやすくなります。"
+        },
+        {
+          "kind": "text",
+          "text": "**② 朝の光を浴びる**"
+        },
+        {
+          "kind": "text",
+          "text": "起きたらカーテンを開け、できれば外の光を浴びてください。朝の光で体内時計がリセットされ、夜に自然な眠気が来やすくなります。曇りの日の屋外でも、室内よりずっと明るい光が届きます。"
+        },
+        {
+          "kind": "text",
+          "text": "**③ カフェインは「時間」と「量」を工夫する**"
+        },
+        {
+          "kind": "text",
+          "text": "- 夕方以降のコーヒー・緑茶・エナジードリンクはひかえめに。寝る6時間前のカフェインでも、眠りが短くなったという研究があります\n- 1日の目安は400mg（コーヒーなら約700ml）まで、と睡眠ガイドにあります\n- 午後の眠気は、カフェインより、15〜20分ほどの短い昼寝や、少し歩くことで乗り切る方法もあります"
+        },
+        {
+          "kind": "text",
+          "text": "**④ 寝る前の1時間は「明るさ」を落とす**"
+        },
+        {
+          "kind": "text",
+          "text": "スマホやパソコンの強い光は、眠りを促すホルモンを減らします。寝室にはできるだけ持ち込まないのがおすすめです。"
+        },
+        {
+          "kind": "text",
+          "text": "### 「休養感」を、自分で確かめてみる"
+        },
+        {
+          "kind": "text",
+          "text": "朝起きたとき、次のどれに近いかを、1週間ほどメモしてみてください。"
+        },
+        {
+          "kind": "text",
+          "text": "- すっきり起きられた\n- 少しだるいが、30分ほどで動ける\n- 午前中ずっと体が重い"
+        },
+        {
+          "kind": "text",
+          "text": "睡眠時間と一緒に記録しておくと、「何時に寝た日は調子がいい」「休日に寝だめした翌日は重い」といった、自分なりのパターンが見えてきます。時計の数字だけでなく、自分の体の感覚を目安にすることが、睡眠を整える近道です。"
+        },
+        {
+          "kind": "text",
+          "text": "### それでも疲れが取れないときは"
+        },
+        {
+          "kind": "text",
+          "text": "生活を整えても、だるさが続くときは、体の病気が隠れていることもあります。"
+        },
+        {
+          "kind": "text",
+          "text": "- 大きないびき、寝ている間に息が止まっていると言われる（睡眠時無呼吸症候群）\n- 気分の落ち込みや、何をしても楽しくない状態が続く\n- 息切れ、むくみ、体重の変化、寒がりなど、ほかの症状がある"
+        },
+        {
+          "kind": "text",
+          "text": "こうしたときは、かかりつけ医などにご相談ください（開院後は当院へ）。いびきや日中の眠気については「[いびき・日中の眠気](/symptoms/snoring-daytime-sleepiness)」のページでもまとめています。"
+        },
+        {
+          "kind": "text",
+          "text": "### まずは1つだけ"
+        },
+        {
+          "kind": "text",
+          "text": "全部を一度に変えなくて大丈夫です。明日の朝、いつもと同じ時刻に起きて、カーテンを開ける。それだけでも、体内時計は少しずつ動きはじめます。頑張りすぎず、1つだけ試してみてくださいね。"
+        },
+        {
+          "kind": "text",
+          "text": "※この記事は一般的な情報で、個別の診断・治療ではありません。"
+        }
+      ]
+    },
+    "en": {
+      "category": "Health and prevention",
+      "subcategory": "Sleep & rest",
+      "title": "Slept plenty but still tired? What matters more than hours is how rested you feel the next morning",
+      "excerpt": "Eight hours of sleep, yet tired from the moment you wake. The answer may lie beyond the clock.",
+      "seoTitle": "Why am I still tired after sleeping? Why feeling rested matters more than hours, and how to reset your rhythm",
+      "seoDescription": "Sleeping enough but waking up tired? Japan's 2023 sleep guide emphasizes how rested you feel on waking, not just hours slept. A doctor explains how to fix your wake time, use morning light and time your caffeine.",
+      "body": [
+        {
+          "kind": "text",
+          "text": "\"I'm sure I get seven hours, but my body feels heavy from the moment I wake.\" \"Even after sleeping in on my day off, I'm still tired.\" Many people live with this frustration. When you work hard to get enough sleep and it doesn't pay off, it's disheartening."
+        },
+        {
+          "kind": "text",
+          "text": "Here's the short answer: **sleep isn't only about how many hours you get.** Japan's national sleep guide also treats **whether you feel rested when you wake up** as a key sign of sleep quality. And what shapes that feeling is your daily **rhythm**."
+        },
+        {
+          "kind": "text",
+          "text": "### Morning recovery matters more than hours"
+        },
+        {
+          "kind": "text",
+          "text": "Japan's Ministry of Health, Labour and Welfare's \"Sleep Guide for Health Promotion 2023\" recommends that adults aim for about six hours or more of sleep while also **improving the sense of being rested by sleep.**"
+        },
+        {
+          "kind": "text",
+          "text": "According to the guide, that feeling of rest can drop not only from too little sleep, but also from:"
+        },
+        {
+          "kind": "text",
+          "text": "- Daytime stress from work and other pressures\n- Late dinners or snacks right before bed, and skipping breakfast\n- Lack of exercise\n- Your bedroom environment, and how you take caffeine and alcohol"
+        },
+        {
+          "kind": "text",
+          "text": "In other words, longer isn't always better. The guide notes that for older adults, spending too long in bed, more than about eight hours, may actually make sleep lighter and be worse for health."
+        },
+        {
+          "kind": "text",
+          "text": "### Being regular matters too"
+        },
+        {
+          "kind": "text",
+          "text": "A study of about 60,000 people in the UK found that **people whose bed and wake times were more consistent from day to day** tended to have a lower risk of death, separately from how long they slept. Along with how long you sleep, how regular it is seems to support your body too."
+        },
+        {
+          "kind": "text",
+          "text": "### Ways to reset your rhythm, starting today"
+        },
+        {
+          "kind": "text",
+          "text": "**1. Fix your wake time first**"
+        },
+        {
+          "kind": "text",
+          "text": "Before worrying about bedtime, decide when you'll get up. Try to keep weekdays and days off within one to two hours of each other. Catching up on sleep at the weekend tends to lead to sluggish Mondays."
+        },
+        {
+          "kind": "text",
+          "text": "**2. Get morning light**"
+        },
+        {
+          "kind": "text",
+          "text": "When you get up, open the curtains, and if you can, step outside. Morning light resets your body clock and makes natural sleepiness easier to come by at night. Even on a cloudy day, outdoor light is far brighter than indoor light."
+        },
+        {
+          "kind": "text",
+          "text": "**3. Mind the timing and amount of caffeine**"
+        },
+        {
+          "kind": "text",
+          "text": "- Go easy on coffee, green tea and energy drinks from late afternoon. One study found that caffeine taken even six hours before bed shortened sleep\n- Japan's sleep guide suggests keeping caffeine to 400 mg a day (about 700 ml of coffee)\n- For afternoon sleepiness, a short 15–20 minute nap or a brief walk can help instead of caffeine"
+        },
+        {
+          "kind": "text",
+          "text": "**4. Dim the lights for the last hour before bed**"
+        },
+        {
+          "kind": "text",
+          "text": "Bright light from phones and computers reduces the hormone that helps you sleep. It's best to keep them out of the bedroom if you can."
+        },
+        {
+          "kind": "text",
+          "text": "### Check your own sense of being rested"
+        },
+        {
+          "kind": "text",
+          "text": "For about a week, jot down which of these is closest when you wake:"
+        },
+        {
+          "kind": "text",
+          "text": "- I woke up refreshed\n- A bit sluggish, but able to get going within about 30 minutes\n- My body felt heavy all morning"
+        },
+        {
+          "kind": "text",
+          "text": "If you record this alongside your hours of sleep, your own patterns start to appear, such as \"days I go to bed at a certain time go well\" or \"the day after a lie-in feels heavy.\" Using your body's own sense, not just the numbers on the clock, is the quickest route to better sleep."
+        },
+        {
+          "kind": "text",
+          "text": "### If you're still tired"
+        },
+        {
+          "kind": "text",
+          "text": "If tiredness continues even after you've adjusted your habits, an underlying condition may be involved."
+        },
+        {
+          "kind": "text",
+          "text": "- Loud snoring, or being told you stop breathing in your sleep (sleep apnea)\n- Ongoing low mood, or nothing feels enjoyable anymore\n- Other symptoms such as breathlessness, swelling, weight change or feeling cold"
+        },
+        {
+          "kind": "text",
+          "text": "In these cases, please talk to your regular doctor (after we open, you're welcome to see us). See also our \"[Snoring & daytime sleepiness](/symptoms/snoring-daytime-sleepiness)\" page."
+        },
+        {
+          "kind": "text",
+          "text": "### Start with just one thing"
+        },
+        {
+          "kind": "text",
+          "text": "There's no need to change everything at once. Tomorrow morning, get up at your usual time and open the curtains. Even that starts to nudge your body clock. Don't push yourself too hard — just try one thing."
+        },
+        {
+          "kind": "text",
+          "text": "*This article provides general information and is not an individual diagnosis or treatment."
+        }
+      ]
+    },
+    "related": [
+      {
+        "slug": "sougou-kanyaku-nemuke",
+        "ja": "残っていた風邪薬を飲んだら、猛烈に眠くなった？〜「総合感冒薬」の中身と、眠気の本当の理由〜",
+        "en": "Took some leftover cold medicine and got overwhelmingly sleepy? — what's inside a combination cold medicine, and the real reason for the drowsiness"
+      },
+      {
+        "slug": "hdl-sagerukata",
+        "ja": "高すぎる善玉コレステロール、下げたほうがいい？——タイプ別の向き合い方（善玉コレステロール②）",
+        "en": "Should you lower very high \"good\" cholesterol? What to do for each type (Good cholesterol, part 2)"
+      },
+      {
+        "slug": "hdl-takasugi",
+        "ja": "善玉コレステロールが高すぎるのは、良いこと？——健診で「HDLだけ高い」と言われた方へ（善玉コレステロール①）",
+        "en": "Is very high \"good\" cholesterol a good thing? For anyone told only their HDL is high"
+      }
+    ],
+    "upcoming": [
+      {
+        "ja": "スマホを見ていると、目も首も肩も重い——完璧じゃなくていい、1日5分のリセット習慣",
+        "en": "Eyes, neck and shoulders heavy from screens? A 5-minute daily reset — no need to be perfect"
+      },
+      {
+        "ja": "「これくらい大丈夫」と後回しにしていませんか？——忙しい人のための「頑張らない養生」",
+        "en": "Putting off \"it's nothing\"? Effortless self-care for busy people"
       }
     ]
   }
