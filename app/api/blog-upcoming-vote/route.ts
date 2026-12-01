@@ -23,9 +23,11 @@ export async function POST(request: Request) {
   const post = /^[a-z0-9-]{1,80}$/.test(slug) ? getUpcoming(slug) : undefined;
   if (!post) return Response.json({ error: "invalid body" }, { status: 400 });
 
-  const ip = request.headers.get("x-forwarded-for")?.split(",")[0]?.trim() || "unknown";
-  const ua = request.headers.get("user-agent") ?? "";
-  const client = createHash("sha256").update(`${key}|${ip}|${ua}|upcoming|${slug}`).digest("hex");
+  // 同じ接続元・同じ記事は1票。ブラウザの種類（user-agent）は変えられるので使わない。
+  // 接続元は Vercel が付ける x-real-ip（なければ x-forwarded-for の最後の値）を使う
+  const xff = request.headers.get("x-forwarded-for")?.split(",").map((s) => s.trim()).filter(Boolean) ?? [];
+  const ip = request.headers.get("x-real-ip")?.trim() || xff[xff.length - 1] || "unknown";
+  const client = createHash("sha256").update(`${key}|${ip}|upcoming|${slug}`).digest("hex");
 
   const res = await fetch(`${url}/rest/v1/rpc/log_blog_upcoming_vote`, {
     method: "POST",
