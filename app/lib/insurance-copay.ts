@@ -56,7 +56,7 @@ const ja: CopayDict = {
     { who: "75歳以上の方（後期高齢者医療制度）", rate: "1割（一定以上の所得がある方は2割、現役並みの所得がある方は3割）" },
   ],
   ratioNotes: [
-    "ご自分の負担の割合は、資格確認書・保険証やマイナポータルで確認できます。",
+    "ご自分の負担の割合は、資格確認書や「資格情報のお知らせ」、マイナポータルで確認できます。",
     "1か月の自己負担が高額になった場合は、高額療養費制度により上限を超えた分が払い戻されます。マイナ保険証をお使いいただくと、窓口でのお支払いが上限額までになります。",
   ],
   welfareHeading: "生活保護を受けている方",
@@ -64,7 +64,7 @@ const ja: CopayDict = {
     "生活保護を受けている方は、医療扶助により、保険診療の自己負担は原則としてありません。受診の際は、福祉事務所が発行する医療券、またはマイナンバーカードをお持ちください。",
   childHeading: "子ども医療費助成（お住まいの市町村別）",
   childIntro:
-    "宮崎県内の医療機関では、保険証（マイナ保険証）と一緒に、お住まいの市町村が発行する「子ども医療費受給資格証」を窓口でお見せください。下の金額は、保険診療分について窓口でお支払いいただく額です。",
+    "宮崎県内の医療機関では、マイナ保険証（または資格確認書）と一緒に、お住まいの市町村が発行する「子ども医療費受給資格証」を窓口でお見せください。下の金額は、保険診療分について窓口でお支払いいただく額です。",
   labels: { target: "対象", outpatient: "通院", inpatient: "入院", pharmacy: "薬局（調剤）", source: "市町村のページ" },
   municipalities: [
     {
@@ -142,7 +142,7 @@ const en: CopayDict = {
     { who: "Age 75 and over (late-stage elderly medical care)", rate: "10% (20% above a certain income; 30% with income equivalent to working-age)" },
   ],
   ratioNotes: [
-    "You can check your share on your eligibility certificate, insurance card or MyNa Portal.",
+    "You can check your share on your eligibility certificate, your “notice of eligibility information”, or MyNa Portal.",
     "If your monthly costs are high, the High-Cost Medical Expense Benefit refunds the amount above the limit. With a My Number insurance card, you pay only up to the limit at the counter.",
   ],
   welfareHeading: "If you receive public assistance (seikatsu hogo)",
@@ -150,7 +150,7 @@ const en: CopayDict = {
     "If you receive public assistance, medical aid generally covers your share of insured care. Please bring the medical ticket issued by the welfare office, or your My Number card.",
   childHeading: "Children's medical expense subsidies (by municipality)",
   childIntro:
-    "At medical institutions in Miyazaki Prefecture, please show your municipality's children's medical expense eligibility card together with your insurance card (or My Number insurance card). The amounts below are what you pay at the counter for insured care.",
+    "At medical institutions in Miyazaki Prefecture, please show your municipality's children's medical expense eligibility card together with your My Number insurance card (or eligibility certificate). The amounts below are what you pay at the counter for insured care.",
   labels: { target: "Eligible", outpatient: "Outpatient", inpatient: "Inpatient", pharmacy: "Pharmacy", source: "Municipality page" },
   municipalities: [
     {

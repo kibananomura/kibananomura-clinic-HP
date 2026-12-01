@@ -15277,19 +15277,19 @@ export const generatedPosts: BlogPost[] = [
         "en": "Eating less but not losing weight? After 40, it's about adding, not subtracting"
       },
       {
-        "slug": "tetsu-vitamin-c-ekiden",
-        "ja": "鉄分をとっているのに、貧血が良くならない？〜カギはビタミンC。走る子に貧血が多い理由と、まぶたのセルフチェック〜",
-        "en": "Taking iron, but your anemia isn't improving? — vitamin C is the key, plus why young runners often become anemic and a simple eyelid self-check"
+        "slug": "me-kata-kubi-reset",
+        "ja": "スマホを見ていると、目も首も肩も重い——完璧じゃなくていい、1日5分のリセット習慣",
+        "en": "Eyes, neck and shoulders heavy from screens? A 5-minute daily reset — no need to be perfect"
       }
     ],
     "upcoming": [
       {
-        "ja": "スマホを見ていると、目も首も肩も重い——完璧じゃなくていい、1日5分のリセット習慣",
-        "en": "Eyes, neck and shoulders heavy from screens? A 5-minute daily reset — no need to be perfect"
-      },
-      {
         "ja": "「これくらい大丈夫」と後回しにしていませんか？——忙しい人のための「頑張らない養生」",
         "en": "Putting off \"it's nothing\"? Effortless self-care for busy people"
+      },
+      {
+        "ja": "寒くなってから、なんだか疲れやすい？——冬のだるさを防ぐ「水分」と「たんぱく質」、コンビニでもできる工夫",
+        "en": "More tired since it got cold? Water and protein for winter fatigue — easy fixes, even from the convenience store"
       }
     ]
   },
@@ -18261,29 +18261,328 @@ export const generatedPosts: BlogPost[] = [
     },
     "related": [
       {
-        "slug": "sougou-kanyaku-nemuke",
-        "ja": "残っていた風邪薬を飲んだら、猛烈に眠くなった？〜「総合感冒薬」の中身と、眠気の本当の理由〜",
-        "en": "Took some leftover cold medicine and got overwhelmingly sleepy? — what's inside a combination cold medicine, and the real reason for the drowsiness"
-      },
-      {
-        "slug": "hdl-sagerukata",
-        "ja": "高すぎる善玉コレステロール、下げたほうがいい？——タイプ別の向き合い方（善玉コレステロール②）",
-        "en": "Should you lower very high \"good\" cholesterol? What to do for each type (Good cholesterol, part 2)"
-      },
-      {
-        "slug": "hdl-takasugi",
-        "ja": "善玉コレステロールが高すぎるのは、良いこと？——健診で「HDLだけ高い」と言われた方へ（善玉コレステロール①）",
-        "en": "Is very high \"good\" cholesterol a good thing? For anyone told only their HDL is high"
-      }
-    ],
-    "upcoming": [
-      {
+        "slug": "me-kata-kubi-reset",
         "ja": "スマホを見ていると、目も首も肩も重い——完璧じゃなくていい、1日5分のリセット習慣",
         "en": "Eyes, neck and shoulders heavy from screens? A 5-minute daily reset — no need to be perfect"
       },
       {
+        "slug": "sougou-kanyaku-nemuke",
+        "ja": "残っていた風邪薬を飲んだら、猛烈に眠くなった？〜「総合感冒薬」の中身と、眠気の本当の理由〜",
+        "en": "Took some leftover cold medicine and got overwhelmingly sleepy? — what's inside a combination cold medicine, and the real reason for the drowsiness"
+      }
+    ],
+    "upcoming": [
+      {
         "ja": "「これくらい大丈夫」と後回しにしていませんか？——忙しい人のための「頑張らない養生」",
         "en": "Putting off \"it's nothing\"? Effortless self-care for busy people"
+      },
+      {
+        "ja": "眠りが浅い・途中で目が覚める方へ——国の睡眠ガイドから選んだ「今夜からの7つのチェックリスト」",
+        "en": "Light sleep or waking at night? A 7-point checklist for tonight, based on Japan's national sleep guide"
+      }
+    ]
+  },
+  {
+    "slug": "me-kata-kubi-reset",
+    "date": "2026.12.01",
+    "cover": "/blog/me-kata-kubi-reset.jpg",
+    "coverVersion": "e9835b27",
+    "coverWidth": 1600,
+    "coverHeight": 900,
+    "sources": [
+      {
+        "label": "厚生労働省「情報機器作業における労働衛生管理のためのガイドライン」（ガイドラインと解説）",
+        "url": "https://www.mhlw.go.jp/content/000539603.pdf"
+      },
+      {
+        "label": "Patel S, et al. Effect of visual display unit use on blink rate and tear stability. Optom Vis Sci. 1991",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/1766652/"
+      },
+      {
+        "label": "American Academy of Ophthalmology. Computers, Digital Devices and Eye Strain",
+        "url": "https://www.aao.org/eye-health/tips-prevention/computer-usage"
+      }
+    ],
+    "ja": {
+      "category": "健康・予防の話",
+      "subcategory": "睡眠・休養",
+      "title": "スマホを見ていると、目も首も肩も重い——完璧じゃなくていい、1日5分のリセット習慣",
+      "excerpt": "気づけば、首が前に出ていませんか。まばたきの回数も、思った以上に減っています。",
+      "seoTitle": "スマホ・パソコンの目の疲れ、首こり・肩こりの原因と、1日5分のリセット習慣（姿勢・まばたき・温める）",
+      "seoDescription": "スマホやパソコンを長く見ると、目の疲れや首・肩のこりが起きやすくなります。前かがみの姿勢、まばたきの減少、近くを見続けることが主な原因です。厚生労働省のガイドラインもふまえ、姿勢のリセット、意識したまばたき、目元や首肩を温める・軽く伸ばす、1日5分でできる工夫を医師が解説します。",
+      "body": [
+        {
+          "kind": "text",
+          "text": "電車の中で、ソファで、寝る前のふとんの中で。気づけばスマホを眺めていて、顔を上げたら目がしょぼしょぼ、首と肩がずっしり重い。そんな経験は、きっと多くの方にあると思います。ストレッチがいいとは分かっていても、なかなか続かないものですよね。"
+        },
+        {
+          "kind": "text",
+          "text": "先にお伝えすると、**完璧な体操は要りません。**目・首・肩のこりには、毎日のちょっとした「クセ」が関わっています。そのクセを、**1日5分だけリセットする**ことから始めてみましょう。"
+        },
+        {
+          "kind": "text",
+          "text": "### なぜ、目・首・肩がこるのか"
+        },
+        {
+          "kind": "text",
+          "text": "**① 頭が前に出た姿勢**"
+        },
+        {
+          "kind": "text",
+          "text": "スマホをのぞき込むと、頭が体より前に出て、首が前に傾きます。頭はボウリングの球ほどの重さがあり、前に傾くほど、それを支える首の後ろや肩の筋肉は引っぱられ続けます。これが、首こり・肩こりの大きな原因です。"
+        },
+        {
+          "kind": "text",
+          "text": "**② まばたきが減る**"
+        },
+        {
+          "kind": "text",
+          "text": "画面を見ている間は、まばたきの回数が大きく減ることが分かっています。まばたきが減ると目の表面が乾き、ゴロゴロ・しょぼしょぼした疲れにつながります。"
+        },
+        {
+          "kind": "text",
+          "text": "**③ 近くを見続ける**"
+        },
+        {
+          "kind": "text",
+          "text": "近くを見るとき、目の中ではピントを合わせる筋肉が働き続けています。長時間そのままだと、この筋肉が疲れて、かすみや目の奥の重さが出てきます。"
+        },
+        {
+          "kind": "text",
+          "text": "**④ 長く同じ姿勢のまま**"
+        },
+        {
+          "kind": "text",
+          "text": "厚生労働省のガイドラインでは、画面を使う作業は1回の連続作業を1時間以内にし、途中で1〜2回の小休止をとることをすすめています。動かない時間が長いほど、血の巡りが落ち、こりが強くなります。"
+        },
+        {
+          "kind": "text",
+          "text": "### 1日5分のリセット習慣"
+        },
+        {
+          "kind": "text",
+          "text": "すべてやる必要はありません。気に入ったものを1つからどうぞ。"
+        },
+        {
+          "kind": "text",
+          "text": "**① 姿勢のリセット（30秒）**"
+        },
+        {
+          "kind": "text",
+          "text": "- スマホは目の高さに近づけて持つ。下をのぞき込まない\n- あごを軽く引き、頭のてっぺんが天井から引っぱられるイメージで座り直す\n- 肩を耳に近づけるようにすくめて、ストンと落とす。これを3回"
+        },
+        {
+          "kind": "text",
+          "text": "**② 意識してまばたき・遠くを見る（1分）**"
+        },
+        {
+          "kind": "text",
+          "text": "- ギュッと目を閉じて、パッと開く。これを5回\n- 20分に1回、20秒ほど、窓の外など遠くを眺める（アメリカ眼科学会がすすめる「20-20-20」の考え方です）"
+        },
+        {
+          "kind": "text",
+          "text": "**③ 目元を温める（1〜2分）**"
+        },
+        {
+          "kind": "text",
+          "text": "蒸しタオルや市販の温めるアイマスクで、目元をじんわり温めます。まぶたのふちにある油の出口がゆるみ、目の乾きがやわらぎやすくなります。熱すぎないよう、手の甲で温度を確かめてから使ってください。"
+        },
+        {
+          "kind": "text",
+          "text": "**④ 首・肩を軽く伸ばす（1〜2分）**"
+        },
+        {
+          "kind": "text",
+          "text": "- 右手を頭の左側に添え、ゆっくり右へ倒して、首の左側を伸ばす。左右10秒ずつ\n- 両手を後ろで組み、胸を開いて肩甲骨を寄せる。10秒\n- 痛みが出ない、気持ちいいところで止めるのがコツです。反動はつけません"
+        },
+        {
+          "kind": "text",
+          "text": "### 画面まわりの「環境」も見直す"
+        },
+        {
+          "kind": "text",
+          "text": "体操と一緒に、画面の置き方も少し変えると、こりが戻りにくくなります。"
+        },
+        {
+          "kind": "text",
+          "text": "- パソコンの画面は、目線と同じか、少し下になる高さに。画面との距離は40cm以上が目安です\n- 画面の明るさは、周りの明るさに合わせる。暗い部屋で明るい画面を見続けると、目が疲れやすくなります\n- 暖房の風が直接顔に当たらないようにする。冬は目が乾きやすい季節です\n- 近くを見る作業が多い方で、眼鏡やコンタクトの度が合っていない場合も、目の疲れの原因になります"
+        },
+        {
+          "kind": "text",
+          "text": "### こんなときは、早めに相談を"
+        },
+        {
+          "kind": "text",
+          "text": "- 手や腕のしびれ、力が入りにくい\n- 首の痛みと一緒に、ひどい頭痛や熱がある\n- 目の痛みや充血が強い、急に見えにくくなった、ものが二重に見える"
+        },
+        {
+          "kind": "text",
+          "text": "こうした症状は、こりだけではないことがあります。かかりつけ医や眼科などにご相談ください（開院後は当院へ）。"
+        },
+        {
+          "kind": "text",
+          "text": "### すき間時間に、少しずつ"
+        },
+        {
+          "kind": "text",
+          "text": "仕事の合間に30秒、寝る前に1分。それだけでも、体は少しずつ応えてくれます。完璧にやらなくて大丈夫。まずは今日、スマホを目の高さに持ち上げるところから、試してみてくださいね。"
+        },
+        {
+          "kind": "text",
+          "text": "※この記事は一般的な情報で、個別の診断・治療ではありません。"
+        }
+      ]
+    },
+    "en": {
+      "category": "Health and prevention",
+      "subcategory": "Sleep & rest",
+      "title": "Eyes, neck and shoulders heavy from screens? A 5-minute daily reset — no need to be perfect",
+      "excerpt": "Notice your head creeping forward? Your blinking drops more than you'd think, too.",
+      "seoTitle": "Eye strain and neck and shoulder stiffness from phones and computers: causes and a 5-minute daily reset",
+      "seoDescription": "Long screen time often brings tired eyes and stiff neck and shoulders, from a forward head posture, fewer blinks and focusing up close. A doctor explains a 5-minute routine: posture resets, deliberate blinking, warming and gentle stretching.",
+      "body": [
+        {
+          "kind": "text",
+          "text": "On the train, on the sofa, in bed before sleep. Before you know it you've been staring at your phone, and when you look up your eyes feel bleary and your neck and shoulders heavy. Most of us have been there. You know stretching would help, but it's hard to keep up."
+        },
+        {
+          "kind": "text",
+          "text": "Here's the short answer: **you don't need a perfect exercise routine.** Tired eyes and a stiff neck and shoulders come from small everyday habits. Start by **resetting those habits for just five minutes a day.**"
+        },
+        {
+          "kind": "text",
+          "text": "### Why your eyes, neck and shoulders get stiff"
+        },
+        {
+          "kind": "text",
+          "text": "**1. Your head moves forward**"
+        },
+        {
+          "kind": "text",
+          "text": "When you peer down at your phone, your head moves ahead of your body and your neck tilts forward. Your head weighs about as much as a bowling ball, and the further it tilts, the more the muscles at the back of the neck and shoulders are kept under strain. This is a major cause of neck and shoulder stiffness."
+        },
+        {
+          "kind": "text",
+          "text": "**2. You blink less**"
+        },
+        {
+          "kind": "text",
+          "text": "Studies show that people blink much less while looking at a screen. Less blinking dries the surface of the eye, leading to a gritty, tired feeling."
+        },
+        {
+          "kind": "text",
+          "text": "**3. You focus up close for a long time**"
+        },
+        {
+          "kind": "text",
+          "text": "When you look at something close, the focusing muscles inside your eye keep working. Over long periods they tire, bringing blurriness and a heavy feeling behind the eyes."
+        },
+        {
+          "kind": "text",
+          "text": "**4. You stay in one position**"
+        },
+        {
+          "kind": "text",
+          "text": "Japan's Ministry of Health, Labour and Welfare guidelines recommend keeping continuous screen work to under an hour at a time, with one or two short breaks in between. The longer you stay still, the more circulation slows and stiffness builds."
+        },
+        {
+          "kind": "text",
+          "text": "### A 5-minute daily reset"
+        },
+        {
+          "kind": "text",
+          "text": "You don't have to do all of these. Start with one you like."
+        },
+        {
+          "kind": "text",
+          "text": "**1. Posture reset (30 seconds)**"
+        },
+        {
+          "kind": "text",
+          "text": "- Hold your phone closer to eye level, rather than peering down\n- Tuck your chin slightly and sit up as if a string were pulling the top of your head toward the ceiling\n- Shrug your shoulders up toward your ears, then let them drop. Repeat three times"
+        },
+        {
+          "kind": "text",
+          "text": "**2. Blink deliberately and look into the distance (1 minute)**"
+        },
+        {
+          "kind": "text",
+          "text": "- Squeeze your eyes shut, then open them wide. Five times\n- Every 20 minutes, look at something far away, such as out the window, for about 20 seconds (the \"20-20-20\" idea recommended by the American Academy of Ophthalmology)"
+        },
+        {
+          "kind": "text",
+          "text": "**3. Warm your eyes (1–2 minutes)**"
+        },
+        {
+          "kind": "text",
+          "text": "Gently warm your eyes with a steamed towel or a store-bought warming eye mask. This helps loosen the oil glands along your eyelids and can ease dryness. Check the temperature on the back of your hand first so it isn't too hot."
+        },
+        {
+          "kind": "text",
+          "text": "**4. Gentle neck and shoulder stretches (1–2 minutes)**"
+        },
+        {
+          "kind": "text",
+          "text": "- Place your right hand on the left side of your head and slowly tilt your head to the right, stretching the left side of your neck. 10 seconds each side\n- Clasp your hands behind you, open your chest and draw your shoulder blades together. 10 seconds\n- Stop where it feels good, before any pain. Don't bounce"
+        },
+        {
+          "kind": "text",
+          "text": "### Adjust your screen setup too"
+        },
+        {
+          "kind": "text",
+          "text": "Along with these exercises, small changes to how your screen is set up help keep stiffness from coming back."
+        },
+        {
+          "kind": "text",
+          "text": "- Place your computer screen at or slightly below eye level, about 40 cm or more away\n- Match screen brightness to the room. Staring at a bright screen in a dark room tires your eyes\n- Keep heater airflow from blowing straight at your face. Winter is a season when eyes dry out easily\n- If you do a lot of close work and your glasses or contacts no longer suit your eyes, that can also cause eye strain"
+        },
+        {
+          "kind": "text",
+          "text": "### When to get checked early"
+        },
+        {
+          "kind": "text",
+          "text": "- Numbness or weakness in your hands or arms\n- Neck pain together with a severe headache or fever\n- Strong eye pain or redness, sudden blurred vision, or double vision"
+        },
+        {
+          "kind": "text",
+          "text": "These may be more than simple stiffness. Please talk to your regular doctor or an eye doctor (after we open, you're welcome to see us)."
+        },
+        {
+          "kind": "text",
+          "text": "### Little by little, in spare moments"
+        },
+        {
+          "kind": "text",
+          "text": "Thirty seconds between tasks, a minute before bed. Even that much, your body will respond to over time. You don't have to do it perfectly. Today, start by raising your phone to eye level."
+        },
+        {
+          "kind": "text",
+          "text": "*This article provides general information and is not an individual diagnosis or treatment."
+        }
+      ]
+    },
+    "related": [
+      {
+        "slug": "suimin-kaifukukan",
+        "ja": "たくさん寝たのに疲れが取れない？——大切なのは、睡眠の「長さ」より「翌朝の回復感」",
+        "en": "Slept plenty but still tired? What matters more than hours is how rested you feel the next morning"
+      },
+      {
+        "slug": "hosuu-5000",
+        "ja": "1日1万歩じゃなくても大丈夫？〜60歳からは「まず5,000歩」。スマホで楽しく続けるコツ〜",
+        "en": "Do you really need 10,000 steps a day? — after 60, “start with 5,000,” plus tips for keeping it fun with your smartphone"
+      }
+    ],
+    "upcoming": [
+      {
+        "ja": "「これくらい大丈夫」と後回しにしていませんか？——忙しい人のための「頑張らない養生」",
+        "en": "Putting off \"it's nothing\"? Effortless self-care for busy people"
+      },
+      {
+        "ja": "眠りが浅い・途中で目が覚める方へ——国の睡眠ガイドから選んだ「今夜からの7つのチェックリスト」",
+        "en": "Light sleep or waking at night? A 7-point checklist for tonight, based on Japan's national sleep guide"
       }
     ]
   }
