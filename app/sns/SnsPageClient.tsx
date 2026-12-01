@@ -66,6 +66,14 @@ export default function SnsPageClient() {
           {ja ? "開院準備アンケート：通いやすい曜日・時間を教えてください（30秒）" : "Opening survey: which days and times work for you? (30 sec)"}
         </a>
 
+        {/* 近日公開の記事の「早く読みたい」（2026-12-02 リールで案内するため） */}
+        <Link
+          href={track("/blog/upcoming", "upcoming")}
+          className="mx-auto mt-3 block max-w-3xl rounded-2xl border-2 border-dashed border-primary/50 bg-surface px-4 py-4 text-center text-[15px] font-bold text-primary-dark shadow-soft transition-transform hover:-translate-y-0.5"
+        >
+          {ja ? "近日公開の院長ブログ：早く読みたい記事を選んでください" : "Upcoming blog posts: pick the ones you want sooner"}
+        </Link>
+
         {/* Instagram から来た人がよく見ている2ページ（2026-11-27 Vercel の数字より）を、いちばん上に */}
         <div className="mx-auto mt-3 grid max-w-3xl grid-cols-2 gap-3">
           <Link
