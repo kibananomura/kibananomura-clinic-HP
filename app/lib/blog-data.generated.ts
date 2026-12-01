@@ -3848,6 +3848,10 @@ export const generatedPosts: BlogPost[] = [
       {
         "ja": "年をとったら、血圧は少し高めでいい？——「下げるとふらつく」が心配な方へ",
         "en": "Is slightly high blood pressure fine as you get older? — For those worried that lowering it will make them unsteady"
+      },
+      {
+        "ja": "薬を飲んでいるのに、血圧が目標に届かないのはなぜ？——薬が増えるのは「悪化」ではありません",
+        "en": "Why isn't my blood pressure reaching the target even with medicine? — More medicine doesn't mean you're getting worse"
       }
     ]
   },
@@ -6063,6 +6067,10 @@ export const generatedPosts: BlogPost[] = [
       {
         "ja": "痛くもかゆくもないから、血圧はまだ大丈夫？——40代・50代からの「130」と「朝の1回」",
         "en": "No pain, no problem? Blood pressure in your 40s and 50s — starting with \"130\" and \"one morning reading\""
+      },
+      {
+        "ja": "「病院では緊張するだけ。家では低い日もあるから大丈夫」？——家の血圧を味方にして、治療を「一緒に決める」",
+        "en": "\"I'm just nervous at the clinic — it's sometimes low at home, so I'm fine\"? Making home blood pressure your ally, and deciding treatment together"
       }
     ]
   },
@@ -10950,6 +10958,12 @@ export const generatedPosts: BlogPost[] = [
         "slug": "tounyoubyou-shokuji",
         "ja": "糖尿病だから、ご飯は抜くべき？〜「我慢の食事」から「しっかり食べて体を守る食事」へ〜",
         "en": "I have diabetes — should I skip rice? — from “eating by enduring” to “eating well to protect your body”"
+      }
+    ],
+    "upcoming": [
+      {
+        "ja": "減塩ばかりで、食べる楽しみがなくなった？——血圧のための「足し算」の習慣と、おうちでできる筋トレ",
+        "en": "Has cutting salt taken the joy out of eating? — \"Adding\" habits for blood pressure, and strength training at home"
       }
     ]
   },
