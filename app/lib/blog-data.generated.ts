@@ -3843,6 +3843,12 @@ export const generatedPosts: BlogPost[] = [
         "ja": "「上はいいのに、下だけ下がらない」のはなぜ？〜上の血圧と下の血圧、表しているものが違います〜",
         "en": "“My top number is fine, so why won't the bottom one come down?” — the two numbers measure different things"
       }
+    ],
+    "upcoming": [
+      {
+        "ja": "年をとったら、血圧は少し高めでいい？——「下げるとふらつく」が心配な方へ",
+        "en": "Is slightly high blood pressure fine as you get older? — For those worried that lowering it will make them unsteady"
+      }
     ]
   },
   {
@@ -6051,6 +6057,12 @@ export const generatedPosts: BlogPost[] = [
         "slug": "tounyoubyou-kankai",
         "ja": "「糖尿病は一生治らない」は、もう昔の話？〜「寛解」を目指せる時代になりました〜",
         "en": "“Diabetes never goes away” — is that an old idea now? — remission has become a realistic goal"
+      }
+    ],
+    "upcoming": [
+      {
+        "ja": "痛くもかゆくもないから、血圧はまだ大丈夫？——40代・50代からの「130」と「朝の1回」",
+        "en": "No pain, no problem? Blood pressure in your 40s and 50s — starting with \"130\" and \"one morning reading\""
       }
     ]
   },
@@ -10614,6 +10626,16 @@ export const generatedPosts: BlogPost[] = [
         "ja": "血圧が低いけれど、お薬を減らしても大丈夫？〜減量の目安とよくある不安〜",
         "en": "My blood pressure is running low — is it okay to cut back on medication?"
       }
+    ],
+    "upcoming": [
+      {
+        "ja": "年をとったら、血圧は少し高めでいい？——「下げるとふらつく」が心配な方へ",
+        "en": "Is slightly high blood pressure fine as you get older? — For those worried that lowering it will make them unsteady"
+      },
+      {
+        "ja": "痛くもかゆくもないから、血圧はまだ大丈夫？——40代・50代からの「130」と「朝の1回」",
+        "en": "No pain, no problem? Blood pressure in your 40s and 50s — starting with \"130\" and \"one morning reading\""
+      }
     ]
   },
   {
@@ -11456,6 +11478,16 @@ export const generatedPosts: BlogPost[] = [
         "slug": "nagaku-tsukiau-iryou",
         "ja": "「治す」だけでなく、「長く付き合う」医療について",
         "en": "Medicine isn't only about curing — it's also about staying alongside you"
+      }
+    ],
+    "upcoming": [
+      {
+        "ja": "年をとったら、血圧は少し高めでいい？——「下げるとふらつく」が心配な方へ",
+        "en": "Is slightly high blood pressure fine as you get older? — For those worried that lowering it will make them unsteady"
+      },
+      {
+        "ja": "痛くもかゆくもないから、血圧はまだ大丈夫？——40代・50代からの「130」と「朝の1回」",
+        "en": "No pain, no problem? Blood pressure in your 40s and 50s — starting with \"130\" and \"one morning reading\""
       }
     ]
   },
@@ -12896,6 +12928,12 @@ export const generatedPosts: BlogPost[] = [
         "slug": "nagaku-tsukiau-iryou",
         "ja": "「治す」だけでなく、「長く付き合う」医療について",
         "en": "Medicine isn't only about curing — it's also about staying alongside you"
+      }
+    ],
+    "upcoming": [
+      {
+        "ja": "「AIに聞いてきたんですが…」大歓迎です——血圧やお薬をAIで調べたあとに、診察室でしてほしいこと",
+        "en": "\"I asked an AI before coming...\" — Welcome! What to do in the exam room after looking up your blood pressure or medicine with AI"
       }
     ]
   },
