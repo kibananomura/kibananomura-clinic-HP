@@ -43,11 +43,10 @@ export default function TopicsPageClient() {
   }, [rows]);
 
   const q = norm(query);
-  const shown = rows.filter(
-    (r) =>
-      (!group || r.group === group) &&
-      (!q || norm([r.title, r.group, r.excerpt, ...r.tags].join(" ")).includes(q))
-  );
+  // 検索の言葉に当てはまる記事（分類で絞る前）。分類ボタンの（数）は、この中の件数を出す
+  const matched = rows.filter((r) => !q || norm([r.title, r.group, r.excerpt, ...r.tags].join(" ")).includes(q));
+  const matchCount = (g: string) => matched.filter((r) => r.group === g).length;
+  const shown = matched.filter((r) => !group || r.group === group);
 
   return (
     <section className="section-pad relative overflow-hidden bg-cream page-top">
@@ -78,28 +77,27 @@ export default function TopicsPageClient() {
           <div className="mt-4 flex flex-wrap justify-center gap-2 text-sm">
             <button
               type="button"
-              onClick={() => {
-                setGroup(null);
-                setQuery("");
-              }}
+              onClick={() => setGroup(null)}
               className={`rounded-full px-3 py-1 font-bold ring-1 ring-primary/30 ${group === null ? "bg-primary text-white" : "bg-surface text-primary-dark"}`}
             >
-              {ja ? "すべて" : "All"}（{rows.length}）
+              {ja ? "すべて" : "All"}（{matched.length}）
             </button>
-            {groups.map(([g, n]) => (
-              <button
-                key={g}
-                type="button"
-                onClick={() => {
-                  // 検索の言葉が残っていると0件になって戸惑うので、分類を選んだら言葉は消す
-                  setQuery("");
-                  setGroup(group === g ? null : g);
-                }}
-                className={`rounded-full px-3 py-1 font-bold ring-1 ring-primary/30 ${group === g ? "bg-primary text-white" : "bg-surface text-primary-dark"}`}
-              >
-                {g}（{n}）
-              </button>
-            ))}
+            {groups.map(([g]) => {
+              // （数）は検索の言葉に当てはまる記事の数。0件の分類は薄く表示する（2026-12-03 院長の案）
+              const n = matchCount(g);
+              return (
+                <button
+                  key={g}
+                  type="button"
+                  onClick={() => setGroup(group === g ? null : g)}
+                  className={`rounded-full px-3 py-1 font-bold ring-1 ring-primary/30 ${
+                    group === g ? "bg-primary text-white" : n === 0 ? "bg-surface/60 text-ink/35" : "bg-surface text-primary-dark"
+                  }`}
+                >
+                  {g}（{n}）
+                </button>
+              );
+            })}
           </div>
           <p className="mt-4 text-center text-xs text-ink/55">
             {(query || group) && (
