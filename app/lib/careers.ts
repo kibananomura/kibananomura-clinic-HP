@@ -275,6 +275,7 @@ export const CAREER_POSITIONS: CareerPosition[] = [
         "看護師免許（正看護師・准看護師）をお持ちの方",
         "クリニック・病院での外来または検査室経験がある方歓迎",
         "未経験の方も、意欲があればご相談ください",
+        "【リーダー候補も募集】常勤のうち1名は、開院時から看護の段取りと後輩への声かけを担う「看護リーダー」をお願いする予定です。クリニックや病院での外来経験があり、まとめ役に挑戦したい方を歓迎します（将来は主任として役職手当を予定）",
         "内視鏡の介助・外科処置の補助・小児科や救急外来での経験がある方は給与面で優遇します（下の「歓迎するスキル・ご経験」もご覧ください。未経験・ブランクのある方も丁寧に指導します）",
       ],
       welcomeSkills: {
@@ -321,6 +322,7 @@ export const CAREER_POSITIONS: CareerPosition[] = [
         "Valid nursing license (RN or LPN)",
         "Outpatient or exam room experience preferred",
         "Motivated learners without experience may apply",
+        "[Leader candidate] One full-time nurse will serve as the \"nursing leader\" from opening, organizing the day's work and supporting newer colleagues. We welcome applicants with outpatient experience who want to take on this role (a supervisor post with a role allowance is planned in future)",
         "Experience assisting with endoscopy or surgical procedures, or in pediatrics/emergency care, is rewarded with higher pay (see “Welcome skills and experience” below; we also train those without experience or returning after a break)",
       ],
       welcomeSkills: {
@@ -369,6 +371,7 @@ export const CAREER_POSITIONS: CareerPosition[] = [
         "患者さんに丁寧に、やさしく対応できる方（医療の知識よりも人柄を大切にしています）",
         "医療事務が未経験の方も歓迎します（資格は問いません。電子カルテやレセプトの操作は、開院前の研修でお伝えします）",
         "医療事務の経験がある方も歓迎します（レセプト経験がある方優遇）",
+        "【リーダー候補を1名募集】医療事務（受付・会計・レセプト）の実務経験がある方を、開院時から事務のまとめ役と後輩への教え役を担う「事務リーダー」として1名募集します（常勤）。将来は主任として役職手当を予定しています",
         "【歓迎スキル】クリニックでの受付・レセプト業務経験者、電子カルテ・Web問診等のITツール操作に抵抗がない方を歓迎します",
       ],
       conditions: [
@@ -395,6 +398,7 @@ export const CAREER_POSITIONS: CareerPosition[] = [
         "Kind, careful communication with patients (we value personality over medical knowledge)",
         "No medical admin experience or qualification needed (we will teach EMR and claims work in training before opening)",
         "Medical admin experience also welcome (claims experience a plus)",
+        "[One leader candidate] We are looking for one full-time applicant with hands-on medical admin experience (reception, billing, claims) to serve as the \"admin leader\" from opening, coordinating the team and teaching newer colleagues. A supervisor post with a role allowance is planned in future",
         "[Valued skills] We welcome applicants with clinic reception/claims experience, and those comfortable using electronic medical records, web pre-screening and other IT tools",
       ],
       conditions: [
