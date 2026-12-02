@@ -20,6 +20,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/diet-guidance",
     "/school-attendance",
     "/blog",
+    "/blog/topics",
     "/links",
     // /tokushoho・/privacy は noindex のためサイトマップに含めない
     "/first-visit",

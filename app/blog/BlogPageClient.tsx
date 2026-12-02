@@ -383,6 +383,11 @@ export default function BlogPageClient() {
               {lang === "en" ? "Upcoming posts — tell us which to publish first →" : "近日公開の記事一覧（早く読みたい記事を教えてください）→"}
             </Link>
           </p>
+          <p className="mx-auto mt-2 max-w-xl text-center text-sm">
+            <Link href="/blog/topics" className="font-bold text-primary hover:text-primary-dark">
+              {lang === "en" ? "Find posts by condition or symptom (list) →" : "病気・症状から探す（これまでの記事の一覧）→"}
+            </Link>
+          </p>
         </FadeIn>
 
         {/* 記事検索 */}
