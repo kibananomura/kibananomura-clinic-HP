@@ -74,6 +74,14 @@ export default function SnsPageClient() {
           {ja ? "近日公開の院長ブログ：早く読みたい記事を選んでください" : "Upcoming blog posts: pick the ones you want sooner"}
         </Link>
 
+        {/* 院長ブログを病気・症状から探す一覧（2026-12-03 リールで案内するため） */}
+        <Link
+          href={track("/blog/topics", "topics")}
+          className="mx-auto mt-3 block max-w-3xl rounded-2xl border-2 border-primary/50 bg-surface px-4 py-4 text-center text-[15px] font-bold text-primary-dark shadow-soft transition-transform hover:-translate-y-0.5"
+        >
+          {ja ? "院長ブログを病気・症状から探す（これまでの記事の一覧）" : "Find blog posts by condition or symptom"}
+        </Link>
+
         {/* Instagram から来た人がよく見ている2ページ（2026-11-27 Vercel の数字より）を、いちばん上に */}
         <div className="mx-auto mt-3 grid max-w-3xl grid-cols-2 gap-3">
           <Link
