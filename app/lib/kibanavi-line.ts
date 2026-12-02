@@ -1,6 +1,6 @@
 import { createHmac, timingSafeEqual } from "node:crypto";
 import Anthropic from "@anthropic-ai/sdk";
-import { MAX_QUESTION_CHARS, answerQuestion, rateLimited, type Source } from "./chatbot-server";
+import { MAX_QUESTION_CHARS, answerQuestion, parseHistory, rateLimited, type Source } from "./chatbot-server";
 import { feverArrivalMessages, parseFeverArrival } from "./fever-line";
 
 /**
@@ -139,7 +139,9 @@ async function handleEvent(event: LineEvent) {
 
   await showLoading(event.source.userId);
   try {
-    const { answer, sources } = await answerQuestion(text, { sessionId, channel: "line" });
+    // 会話のように続けて聞けるよう、いまの受付中の直前のやり取り（3往復まで）を一緒に渡す
+    const history = await recentTurns(userHash);
+    const { answer, sources } = await answerQuestion(text, { sessionId, channel: "line", history });
     const messages: LineMessage[] = [{ type: "text", text: answer }];
     if (sources.length > 0) messages.push(linksMessage(sources.slice(0, MAX_LINKS)));
     messages[messages.length - 1] = withQuickReply(messages[messages.length - 1]);
@@ -170,6 +172,27 @@ async function session(userHash: string, action: "start" | "touch" | "end"): Pro
     return null;
   }
   return (await res.json()) as string | null;
+}
+
+/** 受付中の会話の直前のやり取り（最大3往復）を Supabase の関数 kibanavi_line_history から取る。取れなければ一問一答のまま */
+async function recentTurns(userHash: string) {
+  const url = process.env.CHATBOT_LOG_SUPABASE_URL;
+  const key = process.env.CHATBOT_LOG_SUPABASE_KEY;
+  if (!url || !key) return [];
+  try {
+    const res = await fetch(`${url}/rest/v1/rpc/kibanavi_line_history`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json", apikey: key, Authorization: `Bearer ${key}` },
+      body: JSON.stringify({ p_user_hash: userHash }),
+    });
+    if (!res.ok) {
+      console.error("kibanavi line history failed", res.status);
+      return [];
+    }
+    return parseHistory(await res.json());
+  } catch {
+    return [];
+  }
 }
 
 /** HPへのリンク。LINE経由で読まれたことが分かるよう、アクセス解析用の印（utm）を付ける */
