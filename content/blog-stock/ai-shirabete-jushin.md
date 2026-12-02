@@ -1,6 +1,6 @@
 ---
 date: 2026.12.20
-cover: /blog/kibana-landscape.jpg
+cover: /blog/ai-shirabete-jushin.jpg
 category_ja: 健康・予防の話
 category_en: Health and prevention
 subcategory_ja: 血圧
