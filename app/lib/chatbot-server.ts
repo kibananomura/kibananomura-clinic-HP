@@ -332,10 +332,11 @@ export async function answerQuestion(
   const { sessionId, channel } = options;
   const history = options.history ?? [];
   const lastQuestion = history.at(-1)?.question ?? "";
-  // 「それは何時から？」のような続きの質問でも探せるよう、直前の質問とあわせても探す（HPの中だけ）
-  const chunks = searchKnowledge(question);
+  // 「それは何時から？」のような続きの質問は、それだけでは何の話か分からないので、
+  // 直前の質問とあわせた言葉で先に探し、今回の質問だけで探した結果を後ろに足す（HPの中だけ）
+  const chunks = lastQuestion ? searchKnowledge(`${lastQuestion} ${question}`) : searchKnowledge(question);
   if (lastQuestion) {
-    for (const c of searchKnowledge(`${lastQuestion} ${question}`, 3, 2500)) {
+    for (const c of searchKnowledge(question, 3, 2500)) {
       if (!chunks.some((x) => x.url === c.url && x.text === c.text)) chunks.push(c);
     }
   }
@@ -379,11 +380,17 @@ export async function answerQuestion(
     after(() => logBlogRequest(blogTopic || question, question, channel));
   }
 
-  const sources = orderSources(
+  const mentioned = (s: Source) => answer.includes(s.title.split("：").pop() ?? s.title);
+  let sources = orderSources(
     chunks
       .filter((c, i) => c.url !== "/" && chunks.findIndex((x) => x.url === c.url) === i)
       .map((c) => ({ title: c.title, url: c.url }))
   );
+  if (lastQuestion) {
+    // 続きの質問は探す言葉があいまいで、関係の薄いページも拾いやすい。回答で名前を挙げたページだけを出す
+    const named = sources.filter(mentioned);
+    sources = named.length ? named : sources.slice(0, 2);
+  }
   if (HEALTH_TOPIC.test(question) || (lastQuestion && HEALTH_TOPIC.test(lastQuestion))) {
     // 症状・病気の話題では、一覧ページも必ず下に出して解説ページへ誘導する
     for (const page of HEALTH_INDEX_PAGES) {
@@ -391,7 +398,6 @@ export async function answerQuestion(
     }
   }
   // 回答の本文で名前を挙げたページを先頭に寄せる（LINEのカードは上位3件だけなので、関係の薄いページが並ばないように）
-  const mentioned = (s: Source) => answer.includes(s.title.split("：").pop() ?? s.title);
   sources.sort((a, b) => Number(mentioned(b)) - Number(mentioned(a)));
   after(() => logQa({ question, answer, sources, usage: response.usage, stopReason: response.stop_reason, sessionId, channel }));
 
