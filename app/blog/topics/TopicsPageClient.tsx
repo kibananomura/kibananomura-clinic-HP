@@ -78,7 +78,10 @@ export default function TopicsPageClient() {
           <div className="mt-4 flex flex-wrap justify-center gap-2 text-sm">
             <button
               type="button"
-              onClick={() => setGroup(null)}
+              onClick={() => {
+                setGroup(null);
+                setQuery("");
+              }}
               className={`rounded-full px-3 py-1 font-bold ring-1 ring-primary/30 ${group === null ? "bg-primary text-white" : "bg-surface text-primary-dark"}`}
             >
               {ja ? "すべて" : "All"}（{rows.length}）
@@ -87,7 +90,11 @@ export default function TopicsPageClient() {
               <button
                 key={g}
                 type="button"
-                onClick={() => setGroup(group === g ? null : g)}
+                onClick={() => {
+                  // 検索の言葉が残っていると0件になって戸惑うので、分類を選んだら言葉は消す
+                  setQuery("");
+                  setGroup(group === g ? null : g);
+                }}
                 className={`rounded-full px-3 py-1 font-bold ring-1 ring-primary/30 ${group === g ? "bg-primary text-white" : "bg-surface text-primary-dark"}`}
               >
                 {g}（{n}）
@@ -95,6 +102,14 @@ export default function TopicsPageClient() {
             ))}
           </div>
           <p className="mt-4 text-center text-xs text-ink/55">
+            {(query || group) && (
+              <span className="mr-2 font-bold text-primary-dark">
+                {ja ? "絞り込み中：" : "Filter: "}
+                {group && `${group}`}
+                {group && query && " ＋ "}
+                {query && (ja ? `「${query}」` : `"${query}"`)}
+              </span>
+            )}
             {ja ? `${shown.length}本の記事` : `${shown.length} posts`}
             {(query || group) && (
               <button
@@ -117,7 +132,14 @@ export default function TopicsPageClient() {
               <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-ink/55">
                 <time dateTime={r.date.replace(/\./g, "-")}>{r.date}</time>
                 {r.group && (
-                  <button type="button" onClick={() => setGroup(r.group)} className="rounded-full bg-accent/60 px-2 py-0.5 font-bold text-primary-dark">
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setQuery("");
+                      setGroup(r.group);
+                      window.scrollTo({ top: 0, behavior: "smooth" });
+                    }}
+                    className="rounded-full bg-accent/60 px-2 py-0.5 font-bold text-primary-dark">
                     {r.group}
                   </button>
                 )}
@@ -132,6 +154,7 @@ export default function TopicsPageClient() {
                       key={t}
                       type="button"
                       onClick={() => {
+                        setGroup(null);
                         setQuery(t);
                         window.scrollTo({ top: 0, behavior: "smooth" });
                       }}
