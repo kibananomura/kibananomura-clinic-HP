@@ -12,7 +12,8 @@ function Shell({ children }: { children: ReactNode }) {
   const pathname = usePathname();
   // 社内の資料一覧ページ（/admin）は患者さん向けサイトの一部ではないため、
   // 共通ヘッダー・フッター・モバイルタブバーを表示しない
-  const isAdmin = pathname?.startsWith("/admin");
+  // 採用テスト（/recruit-check）も、受験に集中できるよう同じく表示しない（キバナビの窓も出さない）
+  const isAdmin = pathname?.startsWith("/admin") || pathname?.startsWith("/recruit-check");
 
   if (isAdmin) {
     return <main>{children}</main>;
