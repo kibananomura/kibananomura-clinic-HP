@@ -32,3 +32,6 @@ next-env.d.ts
 
 # local tooling (Pillow installed for logo processing)
 /.pylib
+
+# sync-admin-docs.mjs の送信済みハッシュ（中身が変わったファイルだけ送るため）
+/.cache/

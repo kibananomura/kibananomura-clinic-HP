@@ -16,12 +16,15 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { createHash } from "node:crypto";
 import { put } from "@vercel/blob";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const PROJECT_ROOT = path.resolve(__dirname, "..");
 const SOURCE_ROOT = path.resolve(PROJECT_ROOT, "../../../木花のむら診療所_資料");
 const MANIFEST_PATH = path.join(PROJECT_ROOT, "app", "admin", "manifest.json");
+// 送ったファイルの中身の記号（ハッシュ）。中身が変わったファイルだけを Blob に送るために使う（gitには入れない）
+const HASH_CACHE_PATH = path.join(PROJECT_ROOT, ".cache", "admin-docs-sync.json");
 
 const BLOB_TOKEN = process.env.BLOB_READ_WRITE_TOKEN;
 
@@ -91,8 +94,56 @@ function listDocs(dir, isArchived = false) {
   return out;
 }
 
+// 2026-12-02：毎回すべて（約150ファイル）を送り直して Hobby の操作回数の上限を超え、Blob が止まった。
+// いまは「中身が変わったファイル」だけを送る。判定は (1) 前回送ったときのハッシュと同じか、
+// (2) ハッシュの記録がない場合は、前回の manifest に同じ場所があり、ファイルの更新が前回の作成より前か。
+let previous = { generatedAt: null, blobUrls: new Map() };
+let hashCache = {};
+let uploaded = 0;
+// --dry-run：送らずに、送るファイルの一覧だけを出す（manifest もハッシュの記録も書かない）
+const DRY_RUN = process.argv.includes("--dry-run");
+let skipped = 0;
+
+function loadPrevious() {
+  try {
+    const m = JSON.parse(fs.readFileSync(MANIFEST_PATH, "utf-8"));
+    const urls = new Map();
+    for (const c of m.categories ?? []) {
+      for (const f of c.files ?? []) {
+        if (f.blobUrl) urls.set(new URL(f.blobUrl).pathname, f.blobUrl);
+        if (f.blobHtmlUrl) urls.set(new URL(f.blobHtmlUrl).pathname, f.blobHtmlUrl);
+      }
+    }
+    previous = { generatedAt: m.generatedAt ? Date.parse(m.generatedAt) : null, blobUrls: urls };
+  } catch {}
+  try {
+    hashCache = JSON.parse(fs.readFileSync(HASH_CACHE_PATH, "utf-8"));
+  } catch {}
+}
+
+function saveHashCache() {
+  fs.mkdirSync(path.dirname(HASH_CACHE_PATH), { recursive: true });
+  fs.writeFileSync(HASH_CACHE_PATH, JSON.stringify(hashCache, null, 1) + "\n", "utf-8");
+}
+
 async function uploadToBlob(pathname, filePath, contentType) {
   const body = fs.readFileSync(filePath);
+  const hash = createHash("sha256").update(body).digest("hex");
+  const prevUrl = previous.blobUrls.get("/" + pathname.split("/").map(encodeURIComponent).join("/"));
+  const cached = hashCache[pathname];
+  const unchanged = cached
+    ? cached === hash
+    : !!previous.generatedAt && fs.statSync(filePath).mtimeMs < previous.generatedAt;
+  if (prevUrl && unchanged) {
+    hashCache[pathname] = hash;
+    skipped += 1;
+    return prevUrl;
+  }
+  if (DRY_RUN) {
+    console.log(`[送る予定] ${pathname}`);
+    uploaded += 1;
+    return prevUrl ?? `(未送信) ${pathname}`;
+  }
   const blob = await put(pathname, body, {
     access: "private",
     addRandomSuffix: false,
@@ -100,6 +151,9 @@ async function uploadToBlob(pathname, filePath, contentType) {
     contentType,
     token: BLOB_TOKEN,
   });
+  hashCache[pathname] = hash;
+  saveHashCache(); // 途中で止まっても、送れた分は次回送り直さない
+  uploaded += 1;
   return blob.url;
 }
 
@@ -113,6 +167,7 @@ async function main() {
     process.exit(1);
   }
 
+  loadPrevious();
   const categories = {};
 
   for (const topEntry of fs.readdirSync(SOURCE_ROOT, { withFileTypes: true })) {
@@ -176,11 +231,21 @@ async function main() {
 
   const sortedCategories = Object.values(categories).sort((a, b) => a.order - b.order);
 
+  if (DRY_RUN) {
+    console.log(`（dry-run）送る予定：${uploaded}件／変わっていないので送らない：${skipped}件`);
+    return;
+  }
+  // 中身（一覧）が前回と同じなら、作成日時も前回のままにする（変更がないのに manifest が変わらないように）
+  let generatedAt = new Date().toISOString();
+  try {
+    const prev = JSON.parse(fs.readFileSync(MANIFEST_PATH, "utf-8"));
+    if (JSON.stringify(prev.categories) === JSON.stringify(sortedCategories)) generatedAt = prev.generatedAt;
+  } catch {}
   fs.mkdirSync(path.dirname(MANIFEST_PATH), { recursive: true });
   fs.writeFileSync(
     MANIFEST_PATH,
     JSON.stringify(
-      { generatedAt: new Date().toISOString(), categories: sortedCategories },
+      { generatedAt, categories: sortedCategories },
       null,
       2
     ) + "\n",
@@ -188,7 +253,8 @@ async function main() {
   );
 
   const totalFiles = sortedCategories.reduce((n, c) => n + c.files.length, 0);
-  console.log(`Uploaded ${totalFiles} document(s) to Blob across ${sortedCategories.length} categories.`);
+  saveHashCache();
+  console.log(`${totalFiles} document(s) across ${sortedCategories.length} categories. Blobへ送った：${uploaded}件／変わっていないので送らなかった：${skipped}件`);
   console.log(`Manifest: ${MANIFEST_PATH}`);
 }
 
