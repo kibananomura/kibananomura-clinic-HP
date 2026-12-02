@@ -25,6 +25,7 @@ const TEXT = {
       "キバナビはAIで、自動で回答します。内容に誤りがある場合もあります。お名前・連絡先などの個人情報や、詳しい症状は入力しないでください。ご質問と回答は、サービス改善のために記録しています。",
     privacy: "プライバシーポリシー",
     placeholder: "例：駐車場はありますか？",
+    followUp: "続けて質問できます（例：もう少し詳しく）",
     send: "送信",
     thinking: "回答を作成しています…",
     sources: "詳しくはこちらのページで",
@@ -41,6 +42,7 @@ const TEXT = {
       "Kibanavi is an AI, and its answers are generated automatically and may contain mistakes. Please do not enter personal information such as your name or contact details, or detailed symptoms. Questions and answers are recorded to improve the service.",
     privacy: "Privacy policy",
     placeholder: "e.g. Is there parking?",
+    followUp: "Ask a follow-up (e.g. Tell me more)",
     send: "Send",
     thinking: "Preparing an answer…",
     sources: "Read more on these pages",
@@ -80,12 +82,17 @@ export default function ChatWidget() {
     if (!text || loading) return;
     setLoading(true);
     setQuestion("");
+    // 会話のように続けて聞けるよう、答えが返ってきた直前のやり取り（3往復まで）を一緒に送る
+    const history = turns
+      .filter((turn) => turn.answer)
+      .slice(-3)
+      .map((turn) => ({ question: turn.question, answer: turn.answer }));
     setTurns((prev) => [...prev, { question: text }]);
     try {
       const res = await fetch("/api/chat", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ question: text, sessionId: (sessionIdRef.current ??= crypto.randomUUID()) }),
+        body: JSON.stringify({ question: text, history, sessionId: (sessionIdRef.current ??= crypto.randomUUID()) }),
       });
       const data = await res.json().catch(() => ({}));
       setTurns((prev) =>
@@ -224,7 +231,7 @@ export default function ChatWidget() {
               value={question}
               onChange={(e) => setQuestion(e.target.value)}
               maxLength={300}
-              placeholder={t.placeholder}
+              placeholder={turns.some((turn) => turn.answer) ? t.followUp : t.placeholder}
               className="min-w-0 flex-1 rounded-full border border-ink/15 px-4 py-2.5 text-[16px] outline-none focus:border-primary"
             />
             <button
