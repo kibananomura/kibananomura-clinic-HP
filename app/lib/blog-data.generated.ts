@@ -15282,6 +15282,11 @@ export const generatedPosts: BlogPost[] = [
         "en": "Is foot pain just age or genes? — the close link between bunions, flat feet and shoes, starting with how we choose children's shoes"
       },
       {
+        "slug": "fuyu-bate-suibun-tanpaku",
+        "ja": "寒くなってから、なんだか疲れやすい？——冬のだるさを防ぐ「水分」と「たんぱく質」、コンビニでもできる工夫",
+        "en": "More tired since it got cold? Water and protein for winter fatigue — easy fixes, even from the convenience store"
+      },
+      {
         "slug": "ganbaranai-yojo",
         "ja": "「これくらい大丈夫」と後回しにしていませんか？——忙しい人のための「頑張らない養生」",
         "en": "Putting off \"it's nothing\"? Effortless self-care for busy people"
@@ -15295,23 +15300,18 @@ export const generatedPosts: BlogPost[] = [
         "slug": "tounyoubyou-kankai",
         "ja": "「糖尿病は一生治らない」は、もう昔の話？〜「寛解」を目指せる時代になりました〜",
         "en": "“Diabetes never goes away” — is that an old idea now? — remission has become a realistic goal"
-      },
-      {
-        "slug": "herashitemo-yasenai",
-        "ja": "ご飯を減らしても痩せないのはなぜ？〜40代からは「引き算」より「足し算」のダイエット〜",
-        "en": "Eating less but not losing weight? After 40, it's about adding, not subtracting"
       }
     ],
     "upcoming": [
       {
-        "slug": "fuyu-bate-suibun-tanpaku",
-        "ja": "寒くなってから、なんだか疲れやすい？——冬のだるさを防ぐ「水分」と「たんぱく質」、コンビニでもできる工夫",
-        "en": "More tired since it got cold? Water and protein for winter fatigue — easy fixes, even from the convenience store"
-      },
-      {
         "slug": "taiju-yori-condition",
         "ja": "体重計の数字に、一喜一憂していませんか？——体重より「体の調子」で考える、姿勢・筋力・日々の動き",
         "en": "Riding the ups and downs of the scale? Think in terms of how your body feels — posture, strength and everyday movement"
+      },
+      {
+        "slug": "ketsuatsu-tashizan-kintore",
+        "ja": "減塩ばかりで、食べる楽しみがなくなった？——血圧のための「足し算」の習慣と、おうちでできる筋トレ",
+        "en": "Has cutting salt taken the joy out of eating? — \"Adding\" habits for blood pressure, and strength training at home"
       }
     ]
   },
@@ -15518,14 +15518,14 @@ export const generatedPosts: BlogPost[] = [
         "en": "Feeling heavy every morning? Pair gut-friendly foods with protein at breakfast"
       },
       {
+        "slug": "fuyu-bate-suibun-tanpaku",
+        "ja": "寒くなってから、なんだか疲れやすい？——冬のだるさを防ぐ「水分」と「たんぱく質」、コンビニでもできる工夫",
+        "en": "More tired since it got cold? Water and protein for winter fatigue — easy fixes, even from the convenience store"
+      },
+      {
         "slug": "hosuu-5000",
         "ja": "1日1万歩じゃなくても大丈夫？〜60歳からは「まず5,000歩」。スマホで楽しく続けるコツ〜",
         "en": "Do you really need 10,000 steps a day? — after 60, “start with 5,000,” plus tips for keeping it fun with your smartphone"
-      },
-      {
-        "slug": "herashitemo-yasenai",
-        "ja": "ご飯を減らしても痩せないのはなぜ？〜40代からは「引き算」より「足し算」のダイエット〜",
-        "en": "Eating less but not losing weight? After 40, it's about adding, not subtracting"
       }
     ]
   },
@@ -17330,6 +17330,11 @@ export const generatedPosts: BlogPost[] = [
     },
     "related": [
       {
+        "slug": "fuyu-bate-suibun-tanpaku",
+        "ja": "寒くなってから、なんだか疲れやすい？——冬のだるさを防ぐ「水分」と「たんぱく質」、コンビニでもできる工夫",
+        "en": "More tired since it got cold? Water and protein for winter fatigue — easy fixes, even from the convenience store"
+      },
+      {
         "slug": "kodomo-outo-geri-suibun",
         "ja": "吐いたあと、すぐに水を飲ませていませんか？〜子どものおう吐・下痢のときの水分のとり方〜",
         "en": "Giving water right after your child vomits? — How to give fluids when children have vomiting and diarrhea"
@@ -17346,11 +17351,6 @@ export const generatedPosts: BlogPost[] = [
       }
     ],
     "upcoming": [
-      {
-        "slug": "fuyu-bate-suibun-tanpaku",
-        "ja": "寒くなってから、なんだか疲れやすい？——冬のだるさを防ぐ「水分」と「たんぱく質」、コンビニでもできる工夫",
-        "en": "More tired since it got cold? Water and protein for winter fatigue — easy fixes, even from the convenience store"
-      },
       {
         "slug": "obaachan-chie-ichou",
         "ja": "梅干し、大根おろし、すりおろしりんご——お腹の不調の「おばあちゃんの知恵」を医師が確かめました",
@@ -18873,14 +18873,14 @@ export const generatedPosts: BlogPost[] = [
         "slug": "ichinichi-isshoku-yasenai",
         "ja": "1日一食しか食べてないのに痩せないあなたへ",
         "en": "To everyone who eats only one meal a day and still can't lose weight"
-      }
-    ],
-    "upcoming": [
+      },
       {
         "slug": "fuyu-bate-suibun-tanpaku",
         "ja": "寒くなってから、なんだか疲れやすい？——冬のだるさを防ぐ「水分」と「たんぱく質」、コンビニでもできる工夫",
         "en": "More tired since it got cold? Water and protein for winter fatigue — easy fixes, even from the convenience store"
-      },
+      }
+    ],
+    "upcoming": [
       {
         "slug": "supplement-mae-kihon",
         "ja": "サプリを飲む前に、見直したい3つの土台——「睡眠・食事・軽い動き」",
@@ -19257,7 +19257,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "脳卒中（脳こうそく・脳出血）や心筋こうそく（心臓の血管が詰まる病気）は、朝の時間帯に起こりやすいことが知られています。明け方の血圧の上がり方が大きい方ほど、脳の血管の病気が多かったという研究もあります。"
+          "text": "脳梗塞（こうそく）や脳出血などの脳卒中、心筋梗塞（こうそく。心臓の血管が詰まる病気）は、朝の時間帯に起こりやすいことが知られています。明け方の血圧の上がり方が大きい方ほど、脳の血管の病気が多かったという研究もあります。"
         },
         {
           "kind": "text",
@@ -19420,24 +19420,241 @@ export const generatedPosts: BlogPost[] = [
         "en": "My blood pressure is running low — is it okay to cut back on medication?"
       }
     ]
+  },
+  {
+    "slug": "fuyu-bate-suibun-tanpaku",
+    "date": "2026.12.04",
+    "cover": "/blog/fuyu-bate-suibun-tanpaku.jpg",
+    "coverVersion": "2c5f0b9b",
+    "coverWidth": 1600,
+    "coverHeight": 900,
+    "sources": [
+      {
+        "label": "環境省「健康のため水を飲もう」推進運動",
+        "url": "https://www.env.go.jp/water/water_supply/nomou/index.html"
+      },
+      {
+        "label": "公益財団法人長寿科学振興財団 健康長寿ネット「脱水」",
+        "url": "https://www.tyojyu.or.jp/net/kenkou-tyoju/undou-shougai/dassui.html"
+      },
+      {
+        "label": "厚生労働省「日本人の食事摂取基準（2025年版）」",
+        "url": "https://www.mhlw.go.jp/stf/newpage_44138.html"
+      }
+    ],
+    "ja": {
+      "category": "健康・予防の話",
+      "subcategory": "食事・運動",
+      "title": "寒くなってから、なんだか疲れやすい？——冬のだるさを防ぐ「水分」と「たんぱく質」、コンビニでもできる工夫",
+      "excerpt": "冬は、のどが渇きにくい季節。でも、体の水分は夏と同じように失われています。",
+      "seoTitle": "冬バテ・秋バテの原因は水分不足とたんぱく質不足？ コンビニや簡単レシピでとれる組み合わせ例",
+      "seoDescription": "季節の変わり目から冬にかけて疲れやすい方へ。冬はのどが渇きにくく、気づかないうちに水分が不足しがちです。体を支えるたんぱく質も、手軽な食事では不足しやすくなります。こまめな水分補給のコツと、ゆで卵・サラダチキン・豆腐・缶詰・スープなどを使ったコンビニでもできる組み合わせ例を医師が解説します。",
+      "body": [
+        {
+          "kind": "text",
+          "text": "朝晩が冷え込むようになってから、なんだか疲れやすい。体が重く、やる気が出ない。季節の変わり目には、そんな不調を感じる方が増えます。「秋バテ」「冬バテ」と呼ばれることもありますね（医学の病名ではありません）。"
+        },
+        {
+          "kind": "text",
+          "text": "寒さや日照時間の変化など、原因はいくつもありますが、意外と見落とされやすいのが、**「水分不足」と「たんぱく質不足」**です。どちらも、毎日のちょっとした工夫で補うことができます。"
+        },
+        {
+          "kind": "text",
+          "text": "### 冬でも起きる「かくれ脱水」"
+        },
+        {
+          "kind": "text",
+          "text": "体の水分は、尿や便のほかに、**呼吸や皮ふからも、知らないうちに失われています**。「健康のため水を飲もう」推進運動の資料では、大人は1日に約2.5Lの水分を失い、そのうち約1.2Lを飲み物でとる必要があるとされています（残りは食事や体の中で作られる水です）。"
+        },
+        {
+          "kind": "text",
+          "text": "ところが冬は、汗をかかないうえに、のどの渇きを感じにくくなります。寒くてトイレが近くなるのを気にして、飲む量を控える方もいます。**とくにお年寄りは、のどの渇きを感じにくく、体にたくわえられる水分も少ない**ため、気づかないうちに脱水になりやすいことが知られています。"
+        },
+        {
+          "kind": "text",
+          "text": "水分が足りなくなると、だるさ、頭の重さ、便秘、肌の乾燥などにつながることがあります。暖房の効いた室内は空気も乾燥しています。"
+        },
+        {
+          "kind": "text",
+          "text": "### 体を支える「たんぱく質」"
+        },
+        {
+          "kind": "text",
+          "text": "たんぱく質は、筋肉、血液、免疫に関わる物質など、体を作る材料です。寒い時期は家にこもりがちで体を動かす量も減り、筋肉が落ちやすくなります。そのうえ、食事がおにぎりやパン、麺類だけになると、たんぱく質が不足しがちです。"
+        },
+        {
+          "kind": "text",
+          "text": "国の食事摂取基準でも、たんぱく質は毎日欠かさずとることが大切とされています。体にためておけないので、**3食それぞれで少しずつ**とるのが理想です。"
+        },
+        {
+          "kind": "text",
+          "text": "### こまめな水分補給のコツ"
+        },
+        {
+          "kind": "text",
+          "text": "- **「のどが渇く前に」が合言葉**：起きたとき、食事のとき、入浴の前後、寝る前など、時間を決めてコップ1杯\n- **温かい飲み物で**：白湯（さゆ）、麦茶、ほうじ茶、スープなど。冷えが気になる方も飲みやすくなります\n- **カフェインやお酒は、水分補給の代わりにしない**：コーヒーやお茶だけでなく、水や麦茶も一緒に\n- **食事からも**：みそ汁やスープ、鍋料理は、水分とたんぱく質を一度にとれます"
+        },
+        {
+          "kind": "text",
+          "text": "### コンビニ・簡単レシピでの組み合わせ例"
+        },
+        {
+          "kind": "text",
+          "text": "**コンビニで選ぶなら**\n- おにぎり＋ゆで卵＋みそ汁（インスタントでも）\n- サンドイッチ＋サラダチキン＋野菜スープ\n- 麺類を選ぶ日は、温泉卵や豆腐、ちくわなどを1品足す\n- 間食には、ヨーグルト、チーズ、無塩のナッツ、牛乳や豆乳"
+        },
+        {
+          "kind": "text",
+          "text": "**5分でできる簡単レシピ**\n- 豆腐とわかめのスープ：お湯にみそと豆腐を入れるだけ\n- さば缶とキャベツのレンジ蒸し：缶詰の汁ごと、ざく切りキャベツにのせて温める\n- 卵とトマトのスープ：だしの素で煮て、溶き卵を回し入れる"
+        },
+        {
+          "kind": "text",
+          "text": "缶詰（さば・いわし・さけ・ツナ）は、ごはんにのせるだけでも一品になり、ストックしておくと便利です。塩分が気になる方は、汁を使いすぎないようにしてください。"
+        },
+        {
+          "kind": "text",
+          "text": "### 気をつけてほしいこと"
+        },
+        {
+          "kind": "text",
+          "text": "- 心臓や腎臓の病気で、**医師から水分やたんぱく質を控えるよう言われている方は、その指示を優先**してください\n- 疲れやすさが何週間も続く、息切れ・むくみ・体重の変化がある、気分の落ち込みがあるときは、体の病気が隠れていることもあります。かかりつけ医などにご相談ください（開院後は当院へ）\n- 冬は、ノロウイルスなどの胃腸炎も増えます。おう吐や下痢のときの水分のとり方は「[食中毒は夏だけじゃない？](/blog/fuyu-shokuchudoku)」をご覧ください"
+        },
+        {
+          "kind": "text",
+          "text": "### 無理のない工夫で、冬を元気に"
+        },
+        {
+          "kind": "text",
+          "text": "温かい飲み物を1杯増やす。いつものおにぎりに、ゆで卵を1つ足す。そんな小さな工夫で十分です。季節の変わり目を、無理なく元気に乗り切りましょう。"
+        },
+        {
+          "kind": "text",
+          "text": "※この記事は一般的な情報で、個別の診断・治療ではありません。"
+        }
+      ]
+    },
+    "en": {
+      "category": "Health and prevention",
+      "subcategory": "Diet & exercise",
+      "title": "More tired since it got cold? Water and protein for winter fatigue — easy fixes, even from the convenience store",
+      "excerpt": "In winter you feel less thirsty — but your body loses water just as it does in summer.",
+      "seoTitle": "Winter fatigue from too little water and protein? Easy combinations from the convenience store",
+      "seoDescription": "Tired from autumn into winter? You feel less thirsty in the cold, so water runs short without you noticing, and quick meals tend to lack protein. A doctor shares hydration tips and easy combinations with eggs, chicken, tofu, canned fish and soup.",
+      "body": [
+        {
+          "kind": "text",
+          "text": "Since the mornings and evenings turned cold, you tire more easily. Your body feels heavy and you can't get going. At the change of seasons, more people feel this way. In Japan it's sometimes called \"autumn fatigue\" or \"winter fatigue\" (these aren't medical diagnoses)."
+        },
+        {
+          "kind": "text",
+          "text": "There are many causes, including the cold and shorter daylight, but two are surprisingly easy to overlook: **too little water and too little protein.** Both can be topped up with small daily habits."
+        },
+        {
+          "kind": "text",
+          "text": "### Hidden dehydration, even in winter"
+        },
+        {
+          "kind": "text",
+          "text": "Besides urine and stool, your body **quietly loses water through breathing and through the skin.** Materials from Japan's \"Drink Water for Health\" campaign say adults lose about 2.5 L of water a day, of which about 1.2 L needs to come from drinks (the rest comes from food and water made inside the body)."
+        },
+        {
+          "kind": "text",
+          "text": "In winter, though, you don't sweat and you feel less thirsty. Some people also drink less to avoid frequent trips to the toilet in the cold. **Older adults in particular feel less thirst and store less water in the body,** so they're known to become dehydrated without noticing."
+        },
+        {
+          "kind": "text",
+          "text": "Too little water can lead to tiredness, a heavy head, constipation and dry skin. Heated indoor air is dry, too."
+        },
+        {
+          "kind": "text",
+          "text": "### Protein, which supports your body"
+        },
+        {
+          "kind": "text",
+          "text": "Protein is the building material for your body, including muscle, blood and substances involved in immunity. In the cold months we tend to stay indoors and move less, so muscle is easier to lose. And when meals are just rice balls, bread or noodles, protein tends to fall short."
+        },
+        {
+          "kind": "text",
+          "text": "Japan's Dietary Reference Intakes also stress getting protein every day. Because the body can't store it, it's ideal to take **a little at each of three meals.**"
+        },
+        {
+          "kind": "text",
+          "text": "### Tips for drinking little and often"
+        },
+        {
+          "kind": "text",
+          "text": "- **\"Before you feel thirsty\" is the key**: a glass at set times — on waking, with meals, before and after a bath, and before bed\n- **Choose warm drinks**: hot water, barley tea, roasted green tea or soup are easier to drink if you feel the cold\n- **Don't rely on caffeine or alcohol for hydration**: have water or barley tea alongside coffee and tea\n- **Get water from food too**: miso soup, other soups and hot-pot dishes give you water and protein at once"
+        },
+        {
+          "kind": "text",
+          "text": "### Easy combinations from the convenience store or the kitchen"
+        },
+        {
+          "kind": "text",
+          "text": "**Choosing at the convenience store**\n- Rice ball + boiled egg + miso soup (instant is fine)\n- Sandwich + salad chicken + vegetable soup\n- On noodle days, add one item such as a soft-boiled egg, tofu or chikuwa\n- For snacks: yogurt, cheese, unsalted nuts, milk or soy milk"
+        },
+        {
+          "kind": "text",
+          "text": "**Five-minute recipes**\n- Tofu and wakame soup: just add miso and tofu to hot water\n- Microwaved mackerel and cabbage: pour canned mackerel with its liquid over chopped cabbage and heat\n- Egg and tomato soup: simmer with granulated stock and swirl in a beaten egg"
+        },
+        {
+          "kind": "text",
+          "text": "Canned fish (mackerel, sardines, salmon, tuna) makes a dish just by putting it on rice, so it's handy to keep in stock. If you're watching salt, don't use too much of the liquid."
+        },
+        {
+          "kind": "text",
+          "text": "### Things to watch out for"
+        },
+        {
+          "kind": "text",
+          "text": "- If you have heart or kidney disease and **your doctor has told you to limit fluids or protein, follow that advice first**\n- If tiredness lasts for weeks, or comes with breathlessness, swelling, weight change or low mood, an underlying condition may be involved. Please talk to your regular doctor (after we open, you're welcome to see us)\n- Stomach bugs such as norovirus also increase in winter. For fluids during vomiting or diarrhea, see \"[Food poisoning isn't just a summer thing](/blog/fuyu-shokuchudoku)\""
+        },
+        {
+          "kind": "text",
+          "text": "### Gentle changes for a healthy winter"
+        },
+        {
+          "kind": "text",
+          "text": "One more warm drink a day. One boiled egg added to your usual rice ball. Small changes like these are enough. Let's get through the change of seasons comfortably and well."
+        },
+        {
+          "kind": "text",
+          "text": "*This article provides general information and is not an individual diagnosis or treatment."
+        }
+      ]
+    },
+    "related": [
+      {
+        "slug": "chokatsu-asa-tanpaku",
+        "ja": "朝から体が重いのは、朝ごはんのせい？——「腸活」と「たんぱく質」を一緒にとる朝の習慣",
+        "en": "Feeling heavy every morning? Pair gut-friendly foods with protein at breakfast"
+      },
+      {
+        "slug": "fuyu-shokuchudoku",
+        "ja": "食中毒は夏だけじゃない？——冬のノロウイルス、家でできることと受診の目安",
+        "en": "Food poisoning isn't just a summer thing — norovirus in winter, what to do at home and when to see a doctor"
+      },
+      {
+        "slug": "hosuu-5000",
+        "ja": "1日1万歩じゃなくても大丈夫？〜60歳からは「まず5,000歩」。スマホで楽しく続けるコツ〜",
+        "en": "Do you really need 10,000 steps a day? — after 60, “start with 5,000,” plus tips for keeping it fun with your smartphone"
+      }
+    ],
+    "upcoming": [
+      {
+        "slug": "obaachan-chie-hirou",
+        "ja": "お酢、あずき茶、しじみ汁、足裏ニンニク——疲れと二日酔いの「おばあちゃんの知恵」を医師が確かめました",
+        "en": "Vinegar, azuki tea, clam soup, garlic on the soles — a doctor checks grandma's fatigue and hangover remedies"
+      },
+      {
+        "slug": "obaachan-chie-hie",
+        "ja": "ゆず湯、しょうが湿布、唐辛子の足湯——冷えとしもやけの「おばあちゃんの知恵」を医師が確かめました",
+        "en": "Yuzu baths, ginger compresses, chili foot baths — a doctor checks grandma's remedies for cold hands, feet and chilblains"
+      }
+    ]
   }
 ];
 
 export const generatedUpcoming: UpcomingPost[] = [
-  {
-    "slug": "fuyu-bate-suibun-tanpaku",
-    "date": "2026.12.04",
-    "ja": {
-      "title": "寒くなってから、なんだか疲れやすい？——冬のだるさを防ぐ「水分」と「たんぱく質」、コンビニでもできる工夫",
-      "excerpt": "冬は、のどが渇きにくい季節。でも、体の水分は夏と同じように失われています。",
-      "subcategory": "食事・運動"
-    },
-    "en": {
-      "title": "More tired since it got cold? Water and protein for winter fatigue — easy fixes, even from the convenience store",
-      "excerpt": "In winter you feel less thirsty — but your body loses water just as it does in summer.",
-      "subcategory": "Diet & exercise"
-    }
-  },
   {
     "slug": "suimin-checklist-7",
     "date": "2026.12.05",
