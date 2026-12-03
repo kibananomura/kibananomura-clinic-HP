@@ -3837,6 +3837,11 @@ export const generatedPosts: BlogPost[] = [
     },
     "related": [
       {
+        "slug": "asa-ketsuatsu-takai",
+        "ja": "朝の血圧が高いのは、普通のこと？——上がるのは自然。でも「上がりすぎ」には理由があります",
+        "en": "Is it normal for blood pressure to be higher in the morning? — Rising is natural, but rising too much has a reason"
+      },
+      {
         "slug": "kouatsu-kusuri-tsuzukeru",
         "ja": "血圧はもう正常なのに、どうして薬を飲み続けるの？〜「治った」と「薬が支えている」の違い〜",
         "en": "My blood pressure is normal now — so why do I still need to take my medicine? — the difference between “cured” and “held steady by medicine”"
@@ -8572,27 +8577,17 @@ export const generatedPosts: BlogPost[] = [
     },
     "related": [
       {
-        "slug": "herashitemo-yasenai",
-        "ja": "ご飯を減らしても痩せないのはなぜ？〜40代からは「引き算」より「足し算」のダイエット〜",
-        "en": "Eating less but not losing weight? After 40, it's about adding, not subtracting"
-      },
-      {
-        "slug": "gyunyu-maiasa",
-        "ja": "毎朝の牛乳、体にいいの？ 悪いの？〜よし悪しを決める前に知っておきたい、牛乳の「得意」と「苦手」〜",
-        "en": "Is a glass of milk every morning good for you, or not? — What milk does well, and where it falls short"
-      },
-      {
-        "slug": "hosuu-5000",
-        "ja": "1日1万歩じゃなくても大丈夫？〜60歳からは「まず5,000歩」。スマホで楽しく続けるコツ〜",
-        "en": "Do you really need 10,000 steps a day? — after 60, “start with 5,000,” plus tips for keeping it fun with your smartphone"
-      }
-    ],
-    "upcoming": [
-      {
         "slug": "chokatsu-asa-tanpaku",
         "ja": "朝から体が重いのは、朝ごはんのせい？——「腸活」と「たんぱく質」を一緒にとる朝の習慣",
         "en": "Feeling heavy every morning? Pair gut-friendly foods with protein at breakfast"
       },
+      {
+        "slug": "herashitemo-yasenai",
+        "ja": "ご飯を減らしても痩せないのはなぜ？〜40代からは「引き算」より「足し算」のダイエット〜",
+        "en": "Eating less but not losing weight? After 40, it's about adding, not subtracting"
+      }
+    ],
+    "upcoming": [
       {
         "slug": "taiju-yori-condition",
         "ja": "体重計の数字に、一喜一憂していませんか？——体重より「体の調子」で考える、姿勢・筋力・日々の動き",
@@ -10637,6 +10632,11 @@ export const generatedPosts: BlogPost[] = [
     },
     "related": [
       {
+        "slug": "asa-ketsuatsu-takai",
+        "ja": "朝の血圧が高いのは、普通のこと？——上がるのは自然。でも「上がりすぎ」には理由があります",
+        "en": "Is it normal for blood pressure to be higher in the morning? — Rising is natural, but rising too much has a reason"
+      },
+      {
         "slug": "kusuri-yamerarenai",
         "ja": "「お薬は一生やめられない」は誤解です",
         "en": "'Once you start, you can never stop' is a myth"
@@ -11484,6 +11484,11 @@ export const generatedPosts: BlogPost[] = [
     },
     "related": [
       {
+        "slug": "asa-ketsuatsu-takai",
+        "ja": "朝の血圧が高いのは、普通のこと？——上がるのは自然。でも「上がりすぎ」には理由があります",
+        "en": "Is it normal for blood pressure to be higher in the morning? — Rising is natural, but rising too much has a reason"
+      },
+      {
         "slug": "iryou-wo-wasurete-kuraseru",
         "ja": "「医療を忘れて暮らせる明日」を創る〜私たちが、この言葉にたどり着くまで〜",
         "en": "Creating “a tomorrow where you can live without thinking about medical care” — how we arrived at these words"
@@ -11502,11 +11507,6 @@ export const generatedPosts: BlogPost[] = [
         "slug": "kusuri-yamerarenai",
         "ja": "「お薬は一生やめられない」は誤解です",
         "en": "'Once you start, you can never stop' is a myth"
-      },
-      {
-        "slug": "nagaku-tsukiau-iryou",
-        "ja": "「治す」だけでなく、「長く付き合う」医療について",
-        "en": "Medicine isn't only about curing — it's also about staying alongside you"
       }
     ],
     "upcoming": [
@@ -15282,6 +15282,11 @@ export const generatedPosts: BlogPost[] = [
         "en": "Is foot pain just age or genes? — the close link between bunions, flat feet and shoes, starting with how we choose children's shoes"
       },
       {
+        "slug": "ganbaranai-yojo",
+        "ja": "「これくらい大丈夫」と後回しにしていませんか？——忙しい人のための「頑張らない養生」",
+        "en": "Putting off \"it's nothing\"? Effortless self-care for busy people"
+      },
+      {
         "slug": "hashiru-wakibara-itami",
         "ja": "走るとお腹が痛くなるのはなぜ？〜わき腹が痛む理由と、その場ですぐできる対処法〜",
         "en": "Why does your side hurt when you run? — what causes that stitch, and what you can do right there on the spot"
@@ -15295,23 +15300,18 @@ export const generatedPosts: BlogPost[] = [
         "slug": "herashitemo-yasenai",
         "ja": "ご飯を減らしても痩せないのはなぜ？〜40代からは「引き算」より「足し算」のダイエット〜",
         "en": "Eating less but not losing weight? After 40, it's about adding, not subtracting"
-      },
-      {
-        "slug": "me-kata-kubi-reset",
-        "ja": "スマホを見ていると、目も首も肩も重い——完璧じゃなくていい、1日5分のリセット習慣",
-        "en": "Eyes, neck and shoulders heavy from screens? A 5-minute daily reset — no need to be perfect"
       }
     ],
     "upcoming": [
       {
-        "slug": "ganbaranai-yojo",
-        "ja": "「これくらい大丈夫」と後回しにしていませんか？——忙しい人のための「頑張らない養生」",
-        "en": "Putting off \"it's nothing\"? Effortless self-care for busy people"
-      },
-      {
         "slug": "fuyu-bate-suibun-tanpaku",
         "ja": "寒くなってから、なんだか疲れやすい？——冬のだるさを防ぐ「水分」と「たんぱく質」、コンビニでもできる工夫",
         "en": "More tired since it got cold? Water and protein for winter fatigue — easy fixes, even from the convenience store"
+      },
+      {
+        "slug": "taiju-yori-condition",
+        "ja": "体重計の数字に、一喜一憂していませんか？——体重より「体の調子」で考える、姿勢・筋力・日々の動き",
+        "en": "Riding the ups and downs of the scale? Think in terms of how your body feels — posture, strength and everyday movement"
       }
     ]
   },
@@ -15513,6 +15513,11 @@ export const generatedPosts: BlogPost[] = [
     },
     "related": [
       {
+        "slug": "chokatsu-asa-tanpaku",
+        "ja": "朝から体が重いのは、朝ごはんのせい？——「腸活」と「たんぱく質」を一緒にとる朝の習慣",
+        "en": "Feeling heavy every morning? Pair gut-friendly foods with protein at breakfast"
+      },
+      {
         "slug": "hosuu-5000",
         "ja": "1日1万歩じゃなくても大丈夫？〜60歳からは「まず5,000歩」。スマホで楽しく続けるコツ〜",
         "en": "Do you really need 10,000 steps a day? — after 60, “start with 5,000,” plus tips for keeping it fun with your smartphone"
@@ -15521,18 +15526,6 @@ export const generatedPosts: BlogPost[] = [
         "slug": "herashitemo-yasenai",
         "ja": "ご飯を減らしても痩せないのはなぜ？〜40代からは「引き算」より「足し算」のダイエット〜",
         "en": "Eating less but not losing weight? After 40, it's about adding, not subtracting"
-      },
-      {
-        "slug": "ichinichi-isshoku-yasenai",
-        "ja": "1日一食しか食べてないのに痩せないあなたへ",
-        "en": "To everyone who eats only one meal a day and still can't lose weight"
-      }
-    ],
-    "upcoming": [
-      {
-        "slug": "chokatsu-asa-tanpaku",
-        "ja": "朝から体が重いのは、朝ごはんのせい？——「腸活」と「たんぱく質」を一緒にとる朝の習慣",
-        "en": "Feeling heavy every morning? Pair gut-friendly foods with protein at breakfast"
       }
     ]
   },
@@ -17085,6 +17078,11 @@ export const generatedPosts: BlogPost[] = [
     },
     "related": [
       {
+        "slug": "chokatsu-asa-tanpaku",
+        "ja": "朝から体が重いのは、朝ごはんのせい？——「腸活」と「たんぱく質」を一緒にとる朝の習慣",
+        "en": "Feeling heavy every morning? Pair gut-friendly foods with protein at breakfast"
+      },
+      {
         "slug": "senna-choukirenyou",
         "ja": "その便秘薬、飲む量が増えていませんか？——センナを毎日続けないほうがよい理由",
         "en": "Is your laxative dose creeping up? Why senna isn't meant for every day"
@@ -17102,14 +17100,14 @@ export const generatedPosts: BlogPost[] = [
     ],
     "upcoming": [
       {
-        "slug": "chokatsu-asa-tanpaku",
-        "ja": "朝から体が重いのは、朝ごはんのせい？——「腸活」と「たんぱく質」を一緒にとる朝の習慣",
-        "en": "Feeling heavy every morning? Pair gut-friendly foods with protein at breakfast"
-      },
-      {
         "slug": "obaachan-chie-ichou",
         "ja": "梅干し、大根おろし、すりおろしりんご——お腹の不調の「おばあちゃんの知恵」を医師が確かめました",
         "en": "Pickled plums, grated radish, grated apple — a doctor checks grandma's tummy remedies"
+      },
+      {
+        "slug": "benpi-nannichi-kiken",
+        "ja": "便が何日出なかったら危ない？——日数よりも大切な、腸閉塞のサイン",
+        "en": "How many days without a bowel movement is dangerous? The signs of bowel obstruction matter more than the count"
       }
     ]
   },
@@ -18289,6 +18287,11 @@ export const generatedPosts: BlogPost[] = [
     },
     "related": [
       {
+        "slug": "ganbaranai-yojo",
+        "ja": "「これくらい大丈夫」と後回しにしていませんか？——忙しい人のための「頑張らない養生」",
+        "en": "Putting off \"it's nothing\"? Effortless self-care for busy people"
+      },
+      {
         "slug": "me-kata-kubi-reset",
         "ja": "スマホを見ていると、目も首も肩も重い——完璧じゃなくていい、1日5分のリセット習慣",
         "en": "Eyes, neck and shoulders heavy from screens? A 5-minute daily reset — no need to be perfect"
@@ -18301,14 +18304,14 @@ export const generatedPosts: BlogPost[] = [
     ],
     "upcoming": [
       {
-        "slug": "ganbaranai-yojo",
-        "ja": "「これくらい大丈夫」と後回しにしていませんか？——忙しい人のための「頑張らない養生」",
-        "en": "Putting off \"it's nothing\"? Effortless self-care for busy people"
-      },
-      {
         "slug": "suimin-checklist-7",
         "ja": "眠りが浅い・途中で目が覚める方へ——国の睡眠ガイドから選んだ「今夜からの7つのチェックリスト」",
         "en": "Light sleep or waking at night? A 7-point checklist for tonight, based on Japan's national sleep guide"
+      },
+      {
+        "slug": "supplement-mae-kihon",
+        "ja": "サプリを飲む前に、見直したい3つの土台——「睡眠・食事・軽い動き」",
+        "en": "Before you reach for supplements: three foundations to check first — sleep, meals and light movement"
       }
     ]
   },
@@ -18595,6 +18598,11 @@ export const generatedPosts: BlogPost[] = [
     },
     "related": [
       {
+        "slug": "ganbaranai-yojo",
+        "ja": "「これくらい大丈夫」と後回しにしていませんか？——忙しい人のための「頑張らない養生」",
+        "en": "Putting off \"it's nothing\"? Effortless self-care for busy people"
+      },
+      {
         "slug": "suimin-kaifukukan",
         "ja": "たくさん寝たのに疲れが取れない？——大切なのは、睡眠の「長さ」より「翌朝の回復感」",
         "en": "Slept plenty but still tired? What matters more than hours is how rested you feel the next morning"
@@ -18607,48 +18615,815 @@ export const generatedPosts: BlogPost[] = [
     ],
     "upcoming": [
       {
-        "slug": "ganbaranai-yojo",
-        "ja": "「これくらい大丈夫」と後回しにしていませんか？——忙しい人のための「頑張らない養生」",
-        "en": "Putting off \"it's nothing\"? Effortless self-care for busy people"
+        "slug": "suimin-checklist-7",
+        "ja": "眠りが浅い・途中で目が覚める方へ——国の睡眠ガイドから選んだ「今夜からの7つのチェックリスト」",
+        "en": "Light sleep or waking at night? A 7-point checklist for tonight, based on Japan's national sleep guide"
+      }
+    ]
+  },
+  {
+    "slug": "chokatsu-asa-tanpaku",
+    "date": "2026.12.02",
+    "cover": "/blog/chokatsu-asa-tanpaku.jpg",
+    "coverVersion": "233b153f",
+    "coverWidth": 1600,
+    "coverHeight": 900,
+    "sources": [
+      {
+        "label": "公益財団法人長寿科学振興財団 健康長寿ネット「生活習慣で乱れた腸内環境を整える方法」",
+        "url": "https://www.tyojyu.or.jp/net/kenkou-tyoju/kenko-cho/chonaikankyo.html"
       },
+      {
+        "label": "厚生労働省「日本人の食事摂取基準（2025年版）」",
+        "url": "https://www.mhlw.go.jp/stf/newpage_44138.html"
+      },
+      {
+        "label": "農林水産省「食事バランスガイド」",
+        "url": "https://www.maff.go.jp/j/balance_guide/"
+      },
+      {
+        "label": "厚生労働省「健康づくりのための睡眠ガイド2023」",
+        "url": "https://www.mhlw.go.jp/content/001305530.pdf"
+      }
+    ],
+    "ja": {
+      "category": "健康・予防の話",
+      "subcategory": "食事・運動",
+      "title": "朝から体が重いのは、朝ごはんのせい？——「腸活」と「たんぱく質」を一緒にとる朝の習慣",
+      "excerpt": "パンとコーヒーだけの朝。そこに「もう一品」を足すだけで、変わることがあります。",
+      "seoTitle": "朝だるい人の腸活と朝のたんぱく質。発酵食品・食物繊維と卵・納豆・ヨーグルト・魚の組み合わせ例",
+      "seoDescription": "朝から体が重い・だるいと感じる方へ。腸内環境は消化や免疫の働きと関わっています。朝食がパンやコーヒーだけになりがちな方に、発酵食品・食物繊維（腸活）と、卵・納豆・ヨーグルト・魚などのたんぱく質を組み合わせる朝の習慣と、手軽な組み合わせ例を医師が解説します。",
+      "body": [
+        {
+          "kind": "text",
+          "text": "目覚ましを止めても、体がふとんに沈んだまま。なんとか起きても、午前中はぼんやりして力が出ない。朝ごはんは、トーストとコーヒーだけ、あるいは何も食べずに出かける。そんな朝が続いている方もいらっしゃると思います。"
+        },
+        {
+          "kind": "text",
+          "text": "先にお伝えすると、朝のだるさには睡眠や体の病気などいろいろな原因があり、食事だけで決まるわけではありません。ただ、**朝ごはんを少し見直すことは、手軽に始められる工夫の一つ**です。おすすめは、**腸を整える食べ物（腸活）と、たんぱく質を一緒にとる**ことです。"
+        },
+        {
+          "kind": "text",
+          "text": "### 腸と、毎日の元気のつながり"
+        },
+        {
+          "kind": "text",
+          "text": "腸の中には、たくさんの種類の細菌がすんでいて、この集まりは「腸内フローラ」と呼ばれています。腸内細菌は、食べ物の消化を助けるだけでなく、食物繊維を分解して腸の働きを支える物質を作ったり、腸にある免疫の仕組みと関わったりしていると考えられています。"
+        },
+        {
+          "kind": "text",
+          "text": "腸は、体の中でも免疫に関わる細胞がとくに多く集まっている場所です。腸の調子を整えることは、お通じだけでなく、毎日の体調管理の土台の一つといえます。"
+        },
+        {
+          "kind": "text",
+          "text": "ただし、「これを食べれば元気になる」という特定の食品はありません。研究も進んでいる途中の分野なので、**いろいろな食べ物を、続けて少しずつ**が基本です。"
+        },
+        {
+          "kind": "text",
+          "text": "### 朝のたんぱく質が大切なわけ"
+        },
+        {
+          "kind": "text",
+          "text": "たんぱく質は、筋肉や血液、免疫に関わる物質など、体を作る材料です。体にためておくことができないため、**3食に分けてとる**のが理想です。ところが朝食は、パンやごはんなど炭水化物だけになりがちで、たんぱく質が少なくなりやすい食事です。"
+        },
+        {
+          "kind": "text",
+          "text": "朝にたんぱく質をとると、腹持ちがよくなり、昼までの間食が減りやすくなる方もいます。年齢を重ねた方では、筋肉を保つためにも、朝からとっておくことが役に立ちます。"
+        },
+        {
+          "kind": "text",
+          "text": "### 「腸活＋たんぱく質」の朝ごはんの例"
+        },
+        {
+          "kind": "text",
+          "text": "**ごはん派の方**\n- ごはん＋納豆＋みそ汁（わかめ・豆腐入り）\n- ごはん＋焼き魚（さけ・さばの缶詰でも）＋ぬか漬け"
+        },
+        {
+          "kind": "text",
+          "text": "**パン派の方**\n- トースト＋ゆで卵＋ヨーグルト（バナナやきなこをのせて）\n- 全粒粉パン＋チーズ＋野菜スープ"
+        },
+        {
+          "kind": "text",
+          "text": "**時間がない朝は**\n- ヨーグルトにオートミールやきなこを混ぜる\n- 牛乳または豆乳＋バナナ"
+        },
+        {
+          "kind": "text",
+          "text": "組み合わせのコツは、次の2つです。"
+        },
+        {
+          "kind": "text",
+          "text": "- **発酵食品**（納豆・みそ・ヨーグルト・ぬか漬けなど）と、腸内細菌のえさになる**食物繊維**（野菜・海そう・きのこ・豆・オートミール・果物）を一緒に\n- **たんぱく質**（卵・納豆・豆腐・ヨーグルト・チーズ・魚）を1品"
+        },
+        {
+          "kind": "text",
+          "text": "納豆やヨーグルトのように、発酵食品とたんぱく質を1品で兼ねられるものは、とくに手軽です。"
+        },
+        {
+          "kind": "text",
+          "text": "### 朝ごはんを食べる習慣そのものも大切"
+        },
+        {
+          "kind": "text",
+          "text": "国の睡眠ガイドでは、朝食をしっかりとることが、体内時計を整え、睡眠と目覚めのリズムを保つことにつながるとされています。朝食を抜くと、体のリズムが後ろにずれやすくなり、朝のだるさが続く一因になることもあります。"
+        },
+        {
+          "kind": "text",
+          "text": "「朝は食欲がない」という方は、まず温かい飲み物と、ヨーグルトやバナナなど口に入りやすいものから始めて大丈夫です。前の晩の夕食が遅い・量が多いと、朝の食欲は出にくくなるので、夕食を少し早めにするのも一つの方法です。"
+        },
+        {
+          "kind": "text",
+          "text": "### 気をつけてほしいこと"
+        },
+        {
+          "kind": "text",
+          "text": "- 腎臓の病気で、医師からたんぱく質を控えるよう言われている方は、その指示を優先してください\n- 乳製品でお腹がゆるくなる方は、無理にとらなくて大丈夫です（「[毎朝の牛乳、体にいいの？](/blog/gyunyu-maiasa)」もご覧ください）\n- 食事を整えても、だるさが何週間も続く、体重が減る、息切れがする、気分の落ち込みがあるときは、体の病気が隠れていることもあります。かかりつけ医などにご相談ください（開院後は当院へ）"
+        },
+        {
+          "kind": "text",
+          "text": "### できることから、少しずつ"
+        },
+        {
+          "kind": "text",
+          "text": "明日の朝は、いつもの朝ごはんに「納豆1パック」か「ゆで卵1つ」を足すだけでも十分です。朝の食卓を、少しずつ味方につけていきましょう。"
+        },
+        {
+          "kind": "text",
+          "text": "※この記事は一般的な情報で、個別の診断・治療ではありません。"
+        }
+      ]
+    },
+    "en": {
+      "category": "Health and prevention",
+      "subcategory": "Diet & exercise",
+      "title": "Feeling heavy every morning? Pair gut-friendly foods with protein at breakfast",
+      "excerpt": "Just toast and coffee in the morning? Adding one more item can make a difference.",
+      "seoTitle": "Sluggish mornings? Pair fermented foods and fiber with protein at breakfast — easy combinations",
+      "seoDescription": "If you wake up feeling heavy, a doctor explains how gut health relates to digestion and immunity, and how to pair fermented foods and fiber with protein such as eggs, natto, yogurt and fish at breakfast.",
+      "body": [
+        {
+          "kind": "text",
+          "text": "You switch off the alarm, but your body stays sunk in the futon. Even once you're up, the morning is foggy and you have no energy. Breakfast is just toast and coffee, or you head out without eating at all. Some of you may be living with mornings like this."
+        },
+        {
+          "kind": "text",
+          "text": "Here's the short answer: morning sluggishness has many causes, including sleep and medical conditions, and it isn't decided by food alone. Still, **adjusting breakfast a little is one easy place to start.** We suggest **pairing foods that support your gut with protein.**"
+        },
+        {
+          "kind": "text",
+          "text": "### The link between your gut and everyday energy"
+        },
+        {
+          "kind": "text",
+          "text": "Many kinds of bacteria live in your gut, and together they're called the \"gut flora.\" Gut bacteria are thought not only to help digest food, but also to break down fiber into substances that support the gut, and to interact with the immune system in the gut."
+        },
+        {
+          "kind": "text",
+          "text": "The gut is one of the places in the body where immune cells gather most densely. Keeping your gut in good shape supports not only regular bowel movements but also your everyday health."
+        },
+        {
+          "kind": "text",
+          "text": "That said, there's no single food that will \"give you energy.\" Research in this field is still developing, so the basic idea is **a variety of foods, a little at a time, consistently.**"
+        },
+        {
+          "kind": "text",
+          "text": "### Why protein at breakfast matters"
+        },
+        {
+          "kind": "text",
+          "text": "Protein is the building material for your body, including muscle, blood and substances involved in immunity. Because the body can't store it, it's ideal to **spread it across three meals.** Yet breakfast often ends up being mostly carbohydrates such as bread or rice, and tends to be low in protein."
+        },
+        {
+          "kind": "text",
+          "text": "Some people find that protein at breakfast keeps them full longer and cuts down on snacking before lunch. For older adults, getting protein from the morning also helps maintain muscle."
+        },
+        {
+          "kind": "text",
+          "text": "### Breakfast ideas: gut-friendly food plus protein"
+        },
+        {
+          "kind": "text",
+          "text": "**If you prefer rice**\n- Rice + natto + miso soup (with wakame and tofu)\n- Rice + grilled fish (canned salmon or mackerel works too) + rice-bran pickles"
+        },
+        {
+          "kind": "text",
+          "text": "**If you prefer bread**\n- Toast + boiled egg + yogurt (topped with banana or kinako)\n- Whole-wheat bread + cheese + vegetable soup"
+        },
+        {
+          "kind": "text",
+          "text": "**On busy mornings**\n- Yogurt mixed with oatmeal or kinako\n- Milk or soy milk + a banana"
+        },
+        {
+          "kind": "text",
+          "text": "Two tips for combining foods:"
+        },
+        {
+          "kind": "text",
+          "text": "- Pair **fermented foods** (natto, miso, yogurt, rice-bran pickles) with **fiber** that feeds gut bacteria (vegetables, seaweed, mushrooms, beans, oatmeal, fruit)\n- Add **one protein** (eggs, natto, tofu, yogurt, cheese, fish)"
+        },
+        {
+          "kind": "text",
+          "text": "Foods like natto and yogurt cover both fermented food and protein in one, which makes them especially easy."
+        },
+        {
+          "kind": "text",
+          "text": "### The habit of eating breakfast matters too"
+        },
+        {
+          "kind": "text",
+          "text": "Japan's national sleep guide notes that eating a proper breakfast helps set your body clock and keep your sleep–wake rhythm steady. Skipping breakfast can push your body's rhythm later, which may be one reason morning sluggishness drags on."
+        },
+        {
+          "kind": "text",
+          "text": "If you have no appetite in the morning, it's fine to start with a warm drink and something easy, like yogurt or a banana. A late or heavy dinner the night before makes it harder to feel hungry in the morning, so having dinner a little earlier is another option."
+        },
+        {
+          "kind": "text",
+          "text": "### Things to watch out for"
+        },
+        {
+          "kind": "text",
+          "text": "- If you have kidney disease and your doctor has told you to limit protein, follow that advice first\n- If dairy upsets your stomach, there's no need to force it (see also \"[Is a glass of milk every morning good for you, or not?](/blog/gyunyu-maiasa)\")\n- If tiredness lasts for weeks despite better meals, or comes with weight loss, breathlessness or low mood, an underlying condition may be involved. Please talk to your regular doctor (after we open, you're welcome to see us)"
+        },
+        {
+          "kind": "text",
+          "text": "### Little by little, from what you can do"
+        },
+        {
+          "kind": "text",
+          "text": "Tomorrow morning, simply adding a pack of natto or one boiled egg to your usual breakfast is plenty. Let's make the breakfast table your ally, bit by bit."
+        },
+        {
+          "kind": "text",
+          "text": "*This article provides general information and is not an individual diagnosis or treatment."
+        }
+      ]
+    },
+    "related": [
+      {
+        "slug": "gyunyu-maiasa",
+        "ja": "毎朝の牛乳、体にいいの？ 悪いの？〜よし悪しを決める前に知っておきたい、牛乳の「得意」と「苦手」〜",
+        "en": "Is a glass of milk every morning good for you, or not? — What milk does well, and where it falls short"
+      },
+      {
+        "slug": "shukuben",
+        "ja": "「宿便がたまっている」って本当？——腸の中で、実際に起きていること",
+        "en": "Is \"old stool stuck in your gut\" real? What's actually happening inside your bowel"
+      },
+      {
+        "slug": "ichinichi-isshoku-yasenai",
+        "ja": "1日一食しか食べてないのに痩せないあなたへ",
+        "en": "To everyone who eats only one meal a day and still can't lose weight"
+      }
+    ],
+    "upcoming": [
+      {
+        "slug": "fuyu-bate-suibun-tanpaku",
+        "ja": "寒くなってから、なんだか疲れやすい？——冬のだるさを防ぐ「水分」と「たんぱく質」、コンビニでもできる工夫",
+        "en": "More tired since it got cold? Water and protein for winter fatigue — easy fixes, even from the convenience store"
+      },
+      {
+        "slug": "supplement-mae-kihon",
+        "ja": "サプリを飲む前に、見直したい3つの土台——「睡眠・食事・軽い動き」",
+        "en": "Before you reach for supplements: three foundations to check first — sleep, meals and light movement"
+      }
+    ]
+  },
+  {
+    "slug": "ganbaranai-yojo",
+    "date": "2026.12.03",
+    "cover": "/blog/ganbaranai-yojo.jpg",
+    "coverVersion": "19a518f4",
+    "coverWidth": 1600,
+    "coverHeight": 900,
+    "sources": [
+      {
+        "label": "厚生労働省「健康づくりのための睡眠ガイド2023」",
+        "url": "https://www.mhlw.go.jp/content/001305530.pdf"
+      },
+      {
+        "label": "厚生労働省「健康づくりのための身体活動・運動ガイド2023」",
+        "url": "https://www.mhlw.go.jp/content/001194020.pdf"
+      }
+    ],
+    "ja": {
+      "category": "健康・予防の話",
+      "subcategory": "睡眠・休養",
+      "title": "「これくらい大丈夫」と後回しにしていませんか？——忙しい人のための「頑張らない養生」",
+      "excerpt": "健康法が続かないのは、あなたのせいではありません。続く形が、まだ見つかっていないだけです。",
+      "seoTitle": "体調不良を放置しがちな忙しい人へ。時間も気合もいらない「頑張らない養生」と、すき間でできる小さな習慣",
+      "seoDescription": "仕事や家事・育児に追われ、体の不調を後回しにしていませんか。気合や時間が必要な健康法ではなく、ゆっくりした深呼吸、朝の光を浴びる、座りっぱなしを区切るなど、日常に溶け込む小さな習慣から始める「頑張らない養生」を、受診の目安とあわせて医師が解説します。",
+      "body": [
+        {
+          "kind": "text",
+          "text": "なんとなく頭が重い。肩がこる。最近、疲れが抜けない。そう感じても、「これくらい大丈夫」「落ち着いたら休もう」と、つい後回しにしてしまう。仕事、家事、子育て、介護。毎日やることがいっぱいの中で、自分の体の声は、いちばん後ろに並んでしまいがちですよね。"
+        },
+        {
+          "kind": "text",
+          "text": "体の不調を感じても、薬を飲んだり休んだりせずに様子を見る、という方は少なくありません。そして、健康のためにと始めたことが「時間がない」「面倒」で続かず、また自分を責めてしまう。"
+        },
+        {
+          "kind": "text",
+          "text": "先にお伝えすると、**続かないのは、あなたの意志が弱いからではありません。**気合や時間が必要な方法は、そもそも忙しい毎日に合わないのです。そこでおすすめしたいのが、**「頑張らない養生」**です。"
+        },
+        {
+          "kind": "text",
+          "text": "### 「頑張らない養生」という考え方"
+        },
+        {
+          "kind": "text",
+          "text": "養生とは、昔から使われてきた言葉で、日々の暮らしの中で体をいたわり、健やかさを保つことです。「頑張らない養生」は、特別な時間をとるのではなく、**すでにある毎日の動きに、小さな習慣をくっつける**考え方です。"
+        },
+        {
+          "kind": "text",
+          "text": "- 歯みがきのあとに、深呼吸を3回\n- 朝、カーテンを開けたら、窓辺で光を浴びる\n- 電子レンジを待つ間に、肩を回す"
+        },
+        {
+          "kind": "text",
+          "text": "こうした「ついで」の習慣は、準備も気合もいりません。うまくいかない日があっても、次の日にまたやればいいだけ。**0か100かではなく、10でもいい**と考えると、ぐっと続けやすくなります。"
+        },
+        {
+          "kind": "text",
+          "text": "### 忙しい人のための、すき間の習慣"
+        },
+        {
+          "kind": "text",
+          "text": "**① ゆっくり深呼吸（30秒）**"
+        },
+        {
+          "kind": "text",
+          "text": "鼻から4秒ほどかけて吸い、口から6〜8秒かけてゆっくり吐きます。吐く時間を長めにするのがコツです。ゆっくりした呼吸は、緊張しているときの体を落ち着かせる助けになります。信号待ちや、パソコンの起動を待つ間にどうぞ。"
+        },
+        {
+          "kind": "text",
+          "text": "**② 朝の光を浴びる（1分）**"
+        },
+        {
+          "kind": "text",
+          "text": "朝の光は、体内時計をリセットし、夜に眠りやすくする働きがあると、国の睡眠ガイドでも紹介されています。ゴミ出しや洗濯物を干すついでに、外の光を浴びてみてください。"
+        },
+        {
+          "kind": "text",
+          "text": "**③ 座りっぱなしを区切る（1分）**"
+        },
+        {
+          "kind": "text",
+          "text": "国の身体活動のガイドでは、座りっぱなしの時間が長くなりすぎないよう注意することがすすめられています。30分〜1時間に1回、立ち上がって伸びをする、お茶をいれに行く。それだけで十分です。"
+        },
+        {
+          "kind": "text",
+          "text": "**④ 耳や首まわりをほぐす（30秒）**"
+        },
+        {
+          "kind": "text",
+          "text": "耳を軽くつまんで、ゆっくり回したり引っぱったりすると、気持ちよく感じる方もいます。医学的な効果がはっきり確かめられた方法ではありませんが、ほっと一息つくきっかけとして、心地よいと感じるならおすすめです。"
+        },
+        {
+          "kind": "text",
+          "text": "**⑤ 寝る前の1分、自分に「おつかれさま」**"
+        },
+        {
+          "kind": "text",
+          "text": "今日できたことを1つ思い出すだけでも、気持ちの切り替えになります。"
+        },
+        {
+          "kind": "text",
+          "text": "### 自分の「いつもと違う」を知っておく"
+        },
+        {
+          "kind": "text",
+          "text": "小さなサインに気づくためには、ふだんの自分を知っておくことが助けになります。"
+        },
+        {
+          "kind": "text",
+          "text": "- 家庭で測れる方は、ときどき血圧や体重を測っておく\n- 年に1回の健診を受け、結果を「去年の自分」と比べる\n- 「最近、寝つきが悪い」「食欲がない」など、気づいたことをスマホのメモに一言残す"
+        },
+        {
+          "kind": "text",
+          "text": "記録があると、受診したときにも、いつから・どう変わったのかを伝えやすくなります。"
+        },
+        {
+          "kind": "text",
+          "text": "### 後回しにしないでほしいサイン"
+        },
+        {
+          "kind": "text",
+          "text": "「頑張らない養生」は、病気を治すものではありません。次のような症状があるときは、様子を見ずに医療機関に相談してください。"
+        },
+        {
+          "kind": "text",
+          "text": "- 今までにない強い頭痛、胸の痛み、息苦しさ\n- 急に片方の手足が動かしにくい、ろれつが回らない\n- 2週間以上続く微熱やだるさ、理由のわからない体重減少\n- 気分の落ち込みが続き、眠れない・食べられない"
+        },
+        {
+          "kind": "text",
+          "text": "いまお困りの方は、かかりつけ医などにご相談ください（開院後は当院へ）。夜間・休日で迷うときは、救急安心センター（#7119）などの電話相談を使う方法もあります。"
+        },
+        {
+          "kind": "text",
+          "text": "### 小さなサインに、気づいてあげる"
+        },
+        {
+          "kind": "text",
+          "text": "体は、大きな不調になる前に、小さなサインを出してくれています。そのサインに気づいて、深呼吸を1回する。それも立派な養生です。今日はまず、1つだけ試してみてくださいね。"
+        },
+        {
+          "kind": "text",
+          "text": "※この記事は一般的な情報で、個別の診断・治療ではありません。"
+        }
+      ]
+    },
+    "en": {
+      "category": "Health and prevention",
+      "subcategory": "Sleep & rest",
+      "title": "Putting off \"it's nothing\"? Effortless self-care for busy people",
+      "excerpt": "If health routines never stick, it isn't your fault. You just haven't found a form that lasts yet.",
+      "seoTitle": "For busy people who ignore feeling unwell: effortless self-care and small habits for spare moments",
+      "seoDescription": "Too busy to look after yourself? A doctor explains self-care that needs no willpower or spare time — slow breathing, morning light, breaking up sitting — and when not to wait.",
+      "body": [
+        {
+          "kind": "text",
+          "text": "A vaguely heavy head. Stiff shoulders. Tiredness that won't lift lately. Even when you notice it, you think, \"It's nothing,\" or \"I'll rest once things calm down,\" and put it off. Work, housework, children, caring for family. With so much to do every day, your own body's voice tends to end up at the back of the line."
+        },
+        {
+          "kind": "text",
+          "text": "Many people, when they feel unwell, simply wait and see without taking medicine or resting. And when something they started for their health doesn't stick because there's \"no time\" or it's \"too much bother,\" they blame themselves all over again."
+        },
+        {
+          "kind": "text",
+          "text": "Here's the short answer: **it's not that your willpower is weak.** Methods that demand effort and time simply don't fit a busy life. That's why we suggest **effortless self-care.**"
+        },
+        {
+          "kind": "text",
+          "text": "### The idea of effortless self-care"
+        },
+        {
+          "kind": "text",
+          "text": "*Yojo* is a long-used Japanese word for caring for your body in everyday life and staying well. Effortless self-care doesn't mean carving out special time; it means **attaching small habits to things you already do every day.**"
+        },
+        {
+          "kind": "text",
+          "text": "- Three deep breaths after brushing your teeth\n- Opening the curtains in the morning and standing in the light by the window\n- Rolling your shoulders while you wait for the microwave"
+        },
+        {
+          "kind": "text",
+          "text": "These \"while you're at it\" habits need no preparation or willpower. If one day doesn't go well, just do it again the next day. Thinking **\"10 is fine — it doesn't have to be 0 or 100\"** makes it much easier to keep going."
+        },
+        {
+          "kind": "text",
+          "text": "### Habits for busy people, in spare moments"
+        },
+        {
+          "kind": "text",
+          "text": "**1. Slow, deep breathing (30 seconds)**"
+        },
+        {
+          "kind": "text",
+          "text": "Breathe in through your nose for about 4 seconds, then out slowly through your mouth for 6–8 seconds. The trick is making the out-breath longer. Slow breathing can help calm a tense body. Try it at a red light or while your computer starts up."
+        },
+        {
+          "kind": "text",
+          "text": "**2. Get morning light (1 minute)**"
+        },
+        {
+          "kind": "text",
+          "text": "Japan's national sleep guide notes that morning light resets your body clock and makes it easier to sleep at night. Step into the outdoor light while taking out the rubbish or hanging the laundry."
+        },
+        {
+          "kind": "text",
+          "text": "**3. Break up sitting (1 minute)**"
+        },
+        {
+          "kind": "text",
+          "text": "Japan's physical activity guide recommends not letting time spent sitting grow too long. Once every 30 minutes to an hour, stand up and stretch, or go and make a cup of tea. That's plenty."
+        },
+        {
+          "kind": "text",
+          "text": "**4. Loosen around your ears and neck (30 seconds)**"
+        },
+        {
+          "kind": "text",
+          "text": "Some people find it pleasant to gently pinch their ears and slowly rotate or pull them. Its medical effect hasn't been clearly proven, but if it feels good, it's a nice cue to pause and breathe."
+        },
+        {
+          "kind": "text",
+          "text": "**5. One minute before bed: tell yourself \"good work today\"**"
+        },
+        {
+          "kind": "text",
+          "text": "Just recalling one thing you managed today can help you switch off."
+        },
+        {
+          "kind": "text",
+          "text": "### Know what \"not like me\" looks like"
+        },
+        {
+          "kind": "text",
+          "text": "To notice small signs, it helps to know your usual self."
+        },
+        {
+          "kind": "text",
+          "text": "- If you can, check your blood pressure or weight at home now and then\n- Have a checkup once a year and compare the results with \"last year's you\"\n- Leave a one-line note on your phone when you notice something, like \"trouble falling asleep lately\" or \"no appetite\""
+        },
+        {
+          "kind": "text",
+          "text": "Having a record also makes it easier, when you do see a doctor, to explain when things started and how they've changed."
+        },
+        {
+          "kind": "text",
+          "text": "### Signs you shouldn't put off"
+        },
+        {
+          "kind": "text",
+          "text": "Effortless self-care doesn't cure illness. If you have symptoms like these, don't wait — contact a medical facility."
+        },
+        {
+          "kind": "text",
+          "text": "- A severe headache unlike any before, chest pain, or difficulty breathing\n- Sudden difficulty moving an arm or leg on one side, or slurred speech\n- A low fever or tiredness lasting more than two weeks, or unexplained weight loss\n- Low mood that continues, with trouble sleeping or eating"
+        },
+        {
+          "kind": "text",
+          "text": "If you need help now, please talk to your regular doctor (after we open, you're welcome to see us). At night or on holidays, you can also call an emergency advice line such as #7119."
+        },
+        {
+          "kind": "text",
+          "text": "### Noticing the small signs"
+        },
+        {
+          "kind": "text",
+          "text": "Before a big problem appears, your body sends small signals. Noticing one and taking a single deep breath — that's self-care, too. Today, just try one thing."
+        },
+        {
+          "kind": "text",
+          "text": "*This article provides general information and is not an individual diagnosis or treatment."
+        }
+      ]
+    },
+    "related": [
+      {
+        "slug": "suimin-kaifukukan",
+        "ja": "たくさん寝たのに疲れが取れない？——大切なのは、睡眠の「長さ」より「翌朝の回復感」",
+        "en": "Slept plenty but still tired? What matters more than hours is how rested you feel the next morning"
+      },
+      {
+        "slug": "me-kata-kubi-reset",
+        "ja": "スマホを見ていると、目も首も肩も重い——完璧じゃなくていい、1日5分のリセット習慣",
+        "en": "Eyes, neck and shoulders heavy from screens? A 5-minute daily reset — no need to be perfect"
+      },
+      {
+        "slug": "hosuu-5000",
+        "ja": "1日1万歩じゃなくても大丈夫？〜60歳からは「まず5,000歩」。スマホで楽しく続けるコツ〜",
+        "en": "Do you really need 10,000 steps a day? — after 60, “start with 5,000,” plus tips for keeping it fun with your smartphone"
+      }
+    ],
+    "upcoming": [
       {
         "slug": "suimin-checklist-7",
         "ja": "眠りが浅い・途中で目が覚める方へ——国の睡眠ガイドから選んだ「今夜からの7つのチェックリスト」",
         "en": "Light sleep or waking at night? A 7-point checklist for tonight, based on Japan's national sleep guide"
       }
     ]
+  },
+  {
+    "slug": "asa-ketsuatsu-takai",
+    "date": "2026.12.04",
+    "cover": "/blog/kibana-landscape.jpg",
+    "coverVersion": "951e262c",
+    "coverWidth": 1536,
+    "coverHeight": 1024,
+    "sources": [
+      {
+        "label": "日本高血圧学会「高血圧管理・治療ガイドライン2025」",
+        "url": "https://www.jpnsh.jp/guideline.html"
+      },
+      {
+        "label": "日本高血圧学会「高血圧の10のファクト〜国民の皆さんへ〜」",
+        "url": "https://www.jpnsh.jp/10_facts.html"
+      },
+      {
+        "label": "日本高血圧学会「【血圧朝活】『キオスク測定&血圧朝活のススメ』冊子のご紹介」",
+        "url": "https://www.jpnsh.jp/topics/852.html"
+      },
+      {
+        "label": "Kario K, et al. Morning Surge in Blood Pressure as a Predictor of Silent and Clinical Cerebrovascular Disease in Elderly Hypertensives. Circulation. 2003;107:1401-1406.",
+        "url": "https://doi.org/10.1161/01.CIR.0000056521.67546.AA"
+      }
+    ],
+    "ja": {
+      "category": "健康・予防の話",
+      "subcategory": "血圧",
+      "title": "朝の血圧が高いのは、普通のこと？——上がるのは自然。でも「上がりすぎ」には理由があります",
+      "excerpt": "朝に測ると、夜より高い。血圧計が壊れているわけではありません。",
+      "seoTitle": "朝の血圧が高いのはなぜ？ 早朝高血圧とモーニングサージ｜135/85の目安と今日からできる対策",
+      "seoDescription": "朝はだれでも血圧が上がりますが、家庭血圧で135/85以上が続くなら早朝高血圧です。朝に上がる仕組み、2つのタイプ（夜も下がらない・明け方に急に上がる）、正しい測り方、寒い朝の対策、受診の目安を医師が解説します。",
+      "body": [
+        {
+          "kind": "text",
+          "text": "「朝に測ると、夜より血圧が高いんです。血圧計がおかしいのでしょうか？」"
+        },
+        {
+          "kind": "text",
+          "text": "医師として外来に立つなかで、何度もいただいてきたご質問です。先日も、家族の集まりで同じ話になりました。寒くなるこの時期は、朝の数字に驚く方が増えます。"
+        },
+        {
+          "kind": "text",
+          "text": "先にお答えすると、**朝に血圧が上がるのは、体が目を覚ますための自然な動きです。ただし、上がりすぎる「早朝高血圧」は、脳や心臓からの大切なサインです。**"
+        },
+        {
+          "kind": "text",
+          "text": "### 朝、血圧が上がるのは体の準備"
+        },
+        {
+          "kind": "text",
+          "text": "眠っている間は、体を休ませる神経（副交感神経）が働き、血圧は低めに保たれます。明け方になると、体を動かす神経（交感神経）や目覚めを助けるホルモンが働き始め、起きる前から血圧は少しずつ上がっていきます。"
+        },
+        {
+          "kind": "text",
+          "text": "ですから、「夜より朝が少し高い」こと自体は、おかしなことではありません。"
+        },
+        {
+          "kind": "text",
+          "text": "### 気をつけたいのは「135/85」を超えるとき"
+        },
+        {
+          "kind": "text",
+          "text": "問題は、上がり方が大きすぎる場合です。家で測る血圧（家庭血圧）で、朝の数字が**上135以上、または下85以上**の日が続く状態を「早朝高血圧」と呼びます。治療中の方の目標は、家庭血圧でさらに低い上125未満・下75未満が基本です（年齢や持病によって変わるので、主治医と確かめてください）。"
+        },
+        {
+          "kind": "text",
+          "text": "病院では正常なのに、家では高い「仮面高血圧」の方もいます。病院で測るだけでは見つからないので、朝の家庭血圧がとても役に立ちます。上と下の数字の意味は、[「上はいいのに、下だけ下がらない」のはなぜ？](/blog/shita-no-ketsuatsu)でも書きました。"
+        },
+        {
+          "kind": "text",
+          "text": "### 朝の時間帯に多い、脳と心臓の病気"
+        },
+        {
+          "kind": "text",
+          "text": "脳卒中（脳こうそく・脳出血）や心筋こうそく（心臓の血管が詰まる病気）は、朝の時間帯に起こりやすいことが知られています。明け方の血圧の上がり方が大きい方ほど、脳の血管の病気が多かったという研究もあります。"
+        },
+        {
+          "kind": "text",
+          "text": "### 朝に高くなる、2つのタイプ"
+        },
+        {
+          "kind": "text",
+          "text": "- **夜も下がりきらないタイプ**：眠っている間も血圧が高いまま、朝を迎えます。大きないびきや睡眠中に呼吸が止まる病気（睡眠時無呼吸症候群）、塩分のとりすぎ、腎臓の働きの低下などが隠れていることがあります。\n- **明け方に急に上がるタイプ**：夜は下がっているのに、起きる前後で一気に上がります（モーニングサージ）。年齢とともに血管が硬くなること、寒さ、お酒などが関係します。"
+        },
+        {
+          "kind": "text",
+          "text": "どちらのタイプかで、見直すことが変わります。"
+        },
+        {
+          "kind": "text",
+          "text": "### 今日からできる4つのこと"
+        },
+        {
+          "kind": "text",
+          "text": "1. **測り方をそろえる**：起きて1時間以内、トイレのあと、朝ごはんとお薬の前に。座って1〜2分休んでから測ります。夜は寝る前に。1回に2回ずつ測って、平均を書きとめるとより確かです。同じ条件で続けると、数字の変化が見えてきます。\n2. **寒い朝に備える**：布団から出る前に部屋を暖め、枕元に羽織るものを置きましょう。トイレや洗面所が冷えすぎないようにするのも大切です。\n3. **夕ごはんと夜の過ごし方を見直す**：夜の塩分は翌朝の血圧に響きます。寝る前の深酒は避け、睡眠をしっかりとりましょう。\n4. **薬を自分で増やしたり減らしたりしない**：朝が高い日も、低い日もあります。1回の数字で決めず、血圧手帳やアプリの記録をかかりつけ医に見せてください。お薬の種類や飲む時間を見直すことで落ち着く場合もありますが、それは医師と一緒に決めることです。お薬を続ける理由は、[血圧はもう正常なのに、どうして薬を飲み続けるの？](/blog/kouatsu-kusuri-tsuzukeru)をどうぞ。"
+        },
+        {
+          "kind": "text",
+          "text": "### 相談の目安"
+        },
+        {
+          "kind": "text",
+          "text": "- 朝の家庭血圧で、上135以上か下85以上の日が1〜2週間続く\n- 大きないびきを指摘される、昼間に強い眠気がある\n- 治療中なのに、朝だけ高い日が多い"
+        },
+        {
+          "kind": "text",
+          "text": "こんなときは、記録を持ってかかりつけ医にご相談ください。顔や手足の片側が動かない、言葉が出ない、強い胸の痛みがあるときは、迷わず119番に電話してください。"
+        },
+        {
+          "kind": "text",
+          "text": "### 朝の血圧は、血管からの毎日のお便り"
+        },
+        {
+          "kind": "text",
+          "text": "朝の数字に驚いたら、落ち込むより、まず記録を。それが、ご自身の血管の調子を知るいちばんの手がかりになります。高血圧そのものについては、[高血圧の解説ページ](/diseases/hypertension)にまとめています。"
+        },
+        {
+          "kind": "text",
+          "text": "木花のむら総合診療所は2027年10月開院予定です。それまでは、かかりつけ医などにご相談ください（開院後は当院へ）。"
+        }
+      ]
+    },
+    "en": {
+      "category": "Health and prevention",
+      "subcategory": "Blood pressure",
+      "title": "Is it normal for blood pressure to be higher in the morning? — Rising is natural, but rising too much has a reason",
+      "excerpt": "Higher in the morning than at night? Your monitor isn't broken.",
+      "seoTitle": "Why is my blood pressure high in the morning? Morning hypertension and morning surge — the 135/85 mark and what to do today",
+      "seoDescription": "Everyone's blood pressure rises in the morning, but home readings of 135/85 or higher that keep coming back mean morning hypertension. A doctor explains why it happens, the two patterns, how to measure, cold-morning tips, and when to see a doctor.",
+      "body": [
+        {
+          "kind": "text",
+          "text": "\"When I measure in the morning, my blood pressure is higher than at night. Is my monitor broken?\""
+        },
+        {
+          "kind": "text",
+          "text": "This is a question I have been asked many times as a doctor in the outpatient clinic. It even came up recently at a family gathering. As the weather turns cold, more people are surprised by their morning numbers."
+        },
+        {
+          "kind": "text",
+          "text": "The short answer: **blood pressure rising in the morning is a natural way for the body to wake up. But rising too much — \"morning hypertension\" — is an important signal from your brain and heart.**"
+        },
+        {
+          "kind": "text",
+          "text": "### A morning rise is the body getting ready"
+        },
+        {
+          "kind": "text",
+          "text": "While you sleep, the nerves that rest the body (the parasympathetic nervous system) are in charge and blood pressure stays low. Toward dawn, the nerves that get the body moving (the sympathetic nervous system) and wake-up hormones switch on, and blood pressure begins to rise even before you get up."
+        },
+        {
+          "kind": "text",
+          "text": "So being a little higher in the morning than at night is not strange in itself."
+        },
+        {
+          "kind": "text",
+          "text": "### Watch out when it goes over 135/85"
+        },
+        {
+          "kind": "text",
+          "text": "The problem is when the rise is too large. If your morning home readings keep showing **135 or higher on top, or 85 or higher on the bottom**, this is called morning hypertension. For people on treatment, the usual home target is even lower — under 125 on top and under 75 on the bottom (this can differ with age and other conditions, so check with your doctor)."
+        },
+        {
+          "kind": "text",
+          "text": "Some people are normal at the clinic but high at home (\"masked hypertension\"). Clinic readings alone won't find it, which is why morning home readings are so useful. I also wrote about what the top and bottom numbers mean in [\"My top number is fine, so why won't the bottom one come down?\"](/blog/shita-no-ketsuatsu)."
+        },
+        {
+          "kind": "text",
+          "text": "### Brain and heart problems are more common in the morning"
+        },
+        {
+          "kind": "text",
+          "text": "Strokes and heart attacks are known to happen more often in the morning hours. One study found that people whose blood pressure rose more sharply at dawn had more disease of the blood vessels in the brain."
+        },
+        {
+          "kind": "text",
+          "text": "### Two patterns of high morning blood pressure"
+        },
+        {
+          "kind": "text",
+          "text": "- **It never comes down at night**: blood pressure stays high through sleep and into the morning. Loud snoring or pauses in breathing during sleep (sleep apnea), too much salt, or weaker kidneys may be behind it.\n- **It shoots up at dawn**: blood pressure falls at night but jumps around waking (the \"morning surge\"). Stiffer blood vessels with age, cold, and alcohol play a part."
+        },
+        {
+          "kind": "text",
+          "text": "Which pattern you have changes what to look at."
+        },
+        {
+          "kind": "text",
+          "text": "### Four things you can start today"
+        },
+        {
+          "kind": "text",
+          "text": "1. **Measure the same way every time**: within an hour of waking, after using the toilet, before breakfast and medicine. Sit and rest for 1–2 minutes first. At night, measure before bed. Taking two readings each time and writing down the average makes it more reliable. Keeping the same conditions lets you see real changes.\n2. **Prepare for cold mornings**: warm the room before getting out of bed and keep something to put on by your pillow. Don't let the toilet or washroom get too cold.\n3. **Review dinner and your evening**: salt at night shows up in the next morning's numbers. Avoid heavy drinking before bed and get enough sleep.\n4. **Don't adjust your medicine on your own**: some mornings are high, some are low. Don't decide on one reading — show your blood pressure notebook or app to your doctor. Changing the type or timing of medicine can help, but that is a decision to make with your doctor. For why medicine continues, see [\"My blood pressure is normal now — why do I still take medicine?\"](/blog/kouatsu-kusuri-tsuzukeru)."
+        },
+        {
+          "kind": "text",
+          "text": "### When to talk to a doctor"
+        },
+        {
+          "kind": "text",
+          "text": "- Morning home readings of 135 or higher on top, or 85 or higher on the bottom, for 1–2 weeks\n- You've been told you snore loudly, or you feel very sleepy during the day\n- You're on treatment but the morning numbers are often high"
+        },
+        {
+          "kind": "text",
+          "text": "In these cases, take your records to your doctor. If one side of your face, arm or leg won't move, you can't get words out, or you have severe chest pain, call 119 right away."
+        },
+        {
+          "kind": "text",
+          "text": "### Morning blood pressure is a daily note from your blood vessels"
+        },
+        {
+          "kind": "text",
+          "text": "If the morning number surprises you, start a record rather than worrying. It is the best clue to how your blood vessels are doing. For more about high blood pressure itself, see our [high blood pressure page](/diseases/hypertension)."
+        },
+        {
+          "kind": "text",
+          "text": "Kibana Nomura General Clinic is scheduled to open in October 2027. Until then, please talk to your regular doctor (and to us once we open)."
+        }
+      ]
+    },
+    "related": [
+      {
+        "slug": "shita-no-ketsuatsu",
+        "ja": "「上はいいのに、下だけ下がらない」のはなぜ？〜上の血圧と下の血圧、表しているものが違います〜",
+        "en": "“My top number is fine, so why won't the bottom one come down?” — the two numbers measure different things"
+      },
+      {
+        "slug": "kouatsu-kusuri-tsuzukeru",
+        "ja": "血圧はもう正常なのに、どうして薬を飲み続けるの？〜「治った」と「薬が支えている」の違い〜",
+        "en": "My blood pressure is normal now — so why do I still need to take my medicine? — the difference between “cured” and “held steady by medicine”"
+      },
+      {
+        "slug": "kouatsu-genryou-fuan",
+        "ja": "血圧が低いけれど、お薬を減らしても大丈夫？〜減量の目安とよくある不安〜",
+        "en": "My blood pressure is running low — is it okay to cut back on medication?"
+      }
+    ]
   }
 ];
 
 export const generatedUpcoming: UpcomingPost[] = [
-  {
-    "slug": "chokatsu-asa-tanpaku",
-    "date": "2026.12.02",
-    "ja": {
-      "title": "朝から体が重いのは、朝ごはんのせい？——「腸活」と「たんぱく質」を一緒にとる朝の習慣",
-      "excerpt": "パンとコーヒーだけの朝。そこに「もう一品」を足すだけで、変わることがあります。",
-      "subcategory": "食事・運動"
-    },
-    "en": {
-      "title": "Feeling heavy every morning? Pair gut-friendly foods with protein at breakfast",
-      "excerpt": "Just toast and coffee in the morning? Adding one more item can make a difference.",
-      "subcategory": "Diet & exercise"
-    }
-  },
-  {
-    "slug": "ganbaranai-yojo",
-    "date": "2026.12.03",
-    "ja": {
-      "title": "「これくらい大丈夫」と後回しにしていませんか？——忙しい人のための「頑張らない養生」",
-      "excerpt": "健康法が続かないのは、あなたのせいではありません。続く形が、まだ見つかっていないだけです。",
-      "subcategory": "睡眠・休養"
-    },
-    "en": {
-      "title": "Putting off \"it's nothing\"? Effortless self-care for busy people",
-      "excerpt": "If health routines never stick, it isn't your fault. You just haven't found a form that lasts yet.",
-      "subcategory": "Sleep & rest"
-    }
-  },
   {
     "slug": "fuyu-bate-suibun-tanpaku",
     "date": "2026.12.04",

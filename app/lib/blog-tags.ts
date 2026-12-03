@@ -65,6 +65,7 @@ export const BLOG_TAGS: Record<string, BlogTags> = {
   "kouatsu-genryou-fuan": { ja: ["高血圧", "血圧の薬", "薬を減らす"], en: ["High blood pressure", "Blood pressure medicine", "Reducing medicine"] },
   "kouatsu-kusuri-tsuzukeru": { ja: ["高血圧", "血圧の薬"], en: ["High blood pressure", "Blood pressure medicine"] },
   "shita-no-ketsuatsu": { ja: ["高血圧", "下の血圧"], en: ["High blood pressure", "Diastolic pressure"] },
+  "asa-ketsuatsu-takai": { ja: ["高血圧", "朝の血圧", "早朝高血圧", "家庭血圧"], en: ["High blood pressure", "Morning blood pressure", "Morning hypertension", "Home blood pressure"] },
   "ai-shirabete-jushin": { ja: ["高血圧", "血圧の薬", "AIで調べる"], en: ["High blood pressure", "Blood pressure medicine", "Looking things up with AI"] },
   "katei-ketsuatsu-issho-ni": { ja: ["高血圧", "家庭血圧"], en: ["High blood pressure", "Home blood pressure"] },
   "ketsuatsu-130-asa": { ja: ["高血圧", "家庭血圧", "朝の血圧"], en: ["High blood pressure", "Home blood pressure", "Morning blood pressure"] },
