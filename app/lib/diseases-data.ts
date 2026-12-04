@@ -2712,6 +2712,110 @@ export const DISEASES: DiseaseEntry[] = [
       tip: "__Abdominal distension, severe abdominal pain, and repeated vomiting, combined with a complete inability to pass gas or stool,__ is an important warning sign of bowel obstruction. Please don't wait and see — come in or get in touch sooner rather than later. If you've had abdominal surgery in the past, it's also worth knowing that adhesions can put you at risk for this kind of obstruction.",
     },
   },
+  {
+    slug: "peptic-ulcer",
+    title: "胃潰瘍・十二指腸潰瘍",
+    category: "internal",
+    seoTitle: "胃潰瘍・十二指腸潰瘍とは｜みぞおちの痛み・黒い便の原因（ピロリ菌・痛み止め）と検査・治療",
+    summary: "胃や十二指腸の壁が深くえぐれる病気です。主な原因はピロリ菌と痛み止めの薬で、多くは飲み薬で治り、ピロリ菌の除菌で再発を大きく減らせます。",
+    pathology:
+      "胃潰瘍・十二指腸潰瘍は、胃や十二指腸の粘膜（内側の壁）が、胃酸などによって深くえぐれた状態です。主な原因は、**ヘリコバクター・ピロリ菌の感染**と、**痛み止めの薬（非ステロイド性抗炎症薬。市販の解熱鎮痛薬を含みます）や低用量アスピリン**の服用で、この2つで大半を占めるとされています。症状は、**みぞおちの痛み**（胃潰瘍は食後、十二指腸潰瘍は空腹時や夜間に出やすい傾向）、胸やけ、吐き気などですが、ご高齢の方や痛み止めを飲んでいる方では、__痛みがほとんどないまま進むこともあります__。潰瘍から出血すると、**黒い便（タールのような便）**やコーヒーのかすのようなものを吐く、ふらつきといった症状が出ることがあります。",
+    tests:
+      "胃カメラ（内視鏡）で潰瘍の場所・深さ・出血の有無を確かめ、必要に応じて、がんとの区別のために組織の一部を採って調べます（生検）。あわせて、**ピロリ菌の有無**を検査します。出血が疑われるときは、血液検査で貧血の程度を確認します。除菌治療の後は、除菌できたかを確かめる検査（呼気検査など）を行います。胃潰瘍では、治ったことの確認とがんとの区別のため、治療後にもう一度胃カメラを行うことがあります。",
+    treatment:
+      "治療の中心は、**胃酸の分泌をおさえる飲み薬**で、多くは数週間〜2か月ほどで治ります。ピロリ菌がいる場合は**除菌治療**を行い、__除菌に成功すると再発が大きく減る__ことが分かっています。痛み止めが原因の場合は、可能であれば薬の中止や変更を、処方している医師と相談しながら検討します。__血液をサラサラにする薬（抗血小板薬・抗凝固薬）は、自己判断で中止しないでください__。続けて飲む必要がある方には、潰瘍を予防する薬を併用します。**黒い便が出た、血を吐いた、ふらついて立てない**など出血が疑われる場合は、__当日中にご連絡ください__。血を吐いたときや意識が遠のくときは救急車を呼んでください。そのうえで、内視鏡で止血できる病院へ速やかにご紹介します。また、**突然の激しい腹痛で、おなかが板のように硬くなる**ときは、潰瘍に穴があいた（穿孔）おそれがあります。__すぐに救急車を呼ぶか、救急外来を受診してください__。",
+    tip: "市販の胃薬で一時的に痛みが楽になっても、潰瘍やピロリ菌そのものは残っていることがあります。__みぞおちの痛みが繰り返す、黒い便が出た__ときは、早めに胃カメラでの確認をお勧めします。",
+    sources: [
+      {
+        label: "日本消化器病学会「消化性潰瘍診療ガイドライン2020（改訂第3版）」",
+        url: "https://www.jsge.or.jp/committees/guideline/guideline/pdf/syoukasei2020_.pdf",
+      },
+    ],
+    lastReviewed: "2026-12-05",
+    en: {
+      title: "Gastric & duodenal ulcers",
+      summary: "A condition where the wall of the stomach or duodenum is deeply eroded. The main causes are H. pylori and painkillers. Most heal with oral medication, and eradicating H. pylori greatly reduces recurrence.",
+      pathology:
+        "Gastric and duodenal ulcers occur when the lining of the stomach or duodenum is deeply eroded by stomach acid and other factors. The main causes are **Helicobacter pylori infection** and **painkillers (NSAIDs, including over-the-counter pain relievers) or low-dose aspirin**, which together account for most cases. Typical symptoms are **pain in the upper abdomen** (gastric ulcers tend to hurt after meals, duodenal ulcers when hungry or at night), heartburn and nausea — but in older people or those taking painkillers, __ulcers can progress with little or no pain__. If an ulcer bleeds, it can cause **black, tarry stools**, vomiting of material that looks like coffee grounds, or light-headedness.",
+      tests:
+        "We use a gastroscopy (upper endoscopy) to check the location and depth of the ulcer and whether it is bleeding, and when needed take a small tissue sample (biopsy) to rule out cancer. We also test for **H. pylori**. If bleeding is suspected, a blood test checks how anemic you are. After eradication therapy, we confirm it worked with a test such as a breath test. For gastric ulcers, we may repeat the gastroscopy after treatment to confirm healing and rule out cancer.",
+      treatment:
+        "The mainstay is **medication that suppresses stomach acid**, and most ulcers heal within a few weeks to two months. If H. pylori is present, we carry out **eradication therapy** — __successful eradication is known to greatly reduce recurrence__. If a painkiller is the cause, we consider stopping or changing it where possible, in consultation with the prescribing doctor; __please don't stop blood-thinning medication (antiplatelets or anticoagulants) on your own__. For people who need to keep taking a painkiller, we add medication to prevent ulcers. If bleeding is suspected — **black stools, vomiting blood, or being too light-headed to stand** — __contact us the same day__; if you vomit blood or feel faint, call an ambulance. We then promptly refer you to a hospital that can stop bleeding endoscopically. If you have **sudden, severe abdominal pain with a board-hard belly**, the ulcer may have perforated — __call an ambulance or go to an emergency department right away__.",
+      tip: "Even if over-the-counter stomach medicine eases the pain for a while, the ulcer or the H. pylori infection may still be there. If __upper abdominal pain keeps coming back, or you notice black stools__, we recommend getting checked with a gastroscopy sooner rather than later.",
+    },
+  },
+  {
+    slug: "anal-fistula",
+    title: "痔ろう（あな痔）・肛門周囲膿瘍",
+    category: "surgical",
+    seoTitle: "痔ろう（あな痔）・肛門周囲膿瘍とは｜おしりの腫れ・痛み・膿の原因と治療（手術が必要なとき）",
+    summary: "肛門のまわりにうみがたまり（肛門周囲膿瘍）、そのあとにうみの通り道（痔ろう）ができる病気です。うみを出す処置で痛みは楽になりますが、痔ろうを治すには多くの場合手術が必要です。",
+    pathology:
+      "肛門の内側には、肛門腺という小さなくぼみがあります。ここに細菌が入って化のうし、肛門のまわりに**うみがたまった状態が肛門周囲膿瘍**です。おしりの**強い痛み・腫れ・熱**が出て、座るのもつらくなることがあります。膿瘍が破れたり、うみを出す処置をしたりすると痛みは楽になりますが、その後、肛門の内側と皮膚の外側をつなぐ**うみの通り道（トンネル）が残ったものが痔ろう**です。痔ろうになると、__うみや汁が出る、腫れを繰り返す__といった症状が続きます。若い〜中年の男性や下痢をしやすい方に多いとされ、まれにクローン病などの腸の病気が隠れていることもあります。",
+    tests:
+      "視診・触診で、腫れの場所や、うみの出口を確認します。必要に応じて、肛門の内側を観察したり、エコーで調べたりします。外から腫れが分かりにくいのに熱や痛みが強いときは、肛門の奥深くにうみがたまっていることがあるため、**CT**でうみの広がりを確認します。手術前のMRIなどの詳しい検査は、紹介先の病院で行います。腸の病気が疑われる場合は、大腸の内視鏡検査ができる医療機関へご紹介します。",
+    treatment:
+      "肛門周囲膿瘍で痛みが強いときは、**局所麻酔で皮膚を小さく切開し、うみを出す処置（切開排膿）**を行います。これで痛みは多くの場合すぐに楽になります。うみがたまった膿瘍は抗菌薬（抗生物質）だけでは治りにくく、うみを出すことが治療の基本です。処置の後は、傷の洗浄や確認のために数回通院していただきます。__うみが深い場所や広い範囲にある場合は、局所麻酔での処置が難しいため、病院での処置をご紹介します__。一方、__痔ろうは飲み薬だけで治ることは少なく、多くの場合は手術が必要__です。手術の方法は、トンネルの深さや肛門を締める筋肉との位置関係によって異なり、肛門の働きを守るための専門的な判断が必要になります。当院では、診察で痔ろうの状態を確かめ、**手術が必要な場合は、肛門の治療を専門に行う病院へご紹介**します。切開排膿、手術までの間の炎症の管理、手術後の経過の診察などは当院で行います。なお、**糖尿病のある方や免疫が弱っている方**では、まれに感染が急速に広がり、命にかかわることがあります。__赤みや腫れが短時間で広がる、皮膚が黒っぽく変わる、高い熱でぐったりしている__ときは、すぐに受診するか救急車を呼んでください。",
+    tip: "おしりの腫れや痛みを「いつもの痔」と思って我慢していると、うみが広がって治療が大きくなることがあります。__強い痛みや熱がある、うみが出続ける__ときは、早めにご相談ください。",
+    sources: [
+      {
+        label: "日本大腸肛門病学会「肛門疾患（痔核・痔瘻・裂肛）・直腸脱診療ガイドライン2020年版」",
+        url: "https://minds.jcqhc.or.jp/summary/c00557/",
+      },
+    ],
+    lastReviewed: "2026-12-05",
+    en: {
+      title: "Anal fistula & perianal abscess",
+      summary: "Pus collects around the anus (perianal abscess), and afterwards a passage for the pus (anal fistula) can form. Draining the pus relieves the pain, but an anal fistula usually needs surgery to heal.",
+      pathology:
+        "Inside the anus are small pockets called anal glands. When bacteria get into one and it becomes infected, **pus collects around the anus — this is a perianal abscess**. It causes **severe pain, swelling and fever** in the buttock area, sometimes making it hard even to sit. When the abscess bursts or is drained the pain eases, but **a tunnel connecting the inside of the anus to the skin outside can remain — this is an anal fistula**. With a fistula, symptoms such as __discharge of pus or fluid and repeated swelling__ continue. It is said to be more common in young to middle-aged men and in people prone to diarrhea, and rarely a bowel condition such as Crohn's disease may be behind it.",
+      tests:
+        "We check the location of the swelling and the opening where pus drains by inspection and palpation. As needed, we examine the inside of the anus and use ultrasound. If fever and pain are severe even though little swelling is visible from outside, pus may have collected deep inside, so we check its extent with **CT**. Detailed tests before surgery, such as MRI, are done at the hospital we refer you to. If a bowel condition is suspected, we refer you to a facility that can perform a colonoscopy.",
+      treatment:
+        "When a perianal abscess is very painful, we **make a small incision under local anesthesia to drain the pus (incision and drainage)**, which usually relieves the pain quickly. An abscess with pus rarely heals with antibiotics alone; draining the pus is the core of treatment, and you'll come back a few times afterwards for wound cleaning and checks. __If the pus is deep or widespread, local anesthesia isn't enough, so we refer you to a hospital for the procedure__. An anal fistula, however, __rarely heals with medication alone and usually needs surgery__. The surgical approach depends on the depth of the tunnel and its relationship to the muscles that close the anus, and requires specialist judgment to protect anal function. We assess the fistula in our clinic and **refer you to a hospital that specializes in anal treatment when surgery is needed**. Incision and drainage, managing inflammation until surgery, and follow-up checks after surgery are done here. In **people with diabetes or weakened immunity**, infection can rarely spread rapidly and become life-threatening. If __redness or swelling spreads within hours, the skin turns dark, or you have a high fever and feel very weak__, seek care immediately or call an ambulance.",
+      tip: "Putting up with swelling or pain around the anus as \"just my usual hemorrhoids\" can let the pus spread and make treatment more extensive. If you have __severe pain or fever, or pus keeps draining__, please see a doctor early.",
+    },
+  },
+  {
+    slug: "cancer-consultation",
+    title: "がんの心配・がん検診のご相談",
+    category: "internal",
+    seoTitle: "がんが心配なときの相談先｜がん検診・必要な検査と専門病院へのご紹介",
+    summary: "「家族ががんになった」「健診で精密検査と言われた」「気になる症状がある」——がんの心配は、まずかかりつけ医に相談できます。必要な検査を行い、診断や治療が必要なときは専門の病院へご紹介します。",
+    pathology:
+      "日本では、**一生のうちに2人に1人ががんと診断される**とされています。がんは、早い段階では症状がほとんどないことが多く、__症状が出る前に見つけるためのがん検診__が大切です。一方で、**理由のない体重の減少や食欲の低下、みぞおちの痛みや飲み込みにくさ、便に血が混じる・黒い便・便通の変化、続くせきや血の混じったたん、しこりや治りにくい傷**などが続くときは、がんを含めた病気が隠れていないか確かめることが勧められます。こうした症状は、がん以外の病気で起こることも多いため、__一人で心配を抱え込まず、まず原因を確かめること__が大切です。",
+    tests:
+      "症状やご家族の病歴をうかがったうえで、必要に応じて、**胃カメラ（内視鏡）、CT、エコー、血液検査**などを行います。大腸の内視鏡検査など、当院で行えない検査は、実施できる医療機関へご紹介します。宮崎市の**特定健診・がん検診（胃・大腸・肺）**にも対応する予定で、健診で「要精密検査」となった方のご相談もお受けします。国が勧めるがん検診には、対象年齢と受ける間隔が決まっています。__大腸がん検診（便の検査）で陽性だった場合は、便の検査をやり直すのではなく、大腸内視鏡検査が必要です__。なお、腫瘍マーカー（血液検査）だけでは、がんがあるかどうかは判断できません。CTは症状や検査結果に応じて使う検査です。__症状のない方が全身のCTを繰り返し受けることは、被ばくや、偶然見つかる所見の扱いの点から、一般には勧められていません__。",
+    treatment:
+      "検査でがんが疑われる場合は、診断と治療のために、**大学病院やがん診療連携拠点病院などの専門の病院へ速やかにご紹介**します。治療が始まってからも、かぜや持病の診療、治療中の体調の相談などを、かかりつけ医として続けて担います。ただし、__抗がん剤治療中の発熱や急な体調の変化は、まず治療を受けている病院へご連絡ください__。がんと診断されたあとの不安や、治療・生活・お金のことは、各地の**がん相談支援センター**でも無料で相談できます。",
+    tip: "「検査を受けるのが怖い」というお気持ちは自然なことです。それでも、__早く見つかったがんほど、体への負担が少ない治療で済むことが多い__とされています。気になることがあれば、早めにご相談ください。",
+    sources: [
+      {
+        label: "国立がん研究センター がん情報サービス「最新がん統計」",
+        url: "https://ganjoho.jp/reg_stat/statistics/stat/summary.html",
+      },
+      {
+        label: "国立がん研究センター がん情報サービス「がん検診」",
+        url: "https://ganjoho.jp/public/pre_scr/screening/index.html",
+      },
+      {
+        label: "国立がん研究センター がん情報サービス「『がん相談支援センター』とは」",
+        url: "https://ganjoho.jp/public/institution/consultation/cisc/cisc.html",
+      },
+    ],
+    lastReviewed: "2026-12-05",
+    en: {
+      title: "Cancer concerns & cancer screening",
+      summary: "\"A family member has cancer,\" \"my checkup said I need further tests,\" \"I have a worrying symptom\" — you can talk to your family doctor about cancer concerns first. We carry out the tests you need and refer you to a specialist hospital when diagnosis or treatment is needed.",
+      pathology:
+        "In Japan, **about one in two people is diagnosed with cancer in their lifetime**. Cancer often causes few symptoms in its early stages, which is why __screening to find it before symptoms appear__ matters. At the same time, if **unexplained weight loss or loss of appetite, upper abdominal pain or difficulty swallowing, blood in the stool, black stools or a change in bowel habits, a persistent cough or blood-streaked phlegm, or a lump or a wound that won't heal** persists, it is worth checking whether a condition, including cancer, is behind it. These symptoms often have causes other than cancer, so __rather than worrying alone, the important thing is to find out the cause__.",
+      tests:
+        "After asking about your symptoms and family history, we carry out tests as needed, such as **gastroscopy (upper endoscopy), CT, ultrasound and blood tests**. For tests we can't perform here, such as colonoscopy, we refer you to a facility that can. We plan to offer Miyazaki City's **specified health checkups (tokutei kenshin) and cancer screenings (stomach, colorectal, lung)**, and we also see people whose checkup result said \"further testing needed.\" Recommended cancer screenings have set target ages and intervals. __If a colorectal cancer screening (stool test) is positive, the next step is a colonoscopy — not repeating the stool test__. Tumor markers (blood tests) alone cannot determine whether cancer is present. CT is used according to symptoms and test results; __repeated whole-body CT in people without symptoms is generally not recommended, because of radiation exposure and the handling of incidental findings__.",
+      treatment:
+        "If cancer is suspected, we **promptly refer you to a specialist hospital such as a university hospital or designated cancer care hospital** for diagnosis and treatment. Even after treatment begins, we continue as your family doctor — caring for colds and chronic conditions and helping with how you feel during treatment. However, __for fever or a sudden change in condition during chemotherapy, contact the hospital treating you first__. For worries after a cancer diagnosis, or questions about treatment, daily life and costs, you can also consult a **Cancer Information and Support Center** free of charge.",
+      tip: "Feeling scared of being tested is completely natural. Even so, __cancers found earlier can often be treated with less burden on the body__. If something concerns you, please talk to us early.",
+    },
+  },
 ];
 
 export function getDisease(slug: string): DiseaseEntry | undefined {
@@ -2798,7 +2902,12 @@ export const INTERNAL_SUBCATEGORIES: { label: string; labelEn: string; slugs: st
   {
     label: "消化器疾患",
     labelEn: "Digestive conditions",
-    slugs: ["gastritis", "constipation", "reflux-esophagitis", "functional-dyspepsia", "ibs", "h-pylori", "stomatitis", "gallstones", "diverticulosis", "ischemic-colitis", "terminal-ileitis"],
+    slugs: ["gastritis", "constipation", "reflux-esophagitis", "functional-dyspepsia", "ibs", "h-pylori", "stomatitis", "gallstones", "diverticulosis", "ischemic-colitis", "terminal-ileitis", "peptic-ulcer"],
+  },
+  {
+    label: "がんの相談・検診",
+    labelEn: "Cancer concerns & screening",
+    slugs: ["cancer-consultation"],
   },
   {
     label: "アレルギー疾患",
@@ -2849,6 +2958,14 @@ export const DISEASE_LINK_LABELS: DiseaseLinkLabel[] = DISEASES
     { label: "刺し傷", slug: "wound-care" },
     { label: "動物咬傷", slug: "wound-care" },
     { label: "痔", slug: "hemorrhoids" },
+    { label: "胃潰瘍", slug: "peptic-ulcer" },
+    { label: "十二指腸潰瘍", slug: "peptic-ulcer" },
+    { label: "消化性潰瘍", slug: "peptic-ulcer" },
+    { label: "痔ろう", slug: "anal-fistula" },
+    { label: "痔瘻", slug: "anal-fistula" },
+    { label: "あな痔", slug: "anal-fistula" },
+    { label: "肛門周囲膿瘍", slug: "anal-fistula" },
+    { label: "がん検診", slug: "cancer-consultation" },
     { label: "ピロリ菌", slug: "h-pylori" },
     { label: "胆石症", slug: "gallstones" },
     { label: "胆石", slug: "gallstones" },
