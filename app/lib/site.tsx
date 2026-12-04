@@ -1234,6 +1234,7 @@ const ja: SiteDict = {
       "お水などのお飲み物は、待合室の**ウォーターサーバー**をご利用いただけます（設置予定）。自動販売機の設置予定はありません",
       "**英語での診察**も歓迎です。診察は、米国ボストンに留学していた院長が担当します。受付などでは、必要に応じて翻訳アプリも使ってご案内します",
       "駐車場は**32台**（一般27台・発熱の方専用5台）完備予定です",
+      "受付からお会計までの時間は、症状や検査の内容によって変わります。医師として外来に立ってきた経験を活かし、**できるだけ短くなるよう努めます**。そのために、ご来院前の**Web問診のご入力**にご協力をお願いいたします",
     ],
   },
   feverVisit: {
@@ -2158,6 +2159,7 @@ const en: SiteDict = {
       "For drinking water, a **water dispenser** is planned for the waiting room. There are no plans for a vending machine.",
       "**Consultations in English** are welcome. Our director, who studied in Boston, USA, will see you. At the front desk and elsewhere, we may also use a translation app when needed.",
       "**32 parking spaces** are planned on-site (27 general, 5 reserved for patients with a fever).",
+      "The time from reception to payment depends on your symptoms and any tests. Drawing on the director's experience in outpatient care, **we will do our best to keep it as short as possible**. To help with this, please **fill in the web questionnaire** before your visit",
     ],
   },
   feverVisit: {
