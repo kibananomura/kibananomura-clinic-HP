@@ -19718,7 +19718,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "- **宮崎市**：121人（定点あたり13.44）。前回お伝えした9.56から増え、注意報の目安（10）を超えました\n- **県全体**：437人（定点あたり16.19）。前の週の約1.5倍で、例年の同じ時期の約7倍です\n- **延岡・日南**：定点あたり37.50と31.50。県の参考の目安では、**警報レベル（30）を超えています**\n- **年代**：15歳未満のお子さんが約6割。そのうえで、20〜59歳が22％、60歳以上も13％と、大人にも広がっています\n- **型**：県の検査では、引き続きA型（2009年に流行した型の仲間）が見つかっています"
+          "text": "- **宮崎市**：121人（定点あたり13.44）。前回お伝えした9.56から増え、注意報の目安（10）を超えました\n- **県全体**：437人（定点あたり16.19）。前の週の約1.5倍で、例年の同じ時期の約7倍です\n- **延岡・日南**：定点あたり37.50と31.50。県の参考の目安では、**警報レベル（30）を超えています**\n- **年代**：県全体で、15歳未満のお子さんが約6割。そのうえで、20〜59歳が22％、60歳以上も13％と、大人にも広がっています\n- **型**：県の検査では、引き続きA型（2009年に流行した型の仲間）が見つかっています"
         },
         {
           "kind": "text",
@@ -19754,6 +19754,10 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
+          "text": "けいれんが5分以上続く、呼びかけに反応しない、くちびるが紫色になっているときは、迷わず119番に電話してください。"
+        },
+        {
+          "kind": "text",
           "text": "お子さんの熱で迷ったときは、「[子どもの熱、何度になったら受診する？](/blog/kodomo-netsu-jushin)」も参考にしてください。夜間や休日に迷ったときは、こども医療でんわ相談（＃8000）もあります。気になる症状があるときは、ひとりで抱えこまずに、かかりつけ医などにご相談ください（開院後は当院へ）。"
         }
       ]
@@ -19784,7 +19788,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "- **Miyazaki City**: 121 cases (13.44 per sentinel site), up from the 9.56 we reported last time and past the advisory threshold (10)\n- **Prefecture-wide**: 437 cases (16.19 per sentinel site), about 1.5 times the previous week and about seven times the usual level for this time of year\n- **Nobeoka and Nichinan**: 37.50 and 31.50 per sentinel site — **past the warning level (30)** by the prefecture's reference thresholds\n- **Age**: children under 15 account for about 60%, but it is also spreading among adults — 22% aged 20–59 and 13% aged 60 and over\n- **Type**: prefectural testing continues to find influenza A (related to the strain that spread in 2009)"
+          "text": "- **Miyazaki City**: 121 cases (13.44 per sentinel site), up from the 9.56 we reported last time and past the advisory threshold (10)\n- **Prefecture-wide**: 437 cases (16.19 per sentinel site), about 1.5 times the previous week and about seven times the usual level for this time of year\n- **Nobeoka and Nichinan**: 37.50 and 31.50 per sentinel site — **past the warning level (30)** by the prefecture's reference thresholds\n- **Age**: prefecture-wide, children under 15 account for about 60%, but it is also spreading among adults — 22% aged 20–59 and 13% aged 60 and over\n- **Type**: prefectural testing continues to find influenza A (related to the strain that spread in 2009)"
         },
         {
           "kind": "text",
@@ -19817,6 +19821,10 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "- There is difficulty breathing, or the person is limp and slow to respond\n- They can't keep fluids down, or haven't urinated for half a day or more\n- A fever comes back after it had gone down\n- A young child has a seizure or says things that don't make sense"
+        },
+        {
+          "kind": "text",
+          "text": "If a seizure lasts more than five minutes, the person doesn't respond when spoken to, or their lips turn purple, call 119 right away."
         },
         {
           "kind": "text",
