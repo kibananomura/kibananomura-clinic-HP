@@ -26,6 +26,7 @@ const SECTIONS = {
   firstVisit: { title: "初診の方へ", url: "/first-visit" },
   feverVisit: { title: "発熱・感染症の症状がある方へ", url: "/first-visit#fever" },
   news: { title: "お知らせ", url: "/news" },
+  privacy: { title: "プライバシーポリシー（個人情報の取り扱い・ホームページの安全性）", url: "/privacy" },
 };
 
 const MAX_CHUNK_CHARS = 900;
