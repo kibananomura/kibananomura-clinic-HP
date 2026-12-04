@@ -19678,10 +19678,10 @@ export const generatedPosts: BlogPost[] = [
     "slug": "kansen-2026-12",
     "date": "2026.12.04",
     "order": 1,
-    "cover": "/blog/kibana-landscape.jpg",
-    "coverVersion": "951e262c",
-    "coverWidth": 1536,
-    "coverHeight": 1024,
+    "cover": "/blog/kansen-2026-12.jpg",
+    "coverVersion": "f35c801f",
+    "coverWidth": 1600,
+    "coverHeight": 900,
     "sources": [
       {
         "label": "宮崎県感染症情報センター「宮崎県感染症週報」2026年第48週（11/23〜11/29、12月3日発行）",
