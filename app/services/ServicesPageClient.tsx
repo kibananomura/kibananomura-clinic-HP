@@ -184,6 +184,28 @@ export default function ServicesPageClient() {
                     </ul>
                   )}
 
+                  {dept.diseases && dept.diseases.length > 0 && (
+                    <div className="mt-6">
+                      <h3 className="text-sm font-bold text-primary-dark">{t.services.diseasesHeading}</h3>
+                      <ul className="mt-2.5 flex flex-wrap gap-2">
+                        {dept.diseases.map((d) => (
+                          <li key={d.label}>
+                            {d.href ? (
+                              <Link
+                                href={d.href}
+                                className="inline-block rounded-full border border-primary/30 bg-surface px-3 py-1 text-sm text-primary-dark hover:bg-accent/50"
+                              >
+                                {d.label}
+                              </Link>
+                            ) : (
+                              <span className="inline-block rounded-full border border-ink/15 px-3 py-1 text-sm text-ink/80">{d.label}</span>
+                            )}
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                  )}
+
                   {dept.note && (
                     <p
                       className={`text-[15px] text-ink/75 ${

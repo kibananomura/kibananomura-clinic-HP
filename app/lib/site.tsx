@@ -133,9 +133,13 @@ export interface SiteDict {
     details: {
       title: string;
       items: { label: string; href?: string }[];
+      /** 主な病気（病気の解説ページがあるものは href を付ける） */
+      diseases?: { label: string; href?: string }[];
       note: string;
       wide: boolean;
     }[];
+    /** 「主な病気」の見出し */
+    diseasesHeading: string;
     diseasesLink: string;
     insuranceBadge: string;
     insuranceTitle: string;
@@ -556,6 +560,7 @@ const ja: SiteDict = {
     deptLabel: "標榜科",
     departments: ["内科", "外科", "小児科"],
     detailHeading: "診療内容",
+    diseasesHeading: "主な病気",
     diseasesLink: "対応する疾患を一覧で見る →",
     details: [
       {
@@ -577,7 +582,31 @@ const ja: SiteDict = {
           { label: "皮膚の赤み・腫れ・熱感がある", href: "/symptoms/skin-redness-swelling" },
           { label: "足のかゆみ・皮むけがある", href: "/symptoms/itchy-feet-skin-peeling" },
         ],
-        note: "",
+        diseases: [
+          { label: "高血圧", href: "/diseases/hypertension" },
+          { label: "糖尿病", href: "/diseases/diabetes" },
+          { label: "脂質異常症", href: "/diseases/dyslipidemia" },
+          { label: "高尿酸血症・痛風", href: "/diseases/hyperuricemia-gout" },
+          { label: "逆流性食道炎", href: "/diseases/reflux-esophagitis" },
+          { label: "胃・十二指腸潰瘍" },
+          { label: "胆石症", href: "/diseases/gallstones" },
+          { label: "胆のう炎", href: "/diseases/cholecystitis" },
+          { label: "肝臓の病気（脂肪肝など）", href: "/diseases/fatty-liver-disease" },
+          { label: "過敏性腸症候群", href: "/diseases/ibs" },
+          { label: "虚血性腸炎", href: "/diseases/ischemic-colitis" },
+          { label: "大腸憩室症", href: "/diseases/diverticulosis" },
+          { label: "回腸末端炎", href: "/diseases/terminal-ileitis" },
+          { label: "便秘", href: "/diseases/constipation" },
+          { label: "尿管結石", href: "/diseases/ureteral-stone" },
+          { label: "膀胱炎などの尿路感染症", href: "/diseases/acute-cystitis" },
+          { label: "喘息", href: "/diseases/asthma" },
+          { label: "花粉症", href: "/diseases/hay-fever" },
+          { label: "甲状腺の病気", href: "/diseases/thyroid" },
+          { label: "貧血", href: "/diseases/iron-deficiency-anemia" },
+          { label: "帯状疱疹", href: "/diseases/herpes-zoster" },
+          { label: "がんの心配や検査の相談" },
+        ],
+        note: "漢方薬の処方にも対応します。手術や専門の治療が必要なときは、診断のうえ専門の病院へご紹介します。",
         wide: true,
       },
       {
@@ -590,7 +619,17 @@ const ja: SiteDict = {
           { label: "お腹の張り・痛みが心配", href: "/symptoms/abdominal-distension-surgical" },
           { label: "打撲・捻挫などのケガをした", href: "/symptoms/bruises-sprains-injuries" },
         ],
-        note: "骨折の恐れがある場合は、整形外科をご紹介いたします。",
+        diseases: [
+          { label: "虫垂炎の診断", href: "/diseases/appendicitis" },
+          { label: "痔核（いぼ痔）", href: "/diseases/hemorrhoids" },
+          { label: "痔ろう（あな痔）の診断" },
+          { label: "粉瘤", href: "/diseases/atheroma" },
+          { label: "脂肪腫", href: "/diseases/lipoma" },
+          { label: "巻き爪・陥入爪", href: "/diseases/ingrown-nail" },
+          { label: "きず", href: "/diseases/wound-care" },
+          { label: "やけど", href: "/diseases/burns" },
+        ],
+        note: "骨折の恐れがある場合は、整形外科をご紹介いたします。虫垂炎・痔ろうなどで手術が必要な場合は、診断のうえ専門の病院へご紹介します。手術をせずに治せる場合（保存療法）は、当院で治療します。",
         wide: false,
       },
       {
@@ -1506,6 +1545,7 @@ const en: SiteDict = {
     deptLabel: "Departments",
     departments: ["Internal Medicine", "Surgery", "Pediatrics"],
     detailHeading: "What we treat",
+    diseasesHeading: "Common conditions",
     diseasesLink: "Browse conditions we cover →",
     details: [
       {
@@ -1527,7 +1567,31 @@ const en: SiteDict = {
           { label: "Red, swollen or warm skin", href: "/symptoms/skin-redness-swelling" },
           { label: "Itchy or peeling skin on the feet", href: "/symptoms/itchy-feet-skin-peeling" },
         ],
-        note: "",
+        diseases: [
+          { label: "High blood pressure", href: "/diseases/hypertension" },
+          { label: "Diabetes", href: "/diseases/diabetes" },
+          { label: "Dyslipidemia", href: "/diseases/dyslipidemia" },
+          { label: "High uric acid / gout", href: "/diseases/hyperuricemia-gout" },
+          { label: "Reflux esophagitis", href: "/diseases/reflux-esophagitis" },
+          { label: "Gastric and duodenal ulcers" },
+          { label: "Gallstones", href: "/diseases/gallstones" },
+          { label: "Cholecystitis", href: "/diseases/cholecystitis" },
+          { label: "Liver conditions (such as fatty liver)", href: "/diseases/fatty-liver-disease" },
+          { label: "Irritable bowel syndrome", href: "/diseases/ibs" },
+          { label: "Ischemic colitis", href: "/diseases/ischemic-colitis" },
+          { label: "Colonic diverticulosis", href: "/diseases/diverticulosis" },
+          { label: "Terminal ileitis", href: "/diseases/terminal-ileitis" },
+          { label: "Constipation", href: "/diseases/constipation" },
+          { label: "Ureteral stones", href: "/diseases/ureteral-stone" },
+          { label: "Urinary tract infections such as cystitis", href: "/diseases/acute-cystitis" },
+          { label: "Asthma", href: "/diseases/asthma" },
+          { label: "Hay fever", href: "/diseases/hay-fever" },
+          { label: "Thyroid conditions", href: "/diseases/thyroid" },
+          { label: "Anemia", href: "/diseases/iron-deficiency-anemia" },
+          { label: "Shingles", href: "/diseases/herpes-zoster" },
+          { label: "Concerns about cancer and testing" },
+        ],
+        note: "We also prescribe Kampo (traditional Japanese herbal) medicines. If surgery or specialist treatment is needed, we make the diagnosis and refer you to a specialist hospital.",
         wide: true,
       },
       {
@@ -1540,7 +1604,17 @@ const en: SiteDict = {
           { label: "Worried about abdominal bloating or pain", href: "/symptoms/abdominal-distension-surgical" },
           { label: "A bruise, sprain or other injury", href: "/symptoms/bruises-sprains-injuries" },
         ],
-        note: "If a fracture is suspected, we refer you to an orthopedic specialist.",
+        diseases: [
+          { label: "Diagnosis of appendicitis", href: "/diseases/appendicitis" },
+          { label: "Hemorrhoids", href: "/diseases/hemorrhoids" },
+          { label: "Diagnosis of anal fistula" },
+          { label: "Epidermoid cysts", href: "/diseases/atheroma" },
+          { label: "Lipomas", href: "/diseases/lipoma" },
+          { label: "Ingrown toenails", href: "/diseases/ingrown-nail" },
+          { label: "Wounds", href: "/diseases/wound-care" },
+          { label: "Burns", href: "/diseases/burns" },
+        ],
+        note: "If a fracture is suspected, we refer you to an orthopedic specialist. If conditions such as appendicitis or an anal fistula need surgery, we make the diagnosis and refer you to a specialist hospital. When they can be treated without surgery, we treat you here.",
         wide: false,
       },
       {
