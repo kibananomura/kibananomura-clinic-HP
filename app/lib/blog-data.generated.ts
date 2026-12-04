@@ -6481,14 +6481,14 @@ export const generatedPosts: BlogPost[] = [
         "en": "Took some leftover cold medicine and got overwhelmingly sleepy? — what's inside a combination cold medicine, and the real reason for the drowsiness"
       },
       {
+        "slug": "kansen-2026-12",
+        "ja": "【続報】宮崎市のインフルエンザ、1週間で約1.4倍に。延岡・日南では警報の目安も超えました",
+        "en": "Update: Flu in Miyazaki City up about 1.4 times in a week, with Nobeoka and Nichinan past the warning threshold"
+      },
+      {
         "slug": "kansen-2026-11-3",
         "ja": "【続報】宮崎県でインフルエンザが流行の注意報レベルに。宮崎市ではみずぼうそうも増えています",
         "en": "Update: Flu in Miyazaki Prefecture reaches advisory level, and chickenpox is rising in Miyazaki City"
-      },
-      {
-        "slug": "fuyu-shokuchudoku",
-        "ja": "食中毒は夏だけじゃない？——冬のノロウイルス、家でできることと受診の目安",
-        "en": "Food poisoning isn't just a summer thing — norovirus in winter, what to do at home and when to see a doctor"
       }
     ]
   },
@@ -7140,14 +7140,14 @@ export const generatedPosts: BlogPost[] = [
         "en": "When is the best time to get a flu shot? — planning backward from exams and other important days"
       },
       {
+        "slug": "kansen-2026-12",
+        "ja": "【続報】宮崎市のインフルエンザ、1週間で約1.4倍に。延岡・日南では警報の目安も超えました",
+        "en": "Update: Flu in Miyazaki City up about 1.4 times in a week, with Nobeoka and Nichinan past the warning threshold"
+      },
+      {
         "slug": "kansen-2026-11-3",
         "ja": "【続報】宮崎県でインフルエンザが流行の注意報レベルに。宮崎市ではみずぼうそうも増えています",
         "en": "Update: Flu in Miyazaki Prefecture reaches advisory level, and chickenpox is rising in Miyazaki City"
-      },
-      {
-        "slug": "fuyu-shokuchudoku",
-        "ja": "食中毒は夏だけじゃない？——冬のノロウイルス、家でできることと受診の目安",
-        "en": "Food poisoning isn't just a summer thing — norovirus in winter, what to do at home and when to see a doctor"
       }
     ]
   },
@@ -7472,6 +7472,11 @@ export const generatedPosts: BlogPost[] = [
     },
     "related": [
       {
+        "slug": "kansen-2026-12",
+        "ja": "【続報】宮崎市のインフルエンザ、1週間で約1.4倍に。延岡・日南では警報の目安も超えました",
+        "en": "Update: Flu in Miyazaki City up about 1.4 times in a week, with Nobeoka and Nichinan past the warning threshold"
+      },
+      {
         "slug": "kansen-2026-11-3",
         "ja": "【続報】宮崎県でインフルエンザが流行の注意報レベルに。宮崎市ではみずぼうそうも増えています",
         "en": "Update: Flu in Miyazaki Prefecture reaches advisory level, and chickenpox is rising in Miyazaki City"
@@ -7480,11 +7485,6 @@ export const generatedPosts: BlogPost[] = [
         "slug": "fuyu-shokuchudoku",
         "ja": "食中毒は夏だけじゃない？——冬のノロウイルス、家でできることと受診の目安",
         "en": "Food poisoning isn't just a summer thing — norovirus in winter, what to do at home and when to see a doctor"
-      },
-      {
-        "slug": "sougou-kanyaku-nemuke",
-        "ja": "残っていた風邪薬を飲んだら、猛烈に眠くなった？〜「総合感冒薬」の中身と、眠気の本当の理由〜",
-        "en": "Took some leftover cold medicine and got overwhelmingly sleepy? — what's inside a combination cold medicine, and the real reason for the drowsiness"
       }
     ]
   },
@@ -8015,6 +8015,11 @@ export const generatedPosts: BlogPost[] = [
       ]
     },
     "related": [
+      {
+        "slug": "kansen-2026-12",
+        "ja": "【続報】宮崎市のインフルエンザ、1週間で約1.4倍に。延岡・日南では警報の目安も超えました",
+        "en": "Update: Flu in Miyazaki City up about 1.4 times in a week, with Nobeoka and Nichinan past the warning threshold"
+      },
       {
         "slug": "touen-toukou-itsukara",
         "ja": "熱が下がったのに、まだ登園できないの？〜「出席停止」の日数の数え方〜",
@@ -11253,14 +11258,14 @@ export const generatedPosts: BlogPost[] = [
         "en": "Is disinfecting a scrape actually counterproductive? Why “wash it, and don't let it dry out” heals faster and cleaner"
       },
       {
+        "slug": "kansen-2026-12",
+        "ja": "【続報】宮崎市のインフルエンザ、1週間で約1.4倍に。延岡・日南では警報の目安も超えました",
+        "en": "Update: Flu in Miyazaki City up about 1.4 times in a week, with Nobeoka and Nichinan past the warning threshold"
+      },
+      {
         "slug": "kansen-2026-11-3",
         "ja": "【続報】宮崎県でインフルエンザが流行の注意報レベルに。宮崎市ではみずぼうそうも増えています",
         "en": "Update: Flu in Miyazaki Prefecture reaches advisory level, and chickenpox is rising in Miyazaki City"
-      },
-      {
-        "slug": "fuyu-shokuchudoku",
-        "ja": "食中毒は夏だけじゃない？——冬のノロウイルス、家でできることと受診の目安",
-        "en": "Food poisoning isn't just a summer thing — norovirus in winter, what to do at home and when to see a doctor"
       }
     ]
   },
@@ -12259,9 +12264,9 @@ export const generatedPosts: BlogPost[] = [
         "en": "Update: Flu in Miyazaki Prefecture reaches advisory level, and chickenpox is rising in Miyazaki City"
       },
       {
-        "slug": "kodomo-netsu-jushin",
-        "ja": "子どもの熱、何度になったら受診する？〜夜中に迷ったときの見分け方〜",
-        "en": "How high does a child's fever need to be before you see a doctor? — How to tell, even in the middle of the night"
+        "slug": "kansen-2026-12",
+        "ja": "【続報】宮崎市のインフルエンザ、1週間で約1.4倍に。延岡・日南では警報の目安も超えました",
+        "en": "Update: Flu in Miyazaki City up about 1.4 times in a week, with Nobeoka and Nichinan past the warning threshold"
       }
     ]
   },
@@ -17535,6 +17540,11 @@ export const generatedPosts: BlogPost[] = [
         "slug": "flu-vaccine-timing",
         "ja": "インフルエンザワクチン、いつ打つのが一番いい？〜受験や大切な日から「逆算」する接種スケジュール〜",
         "en": "When is the best time to get a flu shot? — planning backward from exams and other important days"
+      },
+      {
+        "slug": "kansen-2026-12",
+        "ja": "【続報】宮崎市のインフルエンザ、1週間で約1.4倍に。延岡・日南では警報の目安も超えました",
+        "en": "Update: Flu in Miyazaki City up about 1.4 times in a week, with Nobeoka and Nichinan past the warning threshold"
       }
     ]
   },
@@ -19661,6 +19671,174 @@ export const generatedPosts: BlogPost[] = [
         "slug": "obaachan-chie-hie",
         "ja": "ゆず湯、しょうが湿布、唐辛子の足湯——冷えとしもやけの「おばあちゃんの知恵」を医師が確かめました",
         "en": "Yuzu baths, ginger compresses, chili foot baths — a doctor checks grandma's remedies for cold hands, feet and chilblains"
+      }
+    ]
+  },
+  {
+    "slug": "kansen-2026-12",
+    "date": "2026.12.04",
+    "order": 1,
+    "cover": "/blog/kibana-landscape.jpg",
+    "coverVersion": "951e262c",
+    "coverWidth": 1536,
+    "coverHeight": 1024,
+    "sources": [
+      {
+        "label": "宮崎県感染症情報センター「宮崎県感染症週報」2026年第48週（11/23〜11/29、12月3日発行）",
+        "url": "https://www.pref.miyazaki.lg.jp/contents/org/fukushi/eikanken/center/infectious/"
+      },
+      {
+        "label": "厚生労働省「インフルエンザ（総合ページ）」",
+        "url": "https://www.mhlw.go.jp/bunya/kenkou/influenza/"
+      }
+    ],
+    "ja": {
+      "category": "健康・予防の話",
+      "subcategory": "感染症・ワクチン",
+      "title": "【続報】宮崎市のインフルエンザ、1週間で約1.4倍に。延岡・日南では警報の目安も超えました",
+      "excerpt": "12月に入り、インフルエンザが一段と増えてきました。宮崎市の最新の数字と、今週気をつけたいことです。",
+      "seoTitle": "宮崎市のインフルエンザ流行状況（2026年12月）｜1週間で1.4倍、プール熱・溶連菌も",
+      "seoDescription": "宮崎県感染症週報（11月23日〜29日）で、宮崎市のインフルエンザは定点あたり13.44と1週間で約1.4倍に。延岡・日南は警報の目安を超えました。増えているプール熱・溶連菌、家庭での備えと受診の目安を医師がまとめます。",
+      "body": [
+        {
+          "kind": "text",
+          "text": "12月に入り、「家族が次々に熱を出した」「学級閉鎖になった」という話を、身近で聞くようになってきました。"
+        },
+        {
+          "kind": "text",
+          "text": "先にお伝えすると、**宮崎市のインフルエンザは、この1週間で約1.4倍に増えました。県内の延岡・日南では、警報の目安も超えています。これからの年末年始に向けて、さらに広がるおそれがあります。**"
+        },
+        {
+          "kind": "text",
+          "text": "今回のもとになっているのは、12月3日に発表された「宮崎県感染症週報」（11月23日〜29日のデータ）です。「定点あたり」は、「決められた1つの医療機関に、1週間で何人来たか」という意味です。[前回の続報](/blog/kansen-2026-11-3)とあわせてお読みください。"
+        },
+        {
+          "kind": "text",
+          "text": "### インフルエンザ：宮崎市は1週間で約1.4倍"
+        },
+        {
+          "kind": "text",
+          "text": "- **宮崎市**：121人（定点あたり13.44）。前回お伝えした9.56から増え、注意報の目安（10）を超えました\n- **県全体**：437人（定点あたり16.19）。前の週の約1.5倍で、例年の同じ時期の約7倍です\n- **延岡・日南**：定点あたり37.50と31.50。県の参考の目安では、**警報レベル（30）を超えています**\n- **年代**：15歳未満のお子さんが約6割。そのうえで、20〜59歳が22％、60歳以上も13％と、大人にも広がっています\n- **型**：県の検査では、引き続きA型（2009年に流行した型の仲間）が見つかっています"
+        },
+        {
+          "kind": "text",
+          "text": "昨シーズンは12月中旬に一気に増えました。今シーズンは今のところ昨シーズンよりゆっくりですが、**例年12月から増えていく流れ**は同じです。"
+        },
+        {
+          "kind": "text",
+          "text": "### 宮崎市で増えている、そのほかの感染症"
+        },
+        {
+          "kind": "text",
+          "text": "- **プール熱（咽頭結膜熱）**：宮崎市で7人（定点あたり1.40）と、県内でいちばん多くなりました。高い熱、のどの痛み、目の充血が出ます。プールに限らず、冬にもうつります\n- **溶連菌（A群溶血性レンサ球菌の、のどの感染症）**：宮崎市で11人（定点あたり2.20）。急な熱とのどの強い痛みが特徴です\n- **手足口病・ヘルパンギーナ**：宮崎市でそれぞれ7人・8人。口の中にぶつぶつができ、痛みで飲み食いがしにくくなります\n- **みずぼうそう（水とう）**：宮崎市では1人と落ち着きましたが、日向では警報レベルの数字が出ています"
+        },
+        {
+          "kind": "text",
+          "text": "のどの痛みやせき、鼻水などで受診した人も、宮崎市で定点あたり47.22と、前回の40.67から増えています。また、県内では小林・日向で感染性胃腸炎が多くなっています。"
+        },
+        {
+          "kind": "text",
+          "text": "### ご家庭でできる備え"
+        },
+        {
+          "kind": "text",
+          "text": "- **ワクチン**：インフルエンザのワクチンがまだの方は、早めにご検討ください。効き始めるまで2週間ほどかかります（「[インフルエンザワクチン、いつ打つのが一番いい？](/blog/flu-vaccine-timing)」）\n- **換気と湿度**：寒くても1時間に数回、窓を少し開け、部屋の湿度は50〜60％くらいに\n- **手洗いとタオル**：外から帰ったら石けんで手洗い。プール熱は目からもうつるので、タオルは家族で分けましょう\n- **年末年始の予定**：帰省や集まりの前に体調が悪いときは、無理をせず予定を見直すのも一つです"
+        },
+        {
+          "kind": "text",
+          "text": "### こんなときは早めに受診を"
+        },
+        {
+          "kind": "text",
+          "text": "- 息が苦しい、ぐったりして呼びかけへの反応がにぶい\n- 水分がとれない、おしっこが半日以上出ない\n- 熱が下がったあと、また上がってきた\n- 小さなお子さんで、けいれんした、意味の通らないことを言う"
+        },
+        {
+          "kind": "text",
+          "text": "お子さんの熱で迷ったときは、「[子どもの熱、何度になったら受診する？](/blog/kodomo-netsu-jushin)」も参考にしてください。夜間や休日に迷ったときは、こども医療でんわ相談（＃8000）もあります。気になる症状があるときは、ひとりで抱えこまずに、かかりつけ医などにご相談ください（開院後は当院へ）。"
+        }
+      ]
+    },
+    "en": {
+      "category": "Health and prevention",
+      "subcategory": "Infections & vaccines",
+      "title": "Update: Flu in Miyazaki City up about 1.4 times in a week, with Nobeoka and Nichinan past the warning threshold",
+      "excerpt": "Flu has picked up further as December begins. Here are the latest Miyazaki City figures and what to watch for this week.",
+      "seoTitle": "Flu in Miyazaki City (December 2026): up 1.4 times in a week, plus pharyngoconjunctival fever and strep",
+      "seoDescription": "In the Miyazaki Prefecture infectious disease weekly report (Nov 23–29), flu in Miyazaki City reached 13.44 per sentinel site, about 1.4 times the previous week. Nobeoka and Nichinan passed the warning threshold. A doctor summarizes rising infections, home preparation and when to seek care.",
+      "body": [
+        {
+          "kind": "text",
+          "text": "As December begins, we're hearing more often that \"the whole family came down with fevers one after another\" or that \"my child's class was closed.\""
+        },
+        {
+          "kind": "text",
+          "text": "Here's the short answer: **flu in Miyazaki City rose about 1.4 times in the past week. In Nobeoka and Nichinan, it has passed the warning threshold. It may spread further over the year-end and New Year holidays.**"
+        },
+        {
+          "kind": "text",
+          "text": "This update is based on the Miyazaki Prefecture infectious disease weekly report published on December 3 (data for November 23–29). \"Per sentinel site\" means \"how many patients came to one designated clinic in a week.\" Please read it together with [the previous update](/blog/kansen-2026-11-3)."
+        },
+        {
+          "kind": "text",
+          "text": "### Flu: Miyazaki City up about 1.4 times in a week"
+        },
+        {
+          "kind": "text",
+          "text": "- **Miyazaki City**: 121 cases (13.44 per sentinel site), up from the 9.56 we reported last time and past the advisory threshold (10)\n- **Prefecture-wide**: 437 cases (16.19 per sentinel site), about 1.5 times the previous week and about seven times the usual level for this time of year\n- **Nobeoka and Nichinan**: 37.50 and 31.50 per sentinel site — **past the warning level (30)** by the prefecture's reference thresholds\n- **Age**: children under 15 account for about 60%, but it is also spreading among adults — 22% aged 20–59 and 13% aged 60 and over\n- **Type**: prefectural testing continues to find influenza A (related to the strain that spread in 2009)"
+        },
+        {
+          "kind": "text",
+          "text": "Last season, flu rose sharply in mid-December. So far this season it is rising more slowly than last year, but **the usual pattern of increase from December** is the same."
+        },
+        {
+          "kind": "text",
+          "text": "### Other infections rising in Miyazaki City"
+        },
+        {
+          "kind": "text",
+          "text": "- **Pharyngoconjunctival fever (\"pool fever\")**: 7 cases in Miyazaki City (1.40 per sentinel site), the highest in the prefecture. It causes high fever, sore throat and red eyes, and spreads in winter too, not just at pools\n- **Strep throat (group A streptococcal pharyngitis)**: 11 cases in Miyazaki City (2.20 per sentinel site). Sudden fever and severe sore throat are typical\n- **Hand, foot and mouth disease and herpangina**: 7 and 8 cases in Miyazaki City. Sores in the mouth can make eating and drinking painful\n- **Chickenpox**: down to 1 case in Miyazaki City, but Hyuga is reporting warning-level figures"
+        },
+        {
+          "kind": "text",
+          "text": "Visits for sore throat, cough and runny nose are also up in Miyazaki City, at 47.22 per sentinel site compared with 40.67 last time. Elsewhere in the prefecture, infectious gastroenteritis is high in Kobayashi and Hyuga."
+        },
+        {
+          "kind": "text",
+          "text": "### What you can do at home"
+        },
+        {
+          "kind": "text",
+          "text": "- **Vaccination**: if you haven't had a flu shot yet, please consider it soon. It takes about two weeks to start working (see \"[When is the best time to get a flu shot?](/blog/flu-vaccine-timing)\")\n- **Ventilation and humidity**: even when it's cold, open a window a little a few times an hour, and keep indoor humidity around 50–60%\n- **Hand washing and towels**: wash hands with soap when you come home. Pool fever can also spread through the eyes, so use separate towels within the family\n- **Year-end plans**: if you're unwell before a trip home or a gathering, it's fine to rethink your plans"
+        },
+        {
+          "kind": "text",
+          "text": "### See a doctor promptly if"
+        },
+        {
+          "kind": "text",
+          "text": "- There is difficulty breathing, or the person is limp and slow to respond\n- They can't keep fluids down, or haven't urinated for half a day or more\n- A fever comes back after it had gone down\n- A young child has a seizure or says things that don't make sense"
+        },
+        {
+          "kind": "text",
+          "text": "If you're unsure about a child's fever, see \"[When should a child with a fever see a doctor?](/blog/kodomo-netsu-jushin)\". At night or on holidays, you can also call the children's medical phone line (#8000). If you're worried about symptoms, please don't keep it to yourself — talk with your family doctor (or with us, once we open)."
+        }
+      ]
+    },
+    "related": [
+      {
+        "slug": "kansen-2026-11-3",
+        "ja": "【続報】宮崎県でインフルエンザが流行の注意報レベルに。宮崎市ではみずぼうそうも増えています",
+        "en": "Update: Flu in Miyazaki Prefecture reaches advisory level, and chickenpox is rising in Miyazaki City"
+      },
+      {
+        "slug": "flu-vaccine-timing",
+        "ja": "インフルエンザワクチン、いつ打つのが一番いい？〜受験や大切な日から「逆算」する接種スケジュール〜",
+        "en": "When is the best time to get a flu shot? — planning backward from exams and other important days"
+      },
+      {
+        "slug": "kodomo-netsu-jushin",
+        "ja": "子どもの熱、何度になったら受診する？〜夜中に迷ったときの見分け方〜",
+        "en": "How high does a child's fever need to be before you see a doctor? — How to tell, even in the middle of the night"
       }
     ]
   }
