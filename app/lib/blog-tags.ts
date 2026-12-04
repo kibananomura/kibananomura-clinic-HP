@@ -47,6 +47,7 @@ export const BLOG_TAGS: Record<string, BlogTags> = {
   "kaze-taisho-ryoho": { ja: ["風邪", "抗生剤"], en: ["Common cold", "Antibiotics"] },
   "legionella": { ja: ["レジオネラ菌", "肺炎"], en: ["Legionella", "Pneumonia"] },
   "sougou-kanyaku-nemuke": { ja: ["風邪", "風邪薬", "眠気"], en: ["Common cold", "Cold medicine", "Drowsiness"] },
+  "hanamizu-tankiri": { ja: ["鼻水", "風邪薬", "副鼻くう炎", "子どもの薬"], en: ["Runny nose", "Cold medicine", "Sinusitis", "Medicine for children"] },
   "obaachan-chie-kaze": { ja: ["風邪", "のどの痛み", "民間療法"], en: ["Common cold", "Sore throat", "Home remedies"] },
 
   // 子どもの健康

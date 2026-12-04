@@ -9956,6 +9956,13 @@ export const generatedPosts: BlogPost[] = [
         "ja": "「調子がいいから薬やめました」でぜんそくが怖い理由",
         "en": "Why stopping asthma medicine when you feel fine can be risky"
       }
+    ],
+    "upcoming": [
+      {
+        "slug": "hanamizu-tankiri",
+        "ja": "鼻水なのに「たんを切る薬」？——止めるより、治して出し切るための薬です",
+        "en": "A \"phlegm medicine\" for a runny nose? — It's for healing and clearing, not just stopping"
+      }
     ]
   },
   {
@@ -16118,6 +16125,11 @@ export const generatedPosts: BlogPost[] = [
         "slug": "obaachan-chie-kaze",
         "ja": "はちみつ大根、焼きネギ、卵酒——風邪のときの「おばあちゃんの知恵」を医師が確かめました",
         "en": "Honey-soaked radish, roasted leeks, egg sake — a doctor checks grandma's cold remedies"
+      },
+      {
+        "slug": "hanamizu-tankiri",
+        "ja": "鼻水なのに「たんを切る薬」？——止めるより、治して出し切るための薬です",
+        "en": "A \"phlegm medicine\" for a runny nose? — It's for healing and clearing, not just stopping"
       }
     ]
   },
@@ -19933,6 +19945,20 @@ export const generatedUpcoming: UpcomingPost[] = [
       "title": "Is blood pressure only a concern for seniors? — For parents raising kids, \"now that you've noticed\" is your chance",
       "excerpt": "Have you ever been told \"your blood pressure is high\" unexpectedly, at an orthopedic or gynecology visit?",
       "subcategory": "Blood pressure"
+    }
+  },
+  {
+    "slug": "hanamizu-tankiri",
+    "date": "2026.12.25",
+    "ja": {
+      "title": "鼻水なのに「たんを切る薬」？——止めるより、治して出し切るための薬です",
+      "excerpt": "薬局で「たんを切るお薬です」。でも、出ているのは鼻水なんです。",
+      "subcategory": "肺・呼吸器・アレルギー"
+    },
+    "en": {
+      "title": "A \"phlegm medicine\" for a runny nose? — It's for healing and clearing, not just stopping",
+      "excerpt": "\"This one loosens phlegm,\" says the pharmacist. But it's your nose that's running.",
+      "subcategory": "Lungs, breathing and allergies"
     }
   }
 ];
