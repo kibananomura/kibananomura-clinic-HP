@@ -2439,6 +2439,7 @@ export const generatedPosts: BlogPost[] = [
     "coverVersion": "981d4a95",
     "coverWidth": 1600,
     "coverHeight": 900,
+    "youtube": "LAZbTaAbkkY",
     "sources": [
       {
         "label": "日本腹部救急医学会ほか「急性腹症診療ガイドライン2015」",
@@ -18319,6 +18320,11 @@ export const generatedPosts: BlogPost[] = [
         "en": "Eyes, neck and shoulders heavy from screens? A 5-minute daily reset — no need to be perfect"
       },
       {
+        "slug": "suimin-checklist-7",
+        "ja": "眠りが浅い・途中で目が覚める方へ——国の睡眠ガイドから選んだ「今夜からの7つのチェックリスト」",
+        "en": "Light sleep or waking at night? A 7-point checklist for tonight, based on Japan's national sleep guide"
+      },
+      {
         "slug": "sougou-kanyaku-nemuke",
         "ja": "残っていた風邪薬を飲んだら、猛烈に眠くなった？〜「総合感冒薬」の中身と、眠気の本当の理由〜",
         "en": "Took some leftover cold medicine and got overwhelmingly sleepy? — what's inside a combination cold medicine, and the real reason for the drowsiness"
@@ -18326,14 +18332,14 @@ export const generatedPosts: BlogPost[] = [
     ],
     "upcoming": [
       {
-        "slug": "suimin-checklist-7",
-        "ja": "眠りが浅い・途中で目が覚める方へ——国の睡眠ガイドから選んだ「今夜からの7つのチェックリスト」",
-        "en": "Light sleep or waking at night? A 7-point checklist for tonight, based on Japan's national sleep guide"
-      },
-      {
         "slug": "supplement-mae-kihon",
         "ja": "サプリを飲む前に、見直したい3つの土台——「睡眠・食事・軽い動き」",
         "en": "Before you reach for supplements: three foundations to check first — sleep, meals and light movement"
+      },
+      {
+        "slug": "obaachan-chie-yojo",
+        "ja": "朝の白湯、あずきカイロ、鼻血の止め方——毎日の養生の「おばあちゃんの知恵」を医師が確かめました",
+        "en": "Morning hot water, azuki bean warmers, stopping nosebleeds — a doctor checks grandma's everyday wisdom"
       }
     ]
   },
@@ -18633,9 +18639,7 @@ export const generatedPosts: BlogPost[] = [
         "slug": "hosuu-5000",
         "ja": "1日1万歩じゃなくても大丈夫？〜60歳からは「まず5,000歩」。スマホで楽しく続けるコツ〜",
         "en": "Do you really need 10,000 steps a day? — after 60, “start with 5,000,” plus tips for keeping it fun with your smartphone"
-      }
-    ],
-    "upcoming": [
+      },
       {
         "slug": "suimin-checklist-7",
         "ja": "眠りが浅い・途中で目が覚める方へ——国の睡眠ガイドから選んだ「今夜からの7つのチェックリスト」",
@@ -19194,9 +19198,7 @@ export const generatedPosts: BlogPost[] = [
         "slug": "hosuu-5000",
         "ja": "1日1万歩じゃなくても大丈夫？〜60歳からは「まず5,000歩」。スマホで楽しく続けるコツ〜",
         "en": "Do you really need 10,000 steps a day? — after 60, “start with 5,000,” plus tips for keeping it fun with your smartphone"
-      }
-    ],
-    "upcoming": [
+      },
       {
         "slug": "suimin-checklist-7",
         "ja": "眠りが浅い・途中で目が覚める方へ——国の睡眠ガイドから選んだ「今夜からの7つのチェックリスト」",
@@ -19849,24 +19851,265 @@ export const generatedPosts: BlogPost[] = [
         "en": "How high does a child's fever need to be before you see a doctor? — How to tell, even in the middle of the night"
       }
     ]
+  },
+  {
+    "slug": "suimin-checklist-7",
+    "date": "2026.12.05",
+    "cover": "/blog/suimin-checklist-7.jpg",
+    "coverVersion": "0f0033e0",
+    "coverWidth": 1600,
+    "coverHeight": 900,
+    "sources": [
+      {
+        "label": "厚生労働省「健康づくりのための睡眠ガイド2023」",
+        "url": "https://www.mhlw.go.jp/content/001305530.pdf"
+      },
+      {
+        "label": "厚生労働省「健康づくりのための睡眠ガイド2023」紹介ページ（睡眠対策）",
+        "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/suimin/index.html"
+      }
+    ],
+    "ja": {
+      "category": "健康・予防の話",
+      "subcategory": "睡眠・休養",
+      "title": "眠りが浅い・途中で目が覚める方へ——国の睡眠ガイドから選んだ「今夜からの7つのチェックリスト」",
+      "excerpt": "全部できなくて大丈夫。1つ✓が増えるだけでも、眠りは少しずつ変わります。",
+      "seoTitle": "睡眠の質を上げる7つのチェックリスト。寝室の光・音・温度、日中の運動、夕食、寝る前の過ごし方（厚労省の睡眠ガイドより）",
+      "seoDescription": "眠りが浅い、途中で目が覚める、寝つきが悪い方へ。厚生労働省「健康づくりのための睡眠ガイド2023」の考え方をもとに、寝室の光・音・温度、朝の光と日中の運動、夕食や入浴の時間、カフェイン・お酒・たばこ、寝る前の過ごし方を、今夜から見直せる7つのチェックリストにまとめました。",
+      "body": [
+        {
+          "kind": "text",
+          "text": "夜中に何度も目が覚める。眠りが浅くて、夢ばかり見ている気がする。ふとんに入っても、なかなか寝つけない。眠りの悩みは、毎晩くり返すからこそ、つらいものですよね。"
+        },
+        {
+          "kind": "text",
+          "text": "睡眠を整える情報はたくさんありますが、何から手をつければいいか迷ってしまうと思います。そこで今回は、厚生労働省の「健康づくりのための睡眠ガイド2023」の考え方をもとに、**今夜から見直せるポイントを7つのチェックリスト**にまとめました。"
+        },
+        {
+          "kind": "text",
+          "text": "先にお伝えすると、**全部に✓がつかなくても大丈夫です。**できていないところを責めるためではなく、「次はここを試してみよう」を見つけるための表として使ってください。"
+        },
+        {
+          "kind": "text",
+          "text": "### 今夜からの7つのチェックリスト"
+        },
+        {
+          "kind": "text",
+          "text": "**□ 1. 朝起きたら、光を浴びている**"
+        },
+        {
+          "kind": "text",
+          "text": "起きてすぐに朝の光を浴びると、体内時計がリセットされ、夜に自然と眠くなりやすくなります。ガイドでは、日中にできるだけ日光を浴びることがすすめられています。カーテンを開ける、窓辺で朝ごはんを食べる、から始めてみましょう。"
+        },
+        {
+          "kind": "text",
+          "text": "**□ 2. 日中に、体を動かしている**"
+        },
+        {
+          "kind": "text",
+          "text": "運動の習慣がない人は、「睡眠で休めた」という感覚が低いことが分かっています。ウォーキングなどの軽い運動や、こまめに歩くことは、寝つきをよくし、夜中に目が覚めるのを減らす助けになります。激しい運動は、寝る直前は避けましょう。"
+        },
+        {
+          "kind": "text",
+          "text": "**□ 3. 夕食は、寝る直前を避けている**"
+        },
+        {
+          "kind": "text",
+          "text": "寝る直前の食事や夜食は、体内時計を乱し、眠りの質を下げます。ガイドでは、朝食をしっかりとり、寝る直前の夜食を控えることがすすめられています。夕食は、できれば寝る2〜3時間前までに。"
+        },
+        {
+          "kind": "text",
+          "text": "**□ 4. カフェイン・お酒・たばこを見直している**"
+        },
+        {
+          "kind": "text",
+          "text": "- カフェインは夕方以降ひかえめに。1日400mg（コーヒーで約700ml）までが目安です\n- 寝酒は、寝つきがよくなったように感じても、夜中に目が覚めやすくなり、眠りが浅くなります\n- たばこに含まれるニコチンにも、目を覚ます作用があります"
+        },
+        {
+          "kind": "text",
+          "text": "**□ 5. 寝る1〜2時間前に、お風呂で体を温めている**"
+        },
+        {
+          "kind": "text",
+          "text": "寝る1〜2時間前に入浴して体を温めると、その後に体温が下がるタイミングで眠くなりやすくなります。熱すぎるお湯は、かえって目がさえることがあるので、ぬるめが目安です。"
+        },
+        {
+          "kind": "text",
+          "text": "**□ 6. 寝室は暗く、静かで、暑すぎず寒すぎない**"
+        },
+        {
+          "kind": "text",
+          "text": "- 寝室はできるだけ暗くする。豆電球が気になる方は消してみる\n- スマホやタブレットは、できるだけ寝室に持ち込まない\n- 暑すぎず寒すぎない温度に。冬は、加湿器などで乾燥も防ぎましょう\n- 音が気になるときは、耳栓や、厚手のカーテンも役立ちます"
+        },
+        {
+          "kind": "text",
+          "text": "**□ 7. 眠くなってから、ふとんに入っている**"
+        },
+        {
+          "kind": "text",
+          "text": "「早く寝なきゃ」と無理に寝ようとすると、かえって目がさえてしまいます。ガイドでも、眠気が来てから寝床に入ることがすすめられています。20分ほど眠れないときは、いったん起きて、暗めの部屋で静かに過ごしてから、もう一度ふとんへ。長すぎる昼寝も、夜の眠りを浅くするので、昼寝は20〜30分までにしましょう。"
+        },
+        {
+          "kind": "text",
+          "text": "### チェックリストを見直しても眠れないときは"
+        },
+        {
+          "kind": "text",
+          "text": "生活を整えても眠りの悩みが続くときは、睡眠の病気が隠れていることがあります。"
+        },
+        {
+          "kind": "text",
+          "text": "- 大きないびき、寝ている間に息が止まっていると言われる\n- 夕方から夜に、足がむずむずして眠れない\n- 気分の落ち込みが続き、早朝に目が覚めてしまう\n- 夜中に何度もトイレに起きる"
+        },
+        {
+          "kind": "text",
+          "text": "こうしたときは、かかりつけ医などにご相談ください（開院後は当院へ）。いびきや日中の眠気は「[いびき・日中の眠気](/symptoms/snoring-daytime-sleepiness)」のページでもまとめています。また、睡眠の「長さ」より「翌朝の回復感」を大切にする考え方は、「[たくさん寝たのに疲れが取れない？](/blog/suimin-kaifukukan)」でお話ししました。"
+        },
+        {
+          "kind": "text",
+          "text": "### まずは1〜2個から"
+        },
+        {
+          "kind": "text",
+          "text": "7つの中で、今すでに✓がつくものはいくつありましたか。まずは、✓を1つか2つ増やすことから始めてみてください。保存しておいて、ときどき見返していただけたらうれしいです。"
+        },
+        {
+          "kind": "text",
+          "text": "※この記事は一般的な情報で、個別の診断・治療ではありません。"
+        }
+      ]
+    },
+    "en": {
+      "category": "Health and prevention",
+      "subcategory": "Sleep & rest",
+      "title": "Light sleep or waking at night? A 7-point checklist for tonight, based on Japan's national sleep guide",
+      "excerpt": "You don't have to tick every box. Even one more tick can change your sleep, little by little.",
+      "seoTitle": "A 7-point checklist to improve sleep quality: light, sound and temperature, daytime activity, meals and bedtime habits",
+      "seoDescription": "Light sleep, waking at night or trouble falling asleep? Based on Japan's 2023 national sleep guide, a doctor sums up seven things to check from tonight, from your bedroom to caffeine, alcohol and your pre-bed routine.",
+      "body": [
+        {
+          "kind": "text",
+          "text": "Waking several times in the night. Sleep so light you feel you're dreaming all the time. Lying in bed unable to drop off. Sleep problems are hard precisely because they come back every night."
+        },
+        {
+          "kind": "text",
+          "text": "There's lots of advice on improving sleep, and it's easy to get stuck on where to begin. So this time, based on Japan's Ministry of Health, Labour and Welfare \"Sleep Guide for Health Promotion 2023,\" we've gathered **seven things you can check from tonight.**"
+        },
+        {
+          "kind": "text",
+          "text": "Here's the short answer: **you don't need to tick every box.** Use this not to blame yourself for what you're not doing, but to find \"here's what I'll try next.\""
+        },
+        {
+          "kind": "text",
+          "text": "### A 7-point checklist for tonight"
+        },
+        {
+          "kind": "text",
+          "text": "**□ 1. I get light soon after waking**"
+        },
+        {
+          "kind": "text",
+          "text": "Getting morning light right after you wake resets your body clock and makes natural sleepiness at night easier. The guide recommends getting as much daylight as you can during the day. Start by opening the curtains or eating breakfast by the window."
+        },
+        {
+          "kind": "text",
+          "text": "**□ 2. I move my body during the day**"
+        },
+        {
+          "kind": "text",
+          "text": "People without an exercise habit tend to feel less rested by sleep. Light exercise such as walking, and walking little and often, help you fall asleep and wake less in the night. Avoid vigorous exercise right before bed."
+        },
+        {
+          "kind": "text",
+          "text": "**□ 3. I don't eat dinner right before bed**"
+        },
+        {
+          "kind": "text",
+          "text": "Eating or snacking right before bed disrupts your body clock and lowers sleep quality. The guide recommends a proper breakfast and avoiding late-night snacks. If you can, finish dinner two to three hours before bed."
+        },
+        {
+          "kind": "text",
+          "text": "**□ 4. I've looked at caffeine, alcohol and smoking**"
+        },
+        {
+          "kind": "text",
+          "text": "- Go easy on caffeine from late afternoon. About 400 mg a day (around 700 ml of coffee) is a guide\n- A nightcap may seem to help you drop off, but it makes you wake more in the night and sleep lighter\n- Nicotine in tobacco also has a waking effect"
+        },
+        {
+          "kind": "text",
+          "text": "**□ 5. I warm up in the bath one to two hours before bed**"
+        },
+        {
+          "kind": "text",
+          "text": "A bath one to two hours before bed warms your body, and as your temperature falls afterward, sleepiness tends to come. Very hot water can wake you up instead, so lukewarm is a good guide."
+        },
+        {
+          "kind": "text",
+          "text": "**□ 6. My bedroom is dark, quiet, and neither too hot nor too cold**"
+        },
+        {
+          "kind": "text",
+          "text": "- Keep the bedroom as dark as you can. If a night light bothers you, try switching it off\n- Keep phones and tablets out of the bedroom where possible\n- Aim for a temperature that's neither too hot nor too cold. In winter, prevent dryness with a humidifier\n- If noise bothers you, earplugs or heavy curtains can help"
+        },
+        {
+          "kind": "text",
+          "text": "**□ 7. I go to bed once I feel sleepy**"
+        },
+        {
+          "kind": "text",
+          "text": "Forcing yourself to sleep — \"I have to get to sleep\" — tends to wake you up. The guide also recommends going to bed once sleepiness arrives. If you can't sleep for about 20 minutes, get up, spend some quiet time in a dim room, then return to bed. Long naps also make night sleep lighter, so keep naps to 20–30 minutes."
+        },
+        {
+          "kind": "text",
+          "text": "### If the checklist doesn't help"
+        },
+        {
+          "kind": "text",
+          "text": "If sleep problems continue even after adjusting your habits, a sleep disorder may be involved."
+        },
+        {
+          "kind": "text",
+          "text": "- Loud snoring, or being told you stop breathing in your sleep\n- An uncomfortable, restless feeling in the legs in the evening that keeps you awake\n- Ongoing low mood, with waking very early in the morning\n- Getting up to urinate many times a night"
+        },
+        {
+          "kind": "text",
+          "text": "In these cases, please talk to your regular doctor (after we open, you're welcome to see us). See also our \"[Snoring & daytime sleepiness](/symptoms/snoring-daytime-sleepiness)\" page. And for why how rested you feel the next morning matters more than hours of sleep, see \"[Slept plenty but still tired?](/blog/suimin-kaifukukan)\""
+        },
+        {
+          "kind": "text",
+          "text": "### Start with one or two"
+        },
+        {
+          "kind": "text",
+          "text": "How many of the seven could you already tick? Start by adding just one or two more. Save this and look back at it now and then."
+        },
+        {
+          "kind": "text",
+          "text": "*This article provides general information and is not an individual diagnosis or treatment."
+        }
+      ]
+    },
+    "related": [
+      {
+        "slug": "suimin-kaifukukan",
+        "ja": "たくさん寝たのに疲れが取れない？——大切なのは、睡眠の「長さ」より「翌朝の回復感」",
+        "en": "Slept plenty but still tired? What matters more than hours is how rested you feel the next morning"
+      },
+      {
+        "slug": "ganbaranai-yojo",
+        "ja": "「これくらい大丈夫」と後回しにしていませんか？——忙しい人のための「頑張らない養生」",
+        "en": "Putting off \"it's nothing\"? Effortless self-care for busy people"
+      },
+      {
+        "slug": "me-kata-kubi-reset",
+        "ja": "スマホを見ていると、目も首も肩も重い——完璧じゃなくていい、1日5分のリセット習慣",
+        "en": "Eyes, neck and shoulders heavy from screens? A 5-minute daily reset — no need to be perfect"
+      }
+    ]
   }
 ];
 
 export const generatedUpcoming: UpcomingPost[] = [
-  {
-    "slug": "suimin-checklist-7",
-    "date": "2026.12.05",
-    "ja": {
-      "title": "眠りが浅い・途中で目が覚める方へ——国の睡眠ガイドから選んだ「今夜からの7つのチェックリスト」",
-      "excerpt": "全部できなくて大丈夫。1つ✓が増えるだけでも、眠りは少しずつ変わります。",
-      "subcategory": "睡眠・休養"
-    },
-    "en": {
-      "title": "Light sleep or waking at night? A 7-point checklist for tonight, based on Japan's national sleep guide",
-      "excerpt": "You don't have to tick every box. Even one more tick can change your sleep, little by little.",
-      "subcategory": "Sleep & rest"
-    }
-  },
   {
     "slug": "taiju-yori-condition",
     "date": "2026.12.06",
