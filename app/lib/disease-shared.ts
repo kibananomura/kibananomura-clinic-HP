@@ -83,8 +83,8 @@ export function getDiseaseContent(disease: DiseaseEntry, lang: "ja" | "en") {
 }
 
 export const DISEASE_DISCLAIMER_INTRO = {
-  ja: "このページでご紹介している疾患は、基本的にすべて当院で診療いたします。病状によって、特に高度な専門治療が必要と判断した場合に限り、連携する医療機関へご紹介することがあります。なお本ページは一般的な医学情報の提供を目的としており、診断を行うものではありません。実際の診断・治療には受診が必要です。",
-  en: "In general, we treat every condition introduced on this page ourselves. Only when a condition calls for especially advanced specialist care do we refer patients to a partner institution. This page is intended to provide general medical information and does not constitute a diagnosis. An actual diagnosis and treatment require an in-person visit.",
+  ja: "手術や専門的な治療が必要な場合は、連携する医療機関へご紹介します。なお本ページは一般的な医学情報の提供を目的としており、診断を行うものではありません。実際の診断・治療には受診が必要です。",
+  en: "If surgery or specialized treatment is needed, we will refer you to a partner medical institution. This page is intended to provide general medical information and does not constitute a diagnosis. An actual diagnosis and treatment require an in-person visit.",
 };
 
 export const DISEASE_DISCLAIMER_OUTRO = {
