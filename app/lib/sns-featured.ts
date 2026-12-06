@@ -7,6 +7,7 @@
 export type SnsFeatured = { slug?: string; href?: string; ja?: string; en?: string };
 
 export const SNS_FEATURED: SnsFeatured[] = [
+  { slug: "kaicho-mattan-en" }, // 2026-12-06 リール「外科医が見るところ」。記事の中に約10分の本編動画を埋め込み済み
   { href: "/first-visit", ja: "初診の方へ（キバナビへの質問から書き足しました）", en: "For first-time patients (updated from questions to Kibanavi)" },
   { slug: "kansen-2026-11-3" },
   { slug: "yasete-iru-noni-ldl" },
