@@ -8591,9 +8591,7 @@ export const generatedPosts: BlogPost[] = [
         "slug": "herashitemo-yasenai",
         "ja": "ご飯を減らしても痩せないのはなぜ？〜40代からは「引き算」より「足し算」のダイエット〜",
         "en": "Eating less but not losing weight? After 40, it's about adding, not subtracting"
-      }
-    ],
-    "upcoming": [
+      },
       {
         "slug": "taiju-yori-condition",
         "ja": "体重計の数字に、一喜一憂していませんか？——体重より「体の調子」で考える、姿勢・筋力・日々の動き",
@@ -15317,11 +15315,6 @@ export const generatedPosts: BlogPost[] = [
     ],
     "upcoming": [
       {
-        "slug": "taiju-yori-condition",
-        "ja": "体重計の数字に、一喜一憂していませんか？——体重より「体の調子」で考える、姿勢・筋力・日々の動き",
-        "en": "Riding the ups and downs of the scale? Think in terms of how your body feels — posture, strength and everyday movement"
-      },
-      {
         "slug": "ketsuatsu-tashizan-kintore",
         "ja": "減塩ばかりで、食べる楽しみがなくなった？——血圧のための「足し算」の習慣と、おうちでできる筋トレ",
         "en": "Has cutting salt taken the joy out of eating? — \"Adding\" habits for blood pressure, and strength training at home"
@@ -15531,14 +15524,14 @@ export const generatedPosts: BlogPost[] = [
         "en": "Feeling heavy every morning? Pair gut-friendly foods with protein at breakfast"
       },
       {
+        "slug": "taiju-yori-condition",
+        "ja": "体重計の数字に、一喜一憂していませんか？——体重より「体の調子」で考える、姿勢・筋力・日々の動き",
+        "en": "Riding the ups and downs of the scale? Think in terms of how your body feels — posture, strength and everyday movement"
+      },
+      {
         "slug": "fuyu-bate-suibun-tanpaku",
         "ja": "寒くなってから、なんだか疲れやすい？——冬のだるさを防ぐ「水分」と「たんぱく質」、コンビニでもできる工夫",
         "en": "More tired since it got cold? Water and protein for winter fatigue — easy fixes, even from the convenience store"
-      },
-      {
-        "slug": "hosuu-5000",
-        "ja": "1日1万歩じゃなくても大丈夫？〜60歳からは「まず5,000歩」。スマホで楽しく続けるコツ〜",
-        "en": "Do you really need 10,000 steps a day? — after 60, “start with 5,000,” plus tips for keeping it fun with your smartphone"
       }
     ]
   },
@@ -20106,24 +20099,304 @@ export const generatedPosts: BlogPost[] = [
         "en": "Eyes, neck and shoulders heavy from screens? A 5-minute daily reset — no need to be perfect"
       }
     ]
+  },
+  {
+    "slug": "taiju-yori-condition",
+    "date": "2026.12.06",
+    "cover": "/blog/taiju-yori-condition.jpg",
+    "coverVersion": "7c837bd5",
+    "coverWidth": 1600,
+    "coverHeight": 900,
+    "sources": [
+      {
+        "label": "厚生労働省「健康づくりのための身体活動・運動ガイド2023」",
+        "url": "https://www.mhlw.go.jp/content/001194020.pdf"
+      },
+      {
+        "label": "厚生労働省「日本人の食事摂取基準（2025年版）」",
+        "url": "https://www.mhlw.go.jp/stf/newpage_44138.html"
+      }
+    ],
+    "ja": {
+      "category": "健康・予防の話",
+      "subcategory": "食事・運動",
+      "title": "体重計の数字に、一喜一憂していませんか？——体重より「体の調子」で考える、姿勢・筋力・日々の動き",
+      "excerpt": "体重が1キロ減っても、疲れやすくなっていたら、それは前進でしょうか。",
+      "seoTitle": "体重より体調を大切に。無理な減量のリスクと、姿勢・筋力・日常の活動量を整えるボディマネジメント",
+      "seoDescription": "体重の数字ばかり気にしていませんか。無理な減量は筋肉を減らし、疲れやすさや体調の崩れにつながることがあります。厚生労働省の身体活動・運動ガイド2023をもとに、姿勢の意識、筋力の維持、こまめな歩行や家事など日常の活動量という3つの柱で、疲れにくく動ける体を目指す考え方を医師が解説します。",
+      "body": [
+        {
+          "kind": "text",
+          "text": "朝、体重計に乗って、数字が少し増えていたらがっかりする。減っていたら、ほっとする。気づけば、体重の数字で一日の気分が決まってしまう。そんな方も多いのではないでしょうか。"
+        },
+        {
+          "kind": "text",
+          "text": "体重を気にかけることは、決して悪いことではありません。ただ、数字ばかりに目が向くと、大切なものを見落としてしまうことがあります。それは、**「疲れにくいか」「よく動けるか」「よく眠れるか」といった、毎日の体の調子（コンディション）**です。"
+        },
+        {
+          "kind": "text",
+          "text": "先にお伝えすると、**健やかな体づくりの目標は、体重を減らすことそのものではなく、毎日を心地よく動ける体でいること**です。そのために、今日は「体重より体調」という見方をご提案します。"
+        },
+        {
+          "kind": "text",
+          "text": "### なぜ、体重より「体調」が大切なのか"
+        },
+        {
+          "kind": "text",
+          "text": "**① 体重には、筋肉も水分も含まれている**"
+        },
+        {
+          "kind": "text",
+          "text": "体重計の数字には、脂肪だけでなく、筋肉、骨、体の水分もすべて含まれています。1日のうちでも、食事や水分、お通じで1〜2キロ変わることは珍しくありません。毎日の小さな増減に、一喜一憂する必要はないのです。"
+        },
+        {
+          "kind": "text",
+          "text": "**② 無理な減量は、筋肉を減らしてしまう**"
+        },
+        {
+          "kind": "text",
+          "text": "食事を極端に減らすと、脂肪と一緒に筋肉も減っていきます。筋肉が減ると、疲れやすくなる、冷えやすくなる、体を支えにくくなって腰やひざがつらくなる、といった不調につながります。年齢を重ねるほど、一度落ちた筋肉は戻りにくくなります。食事の量を減らしたのに痩せにくい理由については「[1日一食しか食べてないのに痩せないあなたへ](/blog/ichinichi-isshoku-yasenai)」でもお話ししました。"
+        },
+        {
+          "kind": "text",
+          "text": "**③ 痩せすぎにも、健康のリスクがある**"
+        },
+        {
+          "kind": "text",
+          "text": "国の食事摂取基準では、年代ごとに目標とする体格（BMI）の範囲が示されていて、太りすぎだけでなく、痩せすぎも健康のリスクになるとされています。とくにお年寄りでは、痩せることよりも、しっかり食べて体力を保つことが大切です。"
+        },
+        {
+          "kind": "text",
+          "text": "### ボディマネジメントの3つの柱"
+        },
+        {
+          "kind": "text",
+          "text": "**柱1：姿勢を意識する**"
+        },
+        {
+          "kind": "text",
+          "text": "背中が丸まった姿勢が続くと、首や肩、腰に負担がかかり、呼吸も浅くなります。"
+        },
+        {
+          "kind": "text",
+          "text": "- 座るときは、骨盤を立てて、頭のてっぺんを天井へ\n- スマホは目の高さに近づけて見る\n- 1時間に1回は立ち上がって、背伸びをする"
+        },
+        {
+          "kind": "text",
+          "text": "**柱2：筋力を保つ**"
+        },
+        {
+          "kind": "text",
+          "text": "国の身体活動・運動ガイド2023では、**筋力トレーニングを週2〜3日**行うことがすすめられています。特別な道具はいりません。"
+        },
+        {
+          "kind": "text",
+          "text": "- いすからの立ち座り（ゆっくり10回）\n- 壁に手をついての腕立て伏せ\n- かかとの上げ下ろし（歯みがきをしながら）"
+        },
+        {
+          "kind": "text",
+          "text": "痛みが出ない範囲で、できる回数から始めてください。"
+        },
+        {
+          "kind": "text",
+          "text": "**柱3：日常の活動量を増やす**"
+        },
+        {
+          "kind": "text",
+          "text": "同じガイドでは、**今よりも少しでも多く体を動かすこと**、そして**座りっぱなしの時間が長くなりすぎないこと**が基本とされています。運動の時間をとるのが難しい方は、日常の動きを増やすだけでも十分です。"
+        },
+        {
+          "kind": "text",
+          "text": "- 一つ手前の信号まで歩く、エレベーターより階段\n- 掃除や洗濯、庭の手入れも立派な活動\n- 歩数計やスマホで、今の歩数を知ることから（「[1日1万歩じゃなくても大丈夫？](/blog/hosuu-5000)」もご覧ください）"
+        },
+        {
+          "kind": "text",
+          "text": "### 体重以外の「ものさし」を持つ"
+        },
+        {
+          "kind": "text",
+          "text": "体重のかわりに、こんなことを週に1回振り返ってみてください。"
+        },
+        {
+          "kind": "text",
+          "text": "- 階段で、前より息が切れにくくなった\n- 朝、すっきり起きられる日が増えた\n- 肩こりや腰の重さが軽くなった\n- 好きなことに使える元気が残っている"
+        },
+        {
+          "kind": "text",
+          "text": "こうした変化こそ、体が健やかになっているサインです。"
+        },
+        {
+          "kind": "text",
+          "text": "ただし、何もしていないのに体重が減り続ける、急に増えてむくみがある、といった場合は、体の病気が隠れていることがあります。かかりつけ医などにご相談ください（開院後は当院へ）。"
+        },
+        {
+          "kind": "text",
+          "text": "### 自分の体の調子を基準に"
+        },
+        {
+          "kind": "text",
+          "text": "数字は、体の一部しか教えてくれません。今日の体は軽いか、よく動けたか、よく眠れたか。ご自身の体の声を基準にして、心地よい毎日をつくっていきましょう。"
+        },
+        {
+          "kind": "text",
+          "text": "※この記事は一般的な情報で、個別の診断・治療ではありません。"
+        }
+      ]
+    },
+    "en": {
+      "category": "Health and prevention",
+      "subcategory": "Diet & exercise",
+      "title": "Riding the ups and downs of the scale? Think in terms of how your body feels — posture, strength and everyday movement",
+      "excerpt": "If you lose a kilo but tire more easily, is that really progress?",
+      "seoTitle": "Condition over weight: the risks of crash dieting, and three pillars — posture, strength and daily activity",
+      "seoDescription": "Fixated on the number on the scale? Crash dieting can cost muscle and leave you more tired. Based on Japan's 2023 physical activity guide, a doctor explains three pillars for a body that moves easily and tires less.",
+      "body": [
+        {
+          "kind": "text",
+          "text": "Step on the scale in the morning: a little up, and you're disappointed; a little down, and you're relieved. Before you know it, the number decides your mood for the day. Many of you may recognize this."
+        },
+        {
+          "kind": "text",
+          "text": "Keeping an eye on your weight isn't a bad thing at all. But when you look only at the number, you can miss something important: **your everyday condition — whether you tire easily, move well and sleep well.**"
+        },
+        {
+          "kind": "text",
+          "text": "Here's the short answer: **the goal of a healthy body isn't losing weight for its own sake, but being able to move comfortably through each day.** So today we suggest looking at things as \"condition over weight.\""
+        },
+        {
+          "kind": "text",
+          "text": "### Why condition matters more than weight"
+        },
+        {
+          "kind": "text",
+          "text": "**1. Your weight includes muscle and water**"
+        },
+        {
+          "kind": "text",
+          "text": "The number on the scale includes not just fat but also muscle, bone and body water. A change of 1–2 kg within a single day, from food, drink and bowel movements, isn't unusual. There's no need to ride every small rise and fall."
+        },
+        {
+          "kind": "text",
+          "text": "**2. Crash dieting costs muscle**"
+        },
+        {
+          "kind": "text",
+          "text": "When you cut food drastically, you lose muscle along with fat. Less muscle can mean tiring more easily, feeling the cold more, and finding it harder to support your body, so your back and knees ache. The older we get, the harder lost muscle is to regain. We also talked about why eating less doesn't always mean losing weight in \"[To everyone who eats only one meal a day and still can't lose weight](/blog/ichinichi-isshoku-yasenai)\""
+        },
+        {
+          "kind": "text",
+          "text": "**3. Being too thin carries health risks too**"
+        },
+        {
+          "kind": "text",
+          "text": "Japan's Dietary Reference Intakes set target ranges for body size (BMI) by age, noting that being too thin, not just overweight, is a health risk. Especially for older adults, eating well and keeping your strength matters more than losing weight."
+        },
+        {
+          "kind": "text",
+          "text": "### Three pillars of body management"
+        },
+        {
+          "kind": "text",
+          "text": "**Pillar 1: Mind your posture**"
+        },
+        {
+          "kind": "text",
+          "text": "A rounded back puts strain on your neck, shoulders and lower back, and makes breathing shallower."
+        },
+        {
+          "kind": "text",
+          "text": "- When sitting, keep your pelvis upright and imagine the top of your head reaching for the ceiling\n- Hold your phone closer to eye level\n- Stand up and stretch once an hour"
+        },
+        {
+          "kind": "text",
+          "text": "**Pillar 2: Keep your strength**"
+        },
+        {
+          "kind": "text",
+          "text": "Japan's 2023 physical activity guide recommends **muscle-strengthening exercise two to three days a week.** You don't need special equipment."
+        },
+        {
+          "kind": "text",
+          "text": "- Sit-to-stand from a chair (10 slow repetitions)\n- Push-ups against a wall\n- Heel raises (while brushing your teeth)"
+        },
+        {
+          "kind": "text",
+          "text": "Start with as many as you can do without pain."
+        },
+        {
+          "kind": "text",
+          "text": "**Pillar 3: Move more in daily life**"
+        },
+        {
+          "kind": "text",
+          "text": "The same guide says the basics are to **move even a little more than you do now** and **not let sitting time grow too long.** If finding time for exercise is hard, simply adding everyday movement is enough."
+        },
+        {
+          "kind": "text",
+          "text": "- Walk to one stop or crossing further, take the stairs instead of the lift\n- Cleaning, laundry and gardening all count as activity\n- Start by knowing your current step count with a pedometer or your phone (see also \"[Do you really need 10,000 steps a day?](/blog/hosuu-5000)\")"
+        },
+        {
+          "kind": "text",
+          "text": "### Have measures other than weight"
+        },
+        {
+          "kind": "text",
+          "text": "Instead of your weight, try looking back on these once a week:"
+        },
+        {
+          "kind": "text",
+          "text": "- I get less out of breath on the stairs than before\n- More mornings, I wake up feeling refreshed\n- My stiff shoulders or heavy lower back feel lighter\n- I have energy left for the things I enjoy"
+        },
+        {
+          "kind": "text",
+          "text": "Changes like these are the real signs your body is getting healthier."
+        },
+        {
+          "kind": "text",
+          "text": "That said, if you keep losing weight without trying, or gain weight suddenly with swelling, an underlying condition may be involved. Please talk to your regular doctor (after we open, you're welcome to see us)."
+        },
+        {
+          "kind": "text",
+          "text": "### Let your body's condition be your guide"
+        },
+        {
+          "kind": "text",
+          "text": "Numbers tell you only part of the story. Does your body feel light today? Did you move well, sleep well? Let your own body be the guide as you build comfortable days."
+        },
+        {
+          "kind": "text",
+          "text": "*This article provides general information and is not an individual diagnosis or treatment."
+        }
+      ]
+    },
+    "related": [
+      {
+        "slug": "hosuu-5000",
+        "ja": "1日1万歩じゃなくても大丈夫？〜60歳からは「まず5,000歩」。スマホで楽しく続けるコツ〜",
+        "en": "Do you really need 10,000 steps a day? — after 60, “start with 5,000,” plus tips for keeping it fun with your smartphone"
+      },
+      {
+        "slug": "ichinichi-isshoku-yasenai",
+        "ja": "1日一食しか食べてないのに痩せないあなたへ",
+        "en": "To everyone who eats only one meal a day and still can't lose weight"
+      }
+    ],
+    "upcoming": [
+      {
+        "slug": "supplement-mae-kihon",
+        "ja": "サプリを飲む前に、見直したい3つの土台——「睡眠・食事・軽い動き」",
+        "en": "Before you reach for supplements: three foundations to check first — sleep, meals and light movement"
+      },
+      {
+        "slug": "shippu-i-arenai",
+        "ja": "「貼り薬だから安心」は本当？——湿布で胃が悪くなる理由と、正しい使い方",
+        "en": "Is a pain patch always safe? Why patches can upset your stomach, and how to use them properly"
+      }
+    ]
   }
 ];
 
 export const generatedUpcoming: UpcomingPost[] = [
-  {
-    "slug": "taiju-yori-condition",
-    "date": "2026.12.06",
-    "ja": {
-      "title": "体重計の数字に、一喜一憂していませんか？——体重より「体の調子」で考える、姿勢・筋力・日々の動き",
-      "excerpt": "体重が1キロ減っても、疲れやすくなっていたら、それは前進でしょうか。",
-      "subcategory": "食事・運動"
-    },
-    "en": {
-      "title": "Riding the ups and downs of the scale? Think in terms of how your body feels — posture, strength and everyday movement",
-      "excerpt": "If you lose a kilo but tire more easily, is that really progress?",
-      "subcategory": "Diet & exercise"
-    }
-  },
   {
     "slug": "supplement-mae-kihon",
     "date": "2026.12.07",
