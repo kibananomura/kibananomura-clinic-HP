@@ -265,6 +265,7 @@ function generate() {
       coverPosition: data.coverPosition || undefined,
       ...coverMeta(data.cover),
       youtube: parseYoutube(data.youtube, file),
+      ...(data.youtube_minutes ? { youtubeMinutes: Number(data.youtube_minutes) } : {}),
       sources: parseSources(data.sources, file),
       ja: {
         category: data.category_ja,

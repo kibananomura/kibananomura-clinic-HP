@@ -85,7 +85,13 @@ export default function BlogArticle({ relatedDiseases = [] }: { relatedDiseases?
               className="mt-4 inline-flex items-center gap-2 rounded-full bg-[#FF0000]/10 px-4 py-2 text-sm font-bold text-[#c00] transition-colors hover:bg-[#FF0000]/15"
             >
               <span aria-hidden="true">▶</span>
-              {lang === "en" ? "Watch the short video (in Japanese)" : "院長が短くお話しする動画もあります"}
+              {post.youtubeMinutes
+                ? lang === "en"
+                  ? `Watch the ${post.youtubeMinutes}-minute video (in Japanese)`
+                  : `院長がくわしくお話しする動画（約${post.youtubeMinutes}分）もあります`
+                : lang === "en"
+                  ? "Watch the short video (in Japanese)"
+                  : "院長が短くお話しする動画もあります"}
             </a>
           )}
 
@@ -128,9 +134,19 @@ export default function BlogArticle({ relatedDiseases = [] }: { relatedDiseases?
           {post.youtube && (
             <section id="video" className="mt-12 scroll-mt-28 rounded-3xl bg-surface/90 p-6 shadow-card sm:p-8">
               <h2 className="text-lg font-bold text-ink">
-                {lang === "en" ? "Watch: a short talk by the director" : "動画でも：院長が短くお話しします"}
+                {post.youtubeMinutes
+                  ? lang === "en"
+                    ? `Watch: the director explains (about ${post.youtubeMinutes} min)`
+                    : `動画でも：院長がくわしくお話しします（約${post.youtubeMinutes}分）`
+                  : lang === "en"
+                    ? "Watch: a short talk by the director"
+                    : "動画でも：院長が短くお話しします"}
               </h2>
-              <div className="mx-auto mt-5 aspect-[9/16] w-full max-w-[300px] overflow-hidden rounded-2xl bg-ink shadow-card">
+              <div
+                className={`mx-auto mt-5 w-full overflow-hidden rounded-2xl bg-ink shadow-card ${
+                  post.youtubeMinutes ? "aspect-video" : "aspect-[9/16] max-w-[300px]"
+                }`}
+              >
                 <iframe
                   src={`https://www.youtube-nocookie.com/embed/${post.youtube}`}
                   title={c.title}
@@ -142,7 +158,11 @@ export default function BlogArticle({ relatedDiseases = [] }: { relatedDiseases?
               </div>
               <div className="mt-5 flex flex-wrap justify-center gap-3 text-sm">
                 <a
-                  href={`https://www.youtube.com/shorts/${post.youtube}`}
+                  href={
+                    post.youtubeMinutes
+                      ? `https://www.youtube.com/watch?v=${post.youtube}`
+                      : `https://www.youtube.com/shorts/${post.youtube}`
+                  }
                   target="_blank"
                   rel="noopener noreferrer"
                   className="rounded-full border border-[#c00]/30 px-4 py-2 font-bold text-[#c00] transition-colors hover:bg-[#FF0000]/5"
@@ -159,9 +179,13 @@ export default function BlogArticle({ relatedDiseases = [] }: { relatedDiseases?
                 </a>
               </div>
               <p className="mt-4 text-center text-xs leading-relaxed text-ink/55">
-                {lang === "en"
-                  ? "This video is general information. Please talk to your doctor before stopping or changing any medicine."
-                  : "動画は一般的な情報です。お薬をやめる・変えるときは、主治医にご相談ください。"}
+                {post.youtubeMinutes
+                  ? lang === "en"
+                    ? "This video is general information. If you have worrying symptoms, please see a doctor."
+                    : "動画は一般的な情報です。気になる症状があるときは、医療機関にご相談ください。"
+                  : lang === "en"
+                    ? "This video is general information. Please talk to your doctor before stopping or changing any medicine."
+                    : "動画は一般的な情報です。お薬をやめる・変えるときは、主治医にご相談ください。"}
               </p>
             </section>
           )}

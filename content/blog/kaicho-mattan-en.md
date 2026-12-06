@@ -1,6 +1,7 @@
 ---
 date: 2026.10.01
 youtube: LAZbTaAbkkY
+youtube_minutes: 10
 cover: /blog/kaicho-mattan-en.jpg
 category_ja: 健康・予防の話
 category_en: Health and prevention

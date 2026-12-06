@@ -2440,6 +2440,7 @@ export const generatedPosts: BlogPost[] = [
     "coverWidth": 1600,
     "coverHeight": 900,
     "youtube": "LAZbTaAbkkY",
+    "youtubeMinutes": 10,
     "sources": [
       {
         "label": "日本腹部救急医学会ほか「急性腹症診療ガイドライン2015」",
