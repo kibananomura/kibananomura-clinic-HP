@@ -368,7 +368,7 @@ const ja: SiteDict = {
     backHome: "トップへ戻る",
   },
   nav: [
-    { href: "/about", label: "当院の想い" },
+    { href: "/about", label: "診療所について" },
     { href: "/director", label: "院長紹介" },
     { href: "/blog", label: "院長ブログ" },
     { href: "/services", label: "診療案内" },
@@ -1349,7 +1349,7 @@ const en: SiteDict = {
     backHome: "Back to home",
   },
   nav: [
-    { href: "/about", label: "Our Purpose" },
+    { href: "/about", label: "About us" },
     { href: "/director", label: "Director" },
     { href: "/blog", label: "Blog" },
     { href: "/services", label: "Services" },

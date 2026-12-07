@@ -5,14 +5,18 @@ import FadeIn from "../components/FadeIn";
 import SectionHeading from "../components/SectionHeading";
 import { SoftBlob, Blossom } from "../components/Decor";
 import { useSite } from "../lib/site";
+import { ABOUT_OVERVIEW } from "./about-overview";
+
+export type AboutDiseaseGroup = { ja: string; en: string; items: { slug: string; ja: string; en: string }[] };
 
 /**
  * 当院の想い（/about）。Whyから始める：経営理念（芯）→パーパス→ミッション・ビジョン・バリュー→合言葉。
  * 文言は t.mission（職員募集と共通）を使い、患者さん向けの説明だけ t.about に置く。
  * 職員向けのクレド・評価シートは載せない。
  */
-export default function AboutPageClient() {
-  const { t } = useSite();
+export default function AboutPageClient({ diseaseGroups }: { diseaseGroups: AboutDiseaseGroup[] }) {
+  const { t, lang } = useSite();
+  const o = ABOUT_OVERVIEW[lang === "en" ? "en" : "ja"];
   const m = t.mission;
   const a = t.about;
 
@@ -23,8 +27,68 @@ export default function AboutPageClient() {
       <Blossom className="absolute right-8 top-12 hidden h-9 w-9 opacity-70 sm:block" />
 
       <div className="container-page relative">
+        {/* 診療所の概要（2026-12-07） */}
+        <SectionHeading eyebrow={o.eyebrow} title={o.heading} as="h1" />
+        <p className="mx-auto mt-6 max-w-2xl text-center text-[15px] leading-relaxed text-ink/75">{o.intro}</p>
+        <div className="mx-auto mt-8 max-w-3xl rounded-[1.75rem] bg-surface/90 p-6 shadow-card sm:p-8">
+          <h2 className="text-lg font-bold text-ink">{o.factsHeading}</h2>
+          <dl className="mt-4 divide-y divide-primary/10 text-[15px]">
+            {o.facts.map((f) => (
+              <div key={f.label} className="grid gap-1 py-3 sm:grid-cols-[9rem_1fr] sm:gap-4">
+                <dt className="font-bold text-primary-dark">{f.label}</dt>
+                <dd className="leading-relaxed text-ink/80">{f.value}</dd>
+              </div>
+            ))}
+          </dl>
+          <p className="mt-4 text-sm leading-relaxed text-ink/65">{o.note}</p>
+        </div>
+
+        {/* 主な病気と症状（病気の解説ページを自動で並べる） */}
+        <div className="mx-auto mt-12 max-w-3xl">
+          <h2 className="text-lg font-bold text-ink sm:text-xl">{o.diseasesHeading}</h2>
+          <p className="mt-3 text-[15px] leading-relaxed text-ink/80">{o.diseasesIntro}</p>
+          <div className="mt-5 space-y-5">
+            {diseaseGroups.map((g, i) => (
+              <div key={i}>
+                <h3 className="text-sm font-bold text-primary-dark">{(lang === "en" ? g.en : g.ja) || o.otherGroup}</h3>
+                <ul className="mt-2 flex flex-wrap gap-2">
+                  {g.items.map((d) => (
+                    <li key={d.slug}>
+                      <Link href={`/diseases/${d.slug}`} className="inline-block rounded-full border border-primary/30 bg-surface px-3 py-1.5 text-sm text-ink/85 transition-colors hover:bg-primary/10">
+                        {lang === "en" ? d.en : d.ja}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+          <div className="mt-6 flex flex-wrap gap-3">
+            <Link href="/symptoms" className="rounded-full bg-primary px-5 py-2.5 text-sm font-bold text-white shadow-soft">{o.symptomsLink}</Link>
+            <Link href="/diseases" className="rounded-full border border-primary/40 bg-surface px-5 py-2.5 text-sm font-bold text-primary-dark">{o.diseasesLink}</Link>
+          </div>
+        </div>
+
+        {/* 開院までの歩み */}
+        <div className="mx-auto mt-12 max-w-2xl">
+          <h2 className="text-lg font-bold text-ink sm:text-xl">{o.historyHeading}</h2>
+          <div className="mt-4 space-y-4 text-[15px] leading-[1.9] text-ink/80">
+            {o.history.map((p, i) => (
+              <p key={i}>{p}</p>
+            ))}
+          </div>
+          <ul className="mt-4 list-disc space-y-1 pl-5 text-sm">
+            {o.historyLinks.map((l) => (
+              <li key={l.href}>
+                <Link href={l.href} className="text-primary-dark underline underline-offset-2">{l.label}</Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+
         <FadeIn>
-          <SectionHeading eyebrow={a.eyebrow} title={a.heading} as="h1" />
+          <div className="mt-16" />
+          <SectionHeading eyebrow={a.eyebrow} title={a.heading} as="h2" />
         </FadeIn>
         <FadeIn delay={0.05}>
           <p className="mx-auto mt-6 max-w-2xl text-center text-[15px] leading-relaxed text-ink/75">{a.intro}</p>
