@@ -26,10 +26,10 @@ export const SCHEDULE: ScheduleDay[] = [
     am: { open: true, start: "8:30", end: "12:00" },
     pm: { open: true, start: "15:00", end: "18:15" },
   },
-  // 水 8:30–12:00 + 15:00–18:15
+  // 水 8:30–12:00 + 15:00–19:15（水曜のみ最終受付19:15。2026-12-07 院長決定）
   {
     am: { open: true, start: "8:30", end: "12:00" },
-    pm: { open: true, start: "15:00", end: "18:15" },
+    pm: { open: true, start: "15:00", end: "19:15" },
   },
   // 木 8:30–12:00 + 15:00–18:15
   {

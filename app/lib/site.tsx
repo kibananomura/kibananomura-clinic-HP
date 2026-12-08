@@ -709,6 +709,7 @@ const ja: SiteDict = {
     legendOpen: "受付",
     legendClosed: "休診",
     scheduleNotes: [
+      "★ 水曜日は19:15まで受け付けます。お仕事帰り・学校帰りにもご利用いただけるよう、水曜日だけ遅くまで診療します",
       "★ 昼休みは近隣施設への訪問診療の時間帯として予定しています",
       "★ 土・日は院長が対応できる日に限り、17:30〜18:30に外科処置専門の特別外来を開設することがあります（空き日程は前週までにご案内予定）",
     ],
@@ -1694,6 +1695,7 @@ const en: SiteDict = {
     legendOpen: "Reception",
     legendClosed: "Closed",
     scheduleNotes: [
+      "★ On Wednesdays we accept patients until 7:15 PM, so you can come after work or school",
       "★ Lunch breaks are planned for facility visits (care homes, group homes, etc.)",
       "★ On select Saturdays and Sundays, depending on the director's availability, we may open a special surgical procedure clinic from 5:30–6:30 PM (available dates announced the week before)",
     ],
