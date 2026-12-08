@@ -1252,7 +1252,7 @@ const ja: SiteDict = {
     steps: [
       { num: "01", title: "ご予約（開院後）", body: "電話・Web・LINEにてご予約いただけます（開院後に受付開始）。当日のご来院も受け付けます。**予約優先制**のため、事前予約をお勧めします。ご予約のキャンセル・変更は、**今後設定する当院の電話番号**におかけください（電話番号は決まり次第お知らせします）。" },
       { num: "02", title: "来院・受付", body: "受付にてマイナ保険証（または資格確認書）・お薬手帳をご提示ください。Web問診システム（スマートフォン対応）で事前に症状をご入力いただくこともできますし、ご来院時に直接ご入力いただいても構いません。__検査の有無や診察の準備状況により、お呼びする順番が受付順と前後することがあります__。あらかじめご了承ください。Web問診や予約システムなどの医療DXを活用し、待ち時間をできる限り短くできるよう努めます。" },
-      { num: "03", title: "問診・診察", body: "医師が症状をていねいにお聞きします。CTやエコーなど必要な検査はその日のうちに院内で行えます。胃カメラは**予約制**です。午前10時までの空腹の状態で、内視鏡担当の看護師が勤務している日時にご案内いたします。__※午前の検査をご希望の場合、前日21時以降は絶食が必要です（水・お茶は可）。__ ※介助看護師の配置状況により、ご希望の日時に添えない場合がありますので、事前のWeb・お電話でのご予約をおすすめします。" },
+      { num: "03", title: "問診・診察", body: "医師が症状をていねいにお聞きします。CTやエコーなど必要な検査はその日のうちに院内で行えます。胃カメラ（鼻から入れる細いカメラ）は**予約制**で、**午前中**に行います。__※前日21時以降は絶食が必要です（水・お茶は可）。__ 枠に限りがありますので、事前のWeb・お電話でのご予約をおすすめします。" },
       { num: "04", title: "会計・お薬", body: "セミセルフレジで会計をスムーズに行います。お薬が処方される場合は処方箋をお渡ししますので、**院外の調剤薬局**にお持ちください。" },
     ],
     prepHeading: "持ち物チェックリスト",
@@ -2213,7 +2213,7 @@ const en: SiteDict = {
     steps: [
       { num: "01", title: "Book an appointment (after opening)", body: "Bookings can be made by phone, online or LINE (to open after clinic launch). Walk-ins are also welcome, but **appointments are prioritised**. To cancel or change an appointment, please call **the clinic phone number, which will be announced once it is set up**." },
       { num: "02", title: "Arrive & check in", body: "Please present your My Number insurance card (or eligibility certificate) and medication record at reception. Our web pre-screening system (smartphone-friendly) lets you enter your symptoms in advance, or you're welcome to fill it out in person when you arrive. __Depending on tests and preparation, the order in which you are called may differ from check-in order__, so thank you for your understanding. We use digital tools such as online questionnaires and our booking system to keep waiting times as short as possible." },
-      { num: "03", title: "Consultation & examination", body: "The physician will listen carefully to your symptoms. Tests such as CT and ultrasound can often be performed on the same day. Gastroscopy is **by appointment only**, scheduled for a fasting morning slot before 10am when our endoscopy nurse is on duty. __*For a morning exam, you'll need to fast from 9pm the night before (water and tea are fine).__ *Please book in advance online or by phone, as availability depends on endoscopy nurse staffing." },
+      { num: "03", title: "Consultation & examination", body: "The physician will listen carefully to your symptoms. Tests such as CT and ultrasound can often be performed on the same day. Gastroscopy (a thin scope passed through the nose) is **by appointment only** and done **in the morning**. __*Please fast from 9pm the night before (water and tea are fine).__ Slots are limited, so please book in advance online or by phone." },
       { num: "04", title: "Payment & prescription", body: "Semi-self payment kiosks keep checkout quick and simple. If medication is prescribed, we'll hand you a prescription slip to take to an **outside dispensing pharmacy**." },
     ],
     prepHeading: "What to bring — checklist",
