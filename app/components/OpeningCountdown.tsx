@@ -51,18 +51,20 @@ export default function OpeningCountdown() {
     );
   }
 
-  const { months, days } = remaining;
+  const { months, days, totalDays } = remaining;
 
   return (
     <span className="inline-flex items-center gap-1.5 rounded-full bg-primary/10 px-3 py-1 text-sm font-bold text-primary-dark ring-1 ring-primary/20">
       {lang === "ja" ? (
         <>
           開院まであと {months > 0 && <>{months}ヶ月</>} {days}日
+          {months > 0 && <span className="font-semibold">（{totalDays}日）</span>}
         </>
       ) : (
         <>
           {months > 0 && <>{months} mo </>}
           {days} days until opening
+          {months > 0 && <span className="font-semibold"> ({totalDays} days)</span>}
         </>
       )}
     </span>
