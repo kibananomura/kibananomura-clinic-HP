@@ -1,7 +1,4 @@
-"use client";
-
-import { motion, useReducedMotion } from "framer-motion";
-import type { ReactNode } from "react";
+import type { CSSProperties, ReactNode } from "react";
 
 type FadeInProps = {
   children: ReactNode;
@@ -12,8 +9,10 @@ type FadeInProps = {
 };
 
 /**
- * Scroll-triggered fade + rise animation.
- * Honors prefers-reduced-motion by rendering content statically.
+ * Fade + rise on first paint, done with CSS only.
+ * 以前はJavaScriptが読み込まれるまで透明（opacity:0）のままだったため、
+ * LINE等のアプリ内ブラウザでページがなかなか表示されなかった（2026-12-10 修正）。
+ * CSSのアニメーションなので、JavaScriptを待たずに表示される。
  */
 export default function FadeIn({
   children,
@@ -22,19 +21,14 @@ export default function FadeIn({
   className,
   as = "div",
 }: FadeInProps) {
-  const shouldReduceMotion = useReducedMotion();
-  const MotionTag = motion[as];
-
+  const Tag = as;
+  const style = {
+    animationDelay: delay ? `${Math.min(delay, 0.3)}s` : undefined,
+    "--kb-fade-y": `${Math.min(y, 24)}px`,
+  } as CSSProperties;
   return (
-    <MotionTag
-      className={className}
-      initial={shouldReduceMotion ? false : { opacity: 0, y }}
-      whileInView={{ opacity: 1, y: 0 }}
-      // 余白をマイナスにすると、Instagram・Facebookのアプリ内ブラウザで画面内でも表示されないことがあった（2026-11-14）
-      viewport={{ once: true, amount: 0.05 }}
-      transition={{ duration: 0.6, delay, ease: [0.22, 1, 0.36, 1] }}
-    >
+    <Tag className={className ? `kb-fade-up ${className}` : "kb-fade-up"} style={style}>
       {children}
-    </MotionTag>
+    </Tag>
   );
 }

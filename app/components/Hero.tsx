@@ -48,7 +48,7 @@ export default function Hero() {
         <div className="max-w-2xl">
           <motion.div
             className="hidden sm:block"
-            initial={{ opacity: 0, y: 12 }}
+            initial={false}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
           >
@@ -78,7 +78,7 @@ export default function Hero() {
 
           <motion.h1
             className="mt-6 text-[22px] font-bold leading-[1.45] text-ink [text-wrap:balance] sm:text-[34px] sm:[word-break:keep-all] lg:text-[42px]"
-            initial={{ opacity: 0, y: 20 }}
+            initial={false}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.1 }}
           >
@@ -106,7 +106,7 @@ export default function Hero() {
 
           <motion.p
             className="mt-6 flex flex-wrap items-center gap-x-3 gap-y-1 text-base font-medium text-ink/80 sm:text-lg"
-            initial={{ opacity: 0, y: 20 }}
+            initial={false}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.2 }}
           >
@@ -116,7 +116,7 @@ export default function Hero() {
 
           <motion.div
             className="mt-8 hidden gap-3 sm:flex sm:flex-wrap"
-            initial={{ opacity: 0, y: 20 }}
+            initial={false}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.3 }}
           >
@@ -191,7 +191,7 @@ export default function Hero() {
 
           <motion.p
             className="mt-7 flex flex-wrap items-center gap-2 text-sm text-ink/80"
-            initial={{ opacity: 0 }}
+            initial={false}
             animate={{ opacity: 1 }}
             transition={{ duration: 0.7, delay: 0.5 }}
           >

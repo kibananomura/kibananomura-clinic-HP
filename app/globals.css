@@ -169,3 +169,13 @@
   background: #cfe3cd;
   border-radius: 9999px;
 }
+
+/* FadeIn（CSSだけで表示。JavaScriptを待たない） 2026-12-10 */
+@keyframes kb-fade-up {
+  from { opacity: 0; transform: translateY(var(--kb-fade-y, 16px)); }
+  to { opacity: 1; transform: none; }
+}
+.kb-fade-up { animation: kb-fade-up 0.45s cubic-bezier(0.22, 1, 0.36, 1) both; }
+@media (prefers-reduced-motion: reduce) {
+  .kb-fade-up { animation: none; }
+}
