@@ -28,8 +28,8 @@ const config: Config = {
         sky: "#1E8A4C",
       },
       fontFamily: {
-        sans: ["var(--font-noto-sans-jp)", "var(--font-dm-sans)", "sans-serif"],
-        display: ["var(--font-dm-sans)", "var(--font-noto-sans-jp)", "sans-serif"],
+        sans: ["Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Noto Sans CJK JP", "Yu Gothic UI", "Meiryo", "var(--font-dm-sans)", "sans-serif"],
+        display: ["var(--font-dm-sans)", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Noto Sans CJK JP", "Yu Gothic UI", "Meiryo", "sans-serif"],
       },
       fontSize: {
         base: ["1rem", { lineHeight: "1.8" }],

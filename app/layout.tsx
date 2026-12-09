@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Noto_Sans_JP, DM_Sans } from "next/font/google";
+import { DM_Sans } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 import SiteShell from "./components/SiteShell";
@@ -8,15 +8,8 @@ import GoogleAnalytics from "./components/GoogleAnalytics";
 import { BRAND } from "./lib/brand";
 import { BASE_URL, SITE_SEO } from "./lib/seo";
 
-const notoSansJp = Noto_Sans_JP({
-  subsets: ["latin"],
-  // 太さを指定せず可変フォント（1種類で全ての太さ）を使う。太さごとに@font-faceが約120個ずつ増え、
-  // 表示を止めるCSSが3倍の大きさになっていたため（PageSpeedの「レンダリングをブロックしているリクエスト」）。
-  variable: "--font-noto-sans-jp",
-  display: "swap",
-  preload: false,
-});
-
+// 日本語は端末に入っている書体を使う（iPhone＝ヒラギノ、Android＝Noto Sans CJK、Windows＝游ゴシック／メイリオ）。
+// Webフォントの日本語は約20ファイル・450KB以上あり、スマホで写真や本文の表示を遅らせていたため（2026-12-10 PageSpeed：LCP 4.7秒）。
 const dmSans = DM_Sans({
   subsets: ["latin"],
   variable: "--font-dm-sans",
@@ -69,7 +62,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="ja" className={`${notoSansJp.variable} ${dmSans.variable}`}>
+    <html lang="ja" className={dmSans.variable}>
       <body>
         <ClinicJsonLd />
         <GoogleAnalytics />
