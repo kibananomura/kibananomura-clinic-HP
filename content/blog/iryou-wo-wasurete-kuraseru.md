@@ -16,7 +16,7 @@ related: [hontou-no-chiryou, kouatsu-kusuri-tsuzukeru, kusuri-yamerarenai, nagak
 
 それでいいのだと、私は思っています。
 
-木花のむら総合診療所は、「**医療を忘れて暮らせる明日」を創る**ことを、パーパス（この診療所がある理由）に掲げました。診療所をつくる側が「医療を忘れてほしい」と言うのは、少しおかしく聞こえるかもしれません。今日は、この言葉に込めた思いと、ここにたどり着くまでのことをお話しします。
+木花のむら診療所は、「**医療を忘れて暮らせる明日」を創る**ことを、パーパス（この診療所がある理由）に掲げました。診療所をつくる側が「医療を忘れてほしい」と言うのは、少しおかしく聞こえるかもしれません。今日は、この言葉に込めた思いと、ここにたどり着くまでのことをお話しします。
 
 ### 最初の言葉は「医療がいらない明日」でした
 
@@ -60,7 +60,7 @@ related: [hontou-no-chiryou, kouatsu-kusuri-tsuzukeru, kusuri-yamerarenai, nagak
 
 病院のことを、ふだんは忘れていてほしい。そして、困ったときには思い出してほしい。そんな診療所を、木花の皆さんと一緒に創っていきます。
 
-※木花のむら総合診療所は2027年10月開院予定です。いまお困りの方は、かかりつけ医にご相談ください。
+※木花のむら診療所は2027年10月開院予定です。いまお困りの方は、かかりつけ医にご相談ください。
 
 ## en
 
@@ -68,7 +68,7 @@ When you're feeling well, you probably don't think about hospitals much. Your mi
 
 I think that's exactly how it should be.
 
-Kibana Nomura General Medicine Clinic has made **“to create a tomorrow where you can live without thinking about medical care”** our purpose — the reason this clinic exists. It may sound odd for people building a clinic to say they hope you'll forget about medical care. Today I'd like to share what these words mean to us, and how we arrived at them.
+Kibana Nomura Clinic has made **“to create a tomorrow where you can live without thinking about medical care”** our purpose — the reason this clinic exists. It may sound odd for people building a clinic to say they hope you'll forget about medical care. Today I'd like to share what these words mean to us, and how we arrived at them.
 
 ### Our first words were “a tomorrow without the need for medical care”
 
@@ -112,4 +112,4 @@ As we prepare to open in October 2027, the building and our team are gradually t
 
 We hope you can forget about hospitals most of the time — and remember us when you need us. Together with everyone in Kibana, we'll create that kind of clinic.
 
-*Kibana Nomura General Medicine Clinic is scheduled to open in October 2027. If you need care now, please see your regular doctor.*
+*Kibana Nomura Clinic is scheduled to open in October 2027. If you need care now, please see your regular doctor.*

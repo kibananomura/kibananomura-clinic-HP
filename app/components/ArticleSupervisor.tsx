@@ -21,10 +21,10 @@ export default function ArticleSupervisor() {
         <div>
           <p className="text-[15px] font-bold text-ink">
             {lang === "en"
-              ? `Kibana Nomura General Medicine Clinic — ${t.director.name}, Director`
+              ? `Kibana Nomura Clinic — ${t.director.name}, Director`
               : (
                   <>
-                    木花のむら総合診療所 院長{"　"}
+                    木花のむら診療所 院長{"　"}
                     <span className="whitespace-nowrap">野村 信介</span>
                   </>
                 )}

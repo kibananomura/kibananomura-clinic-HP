@@ -67,12 +67,12 @@ export const DISEASE_GROUPS: { ja: string; en: string; slugs: string[] }[] = [
 export const ABOUT_OVERVIEW = {
   ja: {
     eyebrow: "診療所について",
-    heading: "木花のむら総合診療所の概要",
+    heading: "木花のむら診療所の概要",
     intro:
       "宮崎市熊野（木花地区）に、2027年10月1日の開院を予定している診療所です。内科・外科・小児科を一か所で診て、困ったときにまず相談できる場所を目指しています。",
     factsHeading: "基本情報（開院後の予定）",
     facts: [
-      { label: "名前", value: "木花のむら総合診療所（きばなのむらそうごうしんりょうじょ）" },
+      { label: "名前", value: "木花のむら診療所（きばなのむらそうごうしんりょうじょ）" },
       { label: "場所", value: "宮崎県宮崎市熊野（木花地区）" },
       { label: "開院予定", value: "2027年10月1日" },
       { label: "診療科", value: "内科・外科・小児科" },
@@ -89,7 +89,7 @@ export const ABOUT_OVERVIEW = {
       "院長は長く外科医として働いてきました。宮崎で一般内科の外来に立つなかで、もっと多くの方の毎日に近いところで関わりたいと思うようになり、かかりつけ医の道を選びました。",
       "開業を考えるきっかけの一つは、地域の方の「子どもが熱を出したとき、近くに病院があったらいいのに」という声でした。",
       "土地探しは簡単ではありませんでした。最初に紹介された木花の土地は農地で建てられないと分かり、次の木花の土地も同じ理由で見送りました。生目でよい場所が見つかったものの、ほかの方が使うことに決まりました。そして最後に、また木花に戻ってきました。木花 → 生目 → 木花。遠回りをしましたが、2026年11月に土地の売買契約を結び、いまは開院に向けて準備を進めています。",
-      "「木花のむら」は、この土地の名「木花」に院長の姓「野村」を重ね、「木花の村」とも読めるようにした名前です。「総合診療所」には、何科にかかればいいか迷う前に、まず相談できる場所だと伝わってほしいという思いを込めました。",
+      "「木花のむら」は、この土地の名「木花」に院長の姓「野村」を重ね、「木花の村」とも読めるようにした名前です。名前に科の名前を入れていないのは、何科にかかればいいか迷う前に、まず相談できる場所だと伝わってほしいからです。",
     ],
     historyLinks: [
       { href: "/blog/kara-no-michi", label: "外科医から開業医へ（前編）" },
@@ -105,12 +105,12 @@ export const ABOUT_OVERVIEW = {
   },
   en: {
     eyebrow: "About the clinic",
-    heading: "Kibana-no-Mura General Medicine Clinic at a glance",
+    heading: "Kibana Nomura Clinic at a glance",
     intro:
       "A clinic planned to open on October 1, 2027 in Kumano (Kibana area), Miyazaki City. We see internal medicine, surgery and pediatrics in one place, and aim to be the first place you can turn to when something is wrong.",
     factsHeading: "Basic information (after opening, planned)",
     facts: [
-      { label: "Name", value: "Kibana-no-Mura General Medicine Clinic" },
+      { label: "Name", value: "Kibana Nomura Clinic" },
       { label: "Location", value: "Kumano (Kibana area), Miyazaki City, Miyazaki" },
       { label: "Opening", value: "October 1, 2027 (planned)" },
       { label: "Departments", value: "Internal medicine, surgery, pediatrics" },
@@ -127,7 +127,7 @@ export const ABOUT_OVERVIEW = {
       "The director worked for many years as a surgeon. Seeing general outpatients in Miyazaki, he came to want to be closer to people's everyday lives, and chose to become a family doctor.",
       "One reason to open a clinic was a wish we heard from people in the area: \"It would be great to have a clinic nearby when my child has a fever.\"",
       "Finding land was not easy. The first plot in Kibana turned out to be farmland that could not be built on, and the next one in Kibana fell through for the same reason. A good site was found in Ikime, but it went to someone else. In the end, we came back to Kibana. Kibana, Ikime, then Kibana again. After a long way round, the land contract was signed in November 2026, and preparations for opening are under way.",
-      "\"Kibana-no-Mura\" combines the local place name Kibana with the director's family name Nomura, and can also be read as \"Kibana village.\" \"General medicine clinic\" means a place you can ask first, before worrying about which department to choose.",
+      "\"Kibana-no-Mura\" combines the local place name Kibana with the director's family name Nomura, and can also be read as \"Kibana village.\" The name includes no department, because we want it to be a place you can ask first, before worrying about which department to choose.",
     ],
     historyLinks: [
       { href: "/blog/kara-no-michi", label: "From surgeon to clinic founder (part 1)" },

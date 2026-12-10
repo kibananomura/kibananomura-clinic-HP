@@ -30,7 +30,7 @@ export const CAREERS_PAGE = {
     eyebrow: "医療関係者向け",
     heading: "採用・求人募集",
     intro:
-      "木花のむら総合診療所では、2027年10月1日の開院に向けて、ゼロから一緒にクリニックをつくっていただける医療・事務スタッフを募集しています。目指すのは、「なんとなく」ではなく本気で地域の医療に向き合い、頑張る人がきちんと報われる診療所です。1日50〜100名程度の外来を支える体制づくりのため、看護師・事務の各職種でご相談を承ります。",
+      "木花のむら診療所では、2027年10月1日の開院に向けて、ゼロから一緒にクリニックをつくっていただける医療・事務スタッフを募集しています。目指すのは、「なんとなく」ではなく本気で地域の医療に向き合い、頑張る人がきちんと報われる診療所です。1日50〜100名程度の外来を支える体制づくりのため、看護師・事務の各職種でご相談を承ります。",
     /** 冒頭（必ず読まれる位置）で案内する院長ブログ */
     blogPick: {
       label: "応募を考えている方に、まず読んでいただきたい記事",
@@ -50,7 +50,7 @@ export const CAREERS_PAGE = {
     directorMessageLabel: "院長からのメッセージ",
     directorMessageName: "院長　野村信介",
     directorMessageBody: [
-      "木花のむら総合診療所は「医療を忘れて暮らせる明日」をパーパス（存在意義）に掲げ、「患者さんもスタッフもみんなを笑顔にするクリニック」を合言葉にしています。患者さんの笑顔は、スタッフが安心して働ける環境があってはじめて生まれるものだと考えています。",
+      "木花のむら診療所は「医療を忘れて暮らせる明日」をパーパス（存在意義）に掲げ、「患者さんもスタッフもみんなを笑顔にするクリニック」を合言葉にしています。患者さんの笑顔は、スタッフが安心して働ける環境があってはじめて生まれるものだと考えています。",
       "私の役割は、完璧な経営者としてスタッフを管理することではありません。むしろ、皆さんが患者さんと向き合う時間を大切にできるように現場の環境を整え、判断に迷うときや困難なときには自分が矢面に立つこと——それが院長としての私の務めだと思っています。",
       "内科・外科・小児科と幅広い症状に対応する分、一人ひとりの専門性やこれまでの経験を活かしていただける場面がたくさんあります。新しい診療所を、これから一緒につくっていける方をお待ちしています。",
     ],
@@ -113,7 +113,7 @@ export const CAREERS_PAGE = {
     eyebrow: "For medical professionals",
     heading: "Recruitment",
     intro:
-      "Kibana Nomura General Medicine Clinic is recruiting medical and administrative staff to build the clinic with us from scratch, ahead of our opening in October 2027. Our aim is a clinic that takes local healthcare seriously, not one that just gets by, and where hard work is properly rewarded. We are building a team to support approximately 50 to 100 outpatients per day and welcome inquiries from nurses and office staff.",
+      "Kibana Nomura Clinic is recruiting medical and administrative staff to build the clinic with us from scratch, ahead of our opening in October 2027. Our aim is a clinic that takes local healthcare seriously, not one that just gets by, and where hard work is properly rewarded. We are building a team to support approximately 50 to 100 outpatients per day and welcome inquiries from nurses and office staff.",
     blogPick: {
       label: "If you're thinking of applying, please read this first",
       title: "In a world where interest rates are back, we are building this clinic with full commitment",
@@ -195,7 +195,7 @@ export const CAREERS_PAGE = {
 /** 求職者（特に宮崎市南部在住の子育て世代・大規模病院の夜勤経験者）に向けた、働く魅力5カ条。 */
 export const WORK_HIGHLIGHTS = {
   ja: {
-    heading: "木花のむら総合診療所で働く5つの魅力",
+    heading: "木花のむら診療所で働く5つの魅力",
     items: [
       {
         icon: "🏠",
@@ -225,7 +225,7 @@ export const WORK_HIGHLIGHTS = {
     ],
   },
   en: {
-    heading: "5 reasons to work at Kibana Nomura General Medicine Clinic",
+    heading: "5 reasons to work at Kibana Nomura Clinic",
     items: [
       {
         icon: "🏠",
@@ -750,7 +750,7 @@ export const OBSERVER_PROGRAM = {
     ],
     formatHeading: "参加のかたち",
     formatBody:
-      "開業までの様子は、院長ブログと、オブザーバーの方限定のFacebookでの連載「木花のむら開業記」でお伝えしていきます。参加された方には、少人数での見学会・座談会（対面）にもお声がけします。参加をご希望の方は、①公式LINEで「オブザーバーに参加したい」と送る（キバナビが受け付け、個別にご案内します）、②院長のFacebookにメッセージを送る、③Facebookグループ「木花のむら開業記｜オブザーバーの会」（https://www.facebook.com/groups/4037759076531378）に参加申請する、のいずれかでお知らせください。日々の準備の様子は、どなたでも見られるFacebookページ「木花のむら総合診療所」（https://www.facebook.com/profile.php?id=61595134787241）でも毎週お伝えしています。",
+      "開業までの様子は、院長ブログと、オブザーバーの方限定のFacebookでの連載「木花のむら開業記」でお伝えしていきます。参加された方には、少人数での見学会・座談会（対面）にもお声がけします。参加をご希望の方は、①公式LINEで「オブザーバーに参加したい」と送る（キバナビが受け付け、個別にご案内します）、②院長のFacebookにメッセージを送る、③Facebookグループ「木花のむら開業記｜オブザーバーの会」（https://www.facebook.com/groups/4037759076531378）に参加申請する、のいずれかでお知らせください。日々の準備の様子は、どなたでも見られるFacebookページ「木花のむら診療所」（https://www.facebook.com/profile.php?id=61595134787241）でも毎週お伝えしています。",
     disclaimer:
       "※ 本枠は雇用・労働ではなく、無償の見学・交流プログラムです。給与・パート代のお支払いは発生しません。参加者の安全・情報管理に配慮した範囲でご案内します。",
   },

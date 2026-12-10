@@ -83,7 +83,7 @@ sources:
 
 とげの腫れが自然におさまるのは、白血球と補体が、目に見えないところで手を組んで働いてくれているからです。だからこそ、いつもと違う腫れ方や、尿の色の変化といった「体からのサイン」には、気づいてあげてください。
 
-「これくらいで受診していいのかな」と迷ったときこそ、気軽にご相談いただける場所でありたいと思っています。開院後は、木花のむら総合診療所が、地域の皆さんの毎日を身近なところで支えていきます。
+「これくらいで受診していいのかな」と迷ったときこそ、気軽にご相談いただける場所でありたいと思っています。開院後は、木花のむら診療所が、地域の皆さんの毎日を身近なところで支えていきます。
 
 ## en
 
@@ -152,4 +152,4 @@ In a small number of other kidney and blood diseases, complement keeps attacking
 
 A splinter's swelling settles down on its own because white blood cells and complement are working together where you can't see them. That's exactly why I hope you'll notice your body's signals — swelling that seems different from usual, or a change in urine color.
 
-When you're unsure whether something is “worth seeing a doctor for,” that's when I want to be a place you can casually ask. Once we open, Kibana Nomura General Medicine Clinic will support everyone's daily life, close to home.
+When you're unsure whether something is “worth seeing a doctor for,” that's when I want to be a place you can casually ask. Once we open, Kibana Nomura Clinic will support everyone's daily life, close to home.

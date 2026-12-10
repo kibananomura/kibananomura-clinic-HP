@@ -87,7 +87,7 @@ sources:
 
 お薬の名前と、困っている症状が合わないと、不安になりますよね。「これは何のためのお薬ですか？」と聞いていただくのは、まったく失礼ではありません。納得して飲んでいただくことが、いちばんの近道だと考えています。
 
-木花のむら総合診療所は2027年10月開院予定です。それまでは、かかりつけ医や薬局の薬剤師にご相談ください（開院後は当院へ）。
+木花のむら診療所は2027年10月開院予定です。それまでは、かかりつけ医や薬局の薬剤師にご相談ください（開院後は当院へ）。
 
 ## en
 
@@ -153,4 +153,4 @@ For children, suctioning the nose, humidifying the room and drinking enough flui
 
 When the name of a medicine doesn't match your symptom, it's natural to worry. Asking "What is this medicine for?" is never rude. Taking medicine with understanding is the best path to getting better.
 
-Kibana Nomura General Clinic is scheduled to open in October 2027. Until then, please ask your regular doctor or your pharmacist (and us once we open).
+Kibana Nomura Clinic is scheduled to open in October 2027. Until then, please ask your regular doctor or your pharmacist (and us once we open).

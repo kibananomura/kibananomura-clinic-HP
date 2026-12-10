@@ -15,7 +15,7 @@ excerpt_en: Have you ever been unsure whether your child needed pediatrics or an
 
 お子さんの体調が悪いとき、「これは小児科？それとも耳鼻科？」と迷ったことはありませんか。あるいはご自身の不調で、「内科？耳鼻科？皮膚科？」と、受診先が決められないまま一晩過ごしてしまったことは。
 
-木花のむら総合診療所院長の野村信介です。今日は、私がこのクリニックを開く一番の原点になった、ある夜の話をさせてください。
+木花のむら診療所院長の野村信介です。今日は、私がこのクリニックを開く一番の原点になった、ある夜の話をさせてください。
 
 ### 「また発作が起きたら、どうしよう」
 
@@ -52,7 +52,7 @@ excerpt_en: Have you ever been unsure whether your child needed pediatrics or an
 
 ### 2027年10月、ここに「まず相談できる場所」を作ります
 
-木花のむら総合診療所は、年齢の境目も、科の境目もできるだけなくし、**「まずはここに相談すれば大丈夫」**と思っていただける場所を目指します。
+木花のむら診療所は、年齢の境目も、科の境目もできるだけなくし、**「まずはここに相談すれば大丈夫」**と思っていただける場所を目指します。
 
 お子さんの鼻とぜんそくも、ご自身のせきと鼻水も、肌荒れと胃腸の不調も、目と鼻のアレルギーも——どの症状から話し始めていただいても構いません。必要があれば、専門的な検査や治療につなぐ判断も、私たちが一緒に考えます。
 
@@ -64,7 +64,7 @@ excerpt_en: Have you ever been unsure whether your child needed pediatrics or an
 
 Have you ever been unsure, when your child wasn't feeling well, whether to take them to a pediatrician or an ENT? Or spent a whole night unable to decide, for your own symptoms, between internal medicine, an ENT, or a dermatologist?
 
-I'm Shinsuke Nomura, director of Kibana Nomura General Medicine Clinic. Today I'd like to share the story of one night that became the starting point for opening this clinic.
+I'm Shinsuke Nomura, director of Kibana Nomura Clinic. Today I'd like to share the story of one night that became the starting point for opening this clinic.
 
 ### "What if the asthma comes back?"
 
@@ -101,7 +101,7 @@ I searched, and couldn't find the kind of place I was looking for. So I decided 
 
 ### Opening October 2027: a place you can turn to first
 
-Kibana Nomura General Medicine Clinic aims to remove as many of those boundaries as possible — both the line between ages and the line between specialties — so that you can feel, **"I can just start here, and it'll be fine."**
+Kibana Nomura Clinic aims to remove as many of those boundaries as possible — both the line between ages and the line between specialties — so that you can feel, **"I can just start here, and it'll be fine."**
 
 Your child's nose and asthma, your own cough and runny nose, skin trouble and stomach upset, allergies in your eyes and nose — it doesn't matter which symptom you start with. When specialized testing or treatment is needed, we'll work through that decision together with you.
 

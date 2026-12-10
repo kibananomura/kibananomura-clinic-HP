@@ -18,7 +18,7 @@ export const generatedPosts: BlogPost[] = [
       "body": [
         {
           "kind": "text",
-          "text": "はじめまして。木花のむら総合診療所院長の野村信介です。現在、2027年10月1日の開院に向けて準備を進めています。"
+          "text": "はじめまして。木花のむら診療所院長の野村信介です。現在、2027年10月1日の開院に向けて準備を進めています。"
         },
         {
           "kind": "text",
@@ -30,7 +30,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "木花のむら総合診療所は、そんなときにまず気軽に立ち寄っていただける、**よろず相談所のような場所**を目指しています。お子さんからご高齢の方まで、日々のちょっとした不調から、どうぞ気軽に、かかりつけ医などにご相談ください（開院後は当院へ）。"
+          "text": "木花のむら診療所は、そんなときにまず気軽に立ち寄っていただける、**よろず相談所のような場所**を目指しています。お子さんからご高齢の方まで、日々のちょっとした不調から、どうぞ気軽に、かかりつけ医などにご相談ください（開院後は当院へ）。"
         },
         {
           "kind": "image",
@@ -52,7 +52,7 @@ export const generatedPosts: BlogPost[] = [
       "body": [
         {
           "kind": "text",
-          "text": "Hello. I'm Shinsuke Nomura, director of Kibana Nomura General Medicine Clinic. We're currently preparing for our opening, planned for October 2027."
+          "text": "Hello. I'm Shinsuke Nomura, director of Kibana Nomura Clinic. We're currently preparing for our opening, planned for October 2027."
         },
         {
           "kind": "text",
@@ -64,7 +64,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "Kibana Nomura General Medicine Clinic aims to be exactly that kind of place — **somewhere you can turn to for just about anything**, big or small. From children to the elderly, please feel free to talk with your family doctor (or with us, once we open) about the small everyday troubles."
+          "text": "Kibana Nomura Clinic aims to be exactly that kind of place — **somewhere you can turn to for just about anything**, big or small. From children to the elderly, please feel free to talk with your family doctor (or with us, once we open) about the small everyday troubles."
         },
         {
           "kind": "image",
@@ -107,15 +107,15 @@ export const generatedPosts: BlogPost[] = [
     "ja": {
       "category": "診療所づくり",
       "title": "名前に込めた、ふたつの想い",
-      "excerpt": "実は少し欲張りな名前なんです。地域の名『木花』に、院長の姓『野村』を重ねました。「木花のむら総合診療所」という名前に込めた、ふたつの想いをお話しします。",
+      "excerpt": "実は少し欲張りな名前なんです。地域の名『木花』に、院長の姓『野村』を重ねました。「木花のむら診療所」という名前に込めた、ふたつの想いをお話しします。",
       "body": [
         {
           "kind": "text",
-          "text": "正式名称は「木花のむら総合診療所」。少し長い名前ですが、ひとつひとつに意味を込めたつもりです。"
+          "text": "正式名称は「木花のむら診療所」。短い名前ですが、ひとつひとつに意味を込めたつもりです。"
         },
         {
           "kind": "text",
-          "text": "まず「総合診療所」という言葉について。これは、**「何科にかかればいいんだろう」と迷う前に、まずは何でも診てもらえる場所だと伝わってほしい**という想いから入れました。内科なのか外科なのか、ご自身で振り分けてから来院先を決めるのは、思いのほか負担になるものです。そうした迷いを取り除き、まず気軽に来ていただける場所でありたいと思っています。"
+          "text": "まず「診療所」という言葉について。名前には科の名前を入れていません。これは、**「何科にかかればいいんだろう」と迷う前に、まずは何でも相談できる場所だと伝わってほしい**という想いからです。内科なのか外科なのか、ご自身で振り分けてから来院先を決めるのは、思いのほか負担になるものです。そうした迷いを取り除き、まず気軽に来ていただける場所でありたいと思っています。"
         },
         {
           "kind": "text",
@@ -146,15 +146,15 @@ export const generatedPosts: BlogPost[] = [
     "en": {
       "category": "Building the clinic",
       "title": "Two ideas behind our name",
-      "excerpt": "It's actually a bit of a greedy name — I layered my own surname, Nomura, onto Kibana, the name of this area. Here's the story behind Kibana Nomura General Medicine Clinic.",
+      "excerpt": "It's actually a bit of a greedy name — I layered my own surname, Nomura, onto Kibana, the name of this area. Here's the story behind Kibana Nomura Clinic.",
       "body": [
         {
           "kind": "text",
-          "text": "Our official name is Kibana Nomura General Medicine Clinic. It's a bit of a long one, but I tried to put meaning into every part of it."
+          "text": "Our official name is Kibana Nomura Clinic. It's a short name, but I tried to put meaning into every part of it."
         },
         {
           "kind": "text",
-          "text": "First, \"General Medicine.\" I wanted it to say, **before anyone has to wonder \"which department should I go to?\", that this is a place where we see just about anything**. Figuring out whether something is an internal medicine issue or a surgical one, before you've even decided where to go, can be more of a burden than it seems. I wanted the name itself to remove that hesitation, so you can simply come in."
+          "text": "First, \"Clinic.\" The name doesn't include any department. I wanted it to say, **before anyone has to wonder \"which department should I go to?\", that this is a place you can ask about just about anything**. Figuring out whether something is an internal medicine issue or a surgical one, before you've even decided where to go, can be more of a burden than it seems. I wanted the name itself to remove that hesitation, so you can simply come in."
         },
         {
           "kind": "text",
@@ -402,7 +402,7 @@ export const generatedPosts: BlogPost[] = [
       "body": [
         {
           "kind": "text",
-          "text": "こんにちは。木花のむら総合診療所　院長の野村信介です。今日は少し趣向を変えて、私自身のキャリアの話をしようと思います。宮崎大学の学生さん——医学部に限らず、進路や働き方に迷っている方すべてに、何かの参考になればうれしいです。少し長くなるので、今日と明日の2回に分けてお伝えします。"
+          "text": "こんにちは。木花のむら診療所　院長の野村信介です。今日は少し趣向を変えて、私自身のキャリアの話をしようと思います。宮崎大学の学生さん——医学部に限らず、進路や働き方に迷っている方すべてに、何かの参考になればうれしいです。少し長くなるので、今日と明日の2回に分けてお伝えします。"
         },
         {
           "kind": "text",
@@ -465,7 +465,7 @@ export const generatedPosts: BlogPost[] = [
       "body": [
         {
           "kind": "text",
-          "text": "Hello, I'm Shinsuke Nomura, director of Kibana Nomura General Medicine Clinic. Today I'd like to try something a little different and talk about my own career path. I hope this is useful to students at the University of Miyazaki — not only medical students, but anyone who's still figuring out their own road ahead. It runs a bit long, so I'm splitting it across two posts, today and tomorrow."
+          "text": "Hello, I'm Shinsuke Nomura, director of Kibana Nomura Clinic. Today I'd like to try something a little different and talk about my own career path. I hope this is useful to students at the University of Miyazaki — not only medical students, but anyone who's still figuring out their own road ahead. It runs a bit long, so I'm splitting it across two posts, today and tomorrow."
         },
         {
           "kind": "text",
@@ -585,7 +585,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "木花のむら総合診療所では、医学部生に限らず、マーケティング・起業に関心のある学生さんや、システムエンジニアリング（IT・プログラミング）に関心のある学生さん、そして社会人の方も対象にした、完全無償のオブザーバー（見学・交流）プログラムを行っています。"
+          "text": "木花のむら診療所では、医学部生に限らず、マーケティング・起業に関心のある学生さんや、システムエンジニアリング（IT・プログラミング）に関心のある学生さん、そして社会人の方も対象にした、完全無償のオブザーバー（見学・交流）プログラムを行っています。"
         },
         {
           "kind": "text",
@@ -593,7 +593,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "- **オブザーバーの方限定の連載「木花のむら開業記」**：開業準備で何度も悩んだことや、その時々の決め方を、ありのままに書いています。Facebookグループ「[木花のむら開業記｜オブザーバーの会](https://www.facebook.com/groups/4037759076531378)」に参加申請してください。\n- **毎週木曜の準備の様子**：どなたでも見られる[Facebookページ「木花のむら総合診療所」](https://www.facebook.com/profile.php?id=61595134787241)でお伝えしています。"
+          "text": "- **オブザーバーの方限定の連載「木花のむら開業記」**：開業準備で何度も悩んだことや、その時々の決め方を、ありのままに書いています。Facebookグループ「[木花のむら開業記｜オブザーバーの会](https://www.facebook.com/groups/4037759076531378)」に参加申請してください。\n- **毎週木曜の準備の様子**：どなたでも見られる[Facebookページ「木花のむら診療所」](https://www.facebook.com/profile.php?id=61595134787241)でお伝えしています。"
         },
         {
           "kind": "text",
@@ -640,7 +640,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "At Kibana Nomura General Medicine Clinic, we run a completely unpaid observer program open not only to medical students but also to students interested in marketing and entrepreneurship or systems engineering (IT and programming) — and to working professionals, too."
+          "text": "At Kibana Nomura Clinic, we run a completely unpaid observer program open not only to medical students but also to students interested in marketing and entrepreneurship or systems engineering (IT and programming) — and to working professionals, too."
         },
         {
           "kind": "text",
@@ -2102,14 +2102,14 @@ export const generatedPosts: BlogPost[] = [
         "en": "When should you start getting gastroscopies — and how often?"
       },
       {
+        "slug": "shippu-i-arenai",
+        "ja": "「貼り薬だから安心」は本当？——湿布で胃が悪くなる理由と、正しい使い方",
+        "en": "Is a pain patch always safe? Why patches can upset your stomach, and how to use them properly"
+      },
+      {
         "slug": "shukuben",
         "ja": "「宿便がたまっている」って本当？——腸の中で、実際に起きていること",
         "en": "Is \"old stool stuck in your gut\" real? What's actually happening inside your bowel"
-      },
-      {
-        "slug": "hashiru-wakibara-itami",
-        "ja": "走るとお腹が痛くなるのはなぜ？〜わき腹が痛む理由と、その場ですぐできる対処法〜",
-        "en": "Why does your side hurt when you run? — what causes that stitch, and what you can do right there on the spot"
       }
     ]
   },
@@ -2846,14 +2846,14 @@ export const generatedPosts: BlogPost[] = [
         "en": "Why does your side hurt when you run? — what causes that stitch, and what you can do right there on the spot"
       },
       {
+        "slug": "shippu-i-arenai",
+        "ja": "「貼り薬だから安心」は本当？——湿布で胃が悪くなる理由と、正しい使い方",
+        "en": "Is a pain patch always safe? Why patches can upset your stomach, and how to use them properly"
+      },
+      {
         "slug": "shukuben",
         "ja": "「宿便がたまっている」って本当？——腸の中で、実際に起きていること",
         "en": "Is \"old stool stuck in your gut\" real? What's actually happening inside your bowel"
-      },
-      {
-        "slug": "senna-choukirenyou",
-        "ja": "その便秘薬、飲む量が増えていませんか？——センナを毎日続けないほうがよい理由",
-        "en": "Is your laxative dose creeping up? Why senna isn't meant for every day"
       }
     ],
     "upcoming": [
@@ -4629,7 +4629,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "木花のむら総合診療所は、そんな小さな違和感を気軽に話しに来ていただける場所でありたいと思っています。開院まで、もうしばらくお時間をいただきますが、準備の様子はこれからも少しずつお伝えしてまいります。"
+          "text": "木花のむら診療所は、そんな小さな違和感を気軽に話しに来ていただける場所でありたいと思っています。開院まで、もうしばらくお時間をいただきますが、準備の様子はこれからも少しずつお伝えしてまいります。"
         }
       ]
     },
@@ -4672,7 +4672,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "We want Kibana Nomura General Medicine Clinic to be a place where you can bring up those small, easy-to-dismiss concerns without hesitation. We still have a little while to go before opening, and I'll keep sharing how our preparations are coming along, a little at a time."
+          "text": "We want Kibana Nomura Clinic to be a place where you can bring up those small, easy-to-dismiss concerns without hesitation. We still have a little while to go before opening, and I'll keep sharing how our preparations are coming along, a little at a time."
         }
       ]
     },
@@ -5382,7 +5382,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "木花のむら総合診療所院長の野村信介です。今日は、私がこのクリニックを開く一番の原点になった、ある夜の話をさせてください。"
+          "text": "木花のむら診療所院長の野村信介です。今日は、私がこのクリニックを開く一番の原点になった、ある夜の話をさせてください。"
         },
         {
           "kind": "text",
@@ -5450,7 +5450,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "木花のむら総合診療所は、年齢の境目も、科の境目もできるだけなくし、**「まずはここに相談すれば大丈夫」**と思っていただける場所を目指します。"
+          "text": "木花のむら診療所は、年齢の境目も、科の境目もできるだけなくし、**「まずはここに相談すれば大丈夫」**と思っていただける場所を目指します。"
         },
         {
           "kind": "text",
@@ -5477,7 +5477,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "I'm Shinsuke Nomura, director of Kibana Nomura General Medicine Clinic. Today I'd like to share the story of one night that became the starting point for opening this clinic."
+          "text": "I'm Shinsuke Nomura, director of Kibana Nomura Clinic. Today I'd like to share the story of one night that became the starting point for opening this clinic."
         },
         {
           "kind": "text",
@@ -5545,7 +5545,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "Kibana Nomura General Medicine Clinic aims to remove as many of those boundaries as possible — both the line between ages and the line between specialties — so that you can feel, **\"I can just start here, and it'll be fine.\"**"
+          "text": "Kibana Nomura Clinic aims to remove as many of those boundaries as possible — both the line between ages and the line between specialties — so that you can feel, **\"I can just start here, and it'll be fine.\"**"
         },
         {
           "kind": "text",
@@ -6255,6 +6255,11 @@ export const generatedPosts: BlogPost[] = [
     },
     "related": [
       {
+        "slug": "shippu-i-arenai",
+        "ja": "「貼り薬だから安心」は本当？——湿布で胃が悪くなる理由と、正しい使い方",
+        "en": "Is a pain patch always safe? Why patches can upset your stomach, and how to use them properly"
+      },
+      {
         "slug": "shukuben",
         "ja": "「宿便がたまっている」って本当？——腸の中で、実際に起きていること",
         "en": "Is \"old stool stuck in your gut\" real? What's actually happening inside your bowel"
@@ -6263,11 +6268,6 @@ export const generatedPosts: BlogPost[] = [
         "slug": "hashiru-wakibara-itami",
         "ja": "走るとお腹が痛くなるのはなぜ？〜わき腹が痛む理由と、その場ですぐできる対処法〜",
         "en": "Why does your side hurt when you run? — what causes that stitch, and what you can do right there on the spot"
-      },
-      {
-        "slug": "senna-choukirenyou",
-        "ja": "その便秘薬、飲む量が増えていませんか？——センナを毎日続けないほうがよい理由",
-        "en": "Is your laxative dose creeping up? Why senna isn't meant for every day"
       }
     ]
   },
@@ -6483,14 +6483,14 @@ export const generatedPosts: BlogPost[] = [
         "en": "Took some leftover cold medicine and got overwhelmingly sleepy? — what's inside a combination cold medicine, and the real reason for the drowsiness"
       },
       {
+        "slug": "obaachan-chie-kaze",
+        "ja": "はちみつ大根、焼きネギ、卵酒——風邪のときの「おばあちゃんの知恵」を医師が確かめました",
+        "en": "Honey-soaked radish, roasted leeks, egg sake — a doctor checks grandma's cold remedies"
+      },
+      {
         "slug": "kansen-2026-12",
         "ja": "【続報】宮崎市のインフルエンザ、1週間で約1.4倍に。延岡・日南では警報の目安も超えました",
         "en": "Update: Flu in Miyazaki City up about 1.4 times in a week, with Nobeoka and Nichinan past the warning threshold"
-      },
-      {
-        "slug": "kansen-2026-11-3",
-        "ja": "【続報】宮崎県でインフルエンザが流行の注意報レベルに。宮崎市ではみずぼうそうも増えています",
-        "en": "Update: Flu in Miyazaki Prefecture reaches advisory level, and chickenpox is rising in Miyazaki City"
       }
     ]
   },
@@ -7142,14 +7142,14 @@ export const generatedPosts: BlogPost[] = [
         "en": "When is the best time to get a flu shot? — planning backward from exams and other important days"
       },
       {
+        "slug": "obaachan-chie-kaze",
+        "ja": "はちみつ大根、焼きネギ、卵酒——風邪のときの「おばあちゃんの知恵」を医師が確かめました",
+        "en": "Honey-soaked radish, roasted leeks, egg sake — a doctor checks grandma's cold remedies"
+      },
+      {
         "slug": "kansen-2026-12",
         "ja": "【続報】宮崎市のインフルエンザ、1週間で約1.4倍に。延岡・日南では警報の目安も超えました",
         "en": "Update: Flu in Miyazaki City up about 1.4 times in a week, with Nobeoka and Nichinan past the warning threshold"
-      },
-      {
-        "slug": "kansen-2026-11-3",
-        "ja": "【続報】宮崎県でインフルエンザが流行の注意報レベルに。宮崎市ではみずぼうそうも増えています",
-        "en": "Update: Flu in Miyazaki Prefecture reaches advisory level, and chickenpox is rising in Miyazaki City"
       }
     ]
   },
@@ -7474,6 +7474,11 @@ export const generatedPosts: BlogPost[] = [
     },
     "related": [
       {
+        "slug": "obaachan-chie-kaze",
+        "ja": "はちみつ大根、焼きネギ、卵酒——風邪のときの「おばあちゃんの知恵」を医師が確かめました",
+        "en": "Honey-soaked radish, roasted leeks, egg sake — a doctor checks grandma's cold remedies"
+      },
+      {
         "slug": "kansen-2026-12",
         "ja": "【続報】宮崎市のインフルエンザ、1週間で約1.4倍に。延岡・日南では警報の目安も超えました",
         "en": "Update: Flu in Miyazaki City up about 1.4 times in a week, with Nobeoka and Nichinan past the warning threshold"
@@ -7482,11 +7487,6 @@ export const generatedPosts: BlogPost[] = [
         "slug": "kansen-2026-11-3",
         "ja": "【続報】宮崎県でインフルエンザが流行の注意報レベルに。宮崎市ではみずぼうそうも増えています",
         "en": "Update: Flu in Miyazaki Prefecture reaches advisory level, and chickenpox is rising in Miyazaki City"
-      },
-      {
-        "slug": "fuyu-shokuchudoku",
-        "ja": "食中毒は夏だけじゃない？——冬のノロウイルス、家でできることと受診の目安",
-        "en": "Food poisoning isn't just a summer thing — norovirus in winter, what to do at home and when to see a doctor"
       }
     ]
   },
@@ -9541,22 +9541,12 @@ export const generatedPosts: BlogPost[] = [
         "en": "Is \"old stool stuck in your gut\" real? What's actually happening inside your bowel"
       },
       {
-        "slug": "hashiru-wakibara-itami",
-        "ja": "走るとお腹が痛くなるのはなぜ？〜わき腹が痛む理由と、その場ですぐできる対処法〜",
-        "en": "Why does your side hurt when you run? — what causes that stitch, and what you can do right there on the spot"
-      },
-      {
-        "slug": "ppi-chouki-fukuyou",
-        "ja": "胃酸を抑える薬は長期間飲み続けても大丈夫？〜胃酸の役割と正しい付き合い方〜",
-        "en": "Is it safe to keep taking acid-suppressing stomach medication long term?"
-      }
-    ],
-    "upcoming": [
-      {
         "slug": "shippu-i-arenai",
         "ja": "「貼り薬だから安心」は本当？——湿布で胃が悪くなる理由と、正しい使い方",
         "en": "Is a pain patch always safe? Why patches can upset your stomach, and how to use them properly"
-      },
+      }
+    ],
+    "upcoming": [
       {
         "slug": "benpi-nannichi-kiken",
         "ja": "便が何日出なかったら危ない？——日数よりも大切な、腸閉塞のサイン",
@@ -10064,7 +10054,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "木花のむら総合診療所では、診察室を「説明を聞く場所」だけでなく、「気持ちを整理する場所」にもしたいと考えています。そのために、患者さんにもお願いしたいことがあります。"
+          "text": "木花のむら診療所では、診察室を「説明を聞く場所」だけでなく、「気持ちを整理する場所」にもしたいと考えています。そのために、患者さんにもお願いしたいことがあります。"
         },
         {
           "kind": "text",
@@ -10171,7 +10161,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "At Kibana Nomura General Medicine Clinic, we want the exam room to be a place not only for hearing explanations, but also for sorting through feelings. Here's what we'd ask of you:"
+          "text": "At Kibana Nomura Clinic, we want the exam room to be a place not only for hearing explanations, but also for sorting through feelings. Here's what we'd ask of you:"
         },
         {
           "kind": "text",
@@ -11127,7 +11117,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "「これくらいで受診していいのかな」と迷ったときこそ、気軽にご相談いただける場所でありたいと思っています。開院後は、木花のむら総合診療所が、地域の皆さんの毎日を身近なところで支えていきます。"
+          "text": "「これくらいで受診していいのかな」と迷ったときこそ、気軽にご相談いただける場所でありたいと思っています。開院後は、木花のむら診療所が、地域の皆さんの毎日を身近なところで支えていきます。"
         }
       ]
     },
@@ -11247,7 +11237,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "When you're unsure whether something is “worth seeing a doctor for,” that's when I want to be a place you can casually ask. Once we open, Kibana Nomura General Medicine Clinic will support everyone's daily life, close to home."
+          "text": "When you're unsure whether something is “worth seeing a doctor for,” that's when I want to be a place you can casually ask. Once we open, Kibana Nomura Clinic will support everyone's daily life, close to home."
         }
       ]
     },
@@ -11258,14 +11248,14 @@ export const generatedPosts: BlogPost[] = [
         "en": "Is disinfecting a scrape actually counterproductive? Why “wash it, and don't let it dry out” heals faster and cleaner"
       },
       {
+        "slug": "obaachan-chie-kaze",
+        "ja": "はちみつ大根、焼きネギ、卵酒——風邪のときの「おばあちゃんの知恵」を医師が確かめました",
+        "en": "Honey-soaked radish, roasted leeks, egg sake — a doctor checks grandma's cold remedies"
+      },
+      {
         "slug": "kansen-2026-12",
         "ja": "【続報】宮崎市のインフルエンザ、1週間で約1.4倍に。延岡・日南では警報の目安も超えました",
         "en": "Update: Flu in Miyazaki City up about 1.4 times in a week, with Nobeoka and Nichinan past the warning threshold"
-      },
-      {
-        "slug": "kansen-2026-11-3",
-        "ja": "【続報】宮崎県でインフルエンザが流行の注意報レベルに。宮崎市ではみずぼうそうも増えています",
-        "en": "Update: Flu in Miyazaki Prefecture reaches advisory level, and chickenpox is rising in Miyazaki City"
       }
     ]
   },
@@ -12853,7 +12843,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "ぜひ、この場所を、あなたの健康のスイッチを入れ直す場として活用してください。木花のむら総合診療所も、そんな「場」の力を大切にできる診療所でありたいと思っています。"
+          "text": "ぜひ、この場所を、あなたの健康のスイッチを入れ直す場として活用してください。木花のむら診療所も、そんな「場」の力を大切にできる診療所でありたいと思っています。"
         }
       ]
     },
@@ -12952,7 +12942,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "Please make use of this place as somewhere to switch your health back on. Kibana Nomura General Medicine Clinic hopes to be a clinic that values the power of such a “place.”"
+          "text": "Please make use of this place as somewhere to switch your health back on. Kibana Nomura Clinic hopes to be a clinic that values the power of such a “place.”"
         }
       ]
     },
@@ -13790,7 +13780,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "※木花のむら総合診療所は2027年10月開院予定です。いまお困りの方は、かかりつけ医にご相談ください。"
+          "text": "※木花のむら診療所は2027年10月開院予定です。いまお困りの方は、かかりつけ医にご相談ください。"
         }
       ]
     },
@@ -13863,7 +13853,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "*Kibana Nomura General Clinic is scheduled to open in October 2027. If you need care now, please see your regular doctor.*"
+          "text": "*Kibana Nomura Clinic is scheduled to open in October 2027. If you need care now, please see your regular doctor.*"
         }
       ]
     },
@@ -13984,7 +13974,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "※木花のむら総合診療所は2027年10月開院予定です。いまお困りの方は、かかりつけ医や薬剤師にご相談ください。"
+          "text": "※木花のむら診療所は2027年10月開院予定です。いまお困りの方は、かかりつけ医や薬剤師にご相談ください。"
         }
       ]
     },
@@ -14072,7 +14062,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "*Kibana Nomura General Medicine Clinic is scheduled to open in October 2027. If you need help now, please talk to your regular doctor or pharmacist.*"
+          "text": "*Kibana Nomura Clinic is scheduled to open in October 2027. If you need help now, please talk to your regular doctor or pharmacist.*"
         }
       ]
     },
@@ -14083,6 +14073,16 @@ export const generatedPosts: BlogPost[] = [
         "en": "Getting by on last year's leftover pills? How allergy medicines work together — and the pitfalls of choosing your own"
       },
       {
+        "slug": "obaachan-chie-kaze",
+        "ja": "はちみつ大根、焼きネギ、卵酒——風邪のときの「おばあちゃんの知恵」を医師が確かめました",
+        "en": "Honey-soaked radish, roasted leeks, egg sake — a doctor checks grandma's cold remedies"
+      },
+      {
+        "slug": "shippu-i-arenai",
+        "ja": "「貼り薬だから安心」は本当？——湿布で胃が悪くなる理由と、正しい使い方",
+        "en": "Is a pain patch always safe? Why patches can upset your stomach, and how to use them properly"
+      },
+      {
         "slug": "kaze-taisho-ryoho",
         "ja": "風邪の抗生剤、実は「未来の免疫力」まで削っているかもしれません",
         "en": "That antibiotic for your cold might be borrowing against your future immunity"
@@ -14091,23 +14091,13 @@ export const generatedPosts: BlogPost[] = [
         "slug": "kansen-2026-11",
         "ja": "【続報】宮崎でインフルエンザが例年の約15倍に。RSウイルスも倍増、マダニの感染症にも注意を",
         "en": "[Update] Flu in Miyazaki is about 15 times the usual level — RSV has doubled, and watch out for tick-borne infections too"
-      },
-      {
-        "slug": "suimin-kaifukukan",
-        "ja": "たくさん寝たのに疲れが取れない？——大切なのは、睡眠の「長さ」より「翌朝の回復感」",
-        "en": "Slept plenty but still tired? What matters more than hours is how rested you feel the next morning"
       }
     ],
     "upcoming": [
       {
-        "slug": "shippu-i-arenai",
-        "ja": "「貼り薬だから安心」は本当？——湿布で胃が悪くなる理由と、正しい使い方",
-        "en": "Is a pain patch always safe? Why patches can upset your stomach, and how to use them properly"
-      },
-      {
-        "slug": "obaachan-chie-kaze",
-        "ja": "はちみつ大根、焼きネギ、卵酒——風邪のときの「おばあちゃんの知恵」を医師が確かめました",
-        "en": "Honey-soaked radish, roasted leeks, egg sake — a doctor checks grandma's cold remedies"
+        "slug": "hanamizu-tankiri",
+        "ja": "鼻水なのに「たんを切る薬」？——止めるより、治して出し切るための薬です",
+        "en": "A \"phlegm medicine\" for a runny nose? — It's for healing and clearing, not just stopping"
       }
     ]
   },
@@ -15525,14 +15515,14 @@ export const generatedPosts: BlogPost[] = [
         "en": "Feeling heavy every morning? Pair gut-friendly foods with protein at breakfast"
       },
       {
+        "slug": "supplement-mae-kihon",
+        "ja": "サプリを飲む前に、見直したい3つの土台——「睡眠・食事・軽い動き」",
+        "en": "Before you reach for supplements: three foundations to check first — sleep, meals and light movement"
+      },
+      {
         "slug": "taiju-yori-condition",
         "ja": "体重計の数字に、一喜一憂していませんか？——体重より「体の調子」で考える、姿勢・筋力・日々の動き",
         "en": "Riding the ups and downs of the scale? Think in terms of how your body feels — posture, strength and everyday movement"
-      },
-      {
-        "slug": "fuyu-bate-suibun-tanpaku",
-        "ja": "寒くなってから、なんだか疲れやすい？——冬のだるさを防ぐ「水分」と「たんぱく質」、コンビニでもできる工夫",
-        "en": "More tired since it got cold? Water and protein for winter fatigue — easy fixes, even from the convenience store"
       }
     ]
   },
@@ -16105,6 +16095,11 @@ export const generatedPosts: BlogPost[] = [
     },
     "related": [
       {
+        "slug": "obaachan-chie-kaze",
+        "ja": "はちみつ大根、焼きネギ、卵酒——風邪のときの「おばあちゃんの知恵」を医師が確かめました",
+        "en": "Honey-soaked radish, roasted leeks, egg sake — a doctor checks grandma's cold remedies"
+      },
+      {
         "slug": "kyonen-no-allergy-kusuri",
         "ja": "去年の残りの薬でしのいでいませんか？——抗アレルギー薬の組み合わせと、自己判断の落とし穴",
         "en": "Getting by on last year's leftover pills? How allergy medicines work together — and the pitfalls of choosing your own"
@@ -16113,19 +16108,9 @@ export const generatedPosts: BlogPost[] = [
         "slug": "zensoku-chiryo",
         "ja": "「調子がいいから薬やめました」でぜんそくが怖い理由",
         "en": "Why stopping asthma medicine when you feel fine can be risky"
-      },
-      {
-        "slug": "hai-ntm-sho",
-        "ja": "せきが長引く・健診で「影」——結核菌の仲間による肺の病気「肺NTM症」とは？原因・症状と「人にうつるの？」にお答えします",
-        "en": "A lingering cough or a “shadow” on your checkup — what is pulmonary NTM (MAC) disease? Causes, symptoms, and “Is it contagious?”"
       }
     ],
     "upcoming": [
-      {
-        "slug": "obaachan-chie-kaze",
-        "ja": "はちみつ大根、焼きネギ、卵酒——風邪のときの「おばあちゃんの知恵」を医師が確かめました",
-        "en": "Honey-soaked radish, roasted leeks, egg sake — a doctor checks grandma's cold remedies"
-      },
       {
         "slug": "hanamizu-tankiri",
         "ja": "鼻水なのに「たんを切る薬」？——止めるより、治して出し切るための薬です",
@@ -16353,7 +16338,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "木花のむら総合診療所は、「**医療を忘れて暮らせる明日」を創る**ことを、パーパス（この診療所がある理由）に掲げました。診療所をつくる側が「医療を忘れてほしい」と言うのは、少しおかしく聞こえるかもしれません。今日は、この言葉に込めた思いと、ここにたどり着くまでのことをお話しします。"
+          "text": "木花のむら診療所は、「**医療を忘れて暮らせる明日」を創る**ことを、パーパス（この診療所がある理由）に掲げました。診療所をつくる側が「医療を忘れてほしい」と言うのは、少しおかしく聞こえるかもしれません。今日は、この言葉に込めた思いと、ここにたどり着くまでのことをお話しします。"
         },
         {
           "kind": "text",
@@ -16437,7 +16422,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "※木花のむら総合診療所は2027年10月開院予定です。いまお困りの方は、かかりつけ医にご相談ください。"
+          "text": "※木花のむら診療所は2027年10月開院予定です。いまお困りの方は、かかりつけ医にご相談ください。"
         }
       ]
     },
@@ -16456,7 +16441,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "Kibana Nomura General Medicine Clinic has made **“to create a tomorrow where you can live without thinking about medical care”** our purpose — the reason this clinic exists. It may sound odd for people building a clinic to say they hope you'll forget about medical care. Today I'd like to share what these words mean to us, and how we arrived at them."
+          "text": "Kibana Nomura Clinic has made **“to create a tomorrow where you can live without thinking about medical care”** our purpose — the reason this clinic exists. It may sound odd for people building a clinic to say they hope you'll forget about medical care. Today I'd like to share what these words mean to us, and how we arrived at them."
         },
         {
           "kind": "text",
@@ -16540,7 +16525,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "*Kibana Nomura General Medicine Clinic is scheduled to open in October 2027. If you need care now, please see your regular doctor.*"
+          "text": "*Kibana Nomura Clinic is scheduled to open in October 2027. If you need care now, please see your regular doctor.*"
         }
       ]
     },
@@ -18322,14 +18307,14 @@ export const generatedPosts: BlogPost[] = [
         "slug": "sougou-kanyaku-nemuke",
         "ja": "残っていた風邪薬を飲んだら、猛烈に眠くなった？〜「総合感冒薬」の中身と、眠気の本当の理由〜",
         "en": "Took some leftover cold medicine and got overwhelmingly sleepy? — what's inside a combination cold medicine, and the real reason for the drowsiness"
-      }
-    ],
-    "upcoming": [
+      },
       {
         "slug": "supplement-mae-kihon",
         "ja": "サプリを飲む前に、見直したい3つの土台——「睡眠・食事・軽い動き」",
         "en": "Before you reach for supplements: three foundations to check first — sleep, meals and light movement"
-      },
+      }
+    ],
+    "upcoming": [
       {
         "slug": "obaachan-chie-yojo",
         "ja": "朝の白湯、あずきカイロ、鼻血の止め方——毎日の養生の「おばあちゃんの知恵」を医師が確かめました",
@@ -18898,9 +18883,7 @@ export const generatedPosts: BlogPost[] = [
         "slug": "fuyu-bate-suibun-tanpaku",
         "ja": "寒くなってから、なんだか疲れやすい？——冬のだるさを防ぐ「水分」と「たんぱく質」、コンビニでもできる工夫",
         "en": "More tired since it got cold? Water and protein for winter fatigue — easy fixes, even from the convenience store"
-      }
-    ],
-    "upcoming": [
+      },
       {
         "slug": "supplement-mae-kihon",
         "ja": "サプリを飲む前に、見直したい3つの土台——「睡眠・食事・軽い動き」",
@@ -19319,7 +19302,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "木花のむら総合診療所は2027年10月開院予定です。それまでは、かかりつけ医などにご相談ください（開院後は当院へ）。"
+          "text": "木花のむら診療所は2027年10月開院予定です。それまでは、かかりつけ医などにご相談ください（開院後は当院へ）。"
         }
       ]
     },
@@ -19417,7 +19400,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "Kibana Nomura General Clinic is scheduled to open in October 2027. Until then, please talk to your regular doctor (and to us once we open)."
+          "text": "Kibana Nomura Clinic is scheduled to open in October 2027. Until then, please talk to your regular doctor (and to us once we open)."
         }
       ]
     },
@@ -20372,6 +20355,16 @@ export const generatedPosts: BlogPost[] = [
     },
     "related": [
       {
+        "slug": "shippu-i-arenai",
+        "ja": "「貼り薬だから安心」は本当？——湿布で胃が悪くなる理由と、正しい使い方",
+        "en": "Is a pain patch always safe? Why patches can upset your stomach, and how to use them properly"
+      },
+      {
+        "slug": "supplement-mae-kihon",
+        "ja": "サプリを飲む前に、見直したい3つの土台——「睡眠・食事・軽い動き」",
+        "en": "Before you reach for supplements: three foundations to check first — sleep, meals and light movement"
+      },
+      {
         "slug": "hosuu-5000",
         "ja": "1日1万歩じゃなくても大丈夫？〜60歳からは「まず5,000歩」。スマホで楽しく続けるコツ〜",
         "en": "Do you really need 10,000 steps a day? — after 60, “start with 5,000,” plus tips for keeping it fun with your smartphone"
@@ -20381,65 +20374,822 @@ export const generatedPosts: BlogPost[] = [
         "ja": "1日一食しか食べてないのに痩せないあなたへ",
         "en": "To everyone who eats only one meal a day and still can't lose weight"
       }
+    ]
+  },
+  {
+    "slug": "supplement-mae-kihon",
+    "date": "2026.12.07",
+    "cover": "/blog/supplement-mae-kihon.jpg",
+    "coverVersion": "30b82cc0",
+    "coverWidth": 1600,
+    "coverHeight": 900,
+    "sources": [
+      {
+        "label": "厚生労働省「いわゆる「健康食品」のホームページ」",
+        "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/hokenkinou/index.html"
+      },
+      {
+        "label": "食品安全委員会「「健康食品」に関する情報」",
+        "url": "https://www.fsc.go.jp/osirase/kenkosyokuhin.html"
+      },
+      {
+        "label": "農林水産省「食事バランスガイド」",
+        "url": "https://www.maff.go.jp/j/balance_guide/"
+      },
+      {
+        "label": "厚生労働省「健康づくりのための睡眠ガイド2023」",
+        "url": "https://www.mhlw.go.jp/content/001305530.pdf"
+      },
+      {
+        "label": "厚生労働省「健康づくりのための身体活動・運動ガイド2023」",
+        "url": "https://www.mhlw.go.jp/content/001194020.pdf"
+      }
+    ],
+    "ja": {
+      "category": "健康・予防の話",
+      "subcategory": "食事・運動",
+      "title": "サプリを飲む前に、見直したい3つの土台——「睡眠・食事・軽い動き」",
+      "excerpt": "サプリは悪者ではありません。ただ、土台があってこそ生きる道具です。",
+      "seoTitle": "サプリメントに頼る前に。睡眠・食事（主食・主菜・副菜）・軽い運動の3つの基本と、サプリとの上手な付き合い方",
+      "seoDescription": "サプリメントを飲んでいる、または検討している方へ。サプリを頭ごなしに否定せず、その前に見直したい睡眠・食事・軽い動きの3つの基本と、薬との飲み合わせや「足し算しすぎ」に気をつける上手な付き合い方を、厚生労働省・食品安全委員会の情報をもとに医師が解説します。",
+      "body": [
+        {
+          "kind": "text",
+          "text": "ドラッグストアやコンビニ、ネット通販。今は、ビタミンやミネラル、たんぱく質などのサプリメントが、とても手軽に手に入るようになりました。忙しくて食事が偏りがちなとき、「これで補っておけば安心」と思える心強さもありますよね。"
+        },
+        {
+          "kind": "text",
+          "text": "一方で、「飲んでいるけれど、本当にこれでいいのかな」と、ふと気になることもあると思います。"
+        },
+        {
+          "kind": "text",
+          "text": "先にお伝えすると、**サプリメントは、使い方しだいで役に立つ道具です。**ただ、その力がいちばん生きるのは、**睡眠・食事・軽い動きという「土台」が整っているとき**です。今日は、サプリを足す前に見直したい3つの基本をお話しします。"
+        },
+        {
+          "kind": "text",
+          "text": "### 基本の1つ目「睡眠」——休息と回復の土台"
+        },
+        {
+          "kind": "text",
+          "text": "体は、眠っている間に、日中に使った筋肉や神経を休ませ、回復させています。睡眠が足りない、あるいは眠りが浅い状態が続くと、栄養をしっかりとっていても、疲れは抜けにくくなります。"
+        },
+        {
+          "kind": "text",
+          "text": "国の睡眠ガイドでは、大人は6時間以上を目安に睡眠時間をとり、朝起きたときに「休めた」と感じられることを大切にしています。起きる時刻をそろえる、朝の光を浴びる、夕方以降のカフェインを控える。まずはここからです（「[たくさん寝たのに疲れが取れない？](/blog/suimin-kaifukukan)」もご覧ください）。"
+        },
+        {
+          "kind": "text",
+          "text": "### 基本の2つ目「食事」——主食・主菜・副菜をそろえる"
+        },
+        {
+          "kind": "text",
+          "text": "食事からとる栄養には、サプリにはない良さがあります。食べ物には、ビタミンやミネラルだけでなく、食物繊維や、まだ分かっていない成分も含めて、さまざまなものが一緒に入っているからです。"
+        },
+        {
+          "kind": "text",
+          "text": "国の「食事バランスガイド」では、次の組み合わせを基本にしています。"
+        },
+        {
+          "kind": "text",
+          "text": "- **主食**：ごはん・パン・麺（体を動かすエネルギー）\n- **主菜**：魚・肉・卵・大豆製品（体を作るたんぱく質）\n- **副菜**：野菜・きのこ・海そう・いも（ビタミン・ミネラル・食物繊維）\n- これに、牛乳・乳製品と果物を適量"
+        },
+        {
+          "kind": "text",
+          "text": "毎食そろえるのが難しければ、1日の中でそろえば大丈夫。コンビニでも、おにぎりに「ゆで卵」と「野菜のおかず」を足すだけで、ぐっとバランスが整います。"
+        },
+        {
+          "kind": "text",
+          "text": "### 基本の3つ目「軽い動き」——無理なく続けられる体の活動"
+        },
+        {
+          "kind": "text",
+          "text": "体を動かすと、筋肉が保たれ、血の巡りがよくなり、夜の眠りも深くなります。国の身体活動・運動ガイド2023では、今よりも少しでも多く体を動かすこと、座りっぱなしを避けることが基本とされています。"
+        },
+        {
+          "kind": "text",
+          "text": "- 1日10分の散歩から\n- 歯みがきをしながら、かかとの上げ下ろし\n- 寝る前に、ゆっくりストレッチ"
+        },
+        {
+          "kind": "text",
+          "text": "激しい運動でなくても、続けることが何よりの力になります。"
+        },
+        {
+          "kind": "text",
+          "text": "### 「足りない」かどうかは、確かめられることも"
+        },
+        {
+          "kind": "text",
+          "text": "「鉄が足りない気がする」「ビタミンDが不足しているかも」と感じたら、自己判断でサプリを足す前に、血液検査で確かめられるものもあります。健診の結果に、貧血や肝臓・腎臓の数値が載っていることもあります。本当に足りないものが分かれば、選ぶべきものも、飲む期間も、はっきりします。"
+        },
+        {
+          "kind": "text",
+          "text": "### サプリと上手に付き合うために"
+        },
+        {
+          "kind": "text",
+          "text": "サプリメントを使うときは、次のことに気をつけてください。"
+        },
+        {
+          "kind": "text",
+          "text": "- **医師に処方された薬と一緒に飲むときは、医師や薬剤師に伝える**。薬の効き方が変わる組み合わせがあります\n- **同じ成分を重ねてとりすぎない**。ビタミンAやD、鉄などは、とりすぎると体に害があります\n- **「効く」とうたう宣伝だけで選ばない**。食品安全委員会も、いわゆる健康食品は「多く飲めば効く」ものではなく、体に合わない場合もあると注意をよびかけています\n- **体調が変わったら、いったんやめて相談する**"
+        },
+        {
+          "kind": "text",
+          "text": "また、妊娠中・授乳中の方、持病のある方、手術を控えている方は、飲む前に相談するのが安心です。かかりつけ医などにご相談ください（開院後は当院へ）。"
+        },
+        {
+          "kind": "text",
+          "text": "### 土台を整えて、賢く活用する"
+        },
+        {
+          "kind": "text",
+          "text": "サプリメントは、土台の上に「足りない部分を補う」ために使うと、いちばん頼もしい味方になります。まずは、今日の眠り、今日の食卓、今日の10分の散歩から。日々の暮らしの心地よさを大切にしながら、必要に応じて上手に活用していきましょう。"
+        },
+        {
+          "kind": "text",
+          "text": "※この記事は一般的な情報で、個別の診断・治療ではありません。"
+        }
+      ]
+    },
+    "en": {
+      "category": "Health and prevention",
+      "subcategory": "Diet & exercise",
+      "title": "Before you reach for supplements: three foundations to check first — sleep, meals and light movement",
+      "excerpt": "Supplements aren't the villain. But they work best on a solid foundation.",
+      "seoTitle": "Before relying on supplements: three basics — sleep, balanced meals and light activity — and how to use supplements wisely",
+      "seoDescription": "Taking or considering supplements? A doctor explains, without dismissing them, the three basics to review first — sleep, meals and light movement — plus interactions with medicines and the risk of doubling up.",
+      "body": [
+        {
+          "kind": "text",
+          "text": "Drugstores, convenience stores, online shops. Supplements of vitamins, minerals, protein and more are now incredibly easy to buy. When you're busy and your meals are unbalanced, there's real comfort in thinking, \"If I top up with this, I'll be fine.\""
+        },
+        {
+          "kind": "text",
+          "text": "At the same time, you may sometimes wonder, \"I'm taking it, but is this really right?\""
+        },
+        {
+          "kind": "text",
+          "text": "Here's the short answer: **supplements can be a useful tool, depending on how you use them.** But they work best **when the foundations — sleep, meals and light movement — are in place.** Today we'll go through three basics to review before adding a supplement."
+        },
+        {
+          "kind": "text",
+          "text": "### Basic 1: Sleep — the foundation of rest and recovery"
+        },
+        {
+          "kind": "text",
+          "text": "While you sleep, your body rests and repairs the muscles and nerves you used during the day. If you keep sleeping too little, or sleep lightly, tiredness is hard to shake even with good nutrition."
+        },
+        {
+          "kind": "text",
+          "text": "Japan's national sleep guide suggests adults aim for about six hours or more and values feeling rested when you wake. Fix your wake time, get morning light, cut down on caffeine from late afternoon. Start there (see also \"[Slept plenty but still tired?](/blog/suimin-kaifukukan)\")."
+        },
+        {
+          "kind": "text",
+          "text": "### Basic 2: Meals — staple, main dish and side dishes"
+        },
+        {
+          "kind": "text",
+          "text": "Nutrition from food has advantages supplements don't. Food contains not only vitamins and minerals but also fiber and many other components, including some we don't yet fully understand, all together."
+        },
+        {
+          "kind": "text",
+          "text": "Japan's \"Food Balance Guide\" uses this combination as the basis:"
+        },
+        {
+          "kind": "text",
+          "text": "- **Staple**: rice, bread, noodles (energy to move)\n- **Main dish**: fish, meat, eggs, soy products (protein to build the body)\n- **Side dishes**: vegetables, mushrooms, seaweed, potatoes (vitamins, minerals, fiber)\n- Plus moderate amounts of milk and dairy, and fruit"
+        },
+        {
+          "kind": "text",
+          "text": "If you can't get all of these at every meal, getting them across the day is fine. Even at the convenience store, adding a boiled egg and a vegetable side to a rice ball greatly improves the balance."
+        },
+        {
+          "kind": "text",
+          "text": "### Basic 3: Light movement — activity you can keep up"
+        },
+        {
+          "kind": "text",
+          "text": "Moving your body keeps your muscles, improves circulation and deepens your sleep at night. Japan's 2023 physical activity guide says the basics are to move even a little more than you do now and to avoid long periods of sitting."
+        },
+        {
+          "kind": "text",
+          "text": "- Start with a 10-minute walk a day\n- Heel raises while brushing your teeth\n- A slow stretch before bed"
+        },
+        {
+          "kind": "text",
+          "text": "It doesn't have to be intense; keeping it up is what makes the difference."
+        },
+        {
+          "kind": "text",
+          "text": "### Whether you're really short can often be checked"
+        },
+        {
+          "kind": "text",
+          "text": "If you feel you might be low on iron or vitamin D, some of these can be checked with a blood test before you add a supplement on your own. Your checkup results may already show anemia and liver or kidney values. Once you know what you're actually short of, what to choose and how long to take it become much clearer."
+        },
+        {
+          "kind": "text",
+          "text": "### Using supplements wisely"
+        },
+        {
+          "kind": "text",
+          "text": "When you use supplements, keep these points in mind:"
+        },
+        {
+          "kind": "text",
+          "text": "- **If you take prescribed medicines, tell your doctor or pharmacist.** Some combinations change how a medicine works\n- **Don't double up on the same ingredient.** Too much vitamin A or D, or iron, can harm the body\n- **Don't choose based on claims alone.** Japan's Food Safety Commission also cautions that so-called health foods don't work better the more you take, and may not suit everyone\n- **If you feel unwell, stop and get advice**"
+        },
+        {
+          "kind": "text",
+          "text": "If you're pregnant or breastfeeding, have a chronic illness, or have surgery coming up, it's safest to ask before taking them. Please talk to your regular doctor (after we open, you're welcome to see us)."
+        },
+        {
+          "kind": "text",
+          "text": "### Build the foundation, then use them wisely"
+        },
+        {
+          "kind": "text",
+          "text": "Supplements are at their most reliable when used on top of a good foundation, to fill in what's missing. Start with tonight's sleep, today's meals, today's 10-minute walk. Value the comfort of everyday life, and use supplements wisely when you need them."
+        },
+        {
+          "kind": "text",
+          "text": "*This article provides general information and is not an individual diagnosis or treatment."
+        }
+      ]
+    },
+    "related": [
+      {
+        "slug": "taiju-yori-condition",
+        "ja": "体重計の数字に、一喜一憂していませんか？——体重より「体の調子」で考える、姿勢・筋力・日々の動き",
+        "en": "Riding the ups and downs of the scale? Think in terms of how your body feels — posture, strength and everyday movement"
+      },
+      {
+        "slug": "suimin-kaifukukan",
+        "ja": "たくさん寝たのに疲れが取れない？——大切なのは、睡眠の「長さ」より「翌朝の回復感」",
+        "en": "Slept plenty but still tired? What matters more than hours is how rested you feel the next morning"
+      },
+      {
+        "slug": "chokatsu-asa-tanpaku",
+        "ja": "朝から体が重いのは、朝ごはんのせい？——「腸活」と「たんぱく質」を一緒にとる朝の習慣",
+        "en": "Feeling heavy every morning? Pair gut-friendly foods with protein at breakfast"
+      }
+    ]
+  },
+  {
+    "slug": "shippu-i-arenai",
+    "date": "2026.12.08",
+    "cover": "/blog/shippu-i-arenai.jpg",
+    "coverVersion": "1ee48278",
+    "coverWidth": 1600,
+    "coverHeight": 900,
+    "sources": [
+      {
+        "label": "日本消化器病学会「消化性潰瘍診療ガイドライン2020」（Minds）",
+        "url": "https://minds.jcqhc.or.jp/summary/c00568/"
+      },
+      {
+        "label": "医薬品医療機器総合機構（PMDA）エスフルルビプロフェン・ハッカ油テープ 患者向医薬品ガイド（2枚貼付時の体内の薬の濃度は、飲み薬の通常量と同程度）",
+        "url": "https://www.info.pmda.go.jp/downfiles/ph/GUI/400059_2649896S1022_1_01G.pdf"
+      },
+      {
+        "label": "医薬品医療機器総合機構（PMDA）ジクロフェナクナトリウム経皮吸収型製剤（全身作用型テープ）添付文書（3枚貼付時の体内の薬の量は、飲み薬の通常量と同程度）",
+        "url": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/650034_1147700S1028_1_09"
+      },
+      {
+        "label": "愛媛大学医学部附属病院 薬剤部 DIニュース（2025年3月）経皮吸収型の消炎鎮痛剤",
+        "url": "https://www.hsp.ehime-u.ac.jp/medicine/wp-content/uploads/202503-1DInews.pdf"
+      }
+    ],
+    "ja": {
+      "category": "健康・予防の話",
+      "subcategory": "胃腸・消化器",
+      "title": "「貼り薬だから安心」は本当？——湿布で胃が悪くなる理由と、正しい使い方",
+      "excerpt": "胃に触れない湿布でも、胃が荒れることがあります。カギは「血液」です。",
+      "seoTitle": "湿布で胃が荒れる？ 貼り薬の痛み止めが胃に届く仕組みと、枚数・飲み薬との併用・強い湿布の注意点",
+      "seoDescription": "「飲み薬は胃に悪いから湿布にしている」という方へ。湿布の痛み止めの成分は皮ふから血液に入り、胃を守るバリアを弱めることがあります。ふつうの湿布を1〜2枚なら負担は少ないものの、何枚も貼る、飲み薬の痛み止めと一緒に使う、体の中まで効かせるタイプの貼り薬を使うときは注意が必要です。消化器外科医が解説します。",
+      "body": [
+        {
+          "kind": "text",
+          "text": "「飲み薬の痛み止めは胃が荒れるから、湿布だけにしておきます」。医師として外来に立つなかで、こうしたお声をよくお聞きします。胃のことを気づかって、自分なりに工夫されているのですよね。"
+        },
+        {
+          "kind": "text",
+          "text": "腰や肩、ひざの痛みと長く付き合っている方にとって、湿布は手軽で心強い味方です。ご家族が、おじいちゃん・おばあちゃんの背中に貼ってあげている、というご家庭も多いと思います。"
+        },
+        {
+          "kind": "text",
+          "text": "先にお答えすると、**ふつうの湿布を1日1〜2枚使う程度なら、胃への負担はあまり心配いりません。**ただし、**「貼り薬だから胃には関係ない」わけではありません。**使い方によっては、飲み薬と同じくらい胃に負担がかかることがあります。"
+        },
+        {
+          "kind": "text",
+          "text": "### なぜ、貼るだけで胃が悪くなるの？"
+        },
+        {
+          "kind": "text",
+          "text": "湿布に入っている痛み止めの成分は、貼ったところの皮ふから、細い血管を通って**血液の中に入ります。**そして、血液に乗って全身をめぐり、胃にも届きます。"
+        },
+        {
+          "kind": "text",
+          "text": "胃の内側には、強い胃酸から胃を守る**「バリア」**の仕組みがあります。痛み止めの成分は、痛みや炎症を抑える一方で、このバリアを作る物質も減らしてしまいます。バリアが弱くなると、胃は自分の胃酸に負けて荒れ、ひどいときには胃潰瘍（いかいよう）になることがあります。"
+        },
+        {
+          "kind": "text",
+          "text": "飲み薬と違って、湿布の成分が**胃に直接触れて荒らすことはありません。**でも、**血液を通じて全身に届く働きは、飲み薬と同じように起こる**のです。"
+        },
+        {
+          "kind": "text",
+          "text": "### 飲み薬と湿布、何が違うの？"
+        },
+        {
+          "kind": "text",
+          "text": "ふつうの湿布では、血液の中に入る薬の量は、飲み薬よりずっと少なくなります。そのため、1日1〜2枚を正しく使う程度なら、胃への負担は少ないと考えられています。"
+        },
+        {
+          "kind": "text",
+          "text": "ただし、血液中の薬の濃度は、**貼る枚数・貼る時間・湿布の種類**によって変わります。"
+        },
+        {
+          "kind": "text",
+          "text": "- 肌色で薄い**テープ剤**は、白くて厚みのある**パップ剤**に比べて、一般に成分が吸収されやすいとされています\n- 枚数が増えるほど、また長い時間貼り続けるほど、体の中に入る量は増えます"
+        },
+        {
+          "kind": "text",
+          "text": "### 特に気をつけたい3つのケース"
+        },
+        {
+          "kind": "text",
+          "text": "**① 何枚も貼っている**"
+        },
+        {
+          "kind": "text",
+          "text": "腰に2枚、両ひざに2枚、肩にも……と貼っていくと、1枚1枚は少なくても、**体の中に入る量は足し算で増えていきます。**病院でもらった湿布と、市販の湿布を一緒に使っている場合も同じです。"
+        },
+        {
+          "kind": "text",
+          "text": "**② 飲み薬の痛み止めと一緒に使っている**"
+        },
+        {
+          "kind": "text",
+          "text": "「湿布を貼っているうえに、痛み止めの飲み薬も飲んでいる」という場合は、同じ働きの成分が重なります。**かぜ薬や頭痛薬にも、同じ種類の痛み止めが入っていることがあります。**ほかの病院や薬局でもらっている薬があれば、必ず伝えてください。"
+        },
+        {
+          "kind": "text",
+          "text": "**③ 体の中まで効かせるタイプの貼り薬を使っている**"
+        },
+        {
+          "kind": "text",
+          "text": "貼り薬の中には、皮ふから吸収させて**体の中まで効かせることを目的に作られたもの**があります。"
+        },
+        {
+          "kind": "text",
+          "text": "- エスフルルビプロフェンのテープは、**2枚貼ると、体の中の薬の濃度が飲み薬の通常量と同じくらいになる**ため、1日2枚までと決められています\n- 全身に効かせるタイプのジクロフェナクのテープは、**3枚で飲み薬の通常量と同じくらい**になります"
+        },
+        {
+          "kind": "text",
+          "text": "こうした貼り薬は、ほかの痛み止め（飲み薬や湿布）との併用は、できるだけ避けることになっています。"
+        },
+        {
+          "kind": "text",
+          "text": "### こんな方は、とくに注意を"
+        },
+        {
+          "kind": "text",
+          "text": "- 70歳以上の方\n- 胃潰瘍や十二指腸潰瘍になったことがある方\n- 血液をサラサラにする薬（抗血小板薬・抗凝固薬）や、ステロイドを飲んでいる方\n- 腎臓の働きが落ちていると言われている方"
+        },
+        {
+          "kind": "text",
+          "text": "そして、**みぞおちの痛み、胃もたれ、黒い便（のりのような便）、ふらつき**があるときは、胃から出血しているサインのことがあります。湿布をはがして、早めに医療機関を受診してください。"
+        },
+        {
+          "kind": "text",
+          "text": "### 枚数を増やす前に、ひと声かけてください"
+        },
+        {
+          "kind": "text",
+          "text": "湿布は、正しく使えばとても便利なお薬です。だからこそ、「痛いから、もう1枚」と自分の判断で増やさないでください。"
+        },
+        {
+          "kind": "text",
+          "text": "- 今使っている湿布の名前と、1日の枚数を把握しておく\n- 余っている湿布や、市販の湿布・痛み止めを使うときは、医師や薬剤師に一言伝える\n- お薬手帳を1冊にまとめておく"
+        },
+        {
+          "kind": "text",
+          "text": "気になることがあれば、かかりつけ医や薬局で気軽にご相談ください（開院後は当院の診察室でも）。痛みとうまく付き合うための方法を、一緒に考えていきましょう。"
+        },
+        {
+          "kind": "text",
+          "text": "※この記事は一般的な情報で、個別の診断・治療ではありません。"
+        }
+      ]
+    },
+    "en": {
+      "category": "Health and prevention",
+      "subcategory": "Stomach & digestion",
+      "title": "Is a pain patch always safe? Why patches can upset your stomach, and how to use them properly",
+      "excerpt": "Even a patch that never touches your stomach can irritate it. The key is your bloodstream.",
+      "seoTitle": "Can pain patches upset your stomach? How patch painkillers reach the stomach, and cautions on number, combining with pills and strong patches",
+      "seoDescription": "Use patches because pills upset your stomach? Painkillers in patches enter the blood through the skin and can weaken the stomach's protective barrier. One or two ordinary patches are low-risk, but take care with many patches, combining with oral painkillers, or patches designed to work throughout the body.",
+      "body": [
+        {
+          "kind": "text",
+          "text": "\"Painkiller pills upset my stomach, so I just use patches.\" As a doctor in outpatient clinics, I often hear this. You're looking after your stomach and doing what you can."
+        },
+        {
+          "kind": "text",
+          "text": "For people living with long-term back, shoulder or knee pain, patches are an easy and reassuring help. In many families, someone sticks them on Grandma's or Grandpa's back."
+        },
+        {
+          "kind": "text",
+          "text": "Here's the short answer: **if you use one or two ordinary patches a day, you needn't worry much about your stomach.** But **patches aren't free of stomach effects just because they go on the skin.** Depending on how you use them, they can put as much strain on your stomach as pills."
+        },
+        {
+          "kind": "text",
+          "text": "### Why can a patch upset your stomach?"
+        },
+        {
+          "kind": "text",
+          "text": "The painkiller in a patch passes from the skin where it's applied into tiny blood vessels and **enters your bloodstream.** It then travels around the body and reaches your stomach too."
+        },
+        {
+          "kind": "text",
+          "text": "The inside of your stomach has a **\"barrier\"** that protects it from strong stomach acid. While painkillers reduce pain and inflammation, they also reduce the substances that build this barrier. When the barrier weakens, the stomach can be irritated by its own acid, and in bad cases develop an ulcer."
+        },
+        {
+          "kind": "text",
+          "text": "Unlike pills, a patch **never touches your stomach directly.** But **its effect through the bloodstream happens just as it does with pills.**"
+        },
+        {
+          "kind": "text",
+          "text": "### What's the difference between pills and patches?"
+        },
+        {
+          "kind": "text",
+          "text": "With ordinary patches, the amount of medicine that enters the blood is much lower than with pills. So using one or two a day correctly is thought to put little strain on your stomach."
+        },
+        {
+          "kind": "text",
+          "text": "However, the level of medicine in your blood changes with **how many patches you use, how long you wear them and what type they are.**"
+        },
+        {
+          "kind": "text",
+          "text": "- Thin, skin-colored **tapes** are generally said to be absorbed more easily than thick, white **poultice-type** patches\n- The more patches you use, and the longer you keep them on, the more medicine enters your body"
+        },
+        {
+          "kind": "text",
+          "text": "### Three situations to be especially careful about"
+        },
+        {
+          "kind": "text",
+          "text": "**1. Using many patches**"
+        },
+        {
+          "kind": "text",
+          "text": "Two on your back, one on each knee, another on your shoulder… Even if each patch delivers only a little, **the total entering your body adds up.** The same applies if you combine patches from a clinic with ones you've bought yourself."
+        },
+        {
+          "kind": "text",
+          "text": "**2. Combining patches with painkiller pills**"
+        },
+        {
+          "kind": "text",
+          "text": "If you wear patches and also take painkiller pills, the same kind of ingredient doubles up. **Cold remedies and headache pills can also contain the same type of painkiller.** If you get medicine from other clinics or pharmacies, be sure to mention it."
+        },
+        {
+          "kind": "text",
+          "text": "**3. Using patches designed to work throughout the body**"
+        },
+        {
+          "kind": "text",
+          "text": "Some patches are **made to be absorbed through the skin and act throughout the body.**"
+        },
+        {
+          "kind": "text",
+          "text": "- With esflurbiprofen tape, **two patches bring the level of medicine in the body to about the same as a standard dose of the pill,** so it's limited to two a day\n- With the systemic type of diclofenac tape, **three patches** reach about the same level as a standard oral dose"
+        },
+        {
+          "kind": "text",
+          "text": "With these patches, using other painkillers (pills or patches) at the same time is to be avoided as far as possible."
+        },
+        {
+          "kind": "text",
+          "text": "### People who should take extra care"
+        },
+        {
+          "kind": "text",
+          "text": "- People aged 70 or over\n- People who have had a stomach or duodenal ulcer\n- People taking blood thinners (antiplatelet or anticoagulant drugs) or steroids\n- People who have been told their kidney function is reduced"
+        },
+        {
+          "kind": "text",
+          "text": "And **pain in the upper abdomen, a heavy stomach, black tarry stools, or lightheadedness** can be signs of bleeding in the stomach. Remove the patches and see a doctor promptly."
+        },
+        {
+          "kind": "text",
+          "text": "### Before adding another patch, please ask"
+        },
+        {
+          "kind": "text",
+          "text": "Used correctly, patches are a very convenient medicine. That's exactly why you shouldn't add \"just one more because it hurts\" on your own."
+        },
+        {
+          "kind": "text",
+          "text": "- Know the name of the patch you use and how many you use a day\n- Tell a doctor or pharmacist when you use leftover patches, or store-bought patches or painkillers\n- Keep all your medicines in a single medication notebook"
+        },
+        {
+          "kind": "text",
+          "text": "If anything concerns you, please feel free to ask your regular doctor or pharmacy (after we open, you're welcome to ask us in the exam room too). Let's think together about ways to live well with your pain."
+        },
+        {
+          "kind": "text",
+          "text": "*This article provides general information and is not an individual diagnosis or treatment."
+        }
+      ]
+    },
+    "related": [
+      {
+        "slug": "sougou-kanyaku-nemuke",
+        "ja": "残っていた風邪薬を飲んだら、猛烈に眠くなった？〜「総合感冒薬」の中身と、眠気の本当の理由〜",
+        "en": "Took some leftover cold medicine and got overwhelmingly sleepy? — what's inside a combination cold medicine, and the real reason for the drowsiness"
+      },
+      {
+        "slug": "senna-choukirenyou",
+        "ja": "その便秘薬、飲む量が増えていませんか？——センナを毎日続けないほうがよい理由",
+        "en": "Is your laxative dose creeping up? Why senna isn't meant for every day"
+      },
+      {
+        "slug": "taiju-yori-condition",
+        "ja": "体重計の数字に、一喜一憂していませんか？——体重より「体の調子」で考える、姿勢・筋力・日々の動き",
+        "en": "Riding the ups and downs of the scale? Think in terms of how your body feels — posture, strength and everyday movement"
+      }
     ],
     "upcoming": [
       {
-        "slug": "supplement-mae-kihon",
-        "ja": "サプリを飲む前に、見直したい3つの土台——「睡眠・食事・軽い動き」",
-        "en": "Before you reach for supplements: three foundations to check first — sleep, meals and light movement"
+        "slug": "obaachan-chie-itami",
+        "ja": "里芋湿布、キャベツの葉、しゃっくり止め——体の痛みの「おばあちゃんの知恵」を医師が確かめました",
+        "en": "Taro compresses, cabbage leaves, hiccup tricks — a doctor checks grandma's remedies for aches and pains"
+      }
+    ]
+  },
+  {
+    "slug": "obaachan-chie-kaze",
+    "date": "2026.12.09",
+    "cover": "/blog/obaachan-chie-kaze.jpg",
+    "coverVersion": "88693ec5",
+    "coverWidth": 1600,
+    "coverHeight": 900,
+    "sources": [
+      {
+        "label": "厚生労働省「ハチミツを与えるのは1歳を過ぎてから。」",
+        "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000161461.html"
       },
       {
-        "slug": "shippu-i-arenai",
-        "ja": "「貼り薬だから安心」は本当？——湿布で胃が悪くなる理由と、正しい使い方",
-        "en": "Is a pain patch always safe? Why patches can upset your stomach, and how to use them properly"
+        "label": "Oduwole O, et al. Honey for acute cough in children. Cochrane Database Syst Rev. 2018",
+        "url": "https://doi.org/10.1002/14651858.CD007094.pub5"
+      },
+      {
+        "label": "厚生労働省「健康に配慮した飲酒に関するガイドライン」（飲酒ガイドライン作成検討会）",
+        "url": "https://www.mhlw.go.jp/stf/newpage_37908.html"
+      }
+    ],
+    "ja": {
+      "category": "健康・予防の話",
+      "subcategory": "感染症・ワクチン",
+      "title": "はちみつ大根、焼きネギ、卵酒——風邪のときの「おばあちゃんの知恵」を医師が確かめました",
+      "excerpt": "はちみつ大根も卵酒も、薬のない時代に生まれた立派な工夫です。ただ、1つだけ「1歳未満には絶対にだめ」があります。",
+      "seoTitle": "風邪の民間療法を医師が検証｜はちみつ大根・ネギ・お茶うがい・卵酒・しょうが湯・れんこん",
+      "seoDescription": "はちみつ大根、焼きネギを首に巻く、お茶うがい、きんかん、しょうが湯・卵酒・くず湯、れんこんの汁。風邪のときのおばあちゃんの知恵の理にかなった点と、1歳未満のはちみつや卵酒のアルコールなど気をつけたい点を医師が解説します。",
+      "body": [
+        {
+          "kind": "text",
+          "text": "朝晩の冷えこみが強くなり、のどのイガイガやせきが気になる季節になりました。「風邪かな」と思ったとき、おばあちゃんが台所で作ってくれた温かい飲み物を思い出す方も多いのではないでしょうか。"
+        },
+        {
+          "kind": "text",
+          "text": "検査の機械も、よく効く薬もなかった時代に、人の体をよく見て、身近な食べ物で楽にしてあげようとした知恵には、本当に頭が下がります。このシリーズでは、そうした知恵を今の医学の目で確かめ、★理にかなっている点と、▲気をつけてほしい点を、正直にお伝えしていきます。"
+        },
+        {
+          "kind": "text",
+          "text": "### はちみつ大根・はちみつレモン"
+        },
+        {
+          "kind": "text",
+          "text": "★はちみつには、のどの表面をおおって、ひりひりした痛みやせきをやわらげる働きがあります。子どものせきについて多くの研究をまとめた報告でも、はちみつは「何もしないより、せきをやわらげるかもしれない」とされています。大根から出るとろりとした汁も、のどを潤してくれます。"
+        },
+        {
+          "kind": "text",
+          "text": "▲**1歳未満の赤ちゃんには、はちみつを絶対に与えないでください。**はちみつにはボツリヌス菌という菌がまじっていることがあり、腸がまだ育っていない赤ちゃんでは重い病気（乳児ボツリヌス症）を起こすことがあります。加熱しても防げません。また、はちみつは糖分が多いので、糖尿病のある方は量に気をつけましょう。"
+        },
+        {
+          "kind": "text",
+          "text": "### 焼いたネギを首に巻く"
+        },
+        {
+          "kind": "text",
+          "text": "★首を温めると、気持ちがほっとして、体を休める準備が整います。ネギのツンとした香りで、鼻の通りがよくなったように感じる方もいます。"
+        },
+        {
+          "kind": "text",
+          "text": "▲ネギの香り成分（アリシンの仲間）に菌をやっつける性質があるのは確かですが、首に巻いても、皮ふからのどの奥まで届くわけではありません。焼きたてを巻くとやけどのおそれがあり、肌の弱い方はかぶれることもあります。人肌くらいまで冷まして、布で包んで使いましょう。"
+        },
+        {
+          "kind": "text",
+          "text": "### 番茶・緑茶でうがい"
+        },
+        {
+          "kind": "text",
+          "text": "★お茶の渋みのもとであるカテキン（ポリフェノールの一種）には、試験管の中で、菌やウイルスの働きを弱める性質があります。お茶でうがいをすると、のどが潤い、すっきりします。"
+        },
+        {
+          "kind": "text",
+          "text": "▲ただ、お茶うがいで風邪をどれだけ防げるかは、研究の結果が分かれています。お茶にこだわるより、こまめな手洗いと、のどを乾かさないことのほうが大切です。"
+        },
+        {
+          "kind": "text",
+          "text": "### きんかんの甘露煮"
+        },
+        {
+          "kind": "text",
+          "text": "★きんかんは皮ごと食べられるので、皮に多いビタミンCや香りの成分をまるごととれます。甘く煮たものは、のどにやさしく、食欲のないときにも口にしやすい工夫です。"
+        },
+        {
+          "kind": "text",
+          "text": "▲甘露煮は砂糖をたっぷり使います。薬ではないので、「たくさん食べれば早く治る」わけではありません。"
+        },
+        {
+          "kind": "text",
+          "text": "### しょうが湯・卵酒・くず湯"
+        },
+        {
+          "kind": "text",
+          "text": "★温かい飲み物は、水分とエネルギーを同時にとれる、理にかなった方法です。しょうがの辛み成分は体がぽかぽかする感覚をもたらし、くず湯は消化がよく、弱った胃腸にもやさしい飲み物です。"
+        },
+        {
+          "kind": "text",
+          "text": "▲**卵酒は、ぜひ見直してほしい知恵です。**アルコールは一時的に体を温めたように感じさせますが、実際には熱を体の外へ逃がし、尿を増やして体の水分を奪います。眠りも浅くなりやすく、体を休めたい風邪のときには逆効果になりがちです。加熱しても、アルコールは完全には飛びません。子ども、妊娠中の方、風邪薬を飲んでいる方は飲まないでください。"
+        },
+        {
+          "kind": "text",
+          "text": "また、「汗をかけば治る」と厚着をしすぎるのも注意が必要です。特に高い熱の子どもやご高齢の方は、汗で水分を失い、脱水になることがあります。"
+        },
+        {
+          "kind": "text",
+          "text": "### れんこんの絞り汁"
+        },
+        {
+          "kind": "text",
+          "text": "★温めたれんこんの汁は、とろみがあってのどを潤します。れんこんの渋み（タンニン）には、粘膜を引きしめる性質があるといわれてきました。"
+        },
+        {
+          "kind": "text",
+          "text": "▲ただ、せきを止める効果は、まだはっきり確かめられていません。生のままより、温めて飲むほうが安心です。"
+        },
+        {
+          "kind": "text",
+          "text": "### おばあちゃんの知恵と、上手に付き合うために"
+        },
+        {
+          "kind": "text",
+          "text": "これらの知恵の多くは、「温める・潤す・水分と栄養をとる・休む」という、風邪を治す基本にかなっています。そのうえで、次のようなときは、知恵だけで様子を見すぎず、かかりつけ医などにご相談ください（開院後は当院へ）。"
+        },
+        {
+          "kind": "text",
+          "text": "- 38度以上の熱が3日以上続く、息が苦しい\n- 水分がとれない、尿がほとんど出ない\n- せきが2週間以上続く\n- 赤ちゃんやご高齢の方で、ぐったりしている"
+        }
+      ]
+    },
+    "en": {
+      "category": "Health and prevention",
+      "subcategory": "Infections & vaccines",
+      "title": "Honey-soaked radish, roasted leeks, egg sake — a doctor checks grandma's cold remedies",
+      "excerpt": "Honey radish and egg sake were clever ideas from a time without medicine. But one of them must never be given to babies under one.",
+      "seoTitle": "Japanese folk remedies for colds, checked by a doctor: honey radish, leeks, tea gargling, egg sake",
+      "seoDescription": "Honey-soaked radish, roasted leeks around the neck, tea gargling, kumquats, ginger drinks, egg sake and lotus root juice: a doctor explains what grandma got right, and what to watch out for, such as honey for babies and alcohol in egg sake.",
+      "body": [
+        {
+          "kind": "text",
+          "text": "As the mornings and evenings grow colder, it's the season when a scratchy throat and a cough start to bother us. When you think \"I might be coming down with a cold,\" many of you may remember a warm drink grandma made in the kitchen."
+        },
+        {
+          "kind": "text",
+          "text": "In a time with no testing equipment and few effective medicines, people watched the body closely and used everyday foods to bring comfort. That wisdom deserves real respect. In this series, I look at these remedies through the lens of today's medicine and share, honestly, ★what makes sense and ▲what to be careful about."
+        },
+        {
+          "kind": "text",
+          "text": "### Honey-soaked radish and honey lemon"
+        },
+        {
+          "kind": "text",
+          "text": "★Honey coats the throat and can ease soreness and coughing. A review that pooled many studies on children's coughs concluded that honey \"may relieve cough better than no treatment.\" The syrupy juice drawn out of the radish also soothes the throat."
+        },
+        {
+          "kind": "text",
+          "text": "▲**Never give honey to a baby under one year old.** Honey can contain *Clostridium botulinum*, a bacterium that can cause a serious illness (infant botulism) in babies whose gut is not yet mature. Heating does not prevent it. Honey is also high in sugar, so people with diabetes should watch the amount."
+        },
+        {
+          "kind": "text",
+          "text": "### Wrapping roasted leeks around the neck"
+        },
+        {
+          "kind": "text",
+          "text": "★Warming the neck feels comforting and helps the body settle down to rest. Some people also feel the sharp smell of leeks clears the nose."
+        },
+        {
+          "kind": "text",
+          "text": "▲Leeks' aroma compounds (relatives of allicin) do have antibacterial properties, but wrapping them around the neck does not deliver them through the skin to the back of the throat. Freshly roasted leeks can burn, and sensitive skin may react. Let them cool to skin temperature and wrap them in cloth."
+        },
+        {
+          "kind": "text",
+          "text": "### Gargling with green or roasted tea"
+        },
+        {
+          "kind": "text",
+          "text": "★Catechins, the polyphenols behind tea's bitterness, can weaken bacteria and viruses in laboratory tests. Gargling with tea also moistens and refreshes the throat."
+        },
+        {
+          "kind": "text",
+          "text": "▲How much tea gargling actually prevents colds, however, is unclear — studies disagree. Frequent hand washing and keeping the throat from drying out matter more than the tea itself."
+        },
+        {
+          "kind": "text",
+          "text": "### Kumquats simmered in syrup"
+        },
+        {
+          "kind": "text",
+          "text": "★Kumquats are eaten skin and all, so you get the vitamin C and aromatic compounds concentrated in the peel. Sweet simmered kumquats are gentle on the throat and easy to eat when your appetite is low."
+        },
+        {
+          "kind": "text",
+          "text": "▲They are made with plenty of sugar. They are not medicine, so eating more won't make you recover faster."
+        },
+        {
+          "kind": "text",
+          "text": "### Ginger drinks, egg sake and kuzu starch drink"
+        },
+        {
+          "kind": "text",
+          "text": "★Warm drinks are a sensible way to take in fluid and energy at the same time. Ginger's pungent compounds give a warming sensation, and kuzu drink is easy to digest and kind to an upset stomach."
+        },
+        {
+          "kind": "text",
+          "text": "▲**Egg sake is one remedy I'd really like you to reconsider.** Alcohol makes you feel warm for a while, but it actually releases heat from the body and increases urination, drawing water out of you. It also tends to make sleep shallower — the opposite of what you need when resting with a cold. Heating does not remove all the alcohol. Children, pregnant women, and anyone taking cold medicine should not drink it."
+        },
+        {
+          "kind": "text",
+          "text": "Also be careful with bundling up to \"sweat it out.\" Children with a high fever and older adults in particular can lose fluid through sweat and become dehydrated."
+        },
+        {
+          "kind": "text",
+          "text": "### Lotus root juice"
+        },
+        {
+          "kind": "text",
+          "text": "★Warm lotus root juice is thick and soothes the throat. The astringent tannins in lotus root have long been said to tighten mucous membranes."
+        },
+        {
+          "kind": "text",
+          "text": "▲However, its effect on stopping a cough has not been clearly confirmed. Drinking it warmed is safer than raw."
+        },
+        {
+          "kind": "text",
+          "text": "### Getting along well with grandma's wisdom"
+        },
+        {
+          "kind": "text",
+          "text": "Many of these remedies follow the basics of getting over a cold: keep warm, keep the throat moist, take in fluid and nourishment, and rest. Even so, please don't rely on them alone; talk to your family doctor (or to us, once we open) if:"
+        },
+        {
+          "kind": "text",
+          "text": "- You have a fever of 38°C or higher for three days or more, or you are short of breath\n- You can't keep fluids down, or you are barely passing urine\n- A cough lasts two weeks or longer\n- A baby or an older adult seems listless and limp"
+        }
+      ]
+    },
+    "related": [
+      {
+        "slug": "sougou-kanyaku-nemuke",
+        "ja": "残っていた風邪薬を飲んだら、猛烈に眠くなった？〜「総合感冒薬」の中身と、眠気の本当の理由〜",
+        "en": "Took some leftover cold medicine and got overwhelmingly sleepy? — what's inside a combination cold medicine, and the real reason for the drowsiness"
+      },
+      {
+        "slug": "samui-hanamizu",
+        "ja": "寒いと血管は縮むはずなのに、なぜ鼻水が出るの？〜鼻の中の「エアコン」と「結露」のお話〜",
+        "en": "If cold makes blood vessels narrow, why does your nose run in the cold? — The “air conditioner” and the “condensation” inside your nose"
+      }
+    ],
+    "upcoming": [
+      {
+        "slug": "obaachan-chie-ichou",
+        "ja": "梅干し、大根おろし、すりおろしりんご——お腹の不調の「おばあちゃんの知恵」を医師が確かめました",
+        "en": "Pickled plums, grated radish, grated apple — a doctor checks grandma's tummy remedies"
+      },
+      {
+        "slug": "obaachan-chie-yojo",
+        "ja": "朝の白湯、あずきカイロ、鼻血の止め方——毎日の養生の「おばあちゃんの知恵」を医師が確かめました",
+        "en": "Morning hot water, azuki bean warmers, stopping nosebleeds — a doctor checks grandma's everyday wisdom"
       }
     ]
   }
 ];
 
 export const generatedUpcoming: UpcomingPost[] = [
-  {
-    "slug": "supplement-mae-kihon",
-    "date": "2026.12.07",
-    "ja": {
-      "title": "サプリを飲む前に、見直したい3つの土台——「睡眠・食事・軽い動き」",
-      "excerpt": "サプリは悪者ではありません。ただ、土台があってこそ生きる道具です。",
-      "subcategory": "食事・運動"
-    },
-    "en": {
-      "title": "Before you reach for supplements: three foundations to check first — sleep, meals and light movement",
-      "excerpt": "Supplements aren't the villain. But they work best on a solid foundation.",
-      "subcategory": "Diet & exercise"
-    }
-  },
-  {
-    "slug": "shippu-i-arenai",
-    "date": "2026.12.08",
-    "ja": {
-      "title": "「貼り薬だから安心」は本当？——湿布で胃が悪くなる理由と、正しい使い方",
-      "excerpt": "胃に触れない湿布でも、胃が荒れることがあります。カギは「血液」です。",
-      "subcategory": "胃腸・消化器"
-    },
-    "en": {
-      "title": "Is a pain patch always safe? Why patches can upset your stomach, and how to use them properly",
-      "excerpt": "Even a patch that never touches your stomach can irritate it. The key is your bloodstream.",
-      "subcategory": "Stomach & digestion"
-    }
-  },
-  {
-    "slug": "obaachan-chie-kaze",
-    "date": "2026.12.09",
-    "ja": {
-      "title": "はちみつ大根、焼きネギ、卵酒——風邪のときの「おばあちゃんの知恵」を医師が確かめました",
-      "excerpt": "はちみつ大根も卵酒も、薬のない時代に生まれた立派な工夫です。ただ、1つだけ「1歳未満には絶対にだめ」があります。",
-      "subcategory": "感染症・ワクチン"
-    },
-    "en": {
-      "title": "Honey-soaked radish, roasted leeks, egg sake — a doctor checks grandma's cold remedies",
-      "excerpt": "Honey radish and egg sake were clever ideas from a time without medicine. But one of them must never be given to babies under one.",
-      "subcategory": "Infections & vaccines"
-    }
-  },
   {
     "slug": "obaachan-chie-ichou",
     "date": "2026.12.10",

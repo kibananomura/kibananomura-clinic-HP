@@ -132,7 +132,7 @@ export default function RecruitCheckClient() {
       <div className="mx-auto max-w-xl">
         {phase === "start" && (
           <section className="rounded-3xl bg-surface p-6 shadow-soft ring-1 ring-ink/10">
-            <p className="text-xs text-ink/60">木花のむら総合診療所　採用選考</p>
+            <p className="text-xs text-ink/60">木花のむら診療所　採用選考</p>
             <h1 className="mt-1 text-xl font-bold text-primary-dark">現場スタイル確認シート</h1>
             <p className="mt-2 text-[15px] leading-relaxed">
               お仕事の場面で、あなたがふだんどう動くかをうかがう選択式のシートです。面接の参考にします。

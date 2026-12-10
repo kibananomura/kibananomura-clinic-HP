@@ -361,7 +361,7 @@ export interface SiteDict {
 
 const ja: SiteDict = {
   common: {
-    toTop: "木花のむら総合診療所 トップへ",
+    toTop: "木花のむら診療所 トップへ",
     menuOpen: "メニューを開く",
     menuClose: "メニューを閉じる",
     langSwitch: "言語を切り替え",
@@ -422,7 +422,7 @@ const ja: SiteDict = {
   },
   mission: {
     eyebrow: "私たちの約束",
-    heading: "木花のむら総合診療所が目指すもの",
+    heading: "木花のむら診療所が目指すもの",
     cards: [
       {
         title: "ミッション（使命・存在意義）",
@@ -430,7 +430,7 @@ const ja: SiteDict = {
       },
       {
         title: "ビジョン（目指す地域の未来像）",
-        body: "「ふだんは病院の存在を忘れていられる」健やかな地域社会をつくる\n\n子どもから高齢者まで、この地域に暮らす家族みんなが体への不安から解き放たれ、今日という一日を思いきり楽しんでいる未来を目指します。\n急な体調不良や不安なときは真っ先に駆け込めて、元気を取り戻したら笑顔で医療の手を離れて歩んでいける——困ったときにまず頼っていただけて、患者さんの回復と自立をいちばん近くで応援する総合診療所であり続けます。",
+        body: "「ふだんは病院の存在を忘れていられる」健やかな地域社会をつくる\n\n子どもから高齢者まで、この地域に暮らす家族みんなが体への不安から解き放たれ、今日という一日を思いきり楽しんでいる未来を目指します。\n急な体調不良や不安なときは真っ先に駆け込めて、元気を取り戻したら笑顔で医療の手を離れて歩んでいける——困ったときにまず頼っていただけて、患者さんの回復と自立をいちばん近くで応援する診療所であり続けます。",
       },
       {
         title: "バリュー（日々の行動指針）",
@@ -438,7 +438,7 @@ const ja: SiteDict = {
       },
     ],
     visionQuote: "病気や痛みを忘れて暮らせる日常と、薬や通院に頼りすぎない健やかさを届ける。",
-    visionCaption: "── 木花のむら総合診療所　ミッション",
+    visionCaption: "── 木花のむら診療所　ミッション",
     purposeLabel: "パーパス（私たちの存在意義）",
     purpose: "「医療を忘れて暮らせる明日」を創る。",
     philosophyLabel: "すべての芯にある経営理念",
@@ -451,14 +451,14 @@ const ja: SiteDict = {
     navLabel: "当院の想い",
     eyebrow: "当院の想い",
     heading: "なぜ、この診療所をつくるのか",
-    intro: "木花のむら総合診療所が、どんな思いで開院の準備をしているのか。いちばん大切にしている「なぜ」からお伝えします。",
+    intro: "木花のむら診療所が、どんな思いで開院の準備をしているのか。いちばん大切にしている「なぜ」からお伝えします。",
     bandLabel: "私たちのパーパス（存在意義）",
     bandLink: "当院の想いを読む →",
     whyHeading: "「医療を忘れて暮らせる明日」とは",
     whyBody: [
       "医療の役目は、検査を重ね、お薬を出し続けることだけではないと考えています。病気や痛みのことを忘れて、仕事や子育て、趣味を思いきり楽しめる毎日。そのお手伝いをすることが、私たちの目指すことです。",
       "とはいえ、お薬や通院が欠かせない方もいらっしゃいます。「医療を忘れて暮らせる」とは、治療をやめることではありません。必要な治療は続けながら、病気に暮らしを邪魔させないこと。そのために、一人ひとりに合った方法を一緒に考えます。",
-      "診療所を出たあとは、いつもの毎日を思いきり楽しんでいただく。そして何かあったときには、「あそこに木花のむら総合診療所があるから安心」と思っていただける。道や公園のように、地域の景色の一部として、いつもそこにある存在になりたいと考えています。すべての芯にある経営理念には、その思いを込めました。",
+      "診療所を出たあとは、いつもの毎日を思いきり楽しんでいただく。そして何かあったときには、「あそこに木花のむら診療所があるから安心」と思っていただける。道や公園のように、地域の景色の一部として、いつもそこにある存在になりたいと考えています。すべての芯にある経営理念には、その思いを込めました。",
     ],
     layersHeading: "私たちが大切にしていること",
     linksHeading: "あわせて読む",
@@ -493,11 +493,11 @@ const ja: SiteDict = {
     eyebrow: "院長あいさつ",
     greetingTitle: "目指すのは、病気や痛みを忘れて暮らせる毎日。\nそして、薬や通院に頼りすぎない健やかな体づくりです。",
     greetingLead: [
-      "こんにちは。木花のむら総合診療所 院長の野村です。",
+      "こんにちは。木花のむら診療所 院長の野村です。",
       "医師としての日々の中で、私がうれしく思う瞬間があります。",
       "それは、患者さんが痛みや不調のことを忘れて、旅行や趣味を思いきり楽しめるようになっていく姿に触れられるとき。そして、生活習慣を少しずつ見直された方と、検査の結果を一緒に確かめながら、お薬の量を見直す相談ができる瞬間です。",
       "医療の役目は、検査を重ね、漫然とお薬を処方し続けることではありません。本来の目的は、みなさんが病気の不安や体の不調を気にせず、木花の自然や日々の暮らしを思いきり楽しんでいただくことです。",
-      "当院が内科・外科・小児科を掲げる総合診療所として、大切にしている姿勢があります。",
+      "当院が内科・外科・小児科を掲げる診療所として、大切にしている姿勢があります。",
     ],
     greetingDepts: [
       { label: "小児科", text: "子どもの頃からの健やかな体づくりと習慣を支えること。" },
@@ -509,7 +509,7 @@ const ja: SiteDict = {
       "そして元気を取り戻したら、病院のことなど忘れて、おいしいものを食べ、大切な人と笑い合ってください。",
       "「困ったときはまっ先に頼れて、普段は患者さんの自立した暮らしをそっと見守る診療所」として、木花のみなさまと共に歩んでまいります。",
     ],
-    signatureOrg: "木花のむら総合診療所",
+    signatureOrg: "木花のむら診療所",
     signatureRole: "院長",
     profileHeading: "院長プロフィール",
     roleLabel: "院長",
@@ -521,10 +521,10 @@ const ja: SiteDict = {
     storyMore: "院長ブログでキャリアの話を読む",
     storyMoreHref: "/blog/kara-no-michi",
     photoNote: "※ 写真は開院準備中（イメージ）",
-    portraitAria: "木花のむら総合診療所 院長 野村信介",
+    portraitAria: "木花のむら診療所 院長 野村信介",
     page: {
       eyebrow: "院長紹介",
-      lead: "宮崎市熊野（木花）に2027年10月1日開院予定の「木花のむら総合診療所」院長、野村信介（のむら しんすけ）です。外科・消化器外科の専門医として、救急・災害医療から大学病院、地域の病院まで、さまざまな現場で患者さんと向き合ってきました。",
+      lead: "宮崎市熊野（木花）に2027年10月1日開院予定の「木花のむら診療所」院長、野村信介（のむら しんすけ）です。外科・消化器外科の専門医として、救急・災害医療から大学病院、地域の病院まで、さまざまな現場で患者さんと向き合ってきました。",
       careerHeading: "これまでの歩み",
       career: [
         { when: "千葉県出身", text: "慶應義塾高校を卒業後、1年間の浪人を経て、防衛医科大学校に入校" },
@@ -538,7 +538,7 @@ const ja: SiteDict = {
         { when: "", text: "宮崎大学 助教（臨床・教育・研究）" },
         { when: "", text: "県立日南病院 外科医長" },
         { when: "", text: "都城のクリニックで、一般内科としてプライマリーケアに携わる" },
-        { when: "2027年10月", text: "木花のむら総合診療所を開院予定" },
+        { when: "2027年10月", text: "木花のむら診療所を開院予定" },
       ],
       careerNote: "くわしくは、院長ブログ「外科医から開業医へ」に書いています。",
       readHeading: "院長の思いを読む",
@@ -756,7 +756,7 @@ const ja: SiteDict = {
   access: {
     eyebrow: "アクセス",
     heading: "通いやすい場所で、お待ちしています。",
-    mapTitle: "木花のむら総合診療所 開院予定地",
+    mapTitle: "木花のむら診療所 開院予定地",
     mapSub: "〒889-2151 宮崎県宮崎市熊野5233-2",
     mapUrl: "https://maps.google.com/maps?q=%E5%AE%AE%E5%B4%8E%E7%9C%8C%E5%AE%AE%E5%B4%8E%E5%B8%82%E7%86%8A%E9%87%8E5233-2",
     mapEmbed:
@@ -794,7 +794,7 @@ const ja: SiteDict = {
   },
   footer: {
     tagline:
-      "宮崎市熊野の木花のむら総合診療所。内科・外科・小児科を中心に、よろず相談所のように気軽に立ち寄れる場所を目指しています。宮崎市南部（木花・清武・青島・本郷・赤江・田野）の皆さまのかかりつけ医として。",
+      "宮崎市熊野の木花のむら診療所。内科・外科・小児科を中心に、よろず相談所のように気軽に立ち寄れる場所を目指しています。宮崎市南部（木花・清武・青島・本郷・赤江・田野）の皆さまのかかりつけ医として。",
     badge: "2027年10月1日 開院予定 ／ 建設準備中",
     menuHeading: "メニュー",
     deptHeading: "診療科・所在地",
@@ -823,7 +823,7 @@ const ja: SiteDict = {
     eyebrow: "プライバシーポリシー",
     heading: "プライバシーポリシー",
     intro:
-      "木花のむら総合診療所（以下「当院」といいます）は、患者さんをはじめとする皆さまの個人情報を適切に保護することを重要な責務と考え、関係法令およびガイドラインを遵守し、以下の方針に基づいて個人情報を取り扱います。",
+      "木花のむら診療所（以下「当院」といいます）は、患者さんをはじめとする皆さまの個人情報を適切に保護することを重要な責務と考え、関係法令およびガイドラインを遵守し、以下の方針に基づいて個人情報を取り扱います。",
     sections: [
       {
         title: "1. 個人情報の取得について",
@@ -954,7 +954,7 @@ const ja: SiteDict = {
         date: "2026.06",
         tag: "お知らせ",
         title: "公式ホームページを公開しました",
-        body: "木花のむら総合診療所の公式サイトを公開しました。開院（2027年10月1日予定）に向けて、診療内容やアクセスなどの情報を順次お届けしてまいります。",
+        body: "木花のむら診療所の公式サイトを公開しました。開院（2027年10月1日予定）に向けて、診療内容やアクセスなどの情報を順次お届けしてまいります。",
       },
       {
         date: "2026.06",
@@ -1180,7 +1180,7 @@ const ja: SiteDict = {
     eyebrow: "診療内容のご案内",
     heading: "各診療科の詳しい診療内容",
     intro:
-      "木花のむら総合診療所は内科・外科・小児科を中心に、地域のかかりつけ診療所として幅広い診療を行います。「何科に行けばいいか分からない」という場合も、まずはお気軽にご相談ください。",
+      "木花のむら診療所は内科・外科・小児科を中心に、地域のかかりつけ診療所として幅広い診療を行います。「何科に行けばいいか分からない」という場合も、まずはお気軽にご相談ください。",
     deptDescs: [
       "生活習慣病の長期管理から急性症状・消化器の不調・アレルギー疾患まで総合的に対応します。CT・胃カメラ・エコー・FeNO測定などを院内で行い、その日のうちに結果をお伝えできる場合があります。",
       "外科専門医（消化器外科専門医）が担当します。傷・やけどの処置から粉瘤・脂肪腫などの日帰り小手術・巻き爪の処置まで対応。外科的な判断が必要な腹部症状にも CT・エコーを用いて対応します。",
@@ -1248,7 +1248,7 @@ const ja: SiteDict = {
   firstVisit: {
     eyebrow: "はじめての方へ",
     heading: "初診・受診の流れ",
-    intro: "はじめて木花のむら総合診療所を受診される方へ、診察の流れや持ち物をご案内します。「これくらいで受診していいのかな？」と思ったときも、どうぞお気軽にお越しください。",
+    intro: "はじめて木花のむら診療所を受診される方へ、診察の流れや持ち物をご案内します。「これくらいで受診していいのかな？」と思ったときも、どうぞお気軽にお越しください。",
     steps: [
       { num: "01", title: "ご予約（開院後）", body: "電話・Web・LINEにてご予約いただけます（開院後に受付開始）。当日のご来院も受け付けます。**予約優先制**のため、事前予約をお勧めします。ご予約のキャンセル・変更は、**今後設定する当院の電話番号**におかけください（電話番号は決まり次第お知らせします）。" },
       { num: "02", title: "来院・受付", body: "受付にてマイナ保険証（または資格確認書）・お薬手帳をご提示ください。Web問診システム（スマートフォン対応）で事前に症状をご入力いただくこともできますし、ご来院時に直接ご入力いただいても構いません。__検査の有無や診察の準備状況により、お呼びする順番が受付順と前後することがあります__。あらかじめご了承ください。Web問診や予約システムなどの医療DXを活用し、待ち時間をできる限り短くできるよう努めます。" },
@@ -1314,7 +1314,7 @@ const ja: SiteDict = {
     heading: "特定商取引法に基づく表記",
     intro: "自費診療サービスの提供に関する特定商取引法に基づく表記です。",
     items: [
-      { label: "販売業者", value: "木花のむら総合診療所（開院準備中）" },
+      { label: "販売業者", value: "木花のむら診療所（開院準備中）" },
       { label: "運営責任者", value: "野村 信介（院長）" },
       { label: "所在地", value: "〒889-2151 宮崎県宮崎市熊野5233-2" },
       { label: "電話番号", value: "開院後に公開予定" },
@@ -1343,7 +1343,7 @@ const ja: SiteDict = {
 
 const en: SiteDict = {
   common: {
-    toTop: "Back to Kibana Nomura General Medicine Clinic home",
+    toTop: "Back to Kibana Nomura Clinic home",
     menuOpen: "Open menu",
     menuClose: "Close menu",
     langSwitch: "Switch language",
@@ -1368,7 +1368,7 @@ const en: SiteDict = {
     close: "Dismiss notice",
   },
   hero: {
-    eyebrow: "Kumano, Miyazaki ｜ Kibana Nomura General Medicine Clinic ｜ An all-purpose consultation spot",
+    eyebrow: "Kumano, Miyazaki ｜ Kibana Nomura Clinic ｜ An all-purpose consultation spot",
     titleLines: [
       ["From children to seniors,"],
       ["a family clinic that supports"],
@@ -1403,7 +1403,7 @@ const en: SiteDict = {
   },
   mission: {
     eyebrow: "Our Promise",
-    heading: "What Kibana Nomura General Medicine Clinic stands for",
+    heading: "What Kibana Nomura Clinic stands for",
     cards: [
       {
         title: "Mission",
@@ -1411,7 +1411,7 @@ const en: SiteDict = {
       },
       {
         title: "Vision",
-        body: "Building a healthy community where people can usually forget the clinic is even there.\n\nWe aim for a future where whole families in this community, from children to older adults, are freed from worries about their bodies and enjoy each day to the full.\nA place you can run to first when you suddenly feel unwell or worried, and then step away from with a smile once you're well again — we will keep being a general medicine clinic you can turn to first when you're in trouble, cheering on your recovery and independence from close by.",
+        body: "Building a healthy community where people can usually forget the clinic is even there.\n\nWe aim for a future where whole families in this community, from children to older adults, are freed from worries about their bodies and enjoy each day to the full.\nA place you can run to first when you suddenly feel unwell or worried, and then step away from with a smile once you're well again — we will keep being a clinic you can turn to first when you're in trouble, cheering on your recovery and independence from close by.",
       },
       {
         title: "Values",
@@ -1419,7 +1419,7 @@ const en: SiteDict = {
       },
     ],
     visionQuote: "To deliver everyday lives where you can forget about illness and pain, and a healthiness that doesn't rely too heavily on medication or clinic visits.",
-    visionCaption: "── Kibana Nomura General Medicine Clinic Mission",
+    visionCaption: "── Kibana Nomura Clinic Mission",
     purposeLabel: "Our purpose",
     purpose: "To create a tomorrow where you can live your life without thinking about medical care.",
     philosophyLabel: "The philosophy at the heart of everything",
@@ -1432,14 +1432,14 @@ const en: SiteDict = {
     navLabel: "Our Purpose",
     eyebrow: "Our Purpose",
     heading: "Why we are building this clinic",
-    intro: "What drives Kibana Nomura General Medicine Clinic as we prepare to open? We'd like to start with the \"why\" that matters most to us.",
+    intro: "What drives Kibana Nomura Clinic as we prepare to open? We'd like to start with the \"why\" that matters most to us.",
     bandLabel: "Our purpose",
     bandLink: "Read about our purpose →",
     whyHeading: "What we mean by \"a tomorrow where you can live without thinking about medical care\"",
     whyBody: [
       "We believe the role of medicine is not only to repeat tests and keep prescribing. Our aim is to help you enjoy days when you can forget about illness and pain and throw yourself into work, parenting and hobbies.",
       "Some people do need ongoing medication and visits. \"Forgetting about medical care\" does not mean stopping treatment. It means continuing the care you need while not letting illness get in the way of your life, and working out together the approach that suits you.",
-      "Once you leave the clinic, we want you to enjoy your everyday life to the full. And when something happens, we want you to feel, \"It's all right — Kibana Nomura General Medicine Clinic is right there.\" Like a road or a park, we hope to become part of the local landscape, always there when you need it. That is the thought behind the philosophy at the heart of everything we do.",
+      "Once you leave the clinic, we want you to enjoy your everyday life to the full. And when something happens, we want you to feel, \"It's all right — Kibana Nomura Clinic is right there.\" Like a road or a park, we hope to become part of the local landscape, always there when you need it. That is the thought behind the philosophy at the heart of everything we do.",
     ],
     layersHeading: "What we value",
     linksHeading: "Read more",
@@ -1474,11 +1474,11 @@ const en: SiteDict = {
     eyebrow: "A word from the director",
     greetingTitle: "What we aim for is everyday life where you can forget about illness and pain —\nand a healthy body that doesn't rely too heavily on medication or clinic visits.",
     greetingLead: [
-      "Hello. I'm Dr. Nomura, director of Kibana Nomura General Medicine Clinic.",
+      "Hello. I'm Dr. Nomura, director of Kibana Nomura Clinic.",
       "In my days as a doctor, there are moments that make me glad.",
       "One is when I see patients forgetting about their pain and discomfort and coming to enjoy travel and hobbies to the full. Another is when someone who has gradually changed their habits and I check their test results together and can talk about reviewing their medication.",
       "The role of medicine isn't to keep ordering tests and prescribing medication out of habit. Its real purpose is to let you enjoy Kibana's nature and your daily life to the full, without worrying about illness or how your body feels.",
-      "As a general medicine clinic offering internal medicine, surgery and pediatrics, there's an approach we hold dear.",
+      "As a clinic offering internal medicine, surgery and pediatrics, there's an approach we hold dear.",
     ],
     greetingDepts: [
       { label: "Pediatrics", text: "Supporting a healthy body and healthy habits from childhood." },
@@ -1490,7 +1490,7 @@ const en: SiteDict = {
       "And once you're well again, forget all about the clinic — enjoy good food and share laughs with the people you love.",
       "As “a clinic you can turn to first when you're in trouble, and that quietly watches over your independent life the rest of the time,” we'll walk alongside everyone in Kibana.",
     ],
-    signatureOrg: "Kibana Nomura General Medicine Clinic",
+    signatureOrg: "Kibana Nomura Clinic",
     signatureRole: "Director",
     profileHeading: "Director's profile",
     roleLabel: "Director",
@@ -1507,10 +1507,10 @@ const en: SiteDict = {
     storyMore: "Read more about my career on the blog",
     storyMoreHref: "/blog/kara-no-michi",
     photoNote: "* Photo coming soon (image)",
-    portraitAria: "Dr. Shinsuke Nomura, Director of Kibana Nomura General Medicine Clinic",
+    portraitAria: "Dr. Shinsuke Nomura, Director of Kibana Nomura Clinic",
     page: {
       eyebrow: "About the director",
-      lead: "I'm Dr. Shinsuke Nomura, director of Kibana Nomura General Medicine Clinic, opening on October 1, 2027 in Kumano (Kibana), Miyazaki City. As a board-certified surgeon and gastroenterological surgeon, I have cared for patients in many settings — from emergency and disaster medicine to university hospitals and community hospitals.",
+      lead: "I'm Dr. Shinsuke Nomura, director of Kibana Nomura Clinic, opening on October 1, 2027 in Kumano (Kibana), Miyazaki City. As a board-certified surgeon and gastroenterological surgeon, I have cared for patients in many settings — from emergency and disaster medicine to university hospitals and community hospitals.",
       careerHeading: "My career",
       career: [
         { when: "Chiba Prefecture", text: "After graduating from Keio Senior High School and a year of exam preparation, entered the National Defense Medical College" },
@@ -1524,7 +1524,7 @@ const en: SiteDict = {
         { when: "", text: "Assistant Professor, University of Miyazaki (clinical care, teaching and research)" },
         { when: "", text: "Chief Surgeon, Miyazaki Prefectural Nichinan Hospital" },
         { when: "", text: "Primary care in general internal medicine at a clinic in Miyakonojo" },
-        { when: "October 2027", text: "Opening Kibana Nomura General Medicine Clinic" },
+        { when: "October 2027", text: "Opening Kibana Nomura Clinic" },
       ],
       careerNote: "I write about this in more detail in the director's blog, “From surgeon to clinic director.”",
       readHeading: "Read more from the director",
@@ -1742,7 +1742,7 @@ const en: SiteDict = {
   access: {
     eyebrow: "Access",
     heading: "Easy to reach, here for you.",
-    mapTitle: "Planned location of Kibana Nomura General Medicine Clinic",
+    mapTitle: "Planned location of Kibana Nomura Clinic",
     mapSub: "5233-2 Kumano, Miyazaki City 889-2151, Japan",
     mapUrl: "https://maps.google.com/maps?q=%E5%AE%AE%E5%B4%8E%E7%9C%8C%E5%AE%AE%E5%B4%8E%E5%B8%82%E7%86%8A%E9%87%8E5233-2",
     mapEmbed:
@@ -1780,7 +1780,7 @@ const en: SiteDict = {
   },
   footer: {
     tagline:
-      "Kibana Nomura General Medicine Clinic in Kumano, Miyazaki. Centered on internal medicine, surgery and pediatrics. An all-purpose consultation spot you can drop by with ease. Serving southern Miyazaki City — Kibana, Kiyotake, Aoshima, Hongo, Akae and Tano.",
+      "Kibana Nomura Clinic in Kumano, Miyazaki. Centered on internal medicine, surgery and pediatrics. An all-purpose consultation spot you can drop by with ease. Serving southern Miyazaki City — Kibana, Kiyotake, Aoshima, Hongo, Akae and Tano.",
     badge: "Opening October 2027 / Under construction",
     menuHeading: "Menu",
     deptHeading: "Departments & Location",
@@ -1809,7 +1809,7 @@ const en: SiteDict = {
     eyebrow: "Privacy Policy",
     heading: "Privacy Policy",
     intro:
-      "Kibana Nomura General Medicine Clinic (\"the Clinic\") regards the proper protection of the personal information of patients and others as an important responsibility, and handles personal information in accordance with applicable laws and guidelines under the following policy.",
+      "Kibana Nomura Clinic (\"the Clinic\") regards the proper protection of the personal information of patients and others as an important responsibility, and handles personal information in accordance with applicable laws and guidelines under the following policy.",
     sections: [
       {
         title: "1. Collection of personal information",
@@ -2141,7 +2141,7 @@ const en: SiteDict = {
     eyebrow: "Our Services",
     heading: "Detailed services by department",
     intro:
-      "Kibana Nomura General Medicine Clinic is centered on internal medicine, surgery and pediatrics, so you can rely on us as your family clinic. If you're unsure which department you need, please don't hesitate to ask.",
+      "Kibana Nomura Clinic is centered on internal medicine, surgery and pediatrics, so you can rely on us as your family clinic. If you're unsure which department you need, please don't hesitate to ask.",
     deptDescs: [
       "We cover everything from chronic disease management to acute symptoms, digestive issues and allergic conditions. Tests including CT, gastroscopy, ultrasound and FeNO are available in-house, and in many cases results can be shared the same day.",
       "Our board-certified surgeon (gastroenterological surgery) handles wound and burn care, day-surgery for cysts and lipomas, ingrown nail treatment and more. Abdominal symptoms requiring surgical assessment are also handled with CT and ultrasound on-site.",
@@ -2275,7 +2275,7 @@ const en: SiteDict = {
     heading: "Specified Commercial Transactions Act disclosure",
     intro: "Disclosure required by Japan's Specified Commercial Transactions Act for self-pay medical services.",
     items: [
-      { label: "Business operator", value: "Kibana Nomura General Medicine Clinic (under construction)" },
+      { label: "Business operator", value: "Kibana Nomura Clinic (under construction)" },
       { label: "Director", value: "Dr. Shinsuke Nomura" },
       { label: "Address", value: "5233-2 Kumano, Miyazaki City, Miyazaki 889-2151, Japan" },
       { label: "Phone", value: "To be published after opening" },

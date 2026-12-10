@@ -27,7 +27,7 @@ excerpt_en: “It's not bad enough for the hospital, but I just feel kind of hea
 
 「これくらいで病院に行っていいのかな」とためらう気持ちは、よく分かります。でも、その小さな違和感に一番早く気づけるのは、ご本人以外にいません。マイナス0.5のうちに声をかけていただくことが、結果として一番の近道になることも少なくないのです。
 
-木花のむら総合診療所は、そんな小さな違和感を気軽に話しに来ていただける場所でありたいと思っています。開院まで、もうしばらくお時間をいただきますが、準備の様子はこれからも少しずつお伝えしてまいります。
+木花のむら診療所は、そんな小さな違和感を気軽に話しに来ていただける場所でありたいと思っています。開院まで、もうしばらくお時間をいただきますが、準備の様子はこれからも少しずつお伝えしてまいります。
 
 ## en
 
@@ -47,4 +47,4 @@ Miyazaki is a place where the sea, the mountains, and the rivers are all close b
 
 I understand the hesitation — wondering whether something this minor is worth a visit. But no one is better positioned to notice that small sense of something being off than the person feeling it. Speaking up while it's still at minus 0.5 often turns out, in the end, to be the shortest path forward.
 
-We want Kibana Nomura General Medicine Clinic to be a place where you can bring up those small, easy-to-dismiss concerns without hesitation. We still have a little while to go before opening, and I'll keep sharing how our preparations are coming along, a little at a time.
+We want Kibana Nomura Clinic to be a place where you can bring up those small, easy-to-dismiss concerns without hesitation. We still have a little while to go before opening, and I'll keep sharing how our preparations are coming along, a little at a time.

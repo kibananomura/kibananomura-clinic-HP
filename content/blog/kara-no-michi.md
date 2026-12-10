@@ -12,7 +12,7 @@ related: [kara-no-michi-2, hikari-onnetsu-kenkyu, hajimemashite]
 
 ## ja
 
-こんにちは。木花のむら総合診療所　院長の野村信介です。今日は少し趣向を変えて、私自身のキャリアの話をしようと思います。宮崎大学の学生さん——医学部に限らず、進路や働き方に迷っている方すべてに、何かの参考になればうれしいです。少し長くなるので、今日と明日の2回に分けてお伝えします。
+こんにちは。木花のむら診療所　院長の野村信介です。今日は少し趣向を変えて、私自身のキャリアの話をしようと思います。宮崎大学の学生さん——医学部に限らず、進路や働き方に迷っている方すべてに、何かの参考になればうれしいです。少し長くなるので、今日と明日の2回に分けてお伝えします。
 
 ### 一つの場所に留まらなかった十数年
 
@@ -48,7 +48,7 @@ related: [kara-no-michi-2, hikari-onnetsu-kenkyu, hajimemashite]
 
 ## en
 
-Hello, I'm Shinsuke Nomura, director of Kibana Nomura General Medicine Clinic. Today I'd like to try something a little different and talk about my own career path. I hope this is useful to students at the University of Miyazaki — not only medical students, but anyone who's still figuring out their own road ahead. It runs a bit long, so I'm splitting it across two posts, today and tomorrow.
+Hello, I'm Shinsuke Nomura, director of Kibana Nomura Clinic. Today I'd like to try something a little different and talk about my own career path. I hope this is useful to students at the University of Miyazaki — not only medical students, but anyone who's still figuring out their own road ahead. It runs a bit long, so I'm splitting it across two posts, today and tomorrow.
 
 ### More than a decade without staying in one place
 

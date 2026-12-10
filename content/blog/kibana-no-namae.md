@@ -5,16 +5,16 @@ category_ja: 診療所づくり
 category_en: Building the clinic
 title_ja: 名前に込めた、ふたつの想い
 title_en: Two ideas behind our name
-excerpt_ja: 実は少し欲張りな名前なんです。地域の名『木花』に、院長の姓『野村』を重ねました。「木花のむら総合診療所」という名前に込めた、ふたつの想いをお話しします。
-excerpt_en: It's actually a bit of a greedy name — I layered my own surname, Nomura, onto Kibana, the name of this area. Here's the story behind Kibana Nomura General Medicine Clinic.
+excerpt_ja: 実は少し欲張りな名前なんです。地域の名『木花』に、院長の姓『野村』を重ねました。「木花のむら診療所」という名前に込めた、ふたつの想いをお話しします。
+excerpt_en: It's actually a bit of a greedy name — I layered my own surname, Nomura, onto Kibana, the name of this area. Here's the story behind Kibana Nomura Clinic.
 related: [hajimemashite, kibana-kenkou-festa-2026, kinri-no-aru-sekai]
 ---
 
 ## ja
 
-正式名称は「木花のむら総合診療所」。少し長い名前ですが、ひとつひとつに意味を込めたつもりです。
+正式名称は「木花のむら診療所」。短い名前ですが、ひとつひとつに意味を込めたつもりです。
 
-まず「総合診療所」という言葉について。これは、**「何科にかかればいいんだろう」と迷う前に、まずは何でも診てもらえる場所だと伝わってほしい**という想いから入れました。内科なのか外科なのか、ご自身で振り分けてから来院先を決めるのは、思いのほか負担になるものです。そうした迷いを取り除き、まず気軽に来ていただける場所でありたいと思っています。
+まず「診療所」という言葉について。名前には科の名前を入れていません。これは、**「何科にかかればいいんだろう」と迷う前に、まずは何でも相談できる場所だと伝わってほしい**という想いからです。内科なのか外科なのか、ご自身で振り分けてから来院先を決めるのは、思いのほか負担になるものです。そうした迷いを取り除き、まず気軽に来ていただける場所でありたいと思っています。
 
 そして「木花のむら」という部分。名前の成り立ちを明かすと、少し欲張りな名前です。この土地の名である『木花（きばな）』に、**院長である私の姓『野村』を重ねました**。そのまま読ませるのも味気ない気がして、『木花の村』と読めるように表記を整えています。地域に溶け込むような、やわらかい響きだと思いませんか？
 
@@ -30,9 +30,9 @@ related: [hajimemashite, kibana-kenkou-festa-2026, kinri-no-aru-sekai]
 
 ## en
 
-Our official name is Kibana Nomura General Medicine Clinic. It's a bit of a long one, but I tried to put meaning into every part of it.
+Our official name is Kibana Nomura Clinic. It's a short name, but I tried to put meaning into every part of it.
 
-First, "General Medicine." I wanted it to say, **before anyone has to wonder "which department should I go to?", that this is a place where we see just about anything**. Figuring out whether something is an internal medicine issue or a surgical one, before you've even decided where to go, can be more of a burden than it seems. I wanted the name itself to remove that hesitation, so you can simply come in.
+First, "Clinic." The name doesn't include any department. I wanted it to say, **before anyone has to wonder "which department should I go to?", that this is a place you can ask about just about anything**. Figuring out whether something is an internal medicine issue or a surgical one, before you've even decided where to go, can be more of a burden than it seems. I wanted the name itself to remove that hesitation, so you can simply come in.
 
 Then there's "Kibana Nomura." The name itself is a small indulgence, if I'm honest. It combines "Kibana," the name of this area, **with my own surname, Nomura**. Written plainly, it would just be that — a name. So I chose characters that let it also be read as "the village of Kibana." Doesn't it have a soft, welcoming ring to it — something that belongs to the community?
 

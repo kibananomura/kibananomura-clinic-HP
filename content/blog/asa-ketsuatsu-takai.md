@@ -75,7 +75,7 @@ sources:
 
 朝の数字に驚いたら、落ち込むより、まず記録を。それが、ご自身の血管の調子を知るいちばんの手がかりになります。高血圧そのものについては、[高血圧の解説ページ](/diseases/hypertension)にまとめています。
 
-木花のむら総合診療所は2027年10月開院予定です。それまでは、かかりつけ医などにご相談ください（開院後は当院へ）。
+木花のむら診療所は2027年10月開院予定です。それまでは、かかりつけ医などにご相談ください（開院後は当院へ）。
 
 ## en
 
@@ -127,4 +127,4 @@ In these cases, take your records to your doctor. If one side of your face, arm 
 
 If the morning number surprises you, start a record rather than worrying. It is the best clue to how your blood vessels are doing. For more about high blood pressure itself, see our [high blood pressure page](/diseases/hypertension).
 
-Kibana Nomura General Clinic is scheduled to open in October 2027. Until then, please talk to your regular doctor (and to us once we open).
+Kibana Nomura Clinic is scheduled to open in October 2027. Until then, please talk to your regular doctor (and to us once we open).

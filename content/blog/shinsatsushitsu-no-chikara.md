@@ -57,7 +57,7 @@ related: [hontou-no-chiryou, honne-ga-ienai, nagaku-tsukiau-iryou]
 
 診察室で入ったスイッチは、家に帰れば、またゆっくり切れていきます。それで構いません。だからこそ、私たちは今日も診察室の扉を開け、あなたとお話しする時間を大切にしています。
 
-ぜひ、この場所を、あなたの健康のスイッチを入れ直す場として活用してください。木花のむら総合診療所も、そんな「場」の力を大切にできる診療所でありたいと思っています。
+ぜひ、この場所を、あなたの健康のスイッチを入れ直す場として活用してください。木花のむら診療所も、そんな「場」の力を大切にできる診療所でありたいと思っています。
 
 ## en
 
@@ -105,4 +105,4 @@ And this is also a place where it's okay to talk about what didn't go well. A si
 
 The switch that turns on in the exam room will slowly switch off again once you're home. That's perfectly fine. That's exactly why we open the exam room door again today, and treasure our time talking with you.
 
-Please make use of this place as somewhere to switch your health back on. Kibana Nomura General Medicine Clinic hopes to be a clinic that values the power of such a “place.”
+Please make use of this place as somewhere to switch your health back on. Kibana Nomura Clinic hopes to be a clinic that values the power of such a “place.”

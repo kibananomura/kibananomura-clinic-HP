@@ -58,7 +58,7 @@ related: [shinsatsushitsu-no-chikara, nagaku-tsukiau-iryou]
 
 ### 本音を伝えるための、小さなコツ
 
-木花のむら総合診療所では、診察室を「説明を聞く場所」だけでなく、「気持ちを整理する場所」にもしたいと考えています。そのために、患者さんにもお願いしたいことがあります。
+木花のむら診療所では、診察室を「説明を聞く場所」だけでなく、「気持ちを整理する場所」にもしたいと考えています。そのために、患者さんにもお願いしたいことがあります。
 
 - **言いたいことを、メモに書いてきてください。** 途中まででも、箇条書きでもかまいません。
 - **Web問診にも、気になっていることを書いてかまいません。** 症状だけでなく、「最近つらい」「納得できない」といった気持ちも、そのままどうぞ。
@@ -119,7 +119,7 @@ These things only become clear once we hear how you feel. For example, with chol
 
 ### Small tips for sharing what you really feel
 
-At Kibana Nomura General Medicine Clinic, we want the exam room to be a place not only for hearing explanations, but also for sorting through feelings. Here's what we'd ask of you:
+At Kibana Nomura Clinic, we want the exam room to be a place not only for hearing explanations, but also for sorting through feelings. Here's what we'd ask of you:
 
 - **Write down what you want to say.** Half-finished notes or bullet points are fine.
 - **You can write your concerns in the web questionnaire, too.** Not just symptoms — feelings like “it's been hard lately” or “this doesn't feel fair” are welcome as they are.
