@@ -8,7 +8,7 @@ import { feverArrivalMessages, parseFeverArrival } from "./fever-line";
  * リッチメニューの「キバナビに質問する」を押した人にだけ、最後の質問から15分間、キバナビが答える。
  * 受付中でないメッセージには何も返さず、これまでどおりスタッフのチャットで対応する。
  *
- * 必要な環境変数（院長個人用のLINE秘書とは別アカウントのため、名前を分けている）:
+ * 必要な環境変数（所長個人用のLINE秘書とは別アカウントのため、名前を分けている）:
  *   LINE_OA_CHANNEL_SECRET, LINE_OA_CHANNEL_ACCESS_TOKEN … 公式LINE（Messaging API）のもの
  *   CHATBOT_LOG_SUPABASE_URL, CHATBOT_LOG_SUPABASE_KEY … 受付状態の管理と記録（HPのチャットと共通）
  * LINEのユーザーIDは保存せず、チャネルシークレットを鍵にしたハッシュにしてから受付状態の管理に使う。
@@ -40,10 +40,10 @@ const TEXT = {
 const OBSERVER_REQUEST = /オブザーバー.{0,15}(参加|申し込|申込|応募|希望|入り|なりたい|したい)|(参加|申し込|申込|応募).{0,15}オブザーバー|\bobserver\b.{0,20}\b(join|apply|participate)|\b(join|apply)\b.{0,20}\bobserver/i;
 const TEXT_OBSERVER =
   "オブザーバー（見学・交流プログラム）へのご関心、ありがとうございます。\n" +
-  "院長に伝えましたので、このトークで個別にご案内します。お返事まで少しお時間をいただくことがあります。\n\n" +
+  "所長に伝えましたので、このトークで個別にご案内します。お返事まで少しお時間をいただくことがあります。\n\n" +
   "※雇用ではなく、無償の見学・交流プログラムです。";
 
-/** 申し出を記録する（observer_requests。追加されると院長のLINE秘書に届く）。名前・連絡先は受け取らない */
+/** 申し出を記録する（observer_requests。追加されると所長のLINE秘書に届く）。名前・連絡先は受け取らない */
 async function logObserverRequest(message: string) {
   const url = process.env.CHATBOT_LOG_SUPABASE_URL;
   const key = process.env.CHATBOT_LOG_SUPABASE_KEY;
@@ -96,7 +96,7 @@ async function handleEvent(event: LineEvent) {
   const userHash = hashUser(event.source.userId);
   const text = event.message?.type === "text" ? (event.message.text ?? "").trim() : "";
 
-  // 「オブザーバーに参加したい」は、キバナビの受付中かどうかに関係なく受け付けて院長に知らせる（返信は院長がこのトークで行う）
+  // 「オブザーバーに参加したい」は、キバナビの受付中かどうかに関係なく受け付けて所長に知らせる（返信は所長がこのトークで行う）
   if (OBSERVER_REQUEST.test(text)) {
     await logObserverRequest(text);
     await reply(event.replyToken, [{ type: "text", text: TEXT_OBSERVER }], false);

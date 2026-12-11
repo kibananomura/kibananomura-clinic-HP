@@ -1,7 +1,7 @@
 ---
 date: 2026.09.28
 cover: /blog/hikari-onnetsu-kenkyu.jpg
-category_ja: 院長の歩み
+category_ja: 所長の歩み
 category_en: The director's journey
 title_ja: 「光でがんを温める」研究に打ち込んでいた頃の話
 title_en: Back when I was researching how to heat cancer with light

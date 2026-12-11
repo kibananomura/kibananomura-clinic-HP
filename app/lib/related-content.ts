@@ -1,8 +1,8 @@
 /**
- * 疾患ページ（/diseases/[slug]）と院長ブログ（/blog/[slug]）の相互リンク表。
+ * 疾患ページ（/diseases/[slug]）と所長ブログ（/blog/[slug]）の相互リンク表。
  *
  * キーは疾患の slug、値はその疾患を扱ったブログ記事の slug。
- * ここに1行足すだけで、疾患ページには「関連する院長ブログ」、
+ * ここに1行足すだけで、疾患ページには「関連する所長ブログ」、
  * ブログ記事には「関連する病気の解説」が両方向に自動で表示される。
  */
 export const RELATED_POSTS_BY_DISEASE: Record<string, string[]> = {

@@ -18,7 +18,7 @@ const outFile = path.join(root, "app/lib/chat-site-text.generated.ts");
 // site.tsx の日本語辞書のセクション名 → チャットボットの参照元として表示する名前とURL
 const SECTIONS = {
   features: { title: "当院の特長", url: "/" },
-  director: { title: "院長紹介", url: "/#director" },
+  director: { title: "所長紹介", url: "/#director" },
   services: { title: "診療案内", url: "/services" },
   servicesPage: { title: "診療案内（詳細）", url: "/services" },
   access: { title: "アクセス", url: "/#access" },

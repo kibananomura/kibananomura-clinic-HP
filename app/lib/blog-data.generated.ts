@@ -12,13 +12,13 @@ export const generatedPosts: BlogPost[] = [
     "coverWidth": 863,
     "coverHeight": 485,
     "ja": {
-      "category": "院長の歩み",
-      "title": "はじめまして。院長の野村です。",
-      "excerpt": "「こんなことで受診していいのかな」——そんな風にひとりで悩む方を、これまでたくさん見てきました。2027年10月開院に向けて、院長の野村から最初のごあいさつです。",
+      "category": "所長の歩み",
+      "title": "はじめまして。所長の野村です。",
+      "excerpt": "「こんなことで受診していいのかな」——そんな風にひとりで悩む方を、これまでたくさん見てきました。2027年10月開院に向けて、所長の野村から最初のごあいさつです。",
       "body": [
         {
           "kind": "text",
-          "text": "はじめまして。木花のむら診療所院長の野村信介です。現在、2027年10月1日の開院に向けて準備を進めています。"
+          "text": "はじめまして。木花のむら診療所所長の野村信介です。現在、2027年10月1日の開院に向けて準備を進めています。"
         },
         {
           "kind": "text",
@@ -107,7 +107,7 @@ export const generatedPosts: BlogPost[] = [
     "ja": {
       "category": "診療所づくり",
       "title": "名前に込めた、ふたつの想い",
-      "excerpt": "実は少し欲張りな名前なんです。地域の名『木花』に、院長の姓『野村』を重ねました。「木花のむら診療所」という名前に込めた、ふたつの想いをお話しします。",
+      "excerpt": "実は少し欲張りな名前なんです。地域の名『木花』に、所長の姓『野村』を重ねました。「木花のむら診療所」という名前に込めた、ふたつの想いをお話しします。",
       "body": [
         {
           "kind": "text",
@@ -119,7 +119,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "そして「木花のむら」という部分。名前の成り立ちを明かすと、少し欲張りな名前です。この土地の名である『木花（きばな）』に、**院長である私の姓『野村』を重ねました**。そのまま読ませるのも味気ない気がして、『木花の村』と読めるように表記を整えています。地域に溶け込むような、やわらかい響きだと思いませんか？"
+          "text": "そして「木花のむら」という部分。名前の成り立ちを明かすと、少し欲張りな名前です。この土地の名である『木花（きばな）』に、**所長である私の姓『野村』を重ねました**。そのまま読ませるのも味気ない気がして、『木花の村』と読めるように表記を整えています。地域に溶け込むような、やわらかい響きだと思いませんか？"
         },
         {
           "kind": "text",
@@ -185,7 +185,7 @@ export const generatedPosts: BlogPost[] = [
     "related": [
       {
         "slug": "hajimemashite",
-        "ja": "はじめまして。院長の野村です。",
+        "ja": "はじめまして。所長の野村です。",
         "en": "Hello — I'm Dr. Nomura, the director."
       },
       {
@@ -412,13 +412,13 @@ export const generatedPosts: BlogPost[] = [
     "coverWidth": 1600,
     "coverHeight": 900,
     "ja": {
-      "category": "院長の歩み",
+      "category": "所長の歩み",
       "title": "外科医から開業医へ（前編）——十数年、一つの場所に留まらなかった道のり",
-      "excerpt": "防衛医科大学校、災害医療の最前線、自衛隊病院、大学、そしてアメリカ留学へ——十数年、一つの場所に留まらなかった院長のキャリアを振り返る前編です。",
+      "excerpt": "防衛医科大学校、災害医療の最前線、自衛隊病院、大学、そしてアメリカ留学へ——十数年、一つの場所に留まらなかった所長のキャリアを振り返る前編です。",
       "body": [
         {
           "kind": "text",
-          "text": "こんにちは。木花のむら診療所　院長の野村信介です。今日は少し趣向を変えて、私自身のキャリアの話をしようと思います。宮崎大学の学生さん——医学部に限らず、進路や働き方に迷っている方すべてに、何かの参考になればうれしいです。少し長くなるので、今日と明日の2回に分けてお伝えします。"
+          "text": "こんにちは。木花のむら診療所　所長の野村信介です。今日は少し趣向を変えて、私自身のキャリアの話をしようと思います。宮崎大学の学生さん——医学部に限らず、進路や働き方に迷っている方すべてに、何かの参考になればうれしいです。少し長くなるので、今日と明日の2回に分けてお伝えします。"
         },
         {
           "kind": "text",
@@ -540,7 +540,7 @@ export const generatedPosts: BlogPost[] = [
     "related": [
       {
         "slug": "hajimemashite",
-        "ja": "はじめまして。院長の野村です。",
+        "ja": "はじめまして。所長の野村です。",
         "en": "Hello — I'm Dr. Nomura, the director."
       },
       {
@@ -563,7 +563,7 @@ export const generatedPosts: BlogPost[] = [
     "coverWidth": 1600,
     "coverHeight": 900,
     "ja": {
-      "category": "院長の歩み",
+      "category": "所長の歩み",
       "title": "外科医から開業医へ（後編）——遠回りのようで、まっすぐだった道のり",
       "excerpt": "手術室に立ち続ける道も、大学に残る道もあった中で、私があえて開業を選んだ理由。進路に迷う学生の皆さんへのメッセージも添えた、キャリア振り返りの後編です。",
       "body": [
@@ -1569,7 +1569,7 @@ export const generatedPosts: BlogPost[] = [
     "coverWidth": 1600,
     "coverHeight": 900,
     "ja": {
-      "category": "院長の歩み",
+      "category": "所長の歩み",
       "title": "「光でがんを温める」研究に打ち込んでいた頃の話",
       "excerpt": "今年7月、「がん細胞を光の熱で壊す」研究がニュースになりました。実はこの治療、私が大学院時代に打ち込んでいた研究テーマでもあります。",
       "body": [
@@ -2749,7 +2749,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "### 院長からのメッセージ"
+          "text": "### 所長からのメッセージ"
         },
         {
           "kind": "text",
@@ -3180,7 +3180,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "## 院長からのメッセージ"
+          "text": "## 所長からのメッセージ"
         },
         {
           "kind": "text",
@@ -4148,7 +4148,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "### 院長からのメッセージ"
+          "text": "### 所長からのメッセージ"
         },
         {
           "kind": "text",
@@ -4817,7 +4817,7 @@ export const generatedPosts: BlogPost[] = [
     "ja": {
       "category": "診療で大切にしていること",
       "title": "「マイナス0.5」から整える、という考え方",
-      "excerpt": "「病院に行くほどじゃないけど、なんとなく体が重い」。その違和感こそ、実は一番大事なサインかもしれません。内科・外科両方を診る院長が考える、当院のコンセプトです。",
+      "excerpt": "「病院に行くほどじゃないけど、なんとなく体が重い」。その違和感こそ、実は一番大事なサインかもしれません。内科・外科両方を診る所長が考える、当院のコンセプトです。",
       "body": [
         {
           "kind": "text",
@@ -5141,7 +5141,7 @@ export const generatedPosts: BlogPost[] = [
     "coverWidth": 1600,
     "coverHeight": 900,
     "ja": {
-      "category": "院長の歩み",
+      "category": "所長の歩み",
       "title": "元・消化器外科医が、木花で「かかりつけ医」になった理由",
       "excerpt": "青島が近いこの木花で、旅先での急な不調も、一見さんも、大歓迎です。胃がん治療の最前線から、あえて離れた一人の外科医の話をします。",
       "body": [
@@ -5254,7 +5254,7 @@ export const generatedPosts: BlogPost[] = [
     "coverWidth": 1600,
     "coverHeight": 900,
     "ja": {
-      "category": "院長の歩み",
+      "category": "所長の歩み",
       "title": "「がん治療認定医」を、更新しないと決めた日",
       "excerpt": "「先生、昔は何をされていたんですか」。診察の合間に、そう聞かれることがあります。かつて手にした資格を、あえて手放した日の話をします。",
       "body": [
@@ -5379,7 +5379,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "院長は自衛隊の医官として、立場も背景も様々な方を数多く診療してきました。初対面の患者さんの状況を短時間で的確に把握し、落ち着いて対応することには自信があります。旅先での急な受診でも、いつもどおり丁寧に向き合います。"
+          "text": "所長は自衛隊の医官として、立場も背景も様々な方を数多く診療してきました。初対面の患者さんの状況を短時間で的確に把握し、落ち着いて対応することには自信があります。旅先での急な受診でも、いつもどおり丁寧に向き合います。"
         },
         {
           "kind": "text",
@@ -5662,7 +5662,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "木花のむら診療所院長の野村信介です。今日は、私がこのクリニックを開く一番の原点になった、ある夜の話をさせてください。"
+          "text": "木花のむら診療所所長の野村信介です。今日は、私がこのクリニックを開く一番の原点になった、ある夜の話をさせてください。"
         },
         {
           "kind": "text",
@@ -6117,7 +6117,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "### 院長からのメッセージ"
+          "text": "### 所長からのメッセージ"
         },
         {
           "kind": "text",
@@ -6915,7 +6915,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "### 院長からのメッセージ"
+          "text": "### 所長からのメッセージ"
         },
         {
           "kind": "text",
@@ -7744,7 +7744,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "## 院長からのメッセージ"
+          "text": "## 所長からのメッセージ"
         },
         {
           "kind": "text",
@@ -8111,7 +8111,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "## 院長からのメッセージ"
+          "text": "## 所長からのメッセージ"
         },
         {
           "kind": "text",
@@ -8896,7 +8896,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "## 院長からのアドバイス：今日からできること"
+          "text": "## 所長からのアドバイス：今日からできること"
         },
         {
           "kind": "text",
@@ -9150,7 +9150,7 @@ export const generatedPosts: BlogPost[] = [
     "ja": {
       "category": "診療所づくり",
       "title": "「金利のある世界」で、覚悟を持って診療所をつくります",
-      "excerpt": "「融資が決まりました」——銀行からのその知らせに、ほっとするより先に、背筋が伸びる思いがしました。時代が大きく変わる今、院長として決めた覚悟をお伝えします。",
+      "excerpt": "「融資が決まりました」——銀行からのその知らせに、ほっとするより先に、背筋が伸びる思いがしました。時代が大きく変わる今、所長として決めた覚悟をお伝えします。",
       "body": [
         {
           "kind": "text",
@@ -9529,7 +9529,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "## 院長からのメッセージ"
+          "text": "## 所長からのメッセージ"
         },
         {
           "kind": "text",
@@ -9908,7 +9908,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "## 院長からのメッセージ"
+          "text": "## 所長からのメッセージ"
         },
         {
           "kind": "text",
@@ -10319,7 +10319,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "## 院長からのメッセージ"
+          "text": "## 所長からのメッセージ"
         },
         {
           "kind": "text",
@@ -10658,7 +10658,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "### 院長からのメッセージ"
+          "text": "### 所長からのメッセージ"
         },
         {
           "kind": "text",
@@ -12042,7 +12042,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "### 院長からのメッセージ"
+          "text": "### 所長からのメッセージ"
         },
         {
           "kind": "text",
@@ -14137,7 +14137,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "### 院長からのメッセージ"
+          "text": "### 所長からのメッセージ"
         },
         {
           "kind": "text",
@@ -14397,7 +14397,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "### 院長からのメッセージ"
+          "text": "### 所長からのメッセージ"
         },
         {
           "kind": "text",
@@ -14546,12 +14546,12 @@ export const generatedPosts: BlogPost[] = [
       "body": [
         {
           "kind": "text",
-          "text": "11月15日（日）、学園木花台小学校で開かれた「木花健康フェスタ」に、開院前の院長として参加してきました。黄緑色のボランティアのベストを着て、会場の中を回りました。"
+          "text": "11月15日（日）、学園木花台小学校で開かれた「木花健康フェスタ」に、開院前の所長として参加してきました。黄緑色のボランティアのベストを着て、会場の中を回りました。"
         },
         {
           "kind": "image",
           "src": "/blog/kibana-kenkou-festa-2026-selfie.jpg",
-          "caption": "手前が院長。ボランティアのベストを着て（ほかの方のお顔はぼかしています）",
+          "caption": "手前が所長。ボランティアのベストを着て（ほかの方のお顔はぼかしています）",
           "width": 900,
           "height": 1200
         },
@@ -15252,7 +15252,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "- 鉄は、そのままでは体に入りにくい\n- 駅伝や長距離走の子に、貧血が多い理由\n- 院長のTips：「あっかんべー」でまぶたの裏を見てみよう\n- 「鉄をとれば大丈夫」とは限りません"
+          "text": "- 鉄は、そのままでは体に入りにくい\n- 駅伝や長距離走の子に、貧血が多い理由\n- 所長のTips：「あっかんべー」でまぶたの裏を見てみよう\n- 「鉄をとれば大丈夫」とは限りません"
         },
         {
           "kind": "text",
@@ -15312,7 +15312,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "### 院長のTips：「あっかんべー」でまぶたの裏を見てみよう"
+          "text": "### 所長のTips：「あっかんべー」でまぶたの裏を見てみよう"
         },
         {
           "kind": "text",
@@ -15599,7 +15599,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "### 院長からのメッセージ"
+          "text": "### 所長からのメッセージ"
         },
         {
           "kind": "text",
@@ -16344,7 +16344,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "### 院長からのメッセージ"
+          "text": "### 所長からのメッセージ"
         },
         {
           "kind": "text",
@@ -16925,7 +16925,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "### 院長からのメッセージ"
+          "text": "### 所長からのメッセージ"
         },
         {
           "kind": "text",
@@ -17536,7 +17536,7 @@ export const generatedPosts: BlogPost[] = [
     "related": [
       {
         "slug": "hajimemashite",
-        "ja": "はじめまして。院長の野村です。",
+        "ja": "はじめまして。所長の野村です。",
         "en": "Hello — I'm Dr. Nomura, the director."
       },
       {
@@ -18693,7 +18693,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "### 院長からのアドバイス"
+          "text": "### 所長からのアドバイス"
         },
         {
           "kind": "text",
@@ -18956,7 +18956,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "### 院長からのメッセージ"
+          "text": "### 所長からのメッセージ"
         },
         {
           "kind": "text",

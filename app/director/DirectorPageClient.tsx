@@ -8,8 +8,8 @@ import { SoftBlob } from "../components/Decor";
 import { useSite } from "../lib/site";
 
 /**
- * 院長紹介（/director）。見出しに「院長 野村 信介」を漢字で出し、検索で院長の名前から見つけてもらう。
- * 写真・名前・資格 → 院長あいさつ（写真なし）→ 経歴 → 院長の思いを読む、の順。写真は1回だけ。
+ * 所長紹介（/director）。見出しに「所長 野村 信介」を漢字で出し、検索で所長の名前から見つけてもらう。
+ * 写真・名前・資格 → 所長あいさつ（写真なし）→ 経歴 → 所長の思いを読む、の順。写真は1回だけ。
  */
 export default function DirectorPageClient() {
   const { t } = useSite();

@@ -113,7 +113,7 @@ export default function KodomoNetsuClient() {
               印刷する
             </button>
             <Link href="/blog/kodomo-netsu-jushin" className="rounded-full bg-surface px-6 py-3 font-bold text-primary-dark shadow-card">
-              くわしい解説（院長ブログ）
+              くわしい解説（所長ブログ）
             </Link>
             <Link href="/materials" className="rounded-full bg-surface px-6 py-3 font-bold text-primary-dark shadow-card">
               実用資料の一覧へ

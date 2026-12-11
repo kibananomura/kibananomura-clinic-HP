@@ -3,7 +3,7 @@
 import { useSite } from "../lib/site";
 import { FACEBOOK_URL, INSTAGRAM_URL, YOUTUBE_URL } from "../lib/site-config";
 
-/** 院長ブログの下などに出す、Instagram・Facebook・YouTube への入口（1枚にまとめて縦に長くしない） */
+/** 所長ブログの下などに出す、Instagram・Facebook・YouTube への入口（1枚にまとめて縦に長くしない） */
 export default function SnsFollowLinks({ className = "" }: { className?: string }) {
   const { lang } = useSite();
   const en = lang === "en";
@@ -23,7 +23,7 @@ export default function SnsFollowLinks({ className = "" }: { className?: string 
     {
       href: YOUTUBE_URL,
       label: "YouTube",
-      note: en ? "Short talks" : "院長のショート動画",
+      note: en ? "Short talks" : "所長のショート動画",
       cls: "border-[#c00]/20 text-[#c00] hover:bg-[#FF0000]/5",
     },
   ].filter((l) => l.href);

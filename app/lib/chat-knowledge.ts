@@ -182,7 +182,7 @@ function buildChunks(): KnowledgeChunk[] {
       .filter((b) => b.kind === "text")
       .map((b) => (b.kind === "text" ? b.text : ""))
       .join("\n");
-    chunks.push(...split(`院長ブログ：${post.ja.title}`, `/blog/${post.slug}`, body));
+    chunks.push(...split(`所長ブログ：${post.ja.title}`, `/blog/${post.slug}`, body));
   }
 
   return chunks;
@@ -226,7 +226,7 @@ function childSubsidyRules(): { keywords: RegExp; titles: string[] }[] {
  * 拾いきれない定番の質問への保険）。
  */
 const TOPIC_RULES: { keywords: RegExp; titles: string[] }[] = [
-  { keywords: /院長|先生|医師|ドクター|経歴|出身|学歴|専門医|資格/, titles: ["院長紹介"] },
+  { keywords: /所長|先生|医師|ドクター|経歴|出身|学歴|専門医|資格/, titles: ["所長紹介"] },
   { keywords: /駐車|駐輪|自転車|バイク|車で|車は|とめ|停め|止め/, titles: [PARKING_QA.title] },
   { keywords: /駐車|駐輪|自転車|バイク|アクセス|場所|住所|行き方|バス|駅|薬局|バリアフリー|車いす|車椅子/, titles: ["アクセス"] },
   {

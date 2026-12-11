@@ -4,7 +4,7 @@
  * 前回の翻訳同期以降に変更されていないかを検出する。
  *
  * 想定フロー：
- *   1. 院長がiPhoneのGitHub Web UIから .md ファイルの日本語部分だけを編集してコミット
+ *   1. 所長がiPhoneのGitHub Web UIから .md ファイルの日本語部分だけを編集してコミット
  *   2. 次にこのローカル環境（Claude Code）を開いたときに `npm run check-translations` を実行
  *   3. 差分が出たファイルについて、英語側（title_en/excerpt_en/category_en + "## en"）を
  *      日本語側の内容に合わせて翻訳・更新する

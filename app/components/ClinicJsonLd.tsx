@@ -48,8 +48,8 @@ function buildOpeningHoursSpecification() {
 const DIRECTOR = {
   "@type": "Physician",
   name: "野村信介",
-  honorificSuffix: "院長",
-  jobTitle: "院長",
+  honorificSuffix: "所長",
+  jobTitle: "所長",
   medicalSpecialty: ["Surgery", "Gastroenterology"],
   hasCredential: [
     { "@type": "EducationalOccupationalCredential", credentialCategory: "防衛医科大学校卒" },

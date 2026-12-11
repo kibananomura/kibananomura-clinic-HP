@@ -1,7 +1,7 @@
 ---
 date: 2026.09.16
 cover: /blog/kara-no-michi-2.jpg
-category_ja: 院長の歩み
+category_ja: 所長の歩み
 category_en: The director's journey
 title_ja: 外科医から開業医へ（後編）——遠回りのようで、まっすぐだった道のり
 title_en: "From surgeon to clinic director, Part 2 — a path that looked winding, but wasn't"

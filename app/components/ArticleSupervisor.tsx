@@ -24,7 +24,7 @@ export default function ArticleSupervisor() {
               ? `Kibana Nomura Clinic — ${t.director.name}, Director`
               : (
                   <>
-                    木花のむら診療所 院長{"　"}
+                    木花のむら診療所 所長{"　"}
                     <span className="whitespace-nowrap">野村 信介</span>
                   </>
                 )}
@@ -38,7 +38,7 @@ export default function ArticleSupervisor() {
             href="/director"
             className="mt-2 inline-flex items-center gap-1 text-sm font-bold text-primary-dark underline underline-offset-2 hover:text-primary"
           >
-            {lang === "en" ? "Meet the director" : "院長紹介を見る"}
+            {lang === "en" ? "Meet the director" : "所長紹介を見る"}
             <span aria-hidden="true">→</span>
           </Link>
         </div>

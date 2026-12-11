@@ -1,18 +1,18 @@
 ---
 date: 2026.06.01
 cover: /blog/greeting.png
-category_ja: 院長の歩み
+category_ja: 所長の歩み
 category_en: The director's journey
-title_ja: はじめまして。院長の野村です。
+title_ja: はじめまして。所長の野村です。
 title_en: Hello — I'm Dr. Nomura, the director.
-excerpt_ja: 「こんなことで受診していいのかな」——そんな風にひとりで悩む方を、これまでたくさん見てきました。2027年10月開院に向けて、院長の野村から最初のごあいさつです。
+excerpt_ja: 「こんなことで受診していいのかな」——そんな風にひとりで悩む方を、これまでたくさん見てきました。2027年10月開院に向けて、所長の野村から最初のごあいさつです。
 excerpt_en: “Is this even worth a doctor's visit?” — I've seen so many people quietly wrestle with that question alone. A first hello from director Nomura, ahead of our October 2027 opening.
 related: [kibana-no-namae, kara-no-michi, iryou-wo-wasurete-kuraseru]
 ---
 
 ## ja
 
-はじめまして。木花のむら診療所院長の野村信介です。現在、2027年10月1日の開院に向けて準備を進めています。
+はじめまして。木花のむら診療所所長の野村信介です。現在、2027年10月1日の開院に向けて準備を進めています。
 
 これまで大学病院や地域の病院で、勤務医として診療を行ってきました。その中でいつも感じていたのは、「こんなことで受診していいのかな」「どこに相談したらいいか分からない」と、ひとりで悩みを抱えている方が思いのほか多い、ということです。
 

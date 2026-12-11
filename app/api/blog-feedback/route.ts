@@ -3,8 +3,8 @@ import { isAllowedOrigin } from "../../lib/chatbot-server";
 import { getPost } from "../../lib/blog";
 
 /**
- * 院長ブログの「この記事は役に立ちましたか？」の回答を受け取り、開業支援チームの Supabase（blog_feedback）に記録する。
- * 数はHPには表示しない（院長がダッシュボードで見る）。名前・連絡先は受け取らず、同じ人の二重投票を防ぐための記号だけを作る。
+ * 所長ブログの「この記事は役に立ちましたか？」の回答を受け取り、開業支援チームの Supabase（blog_feedback）に記録する。
+ * 数はHPには表示しない（所長がダッシュボードで見る）。名前・連絡先は受け取らず、同じ人の二重投票を防ぐための記号だけを作る。
  */
 export async function POST(request: Request) {
   if (!isAllowedOrigin(request)) return Response.json({ error: "forbidden" }, { status: 403 });

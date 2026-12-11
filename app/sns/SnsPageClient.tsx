@@ -71,15 +71,15 @@ export default function SnsPageClient() {
           href={track("/blog/upcoming", "upcoming")}
           className="mx-auto mt-3 block max-w-3xl rounded-2xl border-2 border-dashed border-primary/50 bg-surface px-4 py-4 text-center text-[15px] font-bold text-primary-dark shadow-soft transition-transform hover:-translate-y-0.5"
         >
-          {ja ? "近日公開の院長ブログ：早く読みたい記事を選んでください" : "Upcoming blog posts: pick the ones you want sooner"}
+          {ja ? "近日公開の所長ブログ：早く読みたい記事を選んでください" : "Upcoming blog posts: pick the ones you want sooner"}
         </Link>
 
-        {/* 院長ブログを病気・症状から探す一覧（2026-12-03 リールで案内するため） */}
+        {/* 所長ブログを病気・症状から探す一覧（2026-12-03 リールで案内するため） */}
         <Link
           href={track("/blog/topics", "topics")}
           className="mx-auto mt-3 block max-w-3xl rounded-2xl border-2 border-primary/50 bg-surface px-4 py-4 text-center text-[15px] font-bold text-primary-dark shadow-soft transition-transform hover:-translate-y-0.5"
         >
-          {ja ? "院長ブログを病気・症状から探す（これまでの記事の一覧）" : "Find blog posts by condition or symptom"}
+          {ja ? "所長ブログを病気・症状から探す（これまでの記事の一覧）" : "Find blog posts by condition or symptom"}
         </Link>
 
         {/* Instagram から来た人がよく見ている2ページ（2026-11-27 Vercel の数字より）を、いちばん上に */}
@@ -88,7 +88,7 @@ export default function SnsPageClient() {
             href={track("/director", "director")}
             className="rounded-2xl bg-primary px-4 py-4 text-center text-[15px] font-bold text-white shadow-soft transition-transform hover:-translate-y-0.5"
           >
-            {ja ? "院長の紹介" : "About the director"}
+            {ja ? "所長の紹介" : "About the director"}
           </Link>
           <Link
             href={track("/careers", "careers")}
@@ -149,7 +149,7 @@ export default function SnsPageClient() {
           </ul>
           <div className="mt-8 flex flex-wrap justify-center gap-3">
             <Link href="/blog" className="rounded-full bg-primary px-5 py-2.5 text-sm font-bold text-white shadow-soft">
-              {ja ? "院長ブログの一覧へ" : "All blog posts"}
+              {ja ? "所長ブログの一覧へ" : "All blog posts"}
             </Link>
             <Link href="/about" className="rounded-full border border-primary/40 bg-surface px-5 py-2.5 text-sm font-bold text-primary-dark">
               {ja ? "当院の想い" : "Our Purpose"}

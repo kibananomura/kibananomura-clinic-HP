@@ -76,7 +76,7 @@ Second paragraph.
 
 ## カテゴリ
 
-使用中のカテゴリ：健康・予防の話（Health and prevention）／診療で大切にしていること（What I value in care）／診療所づくり（Building the clinic）／院長の歩み（The director's journey）。表示順は app/blog/BlogPageClient.tsx の CATEGORY_ORDER。
+使用中のカテゴリ：健康・予防の話（Health and prevention）／診療で大切にしていること（What I value in care）／診療所づくり（Building the clinic）／所長の歩み（The director's journey）。表示順は app/blog/BlogPageClient.tsx の CATEGORY_ORDER。
 
 ## サブ分類（健康・予防の話）
 
@@ -91,9 +91,9 @@ subcategory_en: Stomach & digestion
 
 未公開の原稿（ストック）は content/blog-stock/ に置く。frontmatter の date の朝5時（日本時間）に自動で公開される（予約公開。くわしくは content/blog-stock/README.md）。
 
-## 関連する院長ブログ（記事末尾）
+## 関連する所長ブログ（記事末尾）
 
-frontmatter に `related: [slug, slug]` を書くと、記事の末尾に「関連する院長ブログ」として並ぶ。本文中の /blog/〇〇 へのリンクと、逆向き（相手が自分を挙げている場合）も自動で加わる。つながりが少ない記事は、同じ分類の新しい記事で補う。相手がまだストックにある場合は「近日公開」としてタイトルだけ予告する。
+frontmatter に `related: [slug, slug]` を書くと、記事の末尾に「関連する所長ブログ」として並ぶ。本文中の /blog/〇〇 へのリンクと、逆向き（相手が自分を挙げている場合）も自動で加わる。つながりが少ない記事は、同じ分類の新しい記事で補う。相手がまだストックにある場合は「近日公開」としてタイトルだけ予告する。
 表示順は `app/blog/BlogPageClient.tsx` の `SUBCATEGORY_ORDER` で管理しています。
 
 ## 参考にした資料（sources）

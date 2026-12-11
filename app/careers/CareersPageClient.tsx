@@ -352,7 +352,7 @@ export default function CareersPageClient() {
           </div>
         </FadeIn>
 
-        {/* 院長メッセージに続けて、院長の覚悟を書いたブログへの案内を置く */}
+        {/* 所長メッセージに続けて、所長の覚悟を書いたブログへの案内を置く */}
         <FadeIn delay={0.052}>
           <Link
             href={copy.blogPick.href}

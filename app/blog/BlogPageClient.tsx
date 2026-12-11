@@ -18,13 +18,13 @@ import {
 import { withWbr } from "../lib/jp-break";
 import BlogRequestNote from "../components/BlogRequestNote";
 
-// カテゴリの表示順（院長ブログで実際に使われているカテゴリに対応）。
+// カテゴリの表示順（所長ブログで実際に使われているカテゴリに対応）。
 // ここにないカテゴリの記事があった場合は、末尾に自動的にまとめて表示される。
 const CATEGORY_ORDER: { ja: string; en: string }[] = [
   { ja: "健康・予防の話", en: "Health and prevention" },
   { ja: "診療で大切にしていること", en: "What I value in care" },
   { ja: "診療所づくり", en: "Building the clinic" },
-  { ja: "院長の歩み", en: "The director's journey" },
+  { ja: "所長の歩み", en: "The director's journey" },
 ];
 
 // 「健康・予防の話」のサブ分類の表示順（記事の subcategory_ja に対応）。

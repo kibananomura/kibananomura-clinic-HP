@@ -25,10 +25,10 @@ export type BlogPost = {
   coverVersion?: string; // 表紙の中身から作った版番号（SNSに差し替えを伝えるため、生成時に自動計算）
   coverWidth?: number;
   coverHeight?: number;
-  youtube?: string; // YouTubeショートの動画ID（記事の内容を院長が話した動画。記事の中に埋め込む）
+  youtube?: string; // YouTubeショートの動画ID（記事の内容を所長が話した動画。記事の中に埋め込む）
   youtubeMinutes?: number; // 横長の長い動画のときの長さ（分）。frontmatter の youtube_minutes。あれば16:9で埋め込む
   sources?: { label: string; url?: string }[]; // 参考にした資料（記事末尾に表示）
-  related?: { slug: string; ja: string; en: string }[]; // 関連する院長ブログ（記事末尾に表示、生成時に自動計算）
+  related?: { slug: string; ja: string; en: string }[]; // 関連する所長ブログ（記事末尾に表示、生成時に自動計算）
   upcoming?: { slug?: string; ja: string; en: string }[]; // 関連する「近日公開予定」の記事（予約公開待ち）
   ja: BlogContent;
   en: BlogContent;
@@ -73,7 +73,7 @@ export function getContent(post: BlogPost, lang: Lang): BlogContent {
 }
 
 // 読み物として順に読んでほしいカテゴリは「連載」として、古い順に第1話・第2話…と番号をつける。
-export const SERIES_CATEGORIES = ["院長の歩み", "診療所づくり"];
+export const SERIES_CATEGORIES = ["所長の歩み", "診療所づくり"];
 
 const seriesNumbers = new Map<string, number>();
 for (const cat of SERIES_CATEGORIES) {

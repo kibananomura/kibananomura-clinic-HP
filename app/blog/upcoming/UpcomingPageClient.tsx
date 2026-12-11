@@ -70,7 +70,7 @@ export default function UpcomingPageClient() {
       <div className="container-page relative">
         <SectionHeading
           eyebrow="Coming soon"
-          title={ja ? "近日公開の院長ブログ" : "Upcoming posts from the director"}
+          title={ja ? "近日公開の所長ブログ" : "Upcoming posts from the director"}
           as="h1"
         />
         <p className="mx-auto mt-4 max-w-xl text-center text-[15px] leading-relaxed text-ink/75">
@@ -118,7 +118,7 @@ export default function UpcomingPageClient() {
 
         <div className="mt-10 text-center">
           <Link href="/blog" className="rounded-full border border-primary/40 bg-surface px-5 py-2.5 text-sm font-bold text-primary-dark">
-            {ja ? "公開中の院長ブログを見る" : "Read published posts"}
+            {ja ? "公開中の所長ブログを見る" : "Read published posts"}
           </Link>
         </div>
       </div>

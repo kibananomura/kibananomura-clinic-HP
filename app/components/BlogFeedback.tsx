@@ -5,7 +5,7 @@ import { useSite } from "../lib/site";
 import { OPEN_CHAT_EVENT } from "./chat-events";
 
 /**
- * ブログ記事の最後の「この記事は役に立ちましたか？」。押した数はHPには出さず、院長がダッシュボードで見る。
+ * ブログ記事の最後の「この記事は役に立ちましたか？」。押した数はHPには出さず、所長がダッシュボードで見る。
  * 一度押した記事は、この端末では「ありがとうございます」を表示したままにする（押し直しはしない）。
  */
 export default function BlogFeedback({ slug, className = "" }: { slug: string; className?: string }) {

@@ -123,7 +123,7 @@ function fail(message) {
   process.exit(1);
 }
 
-// frontmatter の youtube（院長が記事の内容を話したショート動画のID。例: xhlr0E9nWo8）
+// frontmatter の youtube（所長が記事の内容を話したショート動画のID。例: xhlr0E9nWo8）
 function parseYoutube(raw, file) {
   if (raw === undefined || raw === null || raw === "") return undefined;
   const id = String(raw).trim();
@@ -176,7 +176,7 @@ function readStock() {
     .filter((p) => /^\d{4}\.\d{2}\.\d{2}$/.test(p.date) && p.titleJa && p.titleEn);
 }
 
-// 記事の末尾に出す「関連する院長ブログ」と「近日公開予定」を決める。
+// 記事の末尾に出す「関連する所長ブログ」と「近日公開予定」を決める。
 // 双方向（A→B なら B→A も）でつなぎ、つながりのない記事は同じ分類の新しい記事で補う。
 function attachRelated(posts, rawLinks) {
   const bySlug = new Map(posts.map((p) => [p.slug, p]));

@@ -34,7 +34,7 @@ const UI_TEXT = {
     pricingLink: "料金ページへ →",
     sources: "出典",
     backToList: "疾患一覧へ戻る",
-    relatedPosts: "関連する院長ブログ",
+    relatedPosts: "関連する所長ブログ",
   },
   en: {
     pathology: "What's happening",

@@ -1,10 +1,10 @@
 import { BASE_URL } from "../lib/seo";
 
-/** author / reviewedBy として紐付ける院長情報（ClinicJsonLd.tsx の DIRECTOR と内容を一致させること） */
+/** author / reviewedBy として紐付ける所長情報（ClinicJsonLd.tsx の DIRECTOR と内容を一致させること） */
 const AUTHOR_PHYSICIAN = {
   "@type": "Physician",
   name: "野村信介",
-  jobTitle: "院長",
+  jobTitle: "所長",
   url: `${BASE_URL}/director`,
 } as const;
 

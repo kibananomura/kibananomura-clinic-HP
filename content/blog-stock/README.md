@@ -1,4 +1,4 @@
-# 院長ブログの予約公開（ストック）
+# 所長ブログの予約公開（ストック）
 
 ここに置いた原稿は、frontmatter の `date`（YYYY.MM.DD）の朝5時（日本時間）に、GitHub Actions（.github/workflows/publish-scheduled.yml）が自動で content/blog/ へ移して公開する。
 

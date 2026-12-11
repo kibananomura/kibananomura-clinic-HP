@@ -4,7 +4,7 @@ import Link from "next/link";
 import FadeIn from "./FadeIn";
 import { useSite } from "../lib/site";
 
-/** ホームの院長あいさつの上に置く、パーパス1行（Whyから始める）。詳しくは /about */
+/** ホームの所長あいさつの上に置く、パーパス1行（Whyから始める）。詳しくは /about */
 export default function PurposeBand() {
   const { t } = useSite();
   return (

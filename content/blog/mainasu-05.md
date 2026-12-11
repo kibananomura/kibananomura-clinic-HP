@@ -5,7 +5,7 @@ category_ja: 診療で大切にしていること
 category_en: What I value in care
 title_ja: 「マイナス0.5」から整える、という考え方
 title_en: "Tending to the minus 0.5, before it becomes a diagnosis"
-excerpt_ja: 「病院に行くほどじゃないけど、なんとなく体が重い」。その違和感こそ、実は一番大事なサインかもしれません。内科・外科両方を診る院長が考える、当院のコンセプトです。
+excerpt_ja: 「病院に行くほどじゃないけど、なんとなく体が重い」。その違和感こそ、実は一番大事なサインかもしれません。内科・外科両方を診る所長が考える、当院のコンセプトです。
 excerpt_en: “It's not bad enough for the hospital, but I just feel kind of heavy.” That vague discomfort might be the most important signal of all — a note from our director on the idea behind this clinic.
 ---
 

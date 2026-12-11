@@ -40,7 +40,7 @@ export default function ArticleJsonLd({
     author: {
       "@type": "Person",
       name: "野村信介",
-      jobTitle: "院長",
+      jobTitle: "所長",
       sameAs: ["https://researchmap.jp/shinsuke_nomura"],
     },
     publisher: {

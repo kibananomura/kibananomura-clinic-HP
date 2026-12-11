@@ -16,17 +16,17 @@ export async function generateMetadata({
   const { slug } = await params;
   const post = getPost(slug);
   if (!post) {
-    return { title: `院長ブログ | ${BRAND.ja.titleSuffix}` };
+    return { title: `所長ブログ | ${BRAND.ja.titleSuffix}` };
   }
   const c = getContent(post, "ja");
   return {
-    title: `${c.seoTitle ?? c.title} | 院長ブログ | ${BRAND.ja.titleSuffix}`,
+    title: `${c.seoTitle ?? c.title} | 所長ブログ | ${BRAND.ja.titleSuffix}`,
     description: c.seoDescription ?? c.excerpt,
     alternates: {
       canonical: `/blog/${slug}`,
     },
     openGraph: {
-      title: `${c.seoTitle ?? c.title} | 院長ブログ`,
+      title: `${c.seoTitle ?? c.title} | 所長ブログ`,
       description: c.seoDescription ?? c.excerpt,
       url: `${BASE_URL}/blog/${slug}`,
       type: "article",

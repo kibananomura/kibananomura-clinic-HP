@@ -6,7 +6,7 @@ import FadeIn from "./FadeIn";
 import { SoftBlob, LeafSprig, Blossom } from "./Decor";
 import { useSite } from "../lib/site";
 
-/** withPortrait=false：院長紹介ページ（/director）用。ページ上部に写真があるので、ここでは写真を出さない */
+/** withPortrait=false：所長紹介ページ（/director）用。ページ上部に写真があるので、ここでは写真を出さない */
 export default function Director({ withPortrait = true }: { withPortrait?: boolean } = {}) {
   const { t } = useSite();
 
@@ -82,7 +82,7 @@ export default function Director({ withPortrait = true }: { withPortrait?: boole
               </span>
             </p>
 
-            {/* 院長紹介ページでは、名前・資格・経歴を上と下に出しているので、このカードは出さない */}
+            {/* 所長紹介ページでは、名前・資格・経歴を上と下に出しているので、このカードは出さない */}
             {withPortrait && (
             <div className="mt-8 rounded-3xl bg-surface/90 p-5 shadow-card sm:p-6">
               <h3 className="text-sm font-bold text-primary-dark">{t.director.profileHeading}</h3>

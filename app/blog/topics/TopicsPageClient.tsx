@@ -9,7 +9,7 @@ import { BLOG_TAGS } from "../../lib/blog-tags";
 import { withWbr } from "../../lib/jp-break";
 
 /**
- * 院長ブログで取り上げた病気・症状の一覧（/blog/topics）。
+ * 所長ブログで取り上げた病気・症状の一覧（/blog/topics）。
  * 公開済みの「健康・予防の話」の記事を、公開日・分類・タイトル・タグで並べ、言葉で絞り込める。
  * タグは app/lib/blog-tags.ts。予約中の記事は公開された日から自動で並ぶ。
  */
@@ -64,12 +64,12 @@ export default function TopicsPageClient() {
       <div className="container-page relative">
         <SectionHeading
           eyebrow="Topics"
-          title={ja ? "院長ブログで取り上げた病気・症状" : "Conditions and symptoms covered in the blog"}
+          title={ja ? "所長ブログで取り上げた病気・症状" : "Conditions and symptoms covered in the blog"}
           as="h1"
         />
         <p className="mx-auto mt-4 max-w-xl text-center text-[15px] leading-relaxed text-ink/75">
           {ja
-            ? "これまでの院長ブログで取り上げた病気・症状・検査の一覧です。病名や症状の言葉で探すか、タグを押すと、その言葉の記事だけを表示します。"
+            ? "これまでの所長ブログで取り上げた病気・症状・検査の一覧です。病名や症状の言葉で探すか、タグを押すと、その言葉の記事だけを表示します。"
             : "A list of the conditions, symptoms and tests covered in the director's blog. Search by keyword, or tap a tag to show only those posts."}
         </p>
 
@@ -94,7 +94,7 @@ export default function TopicsPageClient() {
               {ja ? "すべて" : "All"}（{matched.length}）
             </button>
             {groups.map(([g]) => {
-              // （数）は検索の言葉に当てはまる記事の数。0件の分類は薄く表示する（2026-12-03 院長の案）
+              // （数）は検索の言葉に当てはまる記事の数。0件の分類は薄く表示する（2026-12-03 所長の案）
               const n = matchCount(g);
               return (
                 <button
@@ -187,7 +187,7 @@ export default function TopicsPageClient() {
 
         <div className="mt-10 flex flex-wrap justify-center gap-3 text-sm">
           <Link href="/blog" className="rounded-full border border-primary/40 bg-surface px-5 py-2.5 font-bold text-primary-dark">
-            {ja ? "院長ブログのトップへ" : "Back to the blog"}
+            {ja ? "所長ブログのトップへ" : "Back to the blog"}
           </Link>
           <Link href="/blog/upcoming" className="rounded-full border border-primary/40 bg-surface px-5 py-2.5 font-bold text-primary-dark">
             {ja ? "近日公開の記事" : "Upcoming posts"}

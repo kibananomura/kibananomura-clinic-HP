@@ -72,7 +72,7 @@ export default function BlogArticle({ relatedDiseases = [] }: { relatedDiseases?
               rel="noopener noreferrer"
               className="font-bold text-primary-dark underline decoration-primary/30 underline-offset-2"
             >
-              {lang === "en" ? "Shinsuke Nomura, MD, Director" : "院長 野村信介（医師）"}
+              {lang === "en" ? "Shinsuke Nomura, MD, Director" : "所長 野村信介（医師）"}
             </a>
             <span className="mx-1.5 text-ink/30">|</span>
             {lang === "en" ? "Last reviewed: " : "確認日："}
@@ -88,10 +88,10 @@ export default function BlogArticle({ relatedDiseases = [] }: { relatedDiseases?
               {post.youtubeMinutes
                 ? lang === "en"
                   ? `Watch the ${post.youtubeMinutes}-minute video (in Japanese)`
-                  : `院長がくわしくお話しする動画（約${post.youtubeMinutes}分）もあります`
+                  : `所長がくわしくお話しする動画（約${post.youtubeMinutes}分）もあります`
                 : lang === "en"
                   ? "Watch the short video (in Japanese)"
-                  : "院長が短くお話しする動画もあります"}
+                  : "所長が短くお話しする動画もあります"}
             </a>
           )}
 
@@ -140,10 +140,10 @@ export default function BlogArticle({ relatedDiseases = [] }: { relatedDiseases?
                 {post.youtubeMinutes
                   ? lang === "en"
                     ? `Watch: the director explains (about ${post.youtubeMinutes} min)`
-                    : `動画でも：院長がくわしくお話しします（約${post.youtubeMinutes}分）`
+                    : `動画でも：所長がくわしくお話しします（約${post.youtubeMinutes}分）`
                   : lang === "en"
                     ? "Watch: a short talk by the director"
-                    : "動画でも：院長が短くお話しします"}
+                    : "動画でも：所長が短くお話しします"}
               </h2>
               <div
                 className={`mx-auto mt-5 w-full overflow-hidden rounded-2xl bg-ink shadow-card ${
@@ -250,7 +250,7 @@ export default function BlogArticle({ relatedDiseases = [] }: { relatedDiseases?
           {((post.related && post.related.length > 0) || (post.upcoming && post.upcoming.length > 0)) && (
             <div className="mt-6 rounded-3xl bg-surface/90 p-6 shadow-card sm:p-7">
               <p className="text-base font-bold text-primary-dark">
-                {lang === "en" ? "Related posts from the director" : "関連する院長ブログ"}
+                {lang === "en" ? "Related posts from the director" : "関連する所長ブログ"}
               </p>
               <ul className="mt-3 space-y-2">
                 {post.related?.map((r) => (
