@@ -38,7 +38,7 @@ export default function RecruitNewsClient() {
   }
 
   return (
-    <main className="mx-auto max-w-2xl px-5 pb-24 pt-10 text-[#15241a]">
+    <main className="page-top mx-auto max-w-2xl px-5 pb-24 text-[#15241a]">
       <h1 className="text-2xl font-bold">面接を受けた方へのお知らせ</h1>
       <p className="mt-3 text-[15px] leading-relaxed text-[#3d4a41]">
         木花のむら診療所の採用面接を受けてくださった方へ。面接のあとに、ホームページの内容や診療所の方針を変えたとき、
