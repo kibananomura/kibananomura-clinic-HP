@@ -25,7 +25,13 @@ export default function TopicsPageClient() {
   // LINEリッチメニューなどから ?q=発熱 のように開いたら、その言葉で絞り込んだ状態にする
   useEffect(() => {
     const q = new URLSearchParams(window.location.search).get("q");
-    if (q) setQuery(q);
+    if (q) {
+      setQuery(q);
+      // 絞り込みで開いたときは、結果の一覧（「絞り込み中」の表示）から見せる
+      if (!window.location.hash) {
+        window.setTimeout(() => document.getElementById("results")?.scrollIntoView({ block: "start" }), 400);
+      }
+    }
   }, []);
 
   const rows = useMemo(
@@ -104,7 +110,7 @@ export default function TopicsPageClient() {
               );
             })}
           </div>
-          <p className="mt-4 text-center text-xs text-ink/55">
+          <p id="results" className="mt-4 text-center text-xs text-ink/55">
             {(query || group) && (
               <span className="mr-2 font-bold text-primary-dark">
                 {ja ? "絞り込み中：" : "Filter: "}
