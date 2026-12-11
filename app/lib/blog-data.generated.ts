@@ -2601,7 +2601,7 @@ export const generatedPosts: BlogPost[] = [
           "caption": "回腸末端は小腸の終わりで、大腸につながる手前の部分です。虫垂とは右下腹部のほぼ同じ場所に隣り合っています。",
           "alt": "小腸の終わりである回腸末端が大腸につながり、すぐそばに虫垂があることを示す模式図",
           "width": 1600,
-          "height": 900
+          "height": 1067
         },
         {
           "kind": "text",
@@ -2803,7 +2803,7 @@ export const generatedPosts: BlogPost[] = [
           "caption": "The terminal ileum is the last part of the small intestine before it joins the large intestine, and it lies right next to the appendix in the lower right abdomen.",
           "alt": "Schematic diagram of the terminal ileum joining the large intestine, right next to the appendix",
           "width": 1600,
-          "height": 900
+          "height": 1067
         },
         {
           "kind": "text",
@@ -22255,7 +22255,7 @@ export const generatedPosts: BlogPost[] = [
           "caption": "はちみつはのどの表面をおおい、大根から出る汁ものどを潤してくれます。",
           "alt": "はちみつ大根の温かい飲み物がのどを潤す図",
           "width": 1600,
-          "height": 900
+          "height": 1067
         },
         {
           "kind": "text",
@@ -22369,7 +22369,7 @@ export const generatedPosts: BlogPost[] = [
           "caption": "Honey coats the surface of the throat, and the juice from daikon also moistens it.",
           "alt": "Illustration of a warm honey and daikon drink soothing the throat",
           "width": 1600,
-          "height": 900
+          "height": 1067
         },
         {
           "kind": "text",

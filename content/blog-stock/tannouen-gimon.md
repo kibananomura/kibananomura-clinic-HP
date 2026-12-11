@@ -27,7 +27,7 @@ sources:
 
 食事のあと、みぞおちのあたりがずっと痛む。胃が悪いのかと思って様子を見ていたら、熱まで出てきた。そんなとき、スマホで「胆のう炎」と調べた方もいるかもしれません。
 
-![肝臓の下にある胆のうの場所を示す図](/blog/figs/tannouen-gimon-1.jpg "胆のうは、肝臓の下にある小さな袋状の臓器です。")
+![肝臓の下にある胆のうと、胆汁が十二指腸へ流れる管の場所を示す図](/blog/figs/tannouen-gimon-1.jpg "胆のうは、肝臓の下にある小さな袋状の臓器です。")
 
 胆のう（肝臓の下にある、消化を助ける胆汁をためておく袋）の炎症について、ネットでよく調べられている疑問に、順にお答えします。
 
@@ -83,7 +83,7 @@ sources:
 
 After a meal, the pain around the pit of your stomach just won't go away. You thought it was your stomach and waited, and then a fever started. Some of you may have searched "cholecystitis" on your phone at a moment like that.
 
-![Diagram showing where the gallbladder sits below the liver](/blog/figs/tannouen-gimon-1.jpg "The gallbladder is a small pouch-shaped organ below the liver.")
+![Location of the gallbladder under the liver and the duct that carries bile to the duodenum](/blog/figs/tannouen-gimon-1.jpg "The gallbladder is a small pouch-shaped organ below the liver.")
 
 Here are answers, one by one, to the questions people often search about inflammation of the gallbladder (the small sac under the liver that stores bile, which helps digestion).
 

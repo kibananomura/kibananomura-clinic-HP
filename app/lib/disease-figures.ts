@@ -176,7 +176,7 @@ export const DISEASE_FIGURES: Record<string, DiseaseFigure[]> = {
     { section: "pathology", src: "/diseases/osteoporosis-1.jpg", alt: "骨の量が減り、中の網目状の構造がもろくなる骨粗鬆症の図", caption: "骨粗鬆症では骨密度が減り、骨の中の構造がもろくなることで、骨折しやすくなります。痛みがないまま進むことが特徴です。", altEn: "Diagram of osteoporosis: less bone, with the inner mesh-like structure becoming fragile", captionEn: "In osteoporosis, bone density falls and the inner structure becomes fragile, making fractures more likely. It typically progresses without pain." },
   ],
   "overactive-bladder": [
-    { section: "pathology", src: "/diseases/overactive-bladder-1.jpg", alt: "膀胱の模式図。膀胱から強い尿意の信号が波紋のように広がる様子を表したイラスト", caption: "過活動膀胱では、急に強い尿意が起こり我慢が難しくなることがあります。", altEn: "Schematic diagram of a bladder sending out a strong urge to urinate like ripples", captionEn: "With overactive bladder, a sudden strong urge to urinate can be hard to hold back." },
+    { section: "pathology", src: "/diseases/overactive-bladder-1.jpg", alt: "膀胱が自分の意思と関係なく縮もうとして、強い尿意が起こる様子の模式図", caption: "過活動膀胱では、急に強い尿意が起こり我慢が難しくなることがあります。", altEn: "Schematic of the bladder squeezing on its own, causing a sudden strong urge to urinate", captionEn: "With overactive bladder, a sudden strong urge to urinate can be hard to hold back." },
   ],
   "pulmonary-ntm": [
     { section: "tip", src: "/diseases/pulmonary-ntm-1.jpg", alt: "シャワーヘッドの清掃、加湿器、マスクをつけての土いじりを示すイラスト", caption: "浴室の換気・清掃、シャワーヘッドや加湿器のこまめな手入れ、土いじりの際のマスク着用で、菌を吸い込む機会を減らせます。", altEn: "Illustration of cleaning a shower head, a humidifier, and gardening while wearing a mask", captionEn: "Ventilating and cleaning the bathroom, caring for shower heads and humidifiers, and wearing a mask when gardening reduce the chance of breathing in the bacteria." },
@@ -248,16 +248,16 @@ export const DISEASE_FIGURES: Record<string, DiseaseFigure[]> = {
     { section: "pathology", src: "/diseases/functional-dyspepsia-1.jpg", alt: "機能性ディスペプシアの食後のもたれとみぞおちの痛みの2つのタイプの図", caption: "食後の胃もたれや早期満腹感が中心のタイプと、みぞおちの痛みや焼ける感じが中心のタイプがあります。", altEn: "Two types of functional dyspepsia: heaviness after meals, and pain in the pit of the stomach", captionEn: "One type centers on heaviness after meals or feeling full quickly; the other on pain or burning in the pit of the stomach." },
   ],
   "hemorrhoids": [
-    { section: "pathology", src: "/diseases/hemorrhoids-1.jpg", alt: "お尻を横から見た断面で、肛門の少し内側の壁がふくらんだ痔核の図", caption: "痔核は肛門の内側の血管を含む組織が膨らんだ状態です。", altEn: "Side cross-section of the buttocks showing a hemorrhoid bulging from the wall just inside the anus", captionEn: "A hemorrhoid is a swelling of the tissue, including blood vessels, just inside the anus." },
+    { section: "pathology", src: "/diseases/hemorrhoids-1.jpg", alt: "直腸から肛門までを縦に切った断面で、肛門の少し内側の壁がふくらんだ痔核（いぼ痔）の図", caption: "痔核は肛門の内側の血管を含む組織が膨らんだ状態です。", altEn: "Lengthwise cross-section from the rectum to the anus showing a hemorrhoid bulging from the wall just inside the anus", captionEn: "A hemorrhoid is a swelling of the tissue, including blood vessels, just inside the anus." },
   ],
   "peptic-ulcer": [
     { section: "pathology", src: "/diseases/peptic-ulcer-1.jpg", alt: "胃と十二指腸の内側の粘膜に、くぼみ（潰瘍）がそれぞれ1つずつできた図", caption: "胃潰瘍・十二指腸潰瘍は、粘膜が深く傷ついてくぼんだ状態です。", altEn: "The stomach and duodenum, each with one ulcer (a hollow in the lining)", captionEn: "Gastric and duodenal ulcers are deep injuries that leave a hollow in the lining." },
   ],
   "anal-fistula": [
-    { section: "pathology", src: "/diseases/anal-fistula-1.jpg", alt: "お尻を横から見た断面で、肛門の内側から膿のたまりができ、皮膚の表面へ管がつながった痔ろうの図", caption: "痔ろうは肛門の周りに膿がたまり、管ができてしまう状態です。", altEn: "Side cross-section showing an abscess forming from inside the anus, with a tract (fistula) leading to an opening on the skin", captionEn: "An anal fistula is a tunnel that forms after pus collects near the anus." },
+    { section: "pathology", src: "/diseases/anal-fistula-1.jpg", alt: "直腸から肛門までを縦に切った断面で、肛門の内側からお尻の皮膚へ細い管（ろう管）がつながった痔ろうの図", caption: "痔ろうは肛門の周りに膿がたまり、管ができてしまう状態です。", altEn: "Lengthwise cross-section showing an anal fistula: a thin tunnel running from inside the anus to the skin of the buttock", captionEn: "An anal fistula is a tunnel that forms after pus collects near the anus." },
   ],
   "croup": [
-    { section: "pathology", src: "/diseases/croup-1.jpg", alt: "赤ちゃんの横顔の断面で、喉頭が腫れて空気の通り道（気道）が狭くなる様子の図", caption: "喉頭から気管にかけて炎症が起こり、気道が狭くなります。", altEn: "Side cross-section of a baby's head and neck showing the larynx swollen and the airway narrowed", captionEn: "Inflammation from the larynx to the trachea narrows the airway." },
+    { section: "pathology", src: "/diseases/croup-1.jpg", alt: "子どもの横顔の断面で、鼻・口から喉頭・気管への空気の通り道と、喉頭が腫れて狭くなる所を示す図", caption: "喉頭から気管にかけて炎症が起こり、気道が狭くなります。", altEn: "Side cross-section of a child's head and neck showing the airway from the nose and mouth to the larynx and trachea, with the swollen, narrowed larynx", captionEn: "Inflammation from the larynx to the trachea narrows the airway." },
   ],
   "megaloblastic-anemia": [
     { section: "pathology", src: "/diseases/megaloblastic-anemia-1.jpg", alt: "ビタミンB12・葉酸が不足すると、ふつうの赤血球より大きな赤血球が作られることを示す図", caption: "ビタミンB12・葉酸が不足すると、骨髄で作られる赤血球が異常に大きくなり、正常に機能しないまま壊れてしまうため貧血が起こります。", altEn: "When vitamin B12 or folate is lacking, red blood cells larger than normal are made", captionEn: "When vitamin B12 or folate is lacking, red blood cells made in the bone marrow become abnormally large and break down before working properly, causing anemia." },
