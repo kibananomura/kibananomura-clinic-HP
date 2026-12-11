@@ -9,6 +9,7 @@ export default function RegisterCTA() {
 
   return (
     <section id="register" className="relative overflow-hidden bg-primary py-20 sm:py-28">
+      <span id="preview" className="block" aria-hidden="true" />
       <div className="absolute -left-16 -top-16 h-64 w-64 bg-white/10 blob" aria-hidden="true" />
       <div className="absolute -bottom-20 -right-10 h-72 w-72 bg-white/10 blob" aria-hidden="true" />
 

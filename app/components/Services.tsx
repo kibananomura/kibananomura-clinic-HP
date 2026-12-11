@@ -42,6 +42,7 @@ export default function Services() {
 
   return (
     <section id="services" className="section-pad relative overflow-hidden bg-accent/60">
+      <span id="departments" className="block" aria-hidden="true" />
       <SoftBlob className="absolute -left-24 top-24 h-80 w-80 bg-sky/30" />
       <SoftBlob className="absolute -right-20 bottom-16 h-72 w-72 bg-primary/10" />
       <Blossom className="absolute right-8 top-12 hidden h-9 w-9 opacity-70 sm:block" />

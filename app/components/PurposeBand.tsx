@@ -9,6 +9,7 @@ export default function PurposeBand() {
   const { t } = useSite();
   return (
     <section id="purpose" className="bg-cream pt-12 sm:pt-16" aria-label={t.about.bandLabel}>
+      <span id="philosophy" className="block" aria-hidden="true" />
       <FadeIn>
         <div className="container-page text-center">
           <p className="text-xs font-bold tracking-wide text-primary-dark">{t.about.bandLabel}</p>

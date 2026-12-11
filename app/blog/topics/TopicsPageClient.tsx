@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
 import SectionHeading from "../../components/SectionHeading";
 import { useSite } from "../../lib/site";
@@ -22,6 +22,11 @@ export default function TopicsPageClient() {
   const ja = lang === "ja";
   const [query, setQuery] = useState("");
   const [group, setGroup] = useState<string | null>(null);
+  // LINEリッチメニューなどから ?q=発熱 のように開いたら、その言葉で絞り込んだ状態にする
+  useEffect(() => {
+    const q = new URLSearchParams(window.location.search).get("q");
+    if (q) setQuery(q);
+  }, []);
 
   const rows = useMemo(
     () =>

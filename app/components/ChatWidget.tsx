@@ -74,7 +74,16 @@ export default function ChatWidget() {
   useEffect(() => {
     const openChat = () => setOpen(true);
     window.addEventListener(OPEN_CHAT_EVENT, openChat);
-    return () => window.removeEventListener(OPEN_CHAT_EVENT, openChat);
+    // LINEリッチメニューなどから #kibanabi 付きで開いたら、チャット窓を開く
+    const openByHash = () => {
+      if (window.location.hash === "#kibanabi") setOpen(true);
+    };
+    openByHash();
+    window.addEventListener("hashchange", openByHash);
+    return () => {
+      window.removeEventListener(OPEN_CHAT_EVENT, openChat);
+      window.removeEventListener("hashchange", openByHash);
+    };
   }, []);
 
   async function ask(q: string) {
