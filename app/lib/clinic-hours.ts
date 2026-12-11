@@ -99,7 +99,7 @@ export function clinicStatusText(now: Date = new Date()): string {
   ];
 
   if (ymd < OPENING_DATE) {
-    lines.push("当院は2027年10月1日開所予定で、現在はまだ診療を行っていません（開所前）。受付時間は開所後のものです。");
+    lines.push("当診療所は2027年10月1日開所予定で、現在はまだ診療を行っていません（開所前）。受付時間は開所後のものです。");
     lines.push(untilOpeningText(ymd));
     return lines.join("\n");
   }

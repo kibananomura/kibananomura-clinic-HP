@@ -152,7 +152,7 @@ export default function SnsPageClient() {
               {ja ? "所長ブログの一覧へ" : "All blog posts"}
             </Link>
             <Link href="/about" className="rounded-full border border-primary/40 bg-surface px-5 py-2.5 text-sm font-bold text-primary-dark">
-              {ja ? "当院の想い" : "Our Purpose"}
+              {ja ? "当診療所の想い" : "Our Purpose"}
             </Link>
             <Link href="/" className="rounded-full border border-primary/40 bg-surface px-5 py-2.5 text-sm font-bold text-primary-dark">
               {ja ? "トップページ" : "Home"}

@@ -24,7 +24,7 @@ export default function PreOpeningAlert() {
       ) : (
         <p>
           <span aria-hidden="true">⚠ </span>
-          当院は<strong>2027年10月1日開所予定</strong>で、現在は建設準備中のため診療を行っておりません。
+          当診療所は<strong>2027年10月1日開所予定</strong>で、現在は建設準備中のため診療を行っておりません。
           今、急な症状でお困りの方は、
           <Link href="/links" className="font-bold underline underline-offset-2">
             宮崎市の休日・夜間急病センターや＃8000（子ども救急医療電話相談）等の情報

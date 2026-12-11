@@ -30,7 +30,7 @@ export async function generateMetadata({
   if (!symptom) {
     return { title: `症状から探す | ${BRAND.ja.titleSuffix}` };
   }
-  const description = `${symptom.summary}。考えられる主な原因・当院で行う可能性のある検査・一般的な治療の考え方をご紹介します。このページは診断を行うものではなく、実際の診断・治療には受診が必要です。`;
+  const description = `${symptom.summary}。考えられる主な原因・当診療所で行う可能性のある検査・一般的な治療の考え方をご紹介します。このページは診断を行うものではなく、実際の診断・治療には受診が必要です。`;
   return {
     title: `${symptom.title} | 症状から探す | ${BRAND.ja.titleSuffix}`,
     description,

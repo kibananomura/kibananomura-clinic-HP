@@ -10,7 +10,7 @@ import { ABOUT_OVERVIEW } from "./about-overview";
 export type AboutDiseaseGroup = { ja: string; en: string; items: { slug: string; ja: string; en: string }[] };
 
 /**
- * 当院の想い（/about）。Whyから始める：経営理念（芯）→パーパス→ミッション・ビジョン・バリュー→合言葉。
+ * 当診療所の想い（/about）。Whyから始める：経営理念（芯）→パーパス→ミッション・ビジョン・バリュー→合言葉。
  * 文言は t.mission（職員募集と共通）を使い、患者さん向けの説明だけ t.about に置く。
  * 職員向けのクレド・評価シートは載せない。
  */

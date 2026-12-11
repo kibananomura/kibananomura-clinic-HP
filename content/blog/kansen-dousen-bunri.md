@@ -5,7 +5,7 @@ category_ja: 診療所づくり
 category_en: Building the clinic
 title_ja: 発熱の方の動線を、他の患者さんと完全に分けている理由
 title_en: Why we keep patients with a fever completely separate from everyone else
-excerpt_ja: 「熱があるとき、病院に行くこと自体が怖い」。その不安に、当院は建物の設計段階から向き合っています。駐車場から院内の動線まで、理由をお話しします。
+excerpt_ja: 「熱があるとき、病院に行くこと自体が怖い」。その不安に、当診療所は建物の設計段階から向き合っています。駐車場から院内の動線まで、理由をお話しします。
 excerpt_en: Going to the clinic itself feels scary when you have a fever — we took that worry seriously from the very first stage of designing this building.
 ---
 
@@ -19,7 +19,7 @@ excerpt_en: Going to the clinic itself feels scary when you have a fever — we 
 
 ### 駐車場の時点で、すでに分かれています
 
-当院の駐車場は、**発熱・感染が疑われる方専用の区画を5台分**確保したうえで、それとは別に一般の方用の区画を**27台分**設ける計画で進めています。来院された時点で、発熱の症状がある方は専用の区画へ、それ以外の方は一般の区画へと、自然に動線が分かれる設計です。駐車場に着いた瞬間から、一般の患者さんと交わらない動線が始まっている、とイメージしていただくと分かりやすいかもしれません。
+当診療所の駐車場は、**発熱・感染が疑われる方専用の区画を5台分**確保したうえで、それとは別に一般の方用の区画を**27台分**設ける計画で進めています。来院された時点で、発熱の症状がある方は専用の区画へ、それ以外の方は一般の区画へと、自然に動線が分かれる設計です。駐車場に着いた瞬間から、一般の患者さんと交わらない動線が始まっている、とイメージしていただくと分かりやすいかもしれません。
 
 ### 院内に入らず、車の中で済ませられることも
 
