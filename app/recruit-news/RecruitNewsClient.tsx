@@ -28,7 +28,7 @@ export default function RecruitNewsClient() {
       const data = await res.json().catch(() => ({}));
       if (data.status === "ok") setPosts(data.posts ?? []);
       else if (data.status === "busy") setMessage("入力の回数が多すぎます。1時間ほどあけて、もう一度お試しください。");
-      else if (data.status === "invalid") setMessage("パスワードが違います。名字をローマ字で入れてください（例：yamada）。");
+      else if (data.status === "invalid") setMessage("パスワードが違います。メールでお知らせしたパスワードを入れてください。");
       else setMessage("いまページを開けません。時間をおいて、もう一度お試しください。");
     } catch {
       setMessage("通信できませんでした。電波のよいところで、もう一度お試しください。");
@@ -48,7 +48,6 @@ export default function RecruitNewsClient() {
       {posts === null ? (
         <form onSubmit={open} className="mt-8 rounded-2xl border border-[#d9f2e1] bg-[#fafaf4] p-6">
           <label htmlFor="pw" className="block text-[15px] font-bold">パスワード</label>
-          <p className="mt-1 text-sm text-[#3d4a41]">あなたの名字をローマ字で入れてください（例：山田さん → yamada）。</p>
           <input
             id="pw"
             type="password"

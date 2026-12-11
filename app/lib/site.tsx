@@ -409,7 +409,7 @@ const ja: SiteDict = {
       },
       {
         title: "診療時間",
-        body: "月〜金（土日祝休み）。午前・午後とも診療します（午前 8:30〜12:00、午後 15:00〜18:30。水曜の午後は16:00〜19:30）。昼休みは近隣施設への訪問診療の時間帯として予定。土曜・日曜は院長が対応できる日に限り、17:30〜18:30に外科処置専門の特別外来を開設することがあります。",
+        body: "月〜金（土日祝休み）。午前・午後とも診療します（午前 8:30〜12:30、午後 15:00〜18:30。水曜の午後は16:00〜19:30）。昼休みは近隣施設への訪問診療の時間帯として予定。土曜・日曜は院長が対応できる日に限り、17:30〜18:30に外科処置専門の特別外来を開設することがあります。",
       },
     ],
     guideLink: "詳しい診療内容を見る →",
@@ -709,7 +709,7 @@ const ja: SiteDict = {
     legendOpen: "診療",
     legendClosed: "休診",
     scheduleNotes: [
-      "※ 受付は、午前は12:00まで、午後は診療終了の15分前（18:15）までです",
+      "※ 受付は診療終了の15分前まで（午前は12:15、午後は18:15）です",
       "★ 水曜日は午後16:00から19:30まで診療します（受付は19:15まで）。お仕事帰り・学校帰りにもご利用いただけるよう、水曜日だけ遅くまで診療します",
       "★ 昼休みは近隣施設への訪問診療の時間帯として予定しています",
       "★ 土・日は院長が対応できる日に限り、17:30〜18:30に外科処置専門の特別外来を開設することがあります（空き日程は前週までにご案内予定）",
@@ -1391,7 +1391,7 @@ const en: SiteDict = {
       },
       {
         title: "Clinic hours",
-        body: "Mon–Fri (closed Sat, Sun & holidays). Open mornings and afternoons every weekday (8:30 AM–12:00 PM and 3:00–6:30 PM; Wednesday afternoons 4:00–7:30 PM). Lunch breaks reserved for facility visits (care homes etc.). On select Saturdays and Sundays, depending on the director's availability, we may open a special surgical procedure clinic from 5:30–6:30 PM.",
+        body: "Mon–Fri (closed Sat, Sun & holidays). Open mornings and afternoons every weekday (8:30 AM–12:30 PM and 3:00–6:30 PM; Wednesday afternoons 4:00–7:30 PM). Lunch breaks reserved for facility visits (care homes etc.). On select Saturdays and Sundays, depending on the director's availability, we may open a special surgical procedure clinic from 5:30–6:30 PM.",
       },
     ],
     guideLink: "See full services →",
@@ -1696,7 +1696,7 @@ const en: SiteDict = {
     legendOpen: "Open",
     legendClosed: "Closed",
     scheduleNotes: [
-      "* Reception closes at 12:00 PM in the morning, and 15 minutes before closing (6:15 PM) in the afternoon",
+      "* Reception closes 15 minutes before closing (12:15 PM in the morning, 6:15 PM in the afternoon)",
       "★ On Wednesdays we are open from 4:00 PM to 7:30 PM (reception until 7:15 PM), so you can come after work or school",
       "★ Lunch breaks are planned for facility visits (care homes, group homes, etc.)",
       "★ On select Saturdays and Sundays, depending on the director's availability, we may open a special surgical procedure clinic from 5:30–6:30 PM (available dates announced the week before)",
