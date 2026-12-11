@@ -4,7 +4,7 @@ import { useSite } from "../lib/site";
 /**
  * 症状・疾患解説ページ下部に共通配置する、開所前であることの注意喚起。
  * 検索経由で個別ページに直接流入した方が、現在診療を行っていないことに
- * 気づかず来院してしまうのを防ぐ（誤来院防止・期待値コントロール）。
+ * 気づかず来所してしまうのを防ぐ（誤来所防止・期待値コントロール）。
  */
 export default function PreOpeningAlert() {
   const { lang } = useSite();

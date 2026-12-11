@@ -128,7 +128,7 @@ export default function FirstVisitPageClient() {
           </div>
         </FadeIn>
 
-        {/* ご来院のお願い */}
+        {/* ご来所のお願い */}
         <FadeIn delay={0.14} className="mt-6">
           <div className="rounded-[1.75rem] border border-primary/20 bg-accent/60 p-7 sm:p-9">
             <h2 className="flex items-center gap-2 text-lg font-bold text-primary-dark">
