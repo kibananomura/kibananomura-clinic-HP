@@ -2102,14 +2102,14 @@ export const generatedPosts: BlogPost[] = [
         "en": "When should you start getting gastroscopies — and how often?"
       },
       {
+        "slug": "obaachan-chie-ichou",
+        "ja": "梅干し、大根おろし、すりおろしりんご——お腹の不調の「おばあちゃんの知恵」を医師が確かめました",
+        "en": "Pickled plums, grated radish, grated apple — a doctor checks grandma's tummy remedies"
+      },
+      {
         "slug": "shippu-i-arenai",
         "ja": "「貼り薬だから安心」は本当？——湿布で胃が悪くなる理由と、正しい使い方",
         "en": "Is a pain patch always safe? Why patches can upset your stomach, and how to use them properly"
-      },
-      {
-        "slug": "shukuben",
-        "ja": "「宿便がたまっている」って本当？——腸の中で、実際に起きていること",
-        "en": "Is \"old stool stuck in your gut\" real? What's actually happening inside your bowel"
       }
     ]
   },
@@ -2846,14 +2846,14 @@ export const generatedPosts: BlogPost[] = [
         "en": "Why does your side hurt when you run? — what causes that stitch, and what you can do right there on the spot"
       },
       {
+        "slug": "obaachan-chie-ichou",
+        "ja": "梅干し、大根おろし、すりおろしりんご——お腹の不調の「おばあちゃんの知恵」を医師が確かめました",
+        "en": "Pickled plums, grated radish, grated apple — a doctor checks grandma's tummy remedies"
+      },
+      {
         "slug": "shippu-i-arenai",
         "ja": "「貼り薬だから安心」は本当？——湿布で胃が悪くなる理由と、正しい使い方",
         "en": "Is a pain patch always safe? Why patches can upset your stomach, and how to use them properly"
-      },
-      {
-        "slug": "shukuben",
-        "ja": "「宿便がたまっている」って本当？——腸の中で、実際に起きていること",
-        "en": "Is \"old stool stuck in your gut\" real? What's actually happening inside your bowel"
       }
     ],
     "upcoming": [
@@ -6255,6 +6255,11 @@ export const generatedPosts: BlogPost[] = [
     },
     "related": [
       {
+        "slug": "obaachan-chie-ichou",
+        "ja": "梅干し、大根おろし、すりおろしりんご——お腹の不調の「おばあちゃんの知恵」を医師が確かめました",
+        "en": "Pickled plums, grated radish, grated apple — a doctor checks grandma's tummy remedies"
+      },
+      {
         "slug": "shippu-i-arenai",
         "ja": "「貼り薬だから安心」は本当？——湿布で胃が悪くなる理由と、正しい使い方",
         "en": "Is a pain patch always safe? Why patches can upset your stomach, and how to use them properly"
@@ -6263,11 +6268,6 @@ export const generatedPosts: BlogPost[] = [
         "slug": "shukuben",
         "ja": "「宿便がたまっている」って本当？——腸の中で、実際に起きていること",
         "en": "Is \"old stool stuck in your gut\" real? What's actually happening inside your bowel"
-      },
-      {
-        "slug": "hashiru-wakibara-itami",
-        "ja": "走るとお腹が痛くなるのはなぜ？〜わき腹が痛む理由と、その場ですぐできる対処法〜",
-        "en": "Why does your side hurt when you run? — what causes that stitch, and what you can do right there on the spot"
       }
     ]
   },
@@ -7937,6 +7937,10 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "当院は開院後、小児科としてお子さんの急な熱やかぜの診療を行います。受診のときには、**熱が出た時刻、最高体温、水分やおしっこの様子、解熱剤を使った時刻**をメモしてきていただけると、診察がとてもスムーズになります。"
+        },
+        {
+          "kind": "text",
+          "text": "この記事の内容を、印刷して使える1枚にまとめました。冷蔵庫などに貼っておくと、夜中に迷ったときにすぐ確かめられます。→ [子どもの発熱・受診の目安フローチャート](/materials/kodomo-netsu)"
         }
       ]
     },
@@ -8013,6 +8017,10 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "Once we open, we'll see children for sudden fevers and colds as part of our pediatric care. When you come in, it helps a lot if you can jot down **when the fever started, the highest temperature, how they've been drinking and urinating, and when you gave any fever medicine.**"
+        },
+        {
+          "kind": "text",
+          "text": "We have also put this article into a one-page chart you can print (in Japanese). Keep it on the fridge so you can check it quickly at night. → [Child fever: when to see a doctor (flowchart)](/materials/kodomo-netsu)"
         }
       ]
     },
@@ -8031,6 +8039,11 @@ export const generatedPosts: BlogPost[] = [
         "slug": "flu-vaccine-timing",
         "ja": "インフルエンザワクチン、いつ打つのが一番いい？〜受験や大切な日から「逆算」する接種スケジュール〜",
         "en": "When is the best time to get a flu shot? — planning backward from exams and other important days"
+      },
+      {
+        "slug": "kodomo-outo-geri-suibun",
+        "ja": "吐いたあと、すぐに水を飲ませていませんか？〜子どものおう吐・下痢のときの水分のとり方〜",
+        "en": "Giving water right after your child vomits? — How to give fluids when children have vomiting and diarrhea"
       }
     ]
   },
@@ -8245,6 +8258,16 @@ export const generatedPosts: BlogPost[] = [
         "slug": "kansen-2026-11-2",
         "ja": "宮崎市の感染症、世代ごとの「注意サイン」〜お子さんは手足口病・胃腸炎、大人は長引くせき、そしてインフルエンザに備えを〜",
         "en": "Infections in Miyazaki City: warning signs for each generation — hand, foot and mouth disease in kids, lingering coughs in adults, and getting ready for flu"
+      },
+      {
+        "slug": "kodomo-netsu-jushin",
+        "ja": "子どもの熱、何度になったら受診する？〜夜中に迷ったときの見分け方〜",
+        "en": "How high does a child's fever need to be before you see a doctor? — How to tell, even in the middle of the night"
+      },
+      {
+        "slug": "touen-toukou-itsukara",
+        "ja": "熱が下がったのに、まだ登園できないの？〜「出席停止」の日数の数え方〜",
+        "en": "The fever's gone, so why can't they go back to daycare yet? — How to count \"attendance suspension\" days"
       }
     ]
   },
@@ -17080,6 +17103,11 @@ export const generatedPosts: BlogPost[] = [
         "en": "Feeling heavy every morning? Pair gut-friendly foods with protein at breakfast"
       },
       {
+        "slug": "obaachan-chie-ichou",
+        "ja": "梅干し、大根おろし、すりおろしりんご——お腹の不調の「おばあちゃんの知恵」を医師が確かめました",
+        "en": "Pickled plums, grated radish, grated apple — a doctor checks grandma's tummy remedies"
+      },
+      {
         "slug": "senna-choukirenyou",
         "ja": "その便秘薬、飲む量が増えていませんか？——センナを毎日続けないほうがよい理由",
         "en": "Is your laxative dose creeping up? Why senna isn't meant for every day"
@@ -17096,11 +17124,6 @@ export const generatedPosts: BlogPost[] = [
       }
     ],
     "upcoming": [
-      {
-        "slug": "obaachan-chie-ichou",
-        "ja": "梅干し、大根おろし、すりおろしりんご——お腹の不調の「おばあちゃんの知恵」を医師が確かめました",
-        "en": "Pickled plums, grated radish, grated apple — a doctor checks grandma's tummy remedies"
-      },
       {
         "slug": "benpi-nannichi-kiken",
         "ja": "便が何日出なかったら危ない？——日数よりも大切な、腸閉塞のサイン",
@@ -17345,9 +17368,7 @@ export const generatedPosts: BlogPost[] = [
         "slug": "kansen-2026-07",
         "ja": "宮崎県内で今、増えている感染症は？ 夏に気をつけたいこと",
         "en": "What infections are on the rise in Miyazaki right now? Things to watch for this summer"
-      }
-    ],
-    "upcoming": [
+      },
       {
         "slug": "obaachan-chie-ichou",
         "ja": "梅干し、大根おろし、すりおろしりんご——お腹の不調の「おばあちゃんの知恵」を医師が確かめました",
@@ -21164,6 +21185,11 @@ export const generatedPosts: BlogPost[] = [
     },
     "related": [
       {
+        "slug": "obaachan-chie-ichou",
+        "ja": "梅干し、大根おろし、すりおろしりんご——お腹の不調の「おばあちゃんの知恵」を医師が確かめました",
+        "en": "Pickled plums, grated radish, grated apple — a doctor checks grandma's tummy remedies"
+      },
+      {
         "slug": "sougou-kanyaku-nemuke",
         "ja": "残っていた風邪薬を飲んだら、猛烈に眠くなった？〜「総合感冒薬」の中身と、眠気の本当の理由〜",
         "en": "Took some leftover cold medicine and got overwhelmingly sleepy? — what's inside a combination cold medicine, and the real reason for the drowsiness"
@@ -21176,34 +21202,261 @@ export const generatedPosts: BlogPost[] = [
     ],
     "upcoming": [
       {
-        "slug": "obaachan-chie-ichou",
-        "ja": "梅干し、大根おろし、すりおろしりんご——お腹の不調の「おばあちゃんの知恵」を医師が確かめました",
-        "en": "Pickled plums, grated radish, grated apple — a doctor checks grandma's tummy remedies"
-      },
-      {
         "slug": "obaachan-chie-yojo",
         "ja": "朝の白湯、あずきカイロ、鼻血の止め方——毎日の養生の「おばあちゃんの知恵」を医師が確かめました",
         "en": "Morning hot water, azuki bean warmers, stopping nosebleeds — a doctor checks grandma's everyday wisdom"
+      }
+    ]
+  },
+  {
+    "slug": "obaachan-chie-ichou",
+    "date": "2026.12.10",
+    "cover": "/blog/obaachan-chie-ichou.jpg",
+    "coverVersion": "748832f2",
+    "coverWidth": 1600,
+    "coverHeight": 900,
+    "sources": [
+      {
+        "label": "文部科学省「日本食品標準成分表（八訂）増補2023年」",
+        "url": "https://www.mext.go.jp/a_menu/syokuhinseibun/mext_00001.html"
+      },
+      {
+        "label": "厚生労働省「食中毒」",
+        "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/syokuchu/index.html"
+      }
+    ],
+    "ja": {
+      "category": "健康・予防の話",
+      "subcategory": "胃腸・消化器",
+      "title": "梅干し、大根おろし、すりおろしりんご——お腹の不調の「おばあちゃんの知恵」を医師が確かめました",
+      "excerpt": "「胃もたれには冷やご飯」は、実は逆かもしれません。お腹の知恵の、すごいところと気をつけたいところ。",
+      "seoTitle": "お腹の不調の民間療法を医師が検証｜梅干し・大根おろし・冷やご飯・干し柿・りんご・重湯",
+      "seoDescription": "梅干しや梅しょう番茶、大根おろし、冷やご飯、干し柿・焼きりんご、すりおろしりんご、重湯・くず湯。お腹が弱ったときのおばあちゃんの知恵の理にかなった点と、塩分や冷やご飯の消化など気をつけたい点を医師が解説します。",
+      "body": [
+        {
+          "kind": "text",
+          "text": "年末に向けて、食事会や忘年会が増える季節です。「ちょっと食べすぎたかな」というとき、おばあちゃんが出してくれた梅干しや大根おろしを思い出す方もいるかもしれません。"
+        },
+        {
+          "kind": "text",
+          "text": "冷蔵庫も胃薬も十分になかった時代、人々はお腹の調子と食べ物の関係をよく見て、知恵をつないできました。消化器外科医として、その観察の鋭さには感心させられます。今の医学の目で、★理にかなった点と▲気をつけたい点を見ていきます。"
+        },
+        {
+          "kind": "text",
+          "text": "### 梅干し（焼き梅干し・梅しょう番茶）"
+        },
+        {
+          "kind": "text",
+          "text": "★梅干しの酸っぱさ（クエン酸など）は、だ液や胃液の出をよくし、食欲を引き出してくれます。温かい梅しょう番茶は、水分と塩分を一緒にとれるので、汗をかいたあとや食欲のないときにも理にかなっています。"
+        },
+        {
+          "kind": "text",
+          "text": "▲梅干しの「菌をおさえる力」は、梅干しが触れているごく近くに限られます。お弁当に1つ入れれば食中毒を防げる、というほどの力はありません。食中毒を防ぐ基本は、冷やして保存する、しっかり加熱する、手を洗うことです。また、昔ながらの梅干しは塩分が多く、1個で塩が約2gになることもあります。血圧の高い方や腎臓の病気のある方は、数を控えめにしましょう。"
+        },
+        {
+          "kind": "text",
+          "text": "### 大根おろし"
+        },
+        {
+          "kind": "text",
+          "text": "★大根には、でんぷんを分解する消化酵素（ジアスターゼなど）が含まれています。要するに、ご飯やおもちの消化を手伝ってくれる働きです。酵素は熱に弱いので、「生のまま、すりおろしてすぐ」という食べ方は、まさに理にかなっています。"
+        },
+        {
+          "kind": "text",
+          "text": "▲一方で、大根の辛み成分は胃への刺激になることもあり、胸やけがあるときに大量に食べると、かえってつらくなる方もいます。二日酔いに効くという点は、はっきり確かめられていません。"
+        },
+        {
+          "kind": "text",
+          "text": "### 冷やご飯"
+        },
+        {
+          "kind": "text",
+          "text": "★ご飯は冷めると、でんぷんの一部が「レジスタントスターチ」に変わります。要するに、小腸で消化されにくく、大腸まで届いて腸内細菌のえさになる「食物繊維に近いでんぷん」です。血糖値の上がり方がゆるやかになるという研究もあります。"
+        },
+        {
+          "kind": "text",
+          "text": "▲ただし、**消化されにくいということは、胃もたれのときには不向き**ということでもあります。胃が疲れているときは、温かくやわらかいおかゆのほうがやさしいのです。また、炊いたご飯を常温で長く置くと、加熱しても死なない菌が増えることがあります。冷やすなら、冷蔵庫で。"
+        },
+        {
+          "kind": "text",
+          "text": "### 干し柿・焼きりんご"
+        },
+        {
+          "kind": "text",
+          "text": "★干し柿や焼きりんごには、食物繊維がたっぷり含まれます。特にりんごのペクチンは、水に溶けるタイプの食物繊維で、便をやわらかくし、腸内細菌のえさにもなります。便秘のときの知恵として、とても理にかなっています。"
+        },
+        {
+          "kind": "text",
+          "text": "▲干し柿は糖分がとても多いので、1日1〜2個までを目安に。柿の渋みの成分は、胃の中で固まりやすい性質があり、胃の手術を受けたことがある方などが一度にたくさん食べると、胃の中に石のようなかたまりができることがあります。"
+        },
+        {
+          "kind": "text",
+          "text": "### すりおろしりんご"
+        },
+        {
+          "kind": "text",
+          "text": "★りんごのペクチンには、ゆるくなった便をまとめる働きもあります。やわらかく、少しずつ食べられるので、下痢や風邪で弱ったときの栄養補給にぴったりです。"
+        },
+        {
+          "kind": "text",
+          "text": "▲下痢のときに何より大切なのは、失った水分と塩分を補うことです。りんごだけでなく、経口補水液などで水分をしっかりとりましょう。"
+        },
+        {
+          "kind": "text",
+          "text": "### 重湯・くず湯"
+        },
+        {
+          "kind": "text",
+          "text": "★胃腸を休めながら、水分とエネルギーを補える、消化器の医師から見ても見事な知恵です。"
+        },
+        {
+          "kind": "text",
+          "text": "▲ただ、重湯だけを何日も続けると、たんぱく質などが足りなくなります。調子が戻ってきたら、おかゆ、やわらかいおかず、と早めに普段の食事へ戻していきましょう。"
+        },
+        {
+          "kind": "text",
+          "text": "### 上手に付き合うために"
+        },
+        {
+          "kind": "text",
+          "text": "お腹の知恵は「休める・やわらかく食べる・水分をとる」という基本にかなっています。そのうえで、次のようなときは、かかりつけ医などにご相談ください（開院後は当院へ）。"
+        },
+        {
+          "kind": "text",
+          "text": "- 便に血が混じる、黒い便が出る\n- 強い腹痛、高い熱がある\n- 水分がとれない、尿が少ない\n- 便通の変化や体重の減少が続く"
+        }
+      ]
+    },
+    "en": {
+      "category": "Health and prevention",
+      "subcategory": "Stomach & digestion",
+      "title": "Pickled plums, grated radish, grated apple — a doctor checks grandma's tummy remedies",
+      "excerpt": "\"Cold rice for an upset stomach\" may actually be the other way round. What grandma's tummy remedies got right — and what to watch.",
+      "seoTitle": "Japanese folk remedies for an upset stomach, checked by a doctor",
+      "seoDescription": "Pickled plums, grated daikon radish, cold rice, dried persimmons, baked and grated apple, and rice gruel: a doctor explains what makes sense and what to watch, from salt content to how cold rice is digested.",
+      "body": [
+        {
+          "kind": "text",
+          "text": "As the year-end approaches, there are more dinners and parties. When you think \"I may have overdone it,\" you might remember the pickled plum or grated radish grandma served."
+        },
+        {
+          "kind": "text",
+          "text": "In a time without enough refrigerators or stomach medicines, people watched closely how food affected their stomachs and passed down what they learned. As a gastrointestinal surgeon, I'm impressed by how sharp that observation was. Let's look, through today's medicine, at ★what makes sense and ▲what to watch out for."
+        },
+        {
+          "kind": "text",
+          "text": "### Pickled plums (umeboshi), roasted umeboshi, and umeboshi soy tea"
+        },
+        {
+          "kind": "text",
+          "text": "★The sourness of umeboshi (from citric acid and other acids) stimulates saliva and stomach juices and whets the appetite. Warm umeboshi soy tea provides fluid and salt together, which makes sense after sweating or when your appetite is low."
+        },
+        {
+          "kind": "text",
+          "text": "▲Umeboshi's ability to suppress bacteria is limited to the area right around it. Putting one in a lunch box won't protect the whole meal from food poisoning. The basics of prevention are keeping food cold, cooking it thoroughly, and washing your hands. Traditional umeboshi are also very salty — one can contain about 2 g of salt. People with high blood pressure or kidney disease should keep the number low."
+        },
+        {
+          "kind": "text",
+          "text": "### Grated daikon radish"
+        },
+        {
+          "kind": "text",
+          "text": "★Daikon contains digestive enzymes that break down starch (such as diastase). In short, they help digest rice and mochi. Enzymes are sensitive to heat, so eating it raw and right after grating is exactly the right approach."
+        },
+        {
+          "kind": "text",
+          "text": "▲On the other hand, daikon's pungent compounds can irritate the stomach, and eating a lot when you have heartburn can make it worse for some people. Its effect on hangovers has not been clearly confirmed."
+        },
+        {
+          "kind": "text",
+          "text": "### Cold rice"
+        },
+        {
+          "kind": "text",
+          "text": "★When cooked rice cools, part of its starch turns into \"resistant starch.\" In short, it is starch that resists digestion in the small intestine, reaches the large intestine, and feeds gut bacteria — something close to dietary fiber. Some studies suggest it makes blood sugar rise more gently."
+        },
+        {
+          "kind": "text",
+          "text": "▲But **being harder to digest also means it's not well suited to an upset stomach.** When your stomach is tired, warm, soft rice porridge is kinder. Also, leaving cooked rice at room temperature for a long time can let heat-resistant bacteria multiply. If you want to cool it, use the refrigerator."
+        },
+        {
+          "kind": "text",
+          "text": "### Dried persimmons and baked apples"
+        },
+        {
+          "kind": "text",
+          "text": "★Dried persimmons and baked apples are rich in dietary fiber. Apple pectin in particular is a water-soluble fiber that softens stool and feeds gut bacteria. As a remedy for constipation, this makes very good sense."
+        },
+        {
+          "kind": "text",
+          "text": "▲Dried persimmons are very high in sugar, so one or two a day is a good guide. The astringent compounds in persimmons tend to clump together in the stomach, and eating a lot at once — especially after stomach surgery — can form a hard, stone-like mass in the stomach."
+        },
+        {
+          "kind": "text",
+          "text": "### Grated apple"
+        },
+        {
+          "kind": "text",
+          "text": "★Apple pectin also helps firm up loose stools. Grated apple is soft and easy to eat little by little, making it ideal nourishment when diarrhea or a cold has worn you down."
+        },
+        {
+          "kind": "text",
+          "text": "▲With diarrhea, the most important thing is replacing the water and salt you've lost. Drink plenty of fluids, such as oral rehydration solution, not just apple."
+        },
+        {
+          "kind": "text",
+          "text": "### Rice gruel (omoyu) and kuzu drink"
+        },
+        {
+          "kind": "text",
+          "text": "★These rest the gut while providing fluid and energy — a remarkable idea, even from a gastroenterology point of view."
+        },
+        {
+          "kind": "text",
+          "text": "▲But living on gruel alone for days leaves you short of protein and other nutrients. As you recover, move on to porridge and soft side dishes, and return to your usual meals early."
+        },
+        {
+          "kind": "text",
+          "text": "### Getting along well with grandma's wisdom"
+        },
+        {
+          "kind": "text",
+          "text": "These tummy remedies follow the basics: rest the gut, eat soft foods, and take in fluids. Even so, talk to your family doctor (or to us, once we open) if:"
+        },
+        {
+          "kind": "text",
+          "text": "- There is blood in your stool, or your stool is black\n- You have strong abdominal pain or a high fever\n- You can't keep fluids down, or you pass little urine\n- Changes in bowel habits or weight loss continue"
+        }
+      ]
+    },
+    "related": [
+      {
+        "slug": "shukuben",
+        "ja": "「宿便がたまっている」って本当？——腸の中で、実際に起きていること",
+        "en": "Is \"old stool stuck in your gut\" real? What's actually happening inside your bowel"
+      },
+      {
+        "slug": "fuyu-shokuchudoku",
+        "ja": "食中毒は夏だけじゃない？——冬のノロウイルス、家でできることと受診の目安",
+        "en": "Food poisoning isn't just a summer thing — norovirus in winter, what to do at home and when to see a doctor"
+      },
+      {
+        "slug": "obaachan-chie-kaze",
+        "ja": "はちみつ大根、焼きネギ、卵酒——風邪のときの「おばあちゃんの知恵」を医師が確かめました",
+        "en": "Honey-soaked radish, roasted leeks, egg sake — a doctor checks grandma's cold remedies"
+      }
+    ],
+    "upcoming": [
+      {
+        "slug": "obaachan-chie-hirou",
+        "ja": "お酢、あずき茶、しじみ汁、足裏ニンニク——疲れと二日酔いの「おばあちゃんの知恵」を医師が確かめました",
+        "en": "Vinegar, azuki tea, clam soup, garlic on the soles — a doctor checks grandma's fatigue and hangover remedies"
       }
     ]
   }
 ];
 
 export const generatedUpcoming: UpcomingPost[] = [
-  {
-    "slug": "obaachan-chie-ichou",
-    "date": "2026.12.10",
-    "ja": {
-      "title": "梅干し、大根おろし、すりおろしりんご——お腹の不調の「おばあちゃんの知恵」を医師が確かめました",
-      "excerpt": "「胃もたれには冷やご飯」は、実は逆かもしれません。お腹の知恵の、すごいところと気をつけたいところ。",
-      "subcategory": "胃腸・消化器"
-    },
-    "en": {
-      "title": "Pickled plums, grated radish, grated apple — a doctor checks grandma's tummy remedies",
-      "excerpt": "\"Cold rice for an upset stomach\" may actually be the other way round. What grandma's tummy remedies got right — and what to watch.",
-      "subcategory": "Stomach & digestion"
-    }
-  },
   {
     "slug": "obaachan-chie-hirou",
     "date": "2026.12.11",

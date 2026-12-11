@@ -40,11 +40,11 @@ export const BLOG_TAGS: Record<string, BlogTags> = {
   "fuyu-shokuchudoku": { ja: ["食中毒", "ノロウイルス", "おう吐", "下痢"], en: ["Food poisoning", "Norovirus", "Vomiting", "Diarrhea"] },
   "hotai-card": { ja: ["とげ", "腫れ", "免疫"], en: ["Splinters", "Swelling", "Immunity"] },
   "influenza-vaccine-mayoi": { ja: ["インフルエンザ", "予防接種"], en: ["Influenza", "Vaccination"] },
-  "kansen-2026-07": { ja: ["感染症の流行", "夏の感染症"], en: ["Infection trends", "Summer infections"] },
-  "kansen-2026-11-2": { ja: ["感染症の流行", "手足口病", "胃腸炎", "長引くせき", "インフルエンザ"], en: ["Infection trends", "Hand, foot and mouth disease", "Gastroenteritis", "Lingering cough", "Influenza"] },
-  "kansen-2026-11-3": { ja: ["感染症の流行", "インフルエンザ", "みずぼうそう"], en: ["Infection trends", "Influenza", "Chickenpox"] },
-  "kansen-2026-12": { ja: ["感染症の流行", "インフルエンザ", "プール熱", "溶連菌"], en: ["Infection trends", "Influenza", "Pharyngoconjunctival fever", "Strep throat"] },
-  "kansen-2026-11": { ja: ["感染症の流行", "インフルエンザ", "RSウイルス", "マダニ"], en: ["Infection trends", "Influenza", "RSV", "Ticks"] },
+  "kansen-2026-07": { ja: ["感染症週報", "感染症の流行", "夏の感染症"], en: ["Weekly infection report", "Infection trends", "Summer infections"] },
+  "kansen-2026-11-2": { ja: ["感染症週報", "感染症の流行", "手足口病", "胃腸炎", "長引くせき", "インフルエンザ"], en: ["Weekly infection report", "Infection trends", "Hand, foot and mouth disease", "Gastroenteritis", "Lingering cough", "Influenza"] },
+  "kansen-2026-11-3": { ja: ["感染症週報", "感染症の流行", "インフルエンザ", "みずぼうそう"], en: ["Weekly infection report", "Infection trends", "Influenza", "Chickenpox"] },
+  "kansen-2026-12": { ja: ["感染症週報", "感染症の流行", "インフルエンザ", "プール熱", "溶連菌"], en: ["Weekly infection report", "Infection trends", "Influenza", "Pharyngoconjunctival fever", "Strep throat"] },
+  "kansen-2026-11": { ja: ["感染症週報", "感染症の流行", "インフルエンザ", "RSウイルス", "マダニ"], en: ["Weekly infection report", "Infection trends", "Influenza", "RSV", "Ticks"] },
   "kaze-taisho-ryoho": { ja: ["風邪", "抗生剤"], en: ["Common cold", "Antibiotics"] },
   "legionella": { ja: ["レジオネラ菌", "肺炎"], en: ["Legionella", "Pneumonia"] },
   "sougou-kanyaku-nemuke": { ja: ["風邪", "風邪薬", "眠気"], en: ["Common cold", "Cold medicine", "Drowsiness"] },
@@ -52,7 +52,7 @@ export const BLOG_TAGS: Record<string, BlogTags> = {
   "obaachan-chie-kaze": { ja: ["風邪", "のどの痛み", "民間療法"], en: ["Common cold", "Sore throat", "Home remedies"] },
 
   // 子どもの健康
-  "kodomo-netsu-jushin": { ja: ["子どもの熱", "受診の目安"], en: ["Fever in children", "When to see a doctor"] },
+  "kodomo-netsu-jushin": { ja: ["子どもの熱", "発熱", "受診の目安"], en: ["Fever in children", "Fever", "When to see a doctor"] },
   "kodomo-outo-geri-suibun": { ja: ["子どものおう吐", "下痢", "水分補給"], en: ["Vomiting in children", "Diarrhea", "Rehydration"] },
   "touen-toukou-itsukara": { ja: ["出席停止", "登園・登校", "インフルエンザ"], en: ["School exclusion", "Returning to school", "Influenza"] },
 

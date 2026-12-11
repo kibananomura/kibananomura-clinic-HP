@@ -8,6 +8,7 @@ subcategory_en: Children's health
 title_ja: 吐いたあと、すぐに水を飲ませていませんか？〜子どものおう吐・下痢のときの水分のとり方〜
 title_en: Giving water right after your child vomits? — How to give fluids when children have vomiting and diarrhea
 excerpt_ja: 吐いたあと、「脱水が心配だから」とコップの水を渡したら、またすぐに吐いてしまった——実は、飲ませ方には「量」と「間隔」のコツがあります。
+related: [kodomo-netsu-jushin, touen-toukou-itsukara]
 excerpt_en: Your child has just vomited, so you hand them a glass of water — and they throw it straight back up. There's a knack to giving fluids, and it comes down to amount and timing.
 sources:
   - label: "日本小児救急医学会「エビデンスに基づいた子どもの腹部救急診療ガイドライン2017 第I部 小児急性胃腸炎診療ガイドライン」（Minds）"

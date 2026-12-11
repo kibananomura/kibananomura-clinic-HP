@@ -19,6 +19,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/diseases",
     "/diet-guidance",
     "/school-attendance",
+    "/materials",
+    "/materials/kodomo-netsu",
     "/blog",
     "/blog/topics",
     "/links",

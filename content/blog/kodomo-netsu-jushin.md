@@ -9,7 +9,7 @@ title_ja: 子どもの熱、何度になったら受診する？〜夜中に迷�
 title_en: How high does a child's fever need to be before you see a doctor? — How to tell, even in the middle of the night
 excerpt_ja: 夜中に子どもの体が熱い。体温計は38.9℃。「朝まで待っていい？今すぐ行くべき？」——実は、見てほしいのは熱の数字より、別のところです。
 excerpt_en: It's the middle of the night, your child feels hot, and the thermometer says 38.9°C. "Can this wait until morning, or should we go now?" What matters most isn't actually the number.
-related: [touen-toukou-itsukara, flu-vaccine-timing]
+related: [touen-toukou-itsukara, flu-vaccine-timing, kodomo-outo-geri-suibun]
 sources:
   - label: "日本小児科学会 監修「こどもの救急（ONLINE-QQ）」"
     url: "http://kodomo-qq.jp/"
@@ -59,6 +59,8 @@ sources:
 
 当院は開院後、小児科としてお子さんの急な熱やかぜの診療を行います。受診のときには、**熱が出た時刻、最高体温、水分やおしっこの様子、解熱剤を使った時刻**をメモしてきていただけると、診察がとてもスムーズになります。
 
+この記事の内容を、印刷して使える1枚にまとめました。冷蔵庫などに貼っておくと、夜中に迷ったときにすぐ確かめられます。→ [子どもの発熱・受診の目安フローチャート](/materials/kodomo-netsu)
+
 ## en
 
 You reach over in the night and your child feels hot. The thermometer reads 38.9°C. "Should I wait until morning? But what if something's wrong?" Many parents have sat in a dark room, alone, trying to decide.
@@ -100,3 +102,5 @@ When my own children had fevers, I also hesitated over whether to take them to a
 The number on the thermometer tells you only part of the story. The people who know best how your child compares with usual are the family who are with them every day. That feeling of "something's not right" is very important information.
 
 Once we open, we'll see children for sudden fevers and colds as part of our pediatric care. When you come in, it helps a lot if you can jot down **when the fever started, the highest temperature, how they've been drinking and urinating, and when you gave any fever medicine.**
+
+We have also put this article into a one-page chart you can print (in Japanese). Keep it on the fridge so you can check it quickly at night. → [Child fever: when to see a doctor (flowchart)](/materials/kodomo-netsu)
