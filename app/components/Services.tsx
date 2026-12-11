@@ -6,6 +6,7 @@ import SectionHeading from "./SectionHeading";
 import { SoftBlob, Blossom } from "./Decor";
 import { useSite } from "../lib/site";
 import { CONSULT_SCHEDULE } from "../lib/schedule";
+import { useTodayIndex } from "../lib/use-today-index";
 import { PATIENT_LINK_PAGE } from "../lib/patient-links";
 
 const DEPT_ICON_PROPS = {
@@ -38,6 +39,7 @@ const DEPT_ICONS = [
 
 export default function Services() {
   const { t, lang } = useSite();
+  const todayIndex = useTodayIndex();
   const linkCopy = PATIENT_LINK_PAGE[lang];
 
   return (
@@ -130,9 +132,14 @@ export default function Services() {
                   {t.services.days.map((day, i) => (
                     <div
                       key={day}
-                      className="py-2.5 text-ink"
+                      className={i === todayIndex ? "bg-primary py-1.5 text-white" : "py-2.5 text-ink"}
                     >
                       {day}
+                      {i === todayIndex && (
+                        <span className="block text-[9px] font-bold leading-none sm:text-[10px]">
+                          {lang === "ja" ? "今日" : "Today"}
+                        </span>
+                      )}
                     </div>
                   ))}
                 </div>
@@ -140,12 +147,14 @@ export default function Services() {
                 <SchedulePeriodRow
                   label={t.services.amLabel}
                   slots={CONSULT_SCHEDULE.map((d) => d.am)}
+                  todayIndex={todayIndex}
                   openLabel={t.services.legendOpen}
                   closedLabel={t.services.legendClosed}
                 />
                 <SchedulePeriodRow
                   label={t.services.pmLabel}
                   slots={CONSULT_SCHEDULE.map((d) => d.pm)}
+                  todayIndex={todayIndex}
                   openLabel={t.services.legendOpen}
                   closedLabel={t.services.legendClosed}
                 />
@@ -205,12 +214,14 @@ function SchedulePeriodRow({
   label,
   slots,
   highlightIndex,
+  todayIndex,
   openLabel,
   closedLabel,
 }: {
   label: string;
   slots: { open: boolean; start?: string; end?: string }[];
   highlightIndex?: number;
+  todayIndex?: number;
   openLabel: string;
   closedLabel: string;
 }) {
@@ -224,7 +235,7 @@ function SchedulePeriodRow({
         return (
           <div
             key={i}
-            className="flex flex-col items-center justify-center gap-0.5 px-0.5 py-2.5 sm:px-1"
+            className={`flex flex-col items-center justify-center gap-0.5 px-0.5 py-2.5 sm:px-1 ${i === todayIndex ? "bg-primary/10" : ""}`}
             aria-label={
               slot.open
                 ? `${label} ${openLabel} ${slot.start}–${slot.end}`

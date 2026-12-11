@@ -58,3 +58,4 @@ export const CONSULT_SCHEDULE: ScheduleDay[] = SCHEDULE.map((d) => ({
   am: d.am.open && d.am.end ? { ...d.am, end: addMinutes(d.am.end, 15) } : d.am,
   pm: d.pm.open && d.pm.end ? { ...d.pm, end: addMinutes(d.pm.end, 15) } : d.pm,
 }));
+
