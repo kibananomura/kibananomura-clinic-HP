@@ -22,6 +22,8 @@ sources:
 
 ### 胃酸には、実はとても大切な役割があります
 
+![胃酸が食べ物と一緒に入る細菌を退治する門番の役割の図](/blog/figs/ppi-chouki-fukuyou-1.jpg "強い酸性の胃酸は、食べ物と一緒に入ってくる細菌やカビを退治するバリアの役割を果たしています。")
+
 胃酸と聞くと「胸やけの原因」というイメージが強いかもしれませんが、本来は体を守るための重要な働きを担っています。
 
 - **「胃の門番」としての殺菌作用：** 強い酸性の胃酸は、食べ物と一緒に入ってくる細菌やカビ（真菌）を退治するバリアの役割を果たしています。
@@ -60,6 +62,8 @@ sources:
 By the end of this post, you'll understand how suppressing stomach acid over the long term affects the body, and why some people genuinely benefit from continuing. By the end, I hope it will all make sense. Let's look at it one step at a time.
 
 ### Stomach acid actually plays an important protective role
+
+![Diagram of stomach acid acting as a gatekeeper against bacteria that come in with food](/blog/figs/ppi-chouki-fukuyou-1.jpg "Strongly acidic stomach acid acts as a barrier that kills bacteria and fungi coming in with food.")
 
 "Stomach acid" might bring to mind nothing more than heartburn, but it actually performs an important protective function in the body.
 

@@ -22,6 +22,8 @@ sources:
 
 ### 血圧が「どれくらい低かったら」減量を考えるのか
 
+![家庭血圧の数字と、ふらつきなどの体調をあわせて見る図](/blog/figs/kouatsu-genryou-fuan-1.jpg "血圧の薬を減らすかどうかは、数字だけでなく、ふらつき・めまいなどの自覚症状があるかもあわせて、主治医と相談して決めます。")
+
 一般的な目安としては、ご自宅で測る血圧（家庭血圧）で**上の数値（収縮期血圧）が100mmHg未満の状態が続き**、かつ**ふらつき・めまい・立ちくらみといった自覚症状がある**場合が、主治医と相談して減量や休薬を検討するサインとされています。
 
 ただし、これはあくまで一般的な目安です。糖尿病や慢性腎臓病等の持病をお持ちの方は、血圧の目標値そのものが異なることが多く、**一律の数字で判断するのではなく、お一人おひとりの状態に合わせた個別の判断が重要**になります。
@@ -63,6 +65,8 @@ sources:
 By the end of this post, you'll have a better sense of how to think through two common worries: "how low is low enough to be a sign I should cut back?" and "won't my blood pressure just go back up if I reduce my medication?" By the end, I hope it will all make sense. Let's look at it one step at a time.
 
 ### How low does blood pressure need to be before cutting back is worth considering?
+
+![Diagram of looking at both home blood pressure readings and how you feel, such as dizziness](/blog/figs/kouatsu-genryou-fuan-1.jpg "Whether to reduce blood pressure medicine is decided with your doctor, based not only on the numbers but also on symptoms such as dizziness or lightheadedness.")
 
 As a general guideline, when your home blood pressure readings show a **systolic (the top number) consistently under 100mmHg**, combined with **symptoms like lightheadedness, dizziness, or feeling woozy when you stand up**, that's a sign worth discussing with your doctor about reducing or pausing medication.
 

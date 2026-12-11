@@ -32,6 +32,8 @@ sources:
 
 ### 数日前〜前日の食事
 
+![夜の窓辺に並ぶおかゆ、うどん、豆腐の軽い夕食のイラスト](/blog/figs/daichou-camera-junbi-1.jpg "前日の夕食は、おかゆやうどん、豆腐など消化のよいものを軽く。")
+
 腸の中に食べ物のかすが残っていると、カメラで粘膜がよく見えません。検査の2〜3日前から、**消化の悪いもの**を控えます。
 
 - 控えたいもの：海そう、きのこ、こんにゃく、ごぼうなどの繊維の多い野菜、種のある果物（キウイ、いちごなど）、ごま
@@ -84,6 +86,8 @@ Here's the order we'll go in:
 - What you must tell the clinic beforehand
 
 ### What to eat in the days before
+
+![Illustration of a light evening meal of rice porridge, udon and tofu by a night window](/blog/figs/daichou-camera-junbi-1.jpg "The evening before, eat a light, easy-to-digest meal such as rice porridge, udon or tofu.")
 
 If food residue is left in the bowel, the camera can't see the lining clearly. For 2–3 days before the exam, avoid **hard-to-digest foods.**
 

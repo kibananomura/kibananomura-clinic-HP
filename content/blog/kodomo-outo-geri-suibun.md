@@ -32,6 +32,8 @@ sources:
 
 ### 吐いたあと、最初の飲ませ方
 
+![子どもにスプーン1杯ずつ少しずつ水分を飲ませる図](/blog/figs/kodomo-outo-geri-suibun-1.jpg "吐いたあとは、スプーン1杯を少しずつこまめに飲ませます。")
+
 吐いた直後の胃は、まだ荒れています。そこに一度にたくさん入れると、胃が驚いてまた吐いてしまいます。
 
 1. 吐いたあとは、**30分〜1時間ほど**、口をゆすぐ程度にして胃を休ませる
@@ -84,6 +86,8 @@ Here's the order we'll go in:
 - Signs that it's time to see a doctor
 
 ### The first fluids after vomiting
+
+![Illustration of giving a child fluids one spoonful at a time](/blog/figs/kodomo-outo-geri-suibun-1.jpg "After vomiting, give one spoonful at a time, little and often.")
 
 Right after vomiting, the stomach is still irritated. Pour a lot in at once and it reacts by throwing it back up.
 

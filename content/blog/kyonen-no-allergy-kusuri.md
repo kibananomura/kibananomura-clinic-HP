@@ -26,6 +26,8 @@ sources:
 
 ## 抗アレルギー薬は、大きく分けて「2つのタイプ」があります
 
+![抗アレルギー薬の2つのタイプ、くしゃみ・サラサラ鼻水に強い「警報ベルを止める」タイプと、鼻づまりに強い「空気の通り道を広げる」タイプの図](/blog/figs/kyonen-no-allergy-kusuri-1.jpg "抗ヒスタミン薬は鳴り続ける「警報ベル」を止める役、抗ロイコトリエン薬は腫れて狭くなった「空気の通り道」を広げる役です。得意な症状が違います。")
+
 アレルギーの症状は、体の中で出てくる「原因物質」が引き起こしています。代表的なのが**ヒスタミン**と**ロイコトリエン**です。抗アレルギー薬は、どの原因物質を抑えるかによって、得意な症状が違います。
 
 ### ① くしゃみ・サラサラ鼻水に強いタイプ（抗ヒスタミン薬）
@@ -122,6 +124,8 @@ But in the clinic, we often hear, “I'm taking my medicine properly, but this y
 Here's the short answer: **allergy medicines are not all the same. When the medicine matches your current symptoms, you can feel remarkably better.** In this article, we explain the main types of allergy medicine, how they're combined, and the pitfalls of taking leftover medicine on your own judgment.
 
 ## Allergy medicines come in two main types
+
+![Diagram of two types of allergy medicine: one that switches off the alarm bell for sneezing and runny nose, and one that widens the airway for a blocked nose](/blog/figs/kyonen-no-allergy-kusuri-1.jpg "Antihistamines switch off the ringing alarm bell, while leukotriene blockers widen a swollen, narrowed airway. Each works best on different symptoms.")
 
 Allergy symptoms are triggered by chemical messengers released in the body. Two of the main ones are **histamine** and **leukotrienes**. Each type of allergy medicine blocks a different messenger, so each is good at different symptoms.
 

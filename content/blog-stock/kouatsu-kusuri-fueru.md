@@ -27,6 +27,8 @@ sources:
 
 「先生、薬をちゃんと飲んでいるのに、どうしてまだ目標に届かないんでしょう」「また1種類増えるんですか……」。医師として外来に立つなかで、何度も聞いてきた言葉です。きちんと続けているのに結果が出ないと、がっかりしますよね。薬が増えると聞けば、「悪くなっているのでは」と不安になるのも当然です。
 
+![血圧の薬と血圧計を並べたイメージの図](/blog/figs/kouatsu-kusuri-fueru-1.jpg "薬が増えるのは「悪化」ではありません。")
+
 でも、ここで知っておいていただきたいことがあります。**薬が増えるのは負けではなく、血管を守るための作戦が増えるということ**なのです。
 
 ### 血圧には、いくつもの「しくみ」が関わっている
@@ -73,6 +75,8 @@ sources:
 ## en
 
 "Doctor, I take my medicine faithfully — why haven't I reached the target yet?" "Another one is being added..." In my years seeing patients, I've heard these words many times. It's discouraging when you keep at it and the results don't come. And hearing that your medicine will increase, it's only natural to worry that you're getting worse.
+
+![Illustration of blood pressure medicines and a blood pressure cuff side by side](/blog/figs/kouatsu-kusuri-fueru-1.jpg "Taking more medicine does not mean you have gotten worse.")
 
 But here's something I'd like you to know: **adding medicine isn't a defeat — it means adding another strategy to protect your blood vessels.**
 

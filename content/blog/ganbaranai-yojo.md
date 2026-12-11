@@ -41,6 +41,8 @@ sources:
 
 ### 忙しい人のための、すき間の習慣
 
+![深呼吸をする人、朝カーテンを開けて光を浴びる人、立ち上がって伸びをする人のイラスト](/blog/figs/ganbaranai-yojo-1.jpg "すき間の小さな習慣の例。深呼吸、朝の光、座りっぱなしを区切る伸び。")
+
 **① ゆっくり深呼吸（30秒）**
 
 鼻から4秒ほどかけて吸い、口から6〜8秒かけてゆっくり吐きます。吐く時間を長めにするのがコツです。ゆっくりした呼吸は、緊張しているときの体を落ち着かせる助けになります。信号待ちや、パソコンの起動を待つ間にどうぞ。
@@ -107,6 +109,8 @@ Here's the short answer: **it's not that your willpower is weak.** Methods that 
 These "while you're at it" habits need no preparation or willpower. If one day doesn't go well, just do it again the next day. Thinking **"10 is fine — it doesn't have to be 0 or 100"** makes it much easier to keep going.
 
 ### Habits for busy people, in spare moments
+
+![Illustration of a person breathing deeply, a person opening the curtains to morning light, and a person standing up to stretch](/blog/figs/ganbaranai-yojo-1.jpg "Small habits for spare moments: deep breathing, morning light, and a stretch to break up long sitting.")
 
 **1. Slow, deep breathing (30 seconds)**
 

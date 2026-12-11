@@ -43,6 +43,8 @@ sources:
 
 ### 「回腸末端」は、盲腸のすぐ隣にあります
 
+![小腸の終わりである回腸末端が大腸につながり、すぐそばに虫垂があることを示す模式図](/blog/figs/kaicho-mattan-en-1.jpg "回腸末端は小腸の終わりで、大腸につながる手前の部分です。虫垂とは右下腹部のほぼ同じ場所に隣り合っています。")
+
 小腸は、胃から続く長い腸で、最後の部分を「回腸（かいちょう）」と呼びます。その回腸の終わり、ちょうど**大腸につながる手前の部分が「回腸末端」**です（「小腸の末端」とも呼ばれます）。
 
 そして、この回腸末端がつながる大腸の入り口が「盲腸」で、いわゆる「盲腸（の病気）」と呼ばれている**虫垂（ちゅうすい）**は、その盲腸からぶら下がっている細い突起です。つまり、回腸末端と虫垂は、**右下腹部のほぼ同じ場所に、隣り合って並んでいる**のです。回腸と盲腸のつなぎ目のあたりは「回盲部（かいもうぶ）」と呼ばれ、この部分の炎症を「回盲部炎」と呼ぶこともあります。
@@ -151,6 +153,8 @@ Here's what I'll cover:
 - Treatment, and how long recovery takes
 
 ### The terminal ileum sits right next to the appendix
+
+![Schematic diagram of the terminal ileum joining the large intestine, right next to the appendix](/blog/figs/kaicho-mattan-en-1.jpg "The terminal ileum is the last part of the small intestine before it joins the large intestine, and it lies right next to the appendix in the lower right abdomen.")
 
 The small intestine is the long stretch of bowel that follows the stomach, and its last section is called the ileum. The very end of the ileum — **just before it joins the large intestine — is the "terminal ileum."**
 

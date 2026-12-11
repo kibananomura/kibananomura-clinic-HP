@@ -36,6 +36,8 @@ sources:
 
 ### 「特殊な絵の具」と「強力な酸」で洗う検査
 
+![顕微鏡と、青く染まった背景の中に赤く染まった棒状の抗酸菌が浮かび上がる顕微鏡視野のイラスト](/blog/figs/hai-kousankin-1.jpg "染色検査では、青い背景の中に抗酸菌だけが赤く浮かび上がって見えます。")
+
 この検査（チール・ネールゼン染色などと呼ばれます）を、身近な例えでご説明します。
 
 - **① 赤い特殊な絵の具で、しっかり染める**：たんなどに含まれる菌を、赤い色素で染めます。抗酸菌は染まりにくいため、温めながら時間をかけて色をしみ込ませます
@@ -127,6 +129,8 @@ The "acid-fast" in acid-fast bacteria doesn't mean "makes acid." It means **"res
 Bacteria are tiny and hard to see under a microscope as they are, so in testing they're colored with dye. Most bacteria lose their color when washed with acid, but **acid-fast bacteria keep their color even after an acid wash.** That property is where the name comes from.
 
 ### A test using "special paint" and "strong acid"
+
+![Illustration of a microscope and a stained field with red rod-shaped acid-fast bacteria on a blue background](/blog/figs/hai-kousankin-1.jpg "With this staining test, only the acid-fast bacteria show up red against a blue background.")
 
 Here's an everyday way to picture this test (known as Ziehl–Neelsen staining, among others):
 

@@ -33,6 +33,8 @@ sources:
 
 ### 関節の中にたまった「トゲ」が揺さぶられる
 
+![尿酸値の急な変化で関節の結晶が揺さぶられるしくみの図](/blog/figs/tsuufuu-hossa-timing-1.jpg "尿酸値が急に上がっても下がっても、関節にたまった結晶が崩れたりはがれたりして発作のきっかけになります。")
+
 尿酸値が高い状態が長く続くと、尿酸は血液に溶けきれなくなり、細かいトゲのような結晶になって、関節の中に少しずつたまっていきます。特に、体の中でも冷えやすい足の親指の付け根にたまりやすいことが知られています。
 
 この結晶は、じっとしている間は大きな悪さをしません。ところが、尿酸値が急に変化すると、関節の壁にくっついていた結晶が崩れたり、はがれ落ちたりします。
@@ -89,6 +91,8 @@ Here's what I'll cover:
 - Tips you can start today to get through attacks
 
 ### “Thorns” built up in the joint get shaken loose
+
+![Diagram of a sudden change in uric acid shaking loose the crystals in a joint](/blog/figs/tsuufuu-hossa-timing-1.jpg "Whether uric acid rises or falls suddenly, crystals in the joint can crumble or come loose and trigger an attack.")
 
 When uric acid stays high for a long time, it can no longer stay dissolved in the blood. It forms tiny thorn-like crystals that slowly build up inside the joints — especially at the base of the big toe, one of the coolest spots in the body.
 

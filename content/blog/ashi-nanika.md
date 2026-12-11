@@ -55,6 +55,8 @@ sources:
 
 ### 診察の第一歩は「靴下を脱ぐこと」
 
+![靴下を脱いだ患者さんの足を、医師が見て触って確かめているイラスト](/blog/figs/ashi-nanika-1.jpg "靴下を脱いで両足を見て、触って確かめることが、足の診察の第一歩です。")
+
 足の診察は、とてもシンプルなところから始まります。靴下を脱いでいただき、両足をよく見て、触ること。
 
 - 皮膚の色や、つや、乾燥、ひび割れ
@@ -111,6 +113,8 @@ The feet are the farthest point from the heart and carry the body's weight all d
 Of course, most of these come from age or overuse and are nothing to worry about. But checking once, rather than thinking “it's just my feet,” can lead to catching an unexpected condition early.
 
 ### The first step of an exam: “take off your socks”
+
+![Illustration of a doctor looking at and touching a patient's bare feet after the socks are off](/blog/figs/ashi-nanika-1.jpg "Taking off your socks so both feet can be seen and touched is the first step of a foot examination.")
 
 A foot exam starts very simply: we ask you to take off your socks, and we look at and feel both feet carefully.
 

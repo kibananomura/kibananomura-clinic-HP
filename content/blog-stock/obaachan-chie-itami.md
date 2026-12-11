@@ -25,6 +25,8 @@ sources:
 
 寒くなると、肩や腰がこわばったり、古傷が痛んだりする方が増えます。湿布も痛み止めも身近になかった時代、おばあちゃんたちは台所の野菜で、痛みや腫れをやわらげる工夫をしてきました。
 
+![里芋湿布・キャベツの葉・しゃっくり止めという体の痛みの知恵の図](/blog/figs/obaachan-chie-itami-1.jpg "体の痛みの知恵として知られる、里芋湿布・キャベツの葉・しゃっくり止め。")
+
 「熱を持った腫れは冷やす」「痛む所を休ませる」という考え方は、今の医学の手当ての基本とも重なります。★理にかなった点と▲気をつけたい点を見ていきましょう。
 
 ### 里芋湿布（いもパスター）
@@ -69,6 +71,8 @@ sources:
 ## en
 
 When it gets colder, more people find their shoulders and back stiffening or old injuries aching. In times when compresses and painkillers weren't close at hand, grandmothers used vegetables from the kitchen to ease pain and swelling.
+
+![Illustration of folk remedies for aches: taro compress, cabbage leaves and a hiccup cure](/blog/figs/obaachan-chie-itami-1.jpg "Folk wisdom for aches and pains: a taro compress, cabbage leaves and a way to stop hiccups.")
 
 The ideas "cool a swelling that feels hot" and "rest the painful part" overlap with the basics of first aid today. Let's look at ★what makes sense and ▲what to watch out for.
 

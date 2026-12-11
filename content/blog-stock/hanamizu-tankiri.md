@@ -27,6 +27,8 @@ sources:
 
 風邪で受診して、薬局でお薬の説明を受けたとき。
 
+![鼻から喉へ粘液が流れて出ていく様子の図](/blog/figs/hanamizu-tankiri-1.jpg "鼻水にたんを切る薬が出るのは、止めるためではなく、治して出し切るためです。")
+
 「こちらは、たんを切るお薬です」
 
 あれ？ と思ったことはありませんか。せきやたんはほとんどなくて、困っているのは鼻水なのに。お子さんのお薬の袋を見て、同じように首をかしげた親御さんもいらっしゃると思います。
@@ -92,6 +94,8 @@ sources:
 ## en
 
 You've seen a doctor for a cold, and the pharmacist explains your medicine:
+
+![Diagram of mucus flowing from the nose to the throat and out](/blog/figs/hanamizu-tankiri-1.jpg "Mucus-thinning medicine for a runny nose is meant to help clear it out and heal, rather than to stop it.")
 
 "This one helps loosen phlegm."
 

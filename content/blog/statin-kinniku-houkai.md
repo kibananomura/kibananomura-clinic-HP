@@ -36,6 +36,8 @@ sources:
 
 ### なぜスタチンで筋肉に影響が出ることがあるのか
 
+![肝臓の働きが抑えられると筋肉のエネルギー源も減り、筋肉のバッテリーがパワー不足になることがある図](/blog/figs/statin-kinniku-houkai-1.jpg "肝臓はコレステロールと一緒に筋肉のエネルギー源も作っているため、筋肉が少しパワー不足になることがあります。")
+
 スタチンは、肝臓でコレステロールを作る工場の働きを穏やかに抑えるお薬です。ただ、この工場は実はコレステロールだけでなく、**筋肉を動かすためのエネルギー源であるコエンザイムQ10（CoQ10）**も一緒に作っています。そのため、スタチンによって工場の稼働が抑えられると、巻き添えでCoQ10も少し減ってしまい、筋肉のバッテリーが本来より少しパワー不足になることがあります。
 
 もう一つの仕組みが、筋肉の細胞の中にある**カルシウムのバランスの変化**です。カルシウムは本来、細胞の中できちんと管理されていますが、スタチンの影響でそのバランスが崩れると、細胞から漏れ出しやすくなり、筋肉がわずかに分解されやすい状態になることがあります。
@@ -81,6 +83,8 @@ Here's what I'll cover:
 - Signs worth checking for yourself
 
 ### Why statins can sometimes affect your muscles
+
+![Diagram of a muscle battery running low when the liver's work is suppressed and less muscle fuel is made](/blog/figs/statin-kinniku-houkai-1.jpg "The liver makes muscle fuel as well as cholesterol, so muscles can become slightly short of power.")
 
 Statins work by gently slowing down the "factory" in your liver that produces cholesterol. The catch is that this same factory also produces **Coenzyme Q10 (CoQ10), a key energy source your muscles rely on to function.** When the factory's output is scaled back, CoQ10 production can dip slightly too, leaving your muscles running on a bit less power than usual — something like a battery running low.
 

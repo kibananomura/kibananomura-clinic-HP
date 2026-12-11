@@ -35,6 +35,8 @@ sources:
 
 ### タイプ別・賢いトマトジュースとの付き合い方
 
+![トマトジュースと生のトマトの図](/blog/figs/tomato-juice-ryouba-1.jpg "中性脂肪が高めの方は、ジュースではなく生のトマトをよくかんで食べると食物繊維が丸ごと残ります。")
+
 ご自身の健診結果のタイプに合わせて、次のように選んでいただくのがおすすめです。
 
 - **LDL（悪玉コレステロール）が高めの方**：あえて飲むなら、**食塩無添加・砂糖不使用**のトマトジュースを、**1日1杯（200ml程度）**までにとどめましょう。塩分が多いタイプは血圧への影響が気になります。
@@ -82,6 +84,8 @@ Here's something that might surprise you, though: **tomato juice can be great fo
 **For people with high triglycerides (TG), though, a bit of caution is warranted.** Juicing tomatoes strips away much of their fiber, leaving sugars that are absorbed more readily. Because you drink it rather than chew it, it can have more of an effect on blood sugar and triglycerides than you'd expect. Even if you're drinking it "instead of vegetables," for someone with elevated triglycerides, it can work slightly against you.
 
 ### A smarter way to enjoy tomato juice, based on your type
+
+![Diagram of tomato juice and a fresh tomato](/blog/figs/tomato-juice-ryouba-1.jpg "If your triglycerides are high, eating fresh tomatoes and chewing well, rather than drinking juice, keeps all the fiber.")
 
 Here's how I'd suggest approaching it, based on which number on your checkup is elevated:
 

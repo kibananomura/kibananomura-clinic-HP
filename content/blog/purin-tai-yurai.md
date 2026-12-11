@@ -37,6 +37,8 @@ sources:
 
 ### プリン体は、体の「設計図のパーツ」
 
+![細胞の設計図のパーツであるプリン体が分解されて尿酸になる図](/blog/figs/purin-tai-yurai-1.jpg "細胞が入れ替わるたびに設計図のパーツは分解され、その燃えかすとして最後に残るのが尿酸です。")
+
 プリン体は、私たちの体にとって悪者どころか、生きるために欠かせない成分です。
 
 - **細胞の設計図（DNAやRNA）のパーツ**：体のすべての細胞の中にある設計図は、プリン体を含む部品で組み立てられています
@@ -94,6 +96,8 @@ In other words, from its very origin, the name meant “the source of uric acid.
 By the way, sweet custard pudding itself contains almost no purines. But there is a sweet thing worth watching for a different reason — I'll come back to that later.
 
 ### Purines are “parts of the body's blueprints”
+
+![Diagram of purines, parts of the cell's blueprint, being broken down into uric acid](/blog/figs/purin-tai-yurai-1.jpg "Each time cells are replaced, parts of the blueprint are broken down, and uric acid is what is finally left over.")
 
 Far from being villains, purines are essential to life.
 

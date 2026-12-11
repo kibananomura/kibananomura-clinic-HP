@@ -25,6 +25,8 @@ sources:
 
 12月には冬至があり、ゆず湯に入る習わしがあります。湯船に浮かぶゆずの香りは、日本の冬の楽しみのひとつですね。
 
+![ゆず湯・しょうが湿布・唐辛子の足湯という冷えとしもやけの知恵の図](/blog/figs/obaachan-chie-hie-1.jpg "冷えとしもやけの知恵として知られる、ゆず湯・しょうが湿布・唐辛子の足湯。")
+
 暖房の少なかった時代、人々は身近な食材やお風呂の工夫で、厳しい寒さを乗り切ってきました。体を冷やさないことが病気を遠ざける、という考え方は、今の医学から見ても大切な視点です。★理にかなった点と▲気をつけたい点を見ていきましょう。
 
 ### ゆず湯・みかんの皮風呂
@@ -70,6 +72,8 @@ sources:
 ## en
 
 December brings the winter solstice and the custom of taking a yuzu bath. The scent of yuzu floating in the tub is one of the joys of a Japanese winter.
+
+![Illustration of folk remedies for cold hands and feet and chilblains: yuzu bath, ginger compress and chili foot bath](/blog/figs/obaachan-chie-hie-1.jpg "Folk wisdom for chills and chilblains: a yuzu bath, a ginger compress and a chili foot bath.")
 
 In times with little heating, people got through harsh cold with everyday ingredients and bath-time tricks. The idea that keeping the body from getting chilled keeps illness away is an important perspective even in today's medicine. Let's look at ★what makes sense and ▲what to watch out for.
 

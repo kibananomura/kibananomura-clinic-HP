@@ -86,6 +86,8 @@ sources:
 
 ### 1. 極端な絶食をやめ、2〜3食に分ける
 
+![食事を朝・昼・夜に分ける図](/blog/figs/ichinichi-isshoku-yasenai-1.jpg "1日の食事は、1食にまとめず2〜3回に分けて食べることから始めてみましょう。")
+
 1日の量はそのままで構いません。まずは**2〜3回に分けて食べる**ことから始めてみてください。
 
 ### 2. 毎食、タンパク質を「手のひら1枚分」
@@ -172,6 +174,8 @@ If you eat only at night, you don't need to jump straight to three meals. Start 
 ## Advice from the director: what you can do from today
 
 ### 1. Stop extreme fasting and split your food into 2–3 meals
+
+![Diagram of meals spread across morning, noon and evening](/blog/figs/ichinichi-isshoku-yasenai-1.jpg "Start by spreading your food over 2 to 3 meals a day rather than one.")
 
 You don't need to change how much you eat in a day. Start by **splitting it into two or three meals**.
 

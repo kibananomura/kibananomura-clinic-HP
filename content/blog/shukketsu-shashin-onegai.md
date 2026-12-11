@@ -37,6 +37,8 @@ excerpt_en: Blood in your stool, blood in what you threw up — there's one easy
 
 ### 今日のまとめ
 
+![血が出たら慌てずスマホで1枚撮ること、ただならぬ様子なら写真より先に119番であることを示す図](/blog/figs/shukketsu-shashin-onegai-1.jpg "トイレや洗面器に残ったものを、慌てずにスマホで一枚撮っておいてください。ただし、ただならぬ様子のときは写真より先に、迷わず119番です。")
+
 まとめると、**トイレや洗面器に残ったものを、慌てずにスマホで一枚撮っておいてください。**それだけで、診察の精度がまったく変わってきます。
 
 もちろん、意識がもうろうとする、大量の出血が続く、冷や汗を伴う等、**ただならぬ様子のときは、写真を撮る余裕があるかどうかより先に、迷わず救急要請（119番）してください。**写真はあくまで、落ち着いて受診できる状況での心強い味方です。
@@ -68,6 +70,8 @@ Between us — it's genuinely common for someone to rush in worried about blood 
 Everything above was mainly about blood in your stool or vomit. **Coughing up blood (hemoptysis) can be a sign of an airway problem even in a small amount, and calls for different caution than blood from the digestive tract.** If you have any shortness of breath along with it, please get in touch or come in right away, rather than taking time to find your phone first.
 
 ### Today's takeaway
+
+![Diagram showing: if you notice blood, calmly take one photo with your phone, but call 119 first if something is seriously wrong](/blog/figs/shukketsu-shashin-onegai-1.jpg "Calmly take one photo with your phone of what is left in the toilet or basin. But if something is seriously wrong, call 119 right away before taking any photo.")
 
 To sum up: **before you flush or rinse it away, take a quick photo on your phone.** That alone can completely change how accurately we can assess things.
 

@@ -24,6 +24,8 @@ sources:
 
 ### 上の血圧と下の血圧、何が違うの？
 
+![上の血圧は心臓が血液を押し出すポンプの勢い、下の血圧は細い血管の締まり具合を表す、庭のホースにたとえた図](/blog/figs/shita-no-ketsuatsu-1.jpg "上の血圧はポンプ、下の血圧は管。ホースの先のように細い血管がキュッと締まっていると、下の血圧は下がりにくくなります。")
+
 庭の水まきホースを思い浮かべてみてください。
 
 - **上の血圧（収縮期血圧）**は、心臓がギュッと縮んで血液を押し出す瞬間の圧力です。ホースでいえば**「元栓をひねったときの勢い」**。塩分のとりすぎや、心臓が送り出す血液の量の影響を受けやすい数値です。
@@ -67,6 +69,8 @@ Over the years in clinic, I've heard this all the time. Precisely because the to
 This article explains what the top and bottom numbers each represent, and what you can start doing today to get along with the bottom number. Here's the short answer: **when the bottom number is slow to come down, it's often less about the heart and more about small blood vessels that are tense and clamped down — so along with medicine, everyday habits that help your body relax can make a real difference.**
 
 ### What's the difference between the top and bottom numbers?
+
+![Diagram comparing blood pressure to a garden hose: the upper number is the pump, the lower number is the tightness of the small vessels](/blog/figs/shita-no-ketsuatsu-1.jpg "The upper number is the pump, the lower number is the pipes. When small blood vessels are tight like the end of a hose, the lower number is hard to bring down.")
 
 Picture a garden hose.
 

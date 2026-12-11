@@ -35,6 +35,8 @@ sources:
 
 ### 善玉コレステロールは「お掃除トラック」
 
+![善玉コレステロールが血管の中のアブラを集めて肝臓へ運ぶ図](/blog/figs/hdl-takasugi-1.jpg "善玉コレステロールは、血管の中の余分なアブラを集めて肝臓まで持ち帰る「お掃除トラック」のような役目をしています。")
+
 HDL（善玉）コレステロールは、血管の中の余分なアブラ（コレステロール）を集めて、肝臓まで持ち帰ってくれる**「お掃除トラック」**のような役目をしています。
 
 血管の壁にアブラがたまるのを防いでくれるので、「善玉」と呼ばれているのですね。
@@ -86,6 +88,8 @@ HDL（善玉）コレステロールは、血管の中の余分なアブラ（�
 Here's the short answer: **high HDL is usually nothing to worry about.** But **when it's very high (roughly 90–100 mg/dL or more), there are a few possible reasons,** and what to watch for depends on which one applies.
 
 ### Good cholesterol is a "garbage truck"
+
+![Diagram of good cholesterol collecting fat from blood vessels and carrying it to the liver](/blog/figs/hdl-takasugi-1.jpg "Good cholesterol works like a cleaning truck that collects excess fat in the blood vessels and carries it back to the liver.")
 
 HDL ("good") cholesterol works like a **garbage truck**: it collects excess fat (cholesterol) from your blood vessels and carries it back to the liver.
 

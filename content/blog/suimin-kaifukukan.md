@@ -31,6 +31,8 @@ sources:
 
 ### 大切なのは「長さ」より「翌朝の回復感」
 
+![朝の光が差し込む窓のそばで伸びをして、すっきり目覚める人の図](/blog/figs/suimin-kaifukukan-1.jpg "睡眠は「何時間寝たか」だけでは決まらず、朝起きたときに「休めた」と感じられるかが大切な目安です。")
+
 厚生労働省の「健康づくりのための睡眠ガイド2023」は、成人では6時間以上を目安に睡眠時間を確保しつつ、**睡眠で休養がとれている感覚（睡眠休養感）を高めること**をすすめています。
 
 この休養感は、睡眠不足だけでなく、次のようなことでも下がると書かれています。
@@ -99,6 +101,8 @@ sources:
 Here's the short answer: **sleep isn't only about how many hours you get.** Japan's national sleep guide also treats **whether you feel rested when you wake up** as a key sign of sleep quality. And what shapes that feeling is your daily **rhythm**.
 
 ### Morning recovery matters more than hours
+
+![Illustration of a person stretching by a window with morning light, waking up refreshed](/blog/figs/suimin-kaifukukan-1.jpg "Sleep is not judged only by how many hours you slept; feeling rested when you wake up is an important sign.")
 
 Japan's Ministry of Health, Labour and Welfare's "Sleep Guide for Health Promotion 2023" recommends that adults aim for about six hours or more of sleep while also **improving the sense of being rested by sleep.**
 

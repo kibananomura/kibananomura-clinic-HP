@@ -27,6 +27,8 @@ sources:
 
 「先生、年をとったら血圧は少し高めのほうが安心なんですよね？」「薬で下げると、ふらついて転びそうで怖いんです」——医師として外来に立つなかで、ご本人からも、ご家族からも、本当によく聞いてきた言葉です。下げすぎが心配になるお気持ちは、とても自然なことだと思います。
 
+![高齢の方が家で血圧を測るイメージの図](/blog/figs/koureisha-ketsuatsu-mokuhyou-1.jpg "年をとっても、血圧の目標は一人ひとりに合わせて考えます。")
+
 先に答えをお伝えすると、2025年に改訂された高血圧のガイドライン（JSH2025）では、**年齢に関係なく「上の血圧130・下の血圧80（mmHg）未満」を目指す**ことが基本になりました。ただし、全員を同じ数字に当てはめるわけではありません。順にお話しします。
 
 ### なぜ「高めのほうが安心」というイメージが残っているの？
@@ -68,6 +70,8 @@ sources:
 ## en
 
 "Doctor, isn't it safer for older people to keep their blood pressure a bit high?" "I'm scared that if the medicine lowers it, I'll get dizzy and fall." In my years seeing patients as a doctor, I've heard this many times, from patients and from their families. Worrying about going too low is completely natural.
+
+![Illustration of an older person measuring blood pressure at home](/blog/figs/koureisha-ketsuatsu-mokuhyou-1.jpg "Even in older age, blood pressure targets are set for each individual.")
 
 Here's the answer up front: under Japan's hypertension guideline revised in 2025 (JSH2025), the basic goal is now **below 130 systolic and 80 diastolic (mmHg), regardless of age**. That doesn't mean everyone is forced into the same number, though. Let me explain step by step.
 

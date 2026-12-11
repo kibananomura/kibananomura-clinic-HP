@@ -33,6 +33,8 @@ sources:
 
 ### 特に気をつけたいのは、ご高齢の方の「食べなさすぎ」
 
+![ご飯・たんぱく質・野菜をそろえた食事の目安の図](/blog/figs/tounyoubyou-shokuji-1.jpg "ご飯は抜かずに量を決め、毎食たんぱく質をとり、野菜は名脇役にします（たんぱく質は肉・魚・卵・大豆製品などの例）")
+
 年齢を重ねると、何もしなくても筋肉は少しずつ減っていきます。そこに食事の制限が重なると、筋肉が落ちる速さがぐっと上がってしまいます。
 
 筋肉が大きく減って、足腰が弱くなった状態を「サルコペニア」、体や心の元気が全体的に弱った状態を「フレイル」といいます。こうなると、つまずきやすくなったり、転んで骨を折ったりする危険が高まります。実は、糖尿病の方は、そうでない方よりもサルコペニアやフレイルになりやすいことが知られています。
@@ -83,6 +85,8 @@ Diabetes diets used to center on restriction: “keep calories down,” “cut o
 But recent thinking has shifted a little. Japan's diabetes treatment guidelines now emphasize **properly meeting your energy needs**, matched to each person's age, build and activity level. In particular, getting enough **protein** — the building material for muscle — at every meal is considered important.
 
 ### Watch out especially for older adults “eating too little”
+
+![Diagram of a meal guide with rice, protein and vegetables](/blog/figs/tounyoubyou-shokuji-1.jpg "Don't skip rice but decide the amount, have protein at every meal, and let vegetables play a strong supporting role (protein such as meat, fish, eggs and soy products).")
 
 As we age, muscle decreases little by little even if we do nothing. Add dietary restriction on top of that, and muscle loss speeds up sharply.
 

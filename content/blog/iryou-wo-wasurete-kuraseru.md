@@ -48,6 +48,8 @@ related: [hontou-no-chiryou, kouatsu-kusuri-tsuzukeru, kusuri-yamerarenai, nagak
 
 ### 道や公園のような診療所に
 
+![山と田畑の景色に溶け込む小さな診療所と人々の暮らしの図](/blog/figs/iryou-wo-wasurete-kuraseru-1.jpg "ふだんは病院の存在を忘れて暮らせる地域を目指します。")
+
 ビジョンには、「ふだんは病院の存在を忘れていられる、健やかな地域社会をつくる」と書きました。
 
 道や公園は、ふだん意識することはありません。けれど、なくなったら困ります。必要なときには、いつもそこにあります。診療所も、そんなふうに地域の景色の一部になれたらと考えています。ロゴを、木花の山と田畑の景色にしたのも、そのためです（[名前に込めた、ふたつの想い](/blog/kibana-no-namae)）。
@@ -99,6 +101,8 @@ Choosing “live” was partly about matching our mission, but not only that. Th
 And for “create,” I chose the Japanese character 創, which carries the sense of bringing something new into being. I want to open up the future with our own hands, to move medicine in Miyazaki forward even a little, and to raise health awareness in our community together, one step higher. That's what this word holds for me.
 
 ### A clinic like a road or a park
+
+![Illustration of a small clinic blending into a landscape of mountains and fields with people's daily lives](/blog/figs/iryou-wo-wasurete-kuraseru-1.jpg "We aim for a community where people can usually go about their lives without thinking about hospitals.")
 
 Our vision reads: “to build a healthy community where, most of the time, you can forget that hospitals exist.”
 

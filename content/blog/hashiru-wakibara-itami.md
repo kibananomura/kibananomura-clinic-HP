@@ -39,6 +39,8 @@ sources:
 **① 呼吸の筋肉やお腹の膜が引っ張られる**
 肺の下には、横隔膜（おうかくまく：息を吸ったりはいたりするときに上下に動く、ドーム状の筋肉）があります。走ると呼吸が速くなり、横隔膜は休みなく動きます。そこへ着地の振動で、すぐ下にある重たい肝臓が上下に揺れ、横隔膜やお腹の内側をおおう膜が引っ張られます。足がつるのに近い状態が、わき腹で起きているとイメージしてください。最近は、この膜がこすれて刺激されることが主な原因ではないか、という説が有力です。
 
+![横隔膜の下で肝臓が上下に揺れる図](/blog/figs/hashiru-wakibara-itami-1.jpg "走ると呼吸が速くなり、着地の振動で肝臓が上下に揺れて、横隔膜やお腹の膜が引っ張られると考えられています。")
+
 **② ひ臓がギュッと縮む（古くからある説）**
 左のわき腹の奥には、ひ臓という臓器があります。急に走り出すと、筋肉に血液を送ろうとしてひ臓が縮み、その動きが痛みになる、と昔から言われてきました。ただ、今ではこの説の裏付けは弱いと考えられています。
 
@@ -91,6 +93,8 @@ The truth is, the exact mechanism still isn't fully understood. There are severa
 
 **1. Your breathing muscle and abdominal lining get pulled**
 Below your lungs sits the diaphragm, a dome-shaped muscle that moves up and down as you breathe in and out. When you run, your breathing speeds up and the diaphragm works nonstop. On top of that, each footstrike jolts the heavy liver just beneath it, tugging on the diaphragm and the lining on the inside of your abdomen. Think of it as something like a leg cramp, but happening in your side. These days, a leading theory is that irritation from this lining rubbing is the main cause.
+
+![Diagram of the liver moving up and down below the diaphragm](/blog/figs/hashiru-wakibara-itami-1.jpg "When you run, breathing speeds up and each landing jolts the liver up and down, which is thought to pull on the diaphragm and abdominal membranes.")
 
 **2. The spleen squeezes (an older theory)**
 Deep in your left side is the spleen. It has long been said that when you suddenly start running, the spleen contracts to send blood to your muscles, and that this is felt as pain. Today, though, the evidence for this theory is considered weak.

@@ -13,6 +13,8 @@ excerpt_en: Have you ever been unsure whether your child needed pediatrics or an
 
 ### この子は、何科に連れていけばいいんだろう
 
+![内科・耳鼻科・皮膚科・眼科の分かれ道で迷う人の図](/blog/figs/jushin-meiro-1.jpg "症状が重なると、どの科に行けばいいか迷うことがあります。")
+
 お子さんの体調が悪いとき、「これは小児科？それとも耳鼻科？」と迷ったことはありませんか。あるいはご自身の不調で、「内科？耳鼻科？皮膚科？」と、受診先が決められないまま一晩過ごしてしまったことは。
 
 木花のむら診療所院長の野村信介です。今日は、私がこのクリニックを開く一番の原点になった、ある夜の話をさせてください。
@@ -61,6 +63,8 @@ excerpt_en: Have you ever been unsure whether your child needed pediatrics or an
 ## en
 
 ### Which department should I take this child to?
+
+![Illustration of a person unsure which way to go at a signpost for internal medicine, ENT, dermatology and ophthalmology](/blog/figs/jushin-meiro-1.jpg "When symptoms overlap, it can be hard to know which department to visit.")
 
 Have you ever been unsure, when your child wasn't feeling well, whether to take them to a pediatrician or an ENT? Or spent a whole night unable to decide, for your own symptoms, between internal medicine, an ENT, or a dermatologist?
 

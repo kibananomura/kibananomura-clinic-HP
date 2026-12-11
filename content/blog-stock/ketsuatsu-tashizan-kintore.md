@@ -29,6 +29,8 @@ sources:
 
 「減塩、減塩って気にしすぎて、食べる楽しみがなくなってきました」「膝が痛くて、雨の日も多いし、ウォーキングが続かないんです」——血圧のために頑張っている方ほど、こうした声をよく聞いてきました。真面目に取り組んでいるからこそ、息苦しくなってしまうのですよね。
 
+![野菜やたんぱく質の食事と、おうちでできる筋トレの図](/blog/figs/ketsuatsu-tashizan-kintore-1.jpg "減塩だけでなく、足し算の習慣とおうちでできる筋トレを。")
+
 減塩はもちろん大切です。でも、血圧のケアは「我慢の引き算」だけではありません。今日は、**できることを楽しく増やす「足し算」**のお話です。
 
 ### 「我慢の引き算」から「楽しむ足し算」へ
@@ -83,6 +85,8 @@ sources:
 ## en
 
 "I've been so focused on cutting salt that eating isn't fun anymore." "My knees hurt and it rains a lot, so I can't keep up with walking." I've often heard this from the people working hardest on their blood pressure. Precisely because they're so conscientious, it starts to feel suffocating.
+
+![Illustration of a meal with vegetables and protein, and strength exercises you can do at home](/blog/figs/ketsuatsu-tashizan-kintore-1.jpg "Beyond cutting salt, add good habits and simple strength exercises at home.")
 
 Cutting salt is certainly important. But blood pressure care isn't only about "subtracting through restraint." Today let's talk about **"adding" — happily increasing what you can do**.
 

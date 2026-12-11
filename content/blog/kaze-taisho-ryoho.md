@@ -48,6 +48,8 @@ sources:
 
 ### ここからが本題：抗生剤は「腸内細菌」も巻き込む
 
+![腸の中に住む腸内細菌のイメージの図](/blog/figs/kaze-taisho-ryoho-1.jpg "腸内細菌は免疫システムの発達や調整にも深く関わっていると報告されています。")
+
 ここ10年ほどの研究で分かってきたことがあります。抗生剤は、狙った悪さをする細菌だけでなく、**腸の中に住んでいる、本来は体に必要な細菌たち（腸内細菌）**も一緒に減らしてしまうのです。そしてこの腸内細菌、実は消化を助けるだけの存在ではありません。免疫システムの発達や調整に深く関わっていることが、近年の研究で次々と報告されています。
 
 さらに興味深いのは、その影響が「飲み終わったら数日でリセット」というわけではない、という点です。たった1回、数日間飲んだだけの抗生剤でも、腸内細菌の構成が元の状態に戻るまでに**数か月から、場合によっては1年以上**かかることがあると報告されています。
@@ -95,6 +97,8 @@ Over 90% of cold symptoms are caused by viruses. Antibiotics are a weapon built 
 So how does a cold get better? The answer is your own immune system. Lowering a fever slightly to conserve your strength, calming a cough so you can sleep well at night — the real job of symptomatic treatment is to set the stage so your immune system can work at its best. The medication isn't curing you; your immune system is winning the fight against the virus, supported along the way by the medication.
 
 ### Here's the twist: antibiotics also take out your gut bacteria
+
+![Illustration of the gut bacteria living in the intestines](/blog/figs/kaze-taisho-ryoho-1.jpg "Gut bacteria are reported to play an important part in the development and regulation of the immune system.")
 
 Research over roughly the past decade has revealed something worth knowing. Antibiotics don't just target the harmful bacteria they're aimed at — they also reduce the bacteria living in your gut that your body actually needs (your gut microbiome). And this gut microbiome isn't just about digestion; a growing body of research shows it plays a deep role in the development and regulation of your immune system.
 

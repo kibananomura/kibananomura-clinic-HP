@@ -47,6 +47,8 @@ sources:
 
 ### 「腸活＋たんぱく質」の朝ごはんの例
 
+![ごはん、納豆、わかめと豆腐のみそ汁、焼き魚、ヨーグルト、ゆで卵が並ぶ朝ごはんのイラスト](/blog/figs/chokatsu-asa-tanpaku-1.jpg "発酵食品とたんぱく質を一緒に。朝ごはんの組み合わせ例です。")
+
 **ごはん派の方**
 - ごはん＋納豆＋みそ汁（わかめ・豆腐入り）
 - ごはん＋焼き魚（さけ・さばの缶詰でも）＋ぬか漬け
@@ -105,6 +107,8 @@ Protein is the building material for your body, including muscle, blood and subs
 Some people find that protein at breakfast keeps them full longer and cuts down on snacking before lunch. For older adults, getting protein from the morning also helps maintain muscle.
 
 ### Breakfast ideas: gut-friendly food plus protein
+
+![Illustration of a breakfast of rice, natto, miso soup with wakame and tofu, grilled fish, yogurt and a boiled egg](/blog/figs/chokatsu-asa-tanpaku-1.jpg "An example breakfast that combines fermented foods with protein.")
 
 **If you prefer rice**
 - Rice + natto + miso soup (with wakame and tofu)

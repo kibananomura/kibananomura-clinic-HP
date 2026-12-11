@@ -25,6 +25,8 @@ sources:
 
 ### ポリープは「粘膜のいぼ」
 
+![大腸の粘膜の一部が小さくいぼのように盛り上がったポリープのイラスト](/blog/figs/daichou-polyp-1.jpg "ポリープは、大腸の粘膜の一部が盛り上がったものです。")
+
 大腸の内側は、粘膜という薄い膜でおおわれています。その一部が、いぼのように盛り上がったものを大腸ポリープといいます。大きく分けると、次の2つがあります。
 
 - **腫瘍性のポリープ**：いちばん多いのが「腺腫」という良性の腫瘍。大きくなるにつれて、一部ががんに変わることがある
@@ -65,6 +67,8 @@ The colonoscopy is over, and you've barely had time to feel relieved when you're
 In short: **most polyps are not cancer. But some are "the kind that can, over many years, turn into cancer if left alone," and the basic approach is to remove those early.**
 
 ### A polyp is a "wart" on the lining
+
+![Illustration of a polyp: a small wart-like bump on the lining of the large intestine](/blog/figs/daichou-polyp-1.jpg "A polyp is a raised bump on part of the lining of the large intestine.")
 
 The inside of the large intestine is covered with a thin layer called the mucosa (lining). A colon polyp is a part of it that bulges up like a wart. Broadly, there are two kinds:
 

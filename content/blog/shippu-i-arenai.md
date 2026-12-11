@@ -35,6 +35,8 @@ sources:
 
 ### なぜ、貼るだけで胃が悪くなるの？
 
+![湿布の成分が皮膚から血液に入り、血液に乗って胃に届く流れの図](/blog/figs/shippu-i-arenai-1.jpg "湿布の成分は胃に直接触れませんが、血液を通じて胃にも届き、胃を守るバリアを弱めることがあります。")
+
 湿布に入っている痛み止めの成分は、貼ったところの皮ふから、細い血管を通って**血液の中に入ります。**そして、血液に乗って全身をめぐり、胃にも届きます。
 
 胃の内側には、強い胃酸から胃を守る**「バリア」**の仕組みがあります。痛み止めの成分は、痛みや炎症を抑える一方で、このバリアを作る物質も減らしてしまいます。バリアが弱くなると、胃は自分の胃酸に負けて荒れ、ひどいときには胃潰瘍（いかいよう）になることがあります。
@@ -99,6 +101,8 @@ For people living with long-term back, shoulder or knee pain, patches are an eas
 Here's the short answer: **if you use one or two ordinary patches a day, you needn't worry much about your stomach.** But **patches aren't free of stomach effects just because they go on the skin.** Depending on how you use them, they can put as much strain on your stomach as pills.
 
 ### Why can a patch upset your stomach?
+
+![Diagram of the ingredients of a pain-relief patch entering the blood through the skin and reaching the stomach](/blog/figs/shippu-i-arenai-1.jpg "Patch ingredients never touch the stomach directly, but they reach it through the blood and can weaken the stomach's protective barrier.")
 
 The painkiller in a patch passes from the skin where it's applied into tiny blood vessels and **enters your bloodstream.** It then travels around the body and reaches your stomach too.
 

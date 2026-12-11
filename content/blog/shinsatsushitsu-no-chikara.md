@@ -29,6 +29,8 @@ related: [hontou-no-chiryou, honne-ga-ienai, nagaku-tsukiau-iryou]
 
 ### 診察室という、日常から少し離れた場所
 
+![日常から少し離れた静かな診察室で、机をはさんで医師と患者が向き合う図](/blog/figs/shinsatsushitsu-no-chikara-1.jpg "診察室では、仕事や家事から離れて、自分の体のことが話の真ん中に置かれます。")
+
 日常の暮らしの中には、仕事の締め切りや、家事、家族の予定、テレビやスマートフォン、冷蔵庫の中のおいしいものがあふれています。健康のことは大切だと分かっていても、どうしても後回しになってしまいます。それは意志が弱いからではなく、人として自然なことです。
 
 ところが、診察室の扉を開けると、空気が少し変わります。
@@ -76,6 +78,8 @@ But I feel there's another meaning in those words. Say a doctor tells relatives 
 It's not that doctors are powerless because they can't treat anyone there. I think **they become powerless because there's no “place” for the words to land**.
 
 ### The exam room: a place a little apart from everyday life
+
+![Illustration of a doctor and patient facing each other across a desk in a quiet consultation room](/blog/figs/shinsatsushitsu-no-chikara-1.jpg "In the consultation room, away from work and housework, your own body is at the center of the conversation.")
 
 Daily life is full of work deadlines, housework, family plans, TV and smartphones, and tasty things in the fridge. You know your health matters, but it inevitably gets pushed back. That isn't weak willpower — it's simply human.
 

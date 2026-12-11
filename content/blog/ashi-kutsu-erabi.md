@@ -34,6 +34,8 @@ sources:
 
 ### 子どもの頃の靴が、将来の歩きを守る
 
+![子どもの靴選びの目安（つま先のゆとり・かかと・甲の留め具）の図](/blog/figs/ashi-kutsu-erabi-1.jpg "つま先に少しゆとりがあり、かかとがしっかりして、甲を留められる靴を選びましょう。")
+
 最近、足の病気の専門家たちの間では、大人の足のトラブルを治すだけでなく、**子どもの頃からの「足と靴の環境づくり」**に目が向けられるようになってきました。日本フットケア・足病医学会は「足病予防は小児期から」と呼びかけ、2024年には子どもの靴選びの目安をまとめた『小児靴の手引き書』の第2版を出しています。子どもの足の骨は、まだやわらかく、成長の途中にあります。その時期にどんな靴を履いて、どう歩くかが、大人になってからの足の形や歩き方にも関わると考えられているからです。
 
 子どもの靴選びでは、次の点を目安にしてみてください。
@@ -80,6 +82,8 @@ After the war, wearing shoes along with Western clothing spread rapidly. Shoes a
 Of course, bunions and flat feet also involve the foot shape you were born with, how flexible your joints are, and muscle loss with age. Shoes aren't “the only cause.” Even so, **the shoes that wrap your feet for hours every day clearly affect foot shape and pain**.
 
 ### Childhood shoes protect walking in the future
+
+![Diagram of what to look for in children's shoes: toe room, a firm heel and a strap over the instep](/blog/figs/ashi-kutsu-erabi-1.jpg "Choose shoes with a little room at the toes, a firm heel, and a strap that holds the instep.")
 
 Recently, foot specialists have begun turning their attention not only to treating adults' foot problems, but also to **creating a good “foot and shoe environment” from childhood**. The Japanese Society of Foot Care and Podiatric Medicine calls for “preventing foot disease from childhood,” and in 2024 it published the second edition of a guide to children's shoes that sets out how to choose them. Children's foot bones are still soft and growing. What shoes they wear and how they walk during this period is thought to affect the shape of their feet and the way they walk as adults.
 

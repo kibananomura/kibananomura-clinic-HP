@@ -43,6 +43,8 @@ sources:
 
 ### しじみのみそ汁
 
+![しじみのみそ汁で水分と塩分を補えることの図](/blog/figs/obaachan-chie-hirou-1.jpg "二日酔いの朝は水分と塩分が不足しがちで、温かいみそ汁でその両方を補えます。")
+
 ★二日酔いの朝は、アルコールで尿が増えたせいで、体の水分と塩分が足りなくなっています。温かいみそ汁は、その両方をやさしく補えるので、とても理にかなっています。しじみに含まれるオルニチンは、アミノ酸（たんぱく質の材料の仲間）の一種で、肝臓の中で、体に不要なものを処理するしくみに関わっています。
 
 ▲ただ、「オルニチンで肝臓が元気になる」「二日酔いが治る」という点は、まだ十分に確かめられていません。何より大切なのは、飲みすぎないことです。また、C型肝炎などで鉄分を控えるよう言われている方は、鉄の多いしじみをたくさんとらないようにしましょう。
@@ -87,6 +89,8 @@ Let's check, through today's medicine, ★what makes sense and ▲what to watch 
 ▲However, people told to limit potassium because of kidney disease should be careful. Also, persistent swelling can be a sign of heart, kidney or thyroid disease. Rather than relying on tea, please get it checked.
 
 ### Clam (shijimi) miso soup
+
+![Illustration of clam miso soup providing both water and salt](/blog/figs/obaachan-chie-hirou-1.jpg "On a hangover morning you tend to lack water and salt, and warm miso soup can replace both.")
 
 ★On a hangover morning, alcohol has made you urinate more, leaving you short of water and salt. Warm miso soup gently replaces both, which makes very good sense. Shijimi clams contain ornithine, an amino acid (a relative of the building blocks of protein) involved in the liver's system for processing substances the body doesn't need.
 

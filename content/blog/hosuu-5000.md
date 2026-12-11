@@ -61,6 +61,8 @@ sources:
 
 ### スマホを、運動の“相棒”に
 
+![スマートフォンで歩数を見ながら歩く図](/blog/figs/hosuu-5000-1.jpg "スマートフォンで歩数を数えながら、まずは1日5,000歩を目標に歩くことができます。")
+
 いまのスマートフォンには、持ち歩くだけで歩数を数えてくれる機能が、もともと入っていることがほとんどです。新しく何かを買わなくても、今日から使えます。
 
 続けるためのコツは、次のようなものです。
@@ -118,6 +120,8 @@ Sitting for long stretches is known to have bad effects on blood sugar, blood pr
 Moving just “10 minutes more than now” adds about 1,000 steps. Those 10 minutes add up day after day.
 
 ### Make your smartphone your exercise “buddy”
+
+![Illustration of walking while checking the step count on a smartphone](/blog/figs/hosuu-5000-1.jpg "You can count steps on your smartphone and start with a goal of 5,000 steps a day.")
 
 Most smartphones today already have a built-in feature that counts your steps just by carrying the phone. You can start today without buying anything new.
 

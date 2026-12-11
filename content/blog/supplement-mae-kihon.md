@@ -35,6 +35,8 @@ sources:
 
 先にお伝えすると、**サプリメントは、使い方しだいで役に立つ道具です。**ただ、その力がいちばん生きるのは、**睡眠・食事・軽い動きという「土台」が整っているとき**です。今日は、サプリを足す前に見直したい3つの基本をお話しします。
 
+![睡眠・食事・軽い動きという3つの土台を、ベッド、主食・主菜・副菜の食卓、散歩する人で示す図](/blog/figs/supplement-mae-kihon-1.jpg "サプリメントの力がいちばん生きるのは、睡眠・食事・軽い動きという「土台」が整っているときです。")
+
 ### 基本の1つ目「睡眠」——休息と回復の土台
 
 体は、眠っている間に、日中に使った筋肉や神経を休ませ、回復させています。睡眠が足りない、あるいは眠りが浅い状態が続くと、栄養をしっかりとっていても、疲れは抜けにくくなります。
@@ -92,6 +94,8 @@ Drugstores, convenience stores, online shops. Supplements of vitamins, minerals,
 At the same time, you may sometimes wonder, "I'm taking it, but is this really right?"
 
 Here's the short answer: **supplements can be a useful tool, depending on how you use them.** But they work best **when the foundations — sleep, meals and light movement — are in place.** Today we'll go through three basics to review before adding a supplement.
+
+![Diagram of three foundations, sleep, diet and light activity, shown as a bed, a balanced meal and a walking person](/blog/figs/supplement-mae-kihon-1.jpg "Supplements work best when the foundations of sleep, diet and light activity are in place.")
 
 ### Basic 1: Sleep — the foundation of rest and recovery
 

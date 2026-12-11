@@ -52,6 +52,8 @@ sources:
 
 ### コンビニ・簡単レシピでの組み合わせ例
 
+![雪景色の窓辺に、みそ汁・ゆで卵・おにぎり・温かいお茶が並ぶイラスト](/blog/figs/fuyu-bate-suibun-tanpaku-1.jpg "おにぎりにゆで卵とみそ汁を足すような組み合わせで、水分とたんぱく質を手軽にとれます。")
+
 **コンビニで選ぶなら**
 - おにぎり＋ゆで卵＋みそ汁（インスタントでも）
 - サンドイッチ＋サラダチキン＋野菜スープ
@@ -105,6 +107,8 @@ Japan's Dietary Reference Intakes also stress getting protein every day. Because
 - **Get water from food too**: miso soup, other soups and hot-pot dishes give you water and protein at once
 
 ### Easy combinations from the convenience store or the kitchen
+
+![Illustration of miso soup, a boiled egg, rice balls and hot tea by a snowy window](/blog/figs/fuyu-bate-suibun-tanpaku-1.jpg "Adding a boiled egg and miso soup to a rice ball is an easy way to get fluid and protein.")
 
 **Choosing at the convenience store**
 - Rice ball + boiled egg + miso soup (instant is fine)

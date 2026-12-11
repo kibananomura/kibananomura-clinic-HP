@@ -98,15 +98,19 @@ function parseBlocks(sectionText, slug, lang) {
   if (!sectionText) return [];
   const paragraphs = sectionText.split(/\n\s*\n/).map((p) => p.trim()).filter(Boolean);
   return paragraphs.map((p) => {
-    const imageMatch = p.match(/^!\[([^\]]*)\]\(([^)]+)\)$/);
+    // ![キャプション](/blog/x.jpg) か、挿絵用の ![何の図か（alt）](/blog/figs/x.jpg "キャプション")
+    const imageMatch = p.match(/^!\[([^\]]*)\]\(([^)\s]+)(?:\s+"([^"]*)")?\)$/);
     if (imageMatch) {
-      const [, caption, src] = imageMatch;
+      const [, first, src, title] = imageMatch;
+      const caption = title ?? first;
+      const alt = title ? first : undefined;
       // 縦長の写真は、横を切らずにそのままの形で出す（幅・高さを記事データに入れる）
       const { coverWidth: width, coverHeight: height } = coverMeta(src);
       return {
         kind: "image",
         src,
         ...(caption ? { caption } : {}),
+        ...(alt ? { alt } : {}),
         ...(width && height ? { width, height } : {}),
       };
     }

@@ -32,6 +32,8 @@ sources:
 
 ### ワクチンの効果は、どう変化するのか
 
+![インフルエンザワクチンの接種から約2週間後と約5か月をカレンダーで示したイラスト](/blog/figs/flu-vaccine-timing-1.jpg "ワクチンは接種から約2週間で効き始め、効果はおよそ5か月続くのが目安です。")
+
 ワクチンは、打ったその日から効くわけではありません。
 
 - **効き始め：接種から約2週間後**。体がウイルスと戦う「抗体」を作るのに、それくらいの時間がかかります
@@ -85,6 +87,8 @@ This article explains when the vaccine starts working, how long the effect lasts
 If you're still deciding whether to get vaccinated at all, please also read “[Still unsure about the flu shot?](/blog/influenza-vaccine-mayoi)”
 
 ### How the vaccine's effect changes over time
+
+![Illustration with calendars showing about 2 weeks after a flu shot and about 5 months of protection](/blog/figs/flu-vaccine-timing-1.jpg "A flu vaccine starts to work about 2 weeks after the shot, and protection lasts roughly 5 months.")
 
 The vaccine doesn't work from the day you get it.
 

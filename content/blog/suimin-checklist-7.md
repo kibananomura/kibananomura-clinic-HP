@@ -31,6 +31,8 @@ sources:
 
 ### 今夜からの7つのチェックリスト
 
+![眠る人の周りに、朝の光・日中の動き・夕食・カフェイン・お風呂・寝室の環境・窓など7つのチェック項目のアイコンを並べた図](/blog/figs/suimin-checklist-7-1.jpg "全部に✓がつかなくても大丈夫です。まずは1〜2個から見直してみましょう。")
+
 **□ 1. 朝起きたら、光を浴びている**
 
 起きてすぐに朝の光を浴びると、体内時計がリセットされ、夜に自然と眠くなりやすくなります。ガイドでは、日中にできるだけ日光を浴びることがすすめられています。カーテンを開ける、窓辺で朝ごはんを食べる、から始めてみましょう。
@@ -90,6 +92,8 @@ There's lots of advice on improving sleep, and it's easy to get stuck on where t
 Here's the short answer: **you don't need to tick every box.** Use this not to blame yourself for what you're not doing, but to find "here's what I'll try next."
 
 ### A 7-point checklist for tonight
+
+![Diagram of a sleeping person surrounded by 7 checklist icons: morning light, daytime activity, dinner, caffeine, bath, bedroom environment and window](/blog/figs/suimin-checklist-7-1.jpg "You don't need to tick every box. Start by reviewing 1 or 2 items.")
 
 **□ 1. I get light soon after waking**
 

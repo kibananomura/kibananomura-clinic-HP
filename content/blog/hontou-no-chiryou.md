@@ -24,6 +24,8 @@ sources:
 
 ## お薬だけでは、病気は治りきらない
 
+![毎日の食事・運動・睡眠が暮らしの土台であることを示す図](/blog/figs/hontou-no-chiryou-1.jpg "毎日の食事・運動・睡眠という「土台」が、生活習慣病の治療を支えます。")
+
 高血圧、脂質異常症、糖尿病のお薬は、数値を下げる力をしっかり持っています。ただ、お薬にできるのは、主に「数値を整えること」です。
 
 - 塩分の多い食事が続けば、血圧の薬は効きにくくなります
@@ -94,6 +96,8 @@ Taking time off work and waiting at the clinic is genuinely hard. It's completel
 In this post, I'd like to explain why I recommend seeing me once a month for lifestyle diseases. In a nutshell: **the heart of treating lifestyle diseases is not the medicine itself, but small changes in your daily life. And the time we spend together once a month, reviewing your numbers and your routine, is an important part of the treatment that helps those changes last.**
 
 ## Medicine alone can't fully treat the condition
+
+![Diagram showing daily diet, exercise and sleep as the foundation of everyday life](/blog/figs/hontou-no-chiryou-1.jpg "Daily diet, exercise and sleep are the foundation that supports treatment of lifestyle diseases.")
 
 Medicines for high blood pressure, dyslipidemia and diabetes are good at lowering the numbers. But what medicine mainly does is “adjust the numbers.”
 

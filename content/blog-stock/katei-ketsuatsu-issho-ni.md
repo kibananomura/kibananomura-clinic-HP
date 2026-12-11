@@ -27,6 +27,8 @@ sources:
 
 「病院で測るときは緊張するから高く出るだけですよね」「家では低い日もあるので、大丈夫だと思うんです」。こうしたお話は、本当によく聞いてきました。白衣を見るとドキドキする、というのは多くの方に覚えがあると思います。
 
+![家で血圧を測って記録ノートに書く様子の図](/blog/figs/katei-ketsuatsu-issho-ni-1.jpg "家の血圧を味方にして、治療を一緒に決めていきましょう。")
+
 その感覚は、半分は正しいのです。ただ、残りの半分に大切なヒントが隠れています。
 
 ### 血圧は「測る場面」で変わる
@@ -77,6 +79,8 @@ sources:
 ## en
 
 "It only comes out high at the clinic because I'm nervous, right?" "It's sometimes low at home, so I think I'm fine." I've heard this many times. Many people know the feeling of their heart racing at the sight of a white coat.
+
+![Illustration of measuring blood pressure at home and writing it in a notebook](/blog/figs/katei-ketsuatsu-issho-ni-1.jpg "Make your home blood pressure your ally, and decide on treatment together.")
 
 That feeling is half right. But the other half hides an important clue.
 

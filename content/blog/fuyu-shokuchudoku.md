@@ -47,6 +47,8 @@ sources:
 
 ### 家族にうつさないために
 
+![洗面台で石けんと流水でていねいに手を洗う様子のイラスト](/blog/figs/fuyu-shokuchudoku-1.jpg "トイレのあと、調理や食事の前は、石けんと流水でていねいに手を洗いましょう。")
+
 ノロウイルスは、とても少ない量でもうつります。また、**症状が治まってからも、便の中には1週間ほど、長いと1か月ほどウイルスが出続ける**ことがあります。
 
 - トイレのあと、調理や食事の前は、石けんと流水でていねいに手を洗う（アルコールの手指消毒は、手洗いの代わりになりません）
@@ -104,6 +106,8 @@ There's no medicine that works well against norovirus, so treatment focuses on h
 - **Don't force food**: once the nausea settles, start with small amounts of easy-to-digest food such as rice porridge or udon
 
 ### Keeping it from spreading in the family
+
+![Illustration of carefully washing hands with soap and running water at a sink](/blog/figs/fuyu-shokuchudoku-1.jpg "Wash your hands carefully with soap and running water after using the toilet and before cooking or eating.")
 
 Norovirus spreads from just a tiny amount. And **even after symptoms settle, the virus can stay in stool for about a week, and sometimes up to a month.**
 

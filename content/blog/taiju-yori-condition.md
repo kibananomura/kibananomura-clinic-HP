@@ -45,6 +45,8 @@ sources:
 
 ### ボディマネジメントの3つの柱
 
+![ボディマネジメントの3つの柱、姿勢・筋力・日常の動きの図](/blog/figs/taiju-yori-condition-1.jpg "姿勢を意識し、筋力を保ち、日常の活動量を増やすことが3つの柱です。")
+
 **柱1：姿勢を意識する**
 
 背中が丸まった姿勢が続くと、首や肩、腰に負担がかかり、呼吸も浅くなります。
@@ -113,6 +115,8 @@ When you cut food drastically, you lose muscle along with fat. Less muscle can m
 Japan's Dietary Reference Intakes set target ranges for body size (BMI) by age, noting that being too thin, not just overweight, is a health risk. Especially for older adults, eating well and keeping your strength matters more than losing weight.
 
 ### Three pillars of body management
+
+![Diagram of the three pillars of body management: posture, muscle strength and everyday movement](/blog/figs/taiju-yori-condition-1.jpg "The three pillars are paying attention to posture, keeping your muscle strength, and moving more in daily life.")
 
 **Pillar 1: Mind your posture**
 

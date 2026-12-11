@@ -3,7 +3,7 @@ import { generatedPosts, generatedUpcoming } from "./blog-data.generated";
 
 export type BlogBlock =
   | { kind: "text"; text: string }
-  | { kind: "image"; src: string; caption?: string; width?: number; height?: number };
+  | { kind: "image"; src: string; caption?: string; alt?: string; width?: number; height?: number };
 
 export type BlogContent = {
   category: string;

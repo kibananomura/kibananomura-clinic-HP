@@ -59,6 +59,8 @@ sources:
 
 ### 今日からできる、足のセルフチェック
 
+![お風呂上がりに手鏡で足の裏を見てセルフチェックする人のイラスト](/blog/figs/ashi-tako-sign-1.jpg "お風呂上がりなどに、鏡で足の裏を見て、触って確かめるセルフチェックです。")
+
 1日1回、お風呂上がりなどに、靴下を脱いで両足を「見て、触って」みてください。
 
 - **見る**：指の間、足の裏、かかと、爪。傷、赤み、腫れ、色の変化、タコはないか（足の裏は鏡を使うと見やすくなります）
@@ -118,6 +120,8 @@ The troubles below aren't unusual on their own. But for people with diabetes or 
 Small wounds like these can fail to heal and deepen into an open sore (an ulcer). In more severe cases, part of the foot may even be lost. I don't want to frighten you. I just want you to know that **much of this can be prevented by “noticing early and treating early.”**
 
 ### A foot self-check you can start today
+
+![Illustration of a person checking the sole of the foot with a hand mirror after a bath](/blog/figs/ashi-tako-sign-1.jpg "A self-check: after a bath, look at the soles of your feet in a mirror and feel them with your hands.")
 
 Once a day — after a bath, for example — take off your socks and “look at and touch” both feet.
 

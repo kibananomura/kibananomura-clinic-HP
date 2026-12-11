@@ -25,6 +25,8 @@ sources:
 
 一年の終わりが近づき、慌ただしい日が続きます。こんな時期こそ、おばあちゃんが毎日続けていた小さな養生を思い出したいものです。
 
+![朝の白湯・あずきカイロ・鼻血の止め方という毎日の養生の知恵の図](/blog/figs/obaachan-chie-yojo-1.jpg "毎日の養生の知恵として知られる、朝の白湯・あずきカイロ・鼻血の止め方。")
+
 特別なことをしなくても、毎日の暮らしの中で体をいたわる。その積み重ねを大切にする姿勢は、今の予防医学そのものです。★理にかなった点と▲気をつけたい点を見ていきましょう。
 
 ### 朝の白湯（さゆ）
@@ -68,6 +70,8 @@ sources:
 ## en
 
 As the year comes to an end, the days get hectic. It's exactly at times like this that I'd like to remember the small daily habits grandma kept up.
+
+![Illustration of everyday wellness folk wisdom: warm water in the morning, an azuki bean warmer and how to stop a nosebleed](/blog/figs/obaachan-chie-yojo-1.jpg "Everyday folk wisdom: warm water in the morning, an azuki bean warmer and how to stop a nosebleed.")
 
 Caring for the body in everyday life, without doing anything special, and valuing that accumulation — that attitude is preventive medicine itself. Let's look at ★what makes sense and ▲what to watch out for.
 

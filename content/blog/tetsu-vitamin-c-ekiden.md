@@ -33,6 +33,8 @@ sources:
 
 ### 鉄は、そのままでは体に入りにくい
 
+![鉄分を含む食品とビタミンCを含む果物を組み合わせる食べ合わせの図](/blog/figs/tetsu-vitamin-c-ekiden-1.jpg "植物性の鉄やサプリをとるときほど、ビタミンCとの組み合わせが吸収を助けます。")
+
 実は、食べた鉄分のうち、体に吸収されるのはほんの一部です。特に、野菜や海藻、豆類、サプリに多い鉄は、そのままでは腸から入りにくい形をしています。
 
 いわば、鉄が「合わない鍵」を持っている状態です。ここでビタミンCが働くと、鉄が腸の入り口に合う形へと変わり（これを「還元」といいます）、**体に吸収されやすくなる**のです。
@@ -94,6 +96,8 @@ Here's what I'll cover:
 - “Just take iron” isn't always the answer
 
 ### Iron doesn't enter the body easily on its own
+
+![Diagram of pairing iron-rich foods with fruit rich in vitamin C](/blog/figs/tetsu-vitamin-c-ekiden-1.jpg "Especially when taking plant-based iron or supplements, combining them with vitamin C helps absorption.")
 
 In fact, only a small part of the iron you eat is actually absorbed. The iron in vegetables, seaweed, beans and supplements in particular comes in a form that has trouble getting in through the gut.
 

@@ -49,6 +49,8 @@ sources:
 
 ### 1日5分のリセット習慣
 
+![スマホを目の高さに持ち、遠くを見るリセット習慣の図](/blog/figs/me-kata-kubi-reset-1.jpg "スマホは目の高さに近づけて持ち、ときどき窓の外など遠くを眺めることが、目・首・肩のリセットになります。")
+
 すべてやる必要はありません。気に入ったものを1つからどうぞ。
 
 **① 姿勢のリセット（30秒）**
@@ -120,6 +122,8 @@ When you look at something close, the focusing muscles inside your eye keep work
 Japan's Ministry of Health, Labour and Welfare guidelines recommend keeping continuous screen work to under an hour at a time, with one or two short breaks in between. The longer you stay still, the more circulation slows and stiffness builds.
 
 ### A 5-minute daily reset
+
+![Illustration of holding a smartphone at eye level and looking into the distance to reset](/blog/figs/me-kata-kubi-reset-1.jpg "Holding your phone closer to eye level and sometimes gazing at something far away, such as outside a window, helps reset your eyes, neck and shoulders.")
 
 You don't have to do all of these. Start with one you like.
 

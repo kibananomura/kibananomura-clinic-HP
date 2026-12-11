@@ -27,6 +27,8 @@ sources:
 
 ### 「症状がない日」も、気管はボヤ状態
 
+![症状がない日も気管の粘膜で炎症がくすぶり続けている図](/blog/figs/zensoku-chiryo-1.jpg "発作のない日でも、気管の粘膜では炎症が静かにくすぶり続けています。")
+
 1980年代頃まで、ぜんそくは「発作のときだけ気管支がキュッと狭くなる病気」と考えられ、治療も発作を鎮める薬が中心でした。ところがその後の研究で、**発作のない平穏な日でも、気管の粘膜ではアレルギーによる炎症がずっとくすぶり続けている**ことが分かってきたのです。
 
 激しい発作が「大きな火事」だとすると、症状のない日は「煙の出ていないボヤ」。見た目は落ち着いていても、ホコリや冷気といった少しの刺激で、いつでも燃え上がれる状態になっています。
@@ -63,6 +65,8 @@ It's wonderful to hear that symptoms have settled down, and I understand how tir
 By the end of this post, you'll understand why you need to keep taking medicine even with no symptoms at all, so you can keep up treatment without that nagging doubt. By the end, I hope it will all make sense. Let's look at it one step at a time.
 
 ### Even on symptom-free days, the airways are quietly smoldering
+
+![Diagram of inflammation smoldering in the airway lining even on days without symptoms](/blog/figs/zensoku-chiryo-1.jpg "Even on days without attacks, inflammation keeps quietly smoldering in the airway lining.")
 
 Until around the 1980s, asthma was thought of as a condition where the airways only tighten up during an attack, so treatment mainly focused on medicines that calmed an attack once it started. Later research, however, showed that **allergic inflammation keeps smoldering in the airway lining even on calm days with no symptoms at all.**
 

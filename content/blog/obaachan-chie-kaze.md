@@ -31,6 +31,8 @@ sources:
 
 ### はちみつ大根・はちみつレモン
 
+![はちみつ大根の温かい飲み物がのどを潤す図](/blog/figs/obaachan-chie-kaze-1.jpg "はちみつはのどの表面をおおい、大根から出る汁ものどを潤してくれます。")
+
 ★はちみつには、のどの表面をおおって、ひりひりした痛みやせきをやわらげる働きがあります。子どものせきについて多くの研究をまとめた報告でも、はちみつは「何もしないより、せきをやわらげるかもしれない」とされています。大根から出るとろりとした汁も、のどを潤してくれます。
 
 ▲**1歳未満の赤ちゃんには、はちみつを絶対に与えないでください。**はちみつにはボツリヌス菌という菌がまじっていることがあり、腸がまだ育っていない赤ちゃんでは重い病気（乳児ボツリヌス症）を起こすことがあります。加熱しても防げません。また、はちみつは糖分が多いので、糖尿病のある方は量に気をつけましょう。
@@ -83,6 +85,8 @@ As the mornings and evenings grow colder, it's the season when a scratchy throat
 In a time with no testing equipment and few effective medicines, people watched the body closely and used everyday foods to bring comfort. That wisdom deserves real respect. In this series, I look at these remedies through the lens of today's medicine and share, honestly, ★what makes sense and ▲what to be careful about.
 
 ### Honey-soaked radish and honey lemon
+
+![Illustration of a warm honey and daikon drink soothing the throat](/blog/figs/obaachan-chie-kaze-1.jpg "Honey coats the surface of the throat, and the juice from daikon also moistens it.")
 
 ★Honey coats the throat and can ease soreness and coughing. A review that pooled many studies on children's coughs concluded that honey "may relieve cough better than no treatment." The syrupy juice drawn out of the radish also soothes the throat.
 

@@ -27,6 +27,8 @@ sources:
 
 血圧の話というと、「おじいちゃん、おばあちゃんのもの」「内科に通っている人のもの」と思っていませんか。子育てや仕事に追われる毎日では、自分の血圧なんて気にする余裕がない、という方も多いと思います。
 
+![子育て世代が家で血圧を測るイメージの図](/blog/figs/ketsuatsu-kosodate-sedai-1.jpg "血圧の話はシニア世代だけのものではありません。")
+
 でも実は、血圧が高めであることに**思わぬ場面で気づく**30代・40代の方は、少なくありません。気づいた今が、いちばんのチャンスです。
 
 ### 思わぬ場面で見つかる、血圧の高さ
@@ -74,6 +76,8 @@ sources:
 ## en
 
 When you hear "blood pressure," do you think it's something for grandparents, or for people who go to internal medicine? Busy with kids and work, many people feel they have no room to think about their own blood pressure.
+
+![Illustration of a parent measuring blood pressure at home while a child plays](/blog/figs/ketsuatsu-kosodate-sedai-1.jpg "Blood pressure is not only a topic for older people.")
 
 In fact, quite a few people in their 30s and 40s **find out unexpectedly** that their blood pressure is on the high side. Now that you've noticed is the best chance there is.
 

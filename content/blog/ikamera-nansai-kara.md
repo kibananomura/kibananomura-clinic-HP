@@ -52,6 +52,8 @@ sources:
 
 ### 症状がない方：国の指針は「50歳以上・2年に1回」
 
+![胃がん検診の目安が50歳以上で2年に1回であることを示す図](/blog/figs/ikamera-nansai-kara-1.jpg "症状がない方の胃がん検診は、国の指針では50歳以上で2年に1回が目安です。")
+
 症状のない方が受ける「胃がん検診」について、国の指針では、**50歳以上の方に、2年に1回**の胃カメラ（またはバリウム検査）を勧めています。多くの市町村で、この指針にもとづく胃がん検診が行われていますので、対象年齢や費用はお住まいの市町村の案内をご確認ください。
 
 50歳からとされているのは、胃がんにかかる人が50代以降に大きく増えるためです。
@@ -131,6 +133,8 @@ A gastroscopy for symptoms like these is a diagnostic exam, so it's **covered by
 I once performed a gastroscopy on an older patient who said, “Food feels like it gets stuck in my chest,” and found esophageal cancer that had already narrowed the esophagus and progressed. I still think, “If only they had come sooner.” Unlike nausea or queasiness, which often come from the stomach simply not working smoothly, symptoms like “hard to swallow,” “food getting stuck” or “black stools” suggest something physically there — and they're danger signs.
 
 ### No symptoms: the national guideline is "every 2 years from age 50"
+
+![Diagram showing that stomach cancer screening is recommended every 2 years from age 50](/blog/figs/ikamera-nansai-kara-1.jpg "For people without symptoms, Japan's national guideline recommends stomach cancer screening every 2 years from age 50.")
 
 For stomach cancer screening in people without symptoms, Japan's national guidelines recommend **a gastroscopy (or barium X-ray) every 2 years for people aged 50 and over.** Many municipalities offer stomach cancer screening based on these guidelines, so check your local municipality's information for eligible ages and costs.
 

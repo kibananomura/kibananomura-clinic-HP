@@ -24,6 +24,8 @@ sources:
 
 朝、目覚ましが鳴っても体が起き上がらない。会議で意見を求められても、以前のように考えがまとまらない。週末に好きだったゴルフにも、なんとなく気が向かない。
 
+![40代からの男性の疲れや体調の変化を振り返るセルフチェックの図](/blog/figs/loh-kizuki-1.jpg "「年のせい」と決めつけず、疲れや体調の変化を振り返ってみましょう。")
+
 40代、50代になって、こんな変化に心当たりはありませんか。多くの方は「もう年だから」「最近忙しいから」と片づけてしまいます。思い切って内科やメンタルクリニックを受診してみたものの、「検査では異常なし」と言われた、という方もいらっしゃるでしょう。
 
 実はその不調の裏に、**男性ホルモン（テストステロン）の低下**が隠れていることがあります。「LOH（エル・オー・エイチ）症候群」、いわゆる男性更年期障害です。
@@ -90,6 +92,8 @@ sources:
 ## en
 
 Your alarm goes off, but your body won't get up. Asked for your opinion in a meeting, you can't pull your thoughts together the way you used to. Even golf, which you used to love on weekends, just doesn't appeal anymore.
+
+![Illustration of a self-check for men from their 40s to look back on fatigue and changes in their health](/blog/figs/loh-kizuki-1.jpg "Don't just put it down to age; look back on your tiredness and changes in how you feel.")
 
 In your 40s or 50s, do changes like these sound familiar? Most people brush them off as “I'm getting older” or “I've been busy lately.” Some have even worked up the nerve to see an internist or a mental health clinic, only to be told, “Your tests are normal.”
 

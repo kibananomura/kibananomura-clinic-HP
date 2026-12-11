@@ -44,6 +44,8 @@ sources:
 
 ### 精密検査は「大腸カメラ」
 
+![大腸と、大腸の内側を映す大腸カメラのモニターを示す模式図](/blog/figs/bensenketsu-yousei-1.jpg "大腸カメラでは、大腸全体を直接見て確認します（模式図）。")
+
 精密検査では、ふつう**大腸カメラ（大腸内視鏡検査）**で、大腸全体を直接見ます。ポリープが見つかれば、その場で取れることも多い検査です。準備や当日の流れについては、[大腸カメラの準備の記事](/blog/daichou-camera-junbi)で詳しくお話ししています。
 
 ### 今日のまとめ
@@ -85,6 +87,8 @@ But cancers and polyps in the large intestine **don't bleed every day.** That's 
 Early colorectal cancers and polyps cause almost no symptoms. Finding them while there are no symptoms is the whole point of screening. On the other hand, if you already have symptoms such as **blood in your stool, abdominal pain, or changes in the shape or frequency of your stools**, please see a doctor without waiting for screening.
 
 ### The detailed examination is a colonoscopy
+
+![Schematic diagram of the large intestine and a colonoscopy monitor showing its inner lining](/blog/figs/bensenketsu-yousei-1.jpg "A colonoscopy lets the doctor look directly at the whole large intestine (schematic).")
 
 The detailed examination is usually a **colonoscopy**, which looks directly at the whole of the large intestine. If polyps are found, they can often be removed on the spot. I cover the preparation and what happens on the day in [my post on preparing for a colonoscopy](/blog/daichou-camera-junbi).
 

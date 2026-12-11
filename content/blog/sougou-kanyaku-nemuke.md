@@ -41,6 +41,8 @@ sources:
 
 ### なぜ、あれほど眠くなるのか
 
+![総合感冒薬の成分が鼻水を抑えると同時に、脳の目覚めのスイッチを切るしくみの図](/blog/figs/sougou-kanyaku-nemuke-1.jpg "鼻水を止める抗ヒスタミン成分は、脳の「目を覚ましておく」スイッチまで切ってしまうため、強い眠気が出ます。")
+
 眠気のいちばんの理由は、鼻水を止めるための**抗ヒスタミン成分**です。
 
 ヒスタミンという物質は、鼻水やくしゃみを起こす一方で、脳の中では「目を覚ましておく」スイッチの役割もしています。総合感冒薬に使われる抗ヒスタミン成分は、脳にも届きやすいタイプで、鼻水を止めると同時に、**この目覚めのスイッチまで切ってしまう**のです。
@@ -86,6 +88,8 @@ Prescription combination cold medicine bundles several ingredients into one. Its
 In other words, it's an “all-in-one” medicine that tackles the miserable symptoms of a cold together. Some of the individual ingredients are mild on their own. But combined, they're designed to work **quite effectively as a whole**.
 
 ### Why does it make you so sleepy?
+
+![Diagram of a cold-medicine ingredient that stops a runny nose while also switching off the brain's wake switch](/blog/figs/sougou-kanyaku-nemuke-1.jpg "The antihistamine that stops a runny nose also switches off the brain's stay-awake switch, causing strong drowsiness.")
 
 The main reason for the drowsiness is the **antihistamine** that stops your runny nose.
 

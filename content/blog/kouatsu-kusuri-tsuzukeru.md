@@ -26,6 +26,8 @@ sources:
 
 ### 落ち着いているのは「薬が支えている」から
 
+![メガネが見え方を整えるように、薬が血圧を支えているという例えの図](/blog/figs/kouatsu-kusuri-tsuzukeru-1.jpg "メガネをかけると視界がくっきりするように、今の落ち着いた血圧は、多くの場合、薬が支えてくれているからです。")
+
 血圧の薬は、飲めば病気が根本から治って「卒業」できるもの、というより、**飲んでいるからこそ安全な数値を保てている**ものです。
 
 メガネを思い浮かべてみてください。メガネをかけると、視界がくっきりします。でも、「よく見えるようになったから、メガネを外そう」とすると、また見えにくくなってしまいますよね。視力そのものが良くなったのではなく、メガネが見え方を整えてくれていたからです。
@@ -80,6 +82,8 @@ In the exam room, I'm sometimes asked, “Doctor, my blood pressure has been nor
 This article explains why we continue medicine even when blood pressure has settled, and who may be able to reduce or stop it. Here's the short answer: **in most cases, your stable blood pressure isn't because you've been “cured” — it's because the medicine is holding it steady. And continuing your medicine is nothing to be ashamed of and no sign of weakness. It's a smart safety net that protects your blood vessels from future strokes and heart attacks.**
 
 ### It's steady because the medicine is supporting it
+
+![Illustration comparing blood pressure medicine to glasses that keep vision clear](/blog/figs/kouatsu-kusuri-tsuzukeru-1.jpg "Just as glasses make things look clear, your currently stable blood pressure is in many cases being supported by medicine.")
 
 Blood pressure medicine isn't so much something that cures the disease at its root so you can “graduate” from it. It's something that **keeps your numbers in a safe range because you're taking it**.
 

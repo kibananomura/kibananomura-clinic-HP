@@ -27,6 +27,8 @@ excerpt_en: Am I going to be on this medication for the rest of my life? I've he
 
 ### 一生のお付き合いだからこそ、無理のない距離感を
 
+![四季の木々が並ぶ長い道を並んで歩く、長く付き合う医療の図](/blog/figs/nagaku-tsukiau-iryou-1.jpg "治療は短距離走ではなく、長い道のりを一緒に歩くようなもの。無理なく続けられるやり方を一緒に探していきます。")
+
 一生付き合っていく病気だからこそ、最初から全力で頑張りすぎる必要はないと思っています。急に食事を厳しく制限したり、無理な運動量を課したりしても、たいてい長続きしません。それよりも、ご本人の生活や好みに合わせて、少しずつ・無理なく続けられるやり方を一緒に探すほうが、結果的に何年も続けられます。治療は短距離走ではなく、長い道のりを一緒に歩くようなものだと考えています。
 
 ### 数値の裏にある暮らしを見ています
@@ -54,6 +56,8 @@ Here's what I'll cover:
 In many cases, high blood pressure and diabetes aren't conditions that simply get "cured," with medication becoming entirely unnecessary. Some people do manage to reduce or even stop medication through lifestyle changes, but for many, it remains something to live with long-term. That doesn't mean nothing you do matters, though. When the numbers are well controlled, most people go years while substantially lowering their risk of complications, living essentially the same life they always have. "Not curable" and "not getting worse" are entirely different things, and it's the latter we're actually aiming for. I explain why we continue medicine even when blood pressure has settled in “[My blood pressure is normal now — so why do I still need to take my medicine?](/blog/kouatsu-kusuri-tsuzukeru).”
 
 ### Because it's a lifelong relationship, there's no need to overdo it from the start
+
+![Illustration of two people walking side by side along a long path lined with trees of all four seasons](/blog/figs/nagaku-tsukiau-iryou-1.jpg "Treatment is not a sprint but a long road walked together. We look together for a way you can keep up without strain.")
 
 Precisely because this is a lifelong relationship, I don't think you need to go all-out from day one. Suddenly restricting your diet severely or forcing yourself into an unsustainable amount of exercise rarely lasts. It works out better, over the years, to find an approach that fits your actual life and preferences — something sustainable, taken step by step. I think of treatment less as a sprint and more as a long road walked together.
 

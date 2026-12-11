@@ -30,6 +30,8 @@ sources:
 
 ### 鼻は、高性能な「エアコン兼加湿器」
 
+![鼻が冷たい空気を温めて潤してから肺へ送るしくみの図](/blog/figs/samui-hanamizu-1.jpg "吸い込んだ冷たい空気は、鼻の粘膜に触れるあいだに温められ、たっぷりと湿り気を与えられます。")
+
 私たちの肺は、とてもデリケートな臓器です。冬の冷たくて乾いた空気がそのまま届くと、肺やその手前の気管が傷みやすくなってしまいます。
 
 そこで活躍するのが鼻です。鼻の中は、ひだのように入り組んだ形をしていて、空気が触れる面がとても広くなっています。その表面は、血液がたっぷり流れるしっとりとした粘膜でおおわれています。
@@ -88,6 +90,8 @@ But if you think about it, it's strange. On cold days, the blood vessels in your
 Let me start with the answer: **most of the thin, watery runny nose you get out in the cold isn't an illness. It's the result of your nose working hard to warm and moisten the air to protect your lungs.** Let's look at how this works, step by step.
 
 ### Your nose is a high-performance “air conditioner and humidifier”
+
+![Diagram of the nose warming and moistening cold air before it reaches the lungs](/blog/figs/samui-hanamizu-1.jpg "Cold air you breathe in is warmed and given plenty of moisture as it passes over the lining of the nose.")
 
 Our lungs are very delicate. If cold, dry winter air reached them as it is, the lungs and the airways leading to them would be easily irritated.
 

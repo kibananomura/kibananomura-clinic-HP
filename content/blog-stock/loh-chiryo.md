@@ -26,6 +26,8 @@ sources:
 
 前回の「[その疲れ、本当に「年のせい」ですか？](/blog/loh-kizuki)」では、男性ホルモン（テストステロン）が下がって心と体に不調が出る「LOH症候群」と、採血で値を調べられることをお話ししました。
 
+![男性ホルモンの治療で、検査と経過・安全の確認を重ねる流れの図](/blog/figs/loh-chiryo-1.jpg "治療は、検査で確かめながら、経過と安全を確認して進めます。")
+
 すると次に気になるのは、「低いと分かったら、何をするのか」「本当に変わるのか」ではないでしょうか。今回は、受診を迷っている方からよく聞かれる質問に、順番にお答えします。
 
 ### Q1. 検査で低いと分かったら、すぐに治療ですか？
@@ -90,6 +92,8 @@ sources:
 ## en
 
 In the previous post, “[Is that fatigue really just your age?](/blog/loh-kizuki)”, I talked about LOH syndrome — when a drop in the male hormone testosterone causes mental and physical symptoms — and how the level can be checked with a blood test.
+
+![Diagram of male hormone treatment proceeding with tests and repeated checks of progress and safety](/blog/figs/loh-chiryo-1.jpg "Treatment moves forward while confirming with tests and checking progress and safety.")
 
 The next questions on your mind are probably, “If it's low, what happens next?” and “Will anything really change?” Here are answers, in order, to what people weighing a visit often ask.
 

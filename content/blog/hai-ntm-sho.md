@@ -51,6 +51,8 @@ sources:
 
 ### 菌は、身近な「土」や「水」にいます
 
+![土や水まわりの菌を含むほこり・水しぶきを吸い込んで肺に入る図](/blog/figs/hai-ntm-sho-1.jpg "肺NTM症の菌は土や水まわりなど身近な環境にいて、細かいほこりや水しぶきを吸い込むことで肺に入ると考えられています。")
+
 NTMは、特別な場所にいる菌ではありません。**土の中や、水まわり（浴室・シャワーヘッド・加湿器・水道など）**といった、私たちの身近な環境に普通に住んでいます。
 
 土いじりやガーデニング、シャワーの湯気などを通して、菌を含んだ細かいほこりや水しぶきを吸い込むことで、肺に入ると考えられています。ただし、同じ環境で暮らしていても、ほとんどの人は発病しません。なぜ一部の人だけが発病するのかは、体質や肺の状態など、まだ分かっていない部分も多いのが正直なところです。
@@ -156,6 +158,8 @@ Pulmonary NTM disease has clearly been increasing in Japan in recent years. Nati
 ## What causes pulmonary NTM disease? Is it contagious?
 
 ### The bacteria live in everyday soil and water
+
+![Diagram of breathing in dust and water spray containing bacteria from soil and water, which reach the lungs](/blog/figs/hai-ntm-sho-1.jpg "The bacteria behind pulmonary NTM disease live in everyday places such as soil and water, and are thought to reach the lungs when fine dust or spray is breathed in.")
 
 NTM aren't found only in unusual places. They live naturally in our everyday surroundings — **in soil, and around water (bathrooms, shower heads, humidifiers, tap water and so on).**
 

@@ -50,6 +50,8 @@ sources:
 
 ### 筋肉を育てるのに必要な「材料」と「合図」
 
+![タンパク質と運動を組み合わせる図](/blog/figs/herashitemo-yasenai-1.jpg "筋肉を育てるには、材料のタンパク質と、合図になる運動の2つをセットにすることが大切です。")
+
 **材料：タンパク質**
 筋肉はもちろん、食べ物を分解する**消化酵素**や、代謝を調整する**ホルモン**の多くも、タンパク質から作られています。不足が続くと、消化吸収の力や代謝そのものが落ちて、ますます痩せにくくなる悪循環につながります。
 
@@ -139,6 +141,8 @@ Here's a simple check you can do at home.
 Other changes — like “bottle caps are getting harder to open” or “I worry about crossing the street before the light changes” — are also signals from your muscles.
 
 ### What muscle needs to grow: “material” and a “signal”
+
+![Diagram combining protein foods and exercise](/blog/figs/herashitemo-yasenai-1.jpg "To build muscle, pair protein (the building material) with exercise (the signal).")
 
 **Material: protein**
 Not only muscle, but many of the **digestive enzymes** that break down food and the **hormones** that regulate metabolism are made from protein. When you're short on it for a long time, your ability to digest and absorb food — and your metabolism itself — can decline, a vicious cycle that makes losing weight even harder.

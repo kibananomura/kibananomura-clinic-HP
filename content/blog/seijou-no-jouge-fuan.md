@@ -26,6 +26,8 @@ sources:
 
 ### 「正常の上限」が続く、というのはどういう状態か
 
+![健診の数値が正常範囲の上限寄りに位置する様子の図](/blog/figs/seijou-no-jouge-fuan-1.jpg "正常範囲の上限寄りの数値が続くのは、今はまだ大丈夫でも今後の生活習慣次第で変わっていく可能性がある分かれ道の状態です。")
+
 正常範囲の上限が何年も続いているというのは、「今はまだ大丈夫だけれど、今後の生活習慣次第で変わっていく可能性がある」という、いわば分かれ道に立っている状態です。こうした方の場合、食事内容や運動習慣、ご家族の病歴なども含めてじっくり伺った上で判断し、今すぐお薬が必要でなければ、まずそのことをはっきりお伝えします。
 
 数値だけを見て一喜一憂するのではなく、その数値がどんな生活習慣の上に成り立っているのかを一緒に振り返ることで、ご本人が「なぜ今は大丈夫なのか」を自分の言葉で理解できるようになります。これが、周囲の声に振り回されないための、いちばんの土台になると感じています。
@@ -53,6 +55,8 @@ As we talk, people tell me, "A lot of my friends have started taking medication 
 By the end of this post, you may find a useful way to think about the gap between a "no abnormalities" result and the worry you still feel. Here's the short answer: **whether a number falls within the normal range, and whether you need medication, are not actually the same question.** What matters more than the number itself is putting into words what it actually means for you right now.
 
 ### What it means when you sit at the "upper edge of normal" for years
+
+![Diagram of a health checkup value sitting near the upper end of the normal range](/blog/figs/seijou-no-jouge-fuan-1.jpg "Values that stay near the upper end of normal are fine for now, but sit at a crossroads where future habits can change them.")
 
 Sitting at the upper edge of the normal range for years is, in a sense, standing at a fork in the road — things are fine for now, but which way they go depends on habits going forward. In cases like this, after carefully asking about diet, exercise habits, and family medical history, I make a judgment, and if medication isn't needed right now, I say so plainly first.
 

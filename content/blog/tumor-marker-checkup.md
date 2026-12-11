@@ -28,6 +28,8 @@ related: [daichou-polyp, ikamera-nansai-kara]
 
 ### 「異常値=がん」ではない、よくある理由
 
+![腫瘍マーカーが喫煙・炎症・年齢などで変動することの図](/blog/figs/tumor-marker-checkup-1.jpg "喫煙、軽い炎症、年齢など、さまざまな要因で腫瘍マーカーは変動します。")
+
 スクリーニング用に作られた検査ではないため、症状のない健康な方がオプションで測定すると、**がんがなくても基準値を超えてしまう（偽陽性）**ことが珍しくありません。喫煙、軽い炎症、良性のポリープやしこり、肝臓や腎臓の機能、年齢、女性であれば月経周期など、さまざまな要因で腫瘍マーカーは変動します。
 
 実際、人間ドックを行う検診機関の中には、「早期発見における有用性が十分に証明されていない」「偽陽性が多く、結果として不要な精密検査の負担が生じやすい」という理由で、一部の腫瘍マーカー項目をオプションから取りやめているところもあります。それほど、**この検査は「ちょっと高かった」だけで一喜一憂するには向いていない**検査だということです。
@@ -57,6 +59,8 @@ Tumor markers emerged from research starting in the 1960s, built on the discover
 In other words, their original and primary role was for **monitoring how an already-diagnosed cancer is responding to treatment, or checking periodically for recurrence** — follow-up testing, essentially. It's not widely known that these tests were never designed as screening tools to catch cancer early in healthy people.
 
 ### Why "out of range" doesn't mean "cancer"
+
+![Diagram showing that tumor markers vary with smoking, inflammation and age](/blog/figs/tumor-marker-checkup-1.jpg "Tumor markers vary with many factors, such as smoking, mild inflammation and age.")
 
 Because these tests weren't built for screening, when healthy people without symptoms add them as an optional item, it's not unusual for the result to exceed the normal range even without any cancer present — a false positive. Smoking, mild inflammation, benign polyps or growths, liver or kidney function, age, and even the menstrual cycle for women can all cause tumor marker levels to fluctuate.
 

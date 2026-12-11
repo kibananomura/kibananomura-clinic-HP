@@ -286,6 +286,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "### 今日のまとめ"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/kansen-2026-07-1.jpg",
+          "caption": "夏は、手洗いと食品のしっかりした加熱、水分補給を心がけましょう。",
+          "alt": "夏の感染症に気をつけるための手洗い・食品の加熱・水分の図",
+          "width": 1600,
+          "height": 900
+        },
+        {
           "kind": "text",
           "text": "まとめると、今の宮崎で特に増えているのは**新型コロナウイルス感染症**と**感染性胃腸炎**、そしてこれからの季節は**食中毒**にも注意が必要です。一方で手足口病は落ち着いてきています。それぞれの具体的な数字と、ご家庭で気をつけていただきたいポイントを見ていきましょう。"
         },
@@ -360,6 +368,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "### Today's takeaway"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/kansen-2026-07-1.jpg",
+          "caption": "In summer, wash your hands, cook food thoroughly and stay hydrated.",
+          "alt": "Diagram of handwashing, cooking food thoroughly and drinking fluids to prevent summer infections",
+          "width": 1600,
+          "height": 900
         },
         {
           "kind": "text",
@@ -755,6 +771,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "### 精密検査は「大腸カメラ」"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/bensenketsu-yousei-1.jpg",
+          "caption": "大腸カメラでは、大腸全体を直接見て確認します（模式図）。",
+          "alt": "大腸と、大腸の内側を映す大腸カメラのモニターを示す模式図",
+          "width": 1600,
+          "height": 900
+        },
+        {
           "kind": "text",
           "text": "精密検査では、ふつう**大腸カメラ（大腸内視鏡検査）**で、大腸全体を直接見ます。ポリープが見つかれば、その場で取れることも多い検査です。準備や当日の流れについては、[大腸カメラの準備の記事](/blog/daichou-camera-junbi)で詳しくお話ししています。"
         },
@@ -839,6 +863,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "### The detailed examination is a colonoscopy"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/bensenketsu-yousei-1.jpg",
+          "caption": "A colonoscopy lets the doctor look directly at the whole large intestine (schematic).",
+          "alt": "Schematic diagram of the large intestine and a colonoscopy monitor showing its inner lining",
+          "width": 1600,
+          "height": 900
+        },
+        {
           "kind": "text",
           "text": "The detailed examination is usually a **colonoscopy**, which looks directly at the whole of the large intestine. If polyps are found, they can often be removed on the spot. I cover the preparation and what happens on the day in [my post on preparing for a colonoscopy](/blog/daichou-camera-junbi)."
         },
@@ -919,6 +951,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "### 数日前〜前日の食事"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/daichou-camera-junbi-1.jpg",
+          "caption": "前日の夕食は、おかゆやうどん、豆腐など消化のよいものを軽く。",
+          "alt": "夜の窓辺に並ぶおかゆ、うどん、豆腐の軽い夕食のイラスト",
+          "width": 1600,
+          "height": 900
         },
         {
           "kind": "text",
@@ -1011,6 +1051,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "### What to eat in the days before"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/daichou-camera-junbi-1.jpg",
+          "caption": "The evening before, eat a light, easy-to-digest meal such as rice porridge, udon or tofu.",
+          "alt": "Illustration of a light evening meal of rice porridge, udon and tofu by a night window",
+          "width": 1600,
+          "height": 900
         },
         {
           "kind": "text",
@@ -1132,6 +1180,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "### ポリープは「粘膜のいぼ」"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/daichou-polyp-1.jpg",
+          "caption": "ポリープは、大腸の粘膜の一部が盛り上がったものです。",
+          "alt": "大腸の粘膜の一部が小さくいぼのように盛り上がったポリープのイラスト",
+          "width": 1600,
+          "height": 1067
+        },
+        {
           "kind": "text",
           "text": "大腸の内側は、粘膜という薄い膜でおおわれています。その一部が、いぼのように盛り上がったものを大腸ポリープといいます。大きく分けると、次の2つがあります。"
         },
@@ -1210,6 +1266,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "### A polyp is a \"wart\" on the lining"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/daichou-polyp-1.jpg",
+          "caption": "A polyp is a raised bump on part of the lining of the large intestine.",
+          "alt": "Illustration of a polyp: a small wart-like bump on the lining of the large intestine",
+          "width": 1600,
+          "height": 1067
         },
         {
           "kind": "text",
@@ -1810,6 +1874,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "### 結論から言うと"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/ikamera-junbi-1.jpg",
+          "caption": "前日は軽めの夕食、当日の朝は水かお茶だけ、検査後はしばらく飲食を控えます。",
+          "alt": "胃カメラの前日・当日の朝・検査後の過ごし方の流れ図",
+          "width": 1600,
+          "height": 900
+        },
+        {
           "kind": "text",
           "text": "押さえておきたいのは、次の4つです。"
         },
@@ -1960,6 +2032,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "### The short version"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/ikamera-junbi-1.jpg",
+          "caption": "Have a light dinner the day before, only water or tea on the morning of the test, and avoid eating and drinking for a while afterwards.",
+          "alt": "Flow diagram of what to do the day before, the morning of, and after a gastroscopy",
+          "width": 1600,
+          "height": 900
         },
         {
           "kind": "text",
@@ -2189,6 +2269,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "### 症状がない方：国の指針は「50歳以上・2年に1回」"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/ikamera-nansai-kara-1.jpg",
+          "caption": "症状がない方の胃がん検診は、国の指針では50歳以上で2年に1回が目安です。",
+          "alt": "胃がん検診の目安が50歳以上で2年に1回であることを示す図",
+          "width": 1600,
+          "height": 900
+        },
+        {
           "kind": "text",
           "text": "症状のない方が受ける「胃がん検診」について、国の指針では、**50歳以上の方に、2年に1回**の胃カメラ（またはバリウム検査）を勧めています。多くの市町村で、この指針にもとづく胃がん検診が行われていますので、対象年齢や費用はお住まいの市町村の案内をご確認ください。"
         },
@@ -2323,6 +2411,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "### No symptoms: the national guideline is \"every 2 years from age 50\""
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/ikamera-nansai-kara-1.jpg",
+          "caption": "For people without symptoms, Japan's national guideline recommends stomach cancer screening every 2 years from age 50.",
+          "alt": "Diagram showing that stomach cancer screening is recommended every 2 years from age 50",
+          "width": 1600,
+          "height": 900
         },
         {
           "kind": "text",
@@ -2482,6 +2578,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "### 「回腸末端」は、盲腸のすぐ隣にあります"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/kaicho-mattan-en-1.jpg",
+          "caption": "回腸末端は小腸の終わりで、大腸につながる手前の部分です。虫垂とは右下腹部のほぼ同じ場所に隣り合っています。",
+          "alt": "小腸の終わりである回腸末端が大腸につながり、すぐそばに虫垂があることを示す模式図",
+          "width": 1600,
+          "height": 900
         },
         {
           "kind": "text",
@@ -2676,6 +2780,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "### The terminal ileum sits right next to the appendix"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/kaicho-mattan-en-1.jpg",
+          "caption": "The terminal ileum is the last part of the small intestine before it joins the large intestine, and it lies right next to the appendix in the lower right abdomen.",
+          "alt": "Schematic diagram of the terminal ileum joining the large intestine, right next to the appendix",
+          "width": 1600,
+          "height": 900
         },
         {
           "kind": "text",
@@ -2927,6 +3039,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "### 「特殊な絵の具」と「強力な酸」で洗う検査"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/hai-kousankin-1.jpg",
+          "caption": "染色検査では、青い背景の中に抗酸菌だけが赤く浮かび上がって見えます。",
+          "alt": "顕微鏡と、青く染まった背景の中に赤く染まった棒状の抗酸菌が浮かび上がる顕微鏡視野のイラスト",
+          "width": 1600,
+          "height": 900
+        },
+        {
           "kind": "text",
           "text": "この検査（チール・ネールゼン染色などと呼ばれます）を、身近な例えでご説明します。"
         },
@@ -3097,6 +3217,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "### A test using \"special paint\" and \"strong acid\""
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/hai-kousankin-1.jpg",
+          "caption": "With this staining test, only the acid-fast bacteria show up red against a blue background.",
+          "alt": "Illustration of a microscope and a stained field with red rod-shaped acid-fast bacteria on a blue background",
+          "width": 1600,
+          "height": 900
         },
         {
           "kind": "text",
@@ -3331,6 +3459,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "### 菌は、身近な「土」や「水」にいます"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/hai-ntm-sho-1.jpg",
+          "caption": "肺NTM症の菌は土や水まわりなど身近な環境にいて、細かいほこりや水しぶきを吸い込むことで肺に入ると考えられています。",
+          "alt": "土や水まわりの菌を含むほこり・水しぶきを吸い込んで肺に入る図",
+          "width": 1600,
+          "height": 900
+        },
+        {
           "kind": "text",
           "text": "NTMは、特別な場所にいる菌ではありません。**土の中や、水まわり（浴室・シャワーヘッド・加湿器・水道など）**といった、私たちの身近な環境に普通に住んでいます。"
         },
@@ -3517,6 +3653,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "### The bacteria live in everyday soil and water"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/hai-ntm-sho-1.jpg",
+          "caption": "The bacteria behind pulmonary NTM disease live in everyday places such as soil and water, and are thought to reach the lungs when fine dust or spray is breathed in.",
+          "alt": "Diagram of breathing in dust and water spray containing bacteria from soil and water, which reach the lungs",
+          "width": 1600,
+          "height": 900
+        },
+        {
           "kind": "text",
           "text": "NTM aren't found only in unusual places. They live naturally in our everyday surroundings — **in soil, and around water (bathrooms, shower heads, humidifiers, tap water and so on).**"
         },
@@ -3688,6 +3832,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "### 血圧が「どれくらい低かったら」減量を考えるのか"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/kouatsu-genryou-fuan-1.jpg",
+          "caption": "血圧の薬を減らすかどうかは、数字だけでなく、ふらつき・めまいなどの自覚症状があるかもあわせて、主治医と相談して決めます。",
+          "alt": "家庭血圧の数字と、ふらつきなどの体調をあわせて見る図",
+          "width": 1600,
+          "height": 900
+        },
+        {
           "kind": "text",
           "text": "一般的な目安としては、ご自宅で測る血圧（家庭血圧）で**上の数値（収縮期血圧）が100mmHg未満の状態が続き**、かつ**ふらつき・めまい・立ちくらみといった自覚症状がある**場合が、主治医と相談して減量や休薬を検討するサインとされています。"
         },
@@ -3770,6 +3922,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "### How low does blood pressure need to be before cutting back is worth considering?"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/kouatsu-genryou-fuan-1.jpg",
+          "caption": "Whether to reduce blood pressure medicine is decided with your doctor, based not only on the numbers but also on symptoms such as dizziness or lightheadedness.",
+          "alt": "Diagram of looking at both home blood pressure readings and how you feel, such as dizziness",
+          "width": 1600,
+          "height": 900
         },
         {
           "kind": "text",
@@ -3919,6 +4079,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "### なぜスタチンで筋肉に影響が出ることがあるのか"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/statin-kinniku-houkai-1.jpg",
+          "caption": "肝臓はコレステロールと一緒に筋肉のエネルギー源も作っているため、筋肉が少しパワー不足になることがあります。",
+          "alt": "肝臓の働きが抑えられると筋肉のエネルギー源も減り、筋肉のバッテリーがパワー不足になることがある図",
+          "width": 1600,
+          "height": 900
+        },
+        {
           "kind": "text",
           "text": "スタチンは、肝臓でコレステロールを作る工場の働きを穏やかに抑えるお薬です。ただ、この工場は実はコレステロールだけでなく、**筋肉を動かすためのエネルギー源であるコエンザイムQ10（CoQ10）**も一緒に作っています。そのため、スタチンによって工場の稼働が抑えられると、巻き添えでCoQ10も少し減ってしまい、筋肉のバッテリーが本来より少しパワー不足になることがあります。"
         },
@@ -4005,6 +4173,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "### Why statins can sometimes affect your muscles"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/statin-kinniku-houkai-1.jpg",
+          "caption": "The liver makes muscle fuel as well as cholesterol, so muscles can become slightly short of power.",
+          "alt": "Diagram of a muscle battery running low when the liver's work is suppressed and less muscle fuel is made",
+          "width": 1600,
+          "height": 900
         },
         {
           "kind": "text",
@@ -4132,6 +4308,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "### タイプ別・賢いトマトジュースとの付き合い方"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/tomato-juice-ryouba-1.jpg",
+          "caption": "中性脂肪が高めの方は、ジュースではなく生のトマトをよくかんで食べると食物繊維が丸ごと残ります。",
+          "alt": "トマトジュースと生のトマトの図",
+          "width": 1600,
+          "height": 900
+        },
+        {
           "kind": "text",
           "text": "ご自身の健診結果のタイプに合わせて、次のように選んでいただくのがおすすめです。"
         },
@@ -4220,6 +4404,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "### A smarter way to enjoy tomato juice, based on your type"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/tomato-juice-ryouba-1.jpg",
+          "caption": "If your triglycerides are high, eating fresh tomatoes and chewing well, rather than drinking juice, keeps all the fiber.",
+          "alt": "Diagram of tomato juice and a fresh tomato",
+          "width": 1600,
+          "height": 900
         },
         {
           "kind": "text",
@@ -4484,6 +4676,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "### 一生のお付き合いだからこそ、無理のない距離感を"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/nagaku-tsukiau-iryou-1.jpg",
+          "caption": "治療は短距離走ではなく、長い道のりを一緒に歩くようなもの。無理なく続けられるやり方を一緒に探していきます。",
+          "alt": "四季の木々が並ぶ長い道を並んで歩く、長く付き合う医療の図",
+          "width": 1600,
+          "height": 900
+        },
+        {
           "kind": "text",
           "text": "一生付き合っていく病気だからこそ、最初から全力で頑張りすぎる必要はないと思っています。急に食事を厳しく制限したり、無理な運動量を課したりしても、たいてい長続きしません。それよりも、ご本人の生活や好みに合わせて、少しずつ・無理なく続けられるやり方を一緒に探すほうが、結果的に何年も続けられます。治療は短距離走ではなく、長い道のりを一緒に歩くようなものだと考えています。"
         },
@@ -4537,6 +4737,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "### Because it's a lifelong relationship, there's no need to overdo it from the start"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/nagaku-tsukiau-iryou-1.jpg",
+          "caption": "Treatment is not a sprint but a long road walked together. We look together for a way you can keep up without strain.",
+          "alt": "Illustration of two people walking side by side along a long path lined with trees of all four seasons",
+          "width": 1600,
+          "height": 900
         },
         {
           "kind": "text",
@@ -4608,6 +4816,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "病院というのは、大きな病気やケガ、いわば「マイナス5」の状態になってから駆け込み、「ゼロ」、つまり異常なしの状態に戻す場所だと思われがちです。それも医療の大切な役割のひとつですが、私がずっと気になっているのは、その手前の時間です。検査には引っかからないけれど、本人は確かに「なんとなく調子が悪い」と感じている。**その「マイナス0.5」くらいの段階こそ、実は一番大事なのではないか**と思っています。"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/mainasu-05-1.jpg",
+          "caption": "検査には引っかからなくても、本人が「なんとなく調子が悪い」と感じる「マイナス0.5」の段階があります。",
+          "alt": "検査では異常なしの「ゼロ」の手前、「マイナス0.5」のなんとなくの不調の図",
+          "width": 1600,
+          "height": 1067
+        },
+        {
           "kind": "text",
           "text": "「なんとなく疲れが取れない」は内科の領域、「長時間座っていると腰がつらい」は外科の領域。普段は別々の科として語られがちですが、日常のちょっとした不調は、内臓の疲れと体の使い方のクセが、互いに影響し合っていることがほとんどです。**当院が内科と外科の両方を掲げているのは、たまたまではありません。**代謝や内臓の状態と、姿勢や関節・筋肉の状態、その両方から「なんとなくの不調」を見ていきたいからです。ゼロで終わらせず、そこからもう一歩踏み込んで、日々を気持ちよく過ごせる「プラス」の状態を一緒に目指していけたらと思っています。"
         },
@@ -4649,6 +4865,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "People tend to think of a hospital as a place you rush to once something has gone seriously wrong, a \"minus 5,\" and where treatment brings you back to \"zero,\" meaning no abnormalities. That's one of medicine's important roles, but what I keep coming back to is the stretch of time before that. The tests don't catch anything, yet the person genuinely feels something is a little off. **I believe that \"minus 0.5\" stage matters more than we usually give it credit for.**"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/mainasu-05-1.jpg",
+          "caption": "Even when tests find nothing, there can be a minus 0.5 stage where you feel somehow unwell.",
+          "alt": "Diagram of a minus 0.5 stage of feeling vaguely unwell, just short of zero where tests show nothing abnormal",
+          "width": 1600,
+          "height": 1067
         },
         {
           "kind": "text",
@@ -4758,6 +4982,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "### やり方は「料理」ではなく「食材や色」を変えるだけで十分"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/mainichi-chigau-mono-1.jpg",
+          "caption": "毎日違う料理を作らなくても、主菜の食材や野菜の色を日替わりで変えるだけで十分です。",
+          "alt": "魚・豆腐・鶏肉など、食材と色を日替わりで変える食事の図",
+          "width": 1600,
+          "height": 900
+        },
+        {
           "kind": "text",
           "text": "「毎日違う料理を一から作る」と考えると、それこそ負担になってしまいます。意識していただきたいのは、**食卓に並ぶ「食材」や「色」を変える**ことだけです。"
         },
@@ -4832,6 +5064,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "### No need to change the cooking — just the ingredients and the colors"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/mainichi-chigau-mono-1.jpg",
+          "caption": "You don't need to cook a different dish every day; changing the main ingredient and the colors of vegetables day by day is enough.",
+          "alt": "Diagram of rotating the main ingredient and vegetable colors each day, such as fish, tofu and chicken",
+          "width": 1600,
+          "height": 900
         },
         {
           "kind": "text",
@@ -5254,6 +5494,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "### 「異常値=がん」ではない、よくある理由"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/tumor-marker-checkup-1.jpg",
+          "caption": "喫煙、軽い炎症、年齢など、さまざまな要因で腫瘍マーカーは変動します。",
+          "alt": "腫瘍マーカーが喫煙・炎症・年齢などで変動することの図",
+          "width": 1600,
+          "height": 900
+        },
+        {
           "kind": "text",
           "text": "スクリーニング用に作られた検査ではないため、症状のない健康な方がオプションで測定すると、**がんがなくても基準値を超えてしまう（偽陽性）**ことが珍しくありません。喫煙、軽い炎症、良性のポリープやしこり、肝臓や腎臓の機能、年齢、女性であれば月経周期など、さまざまな要因で腫瘍マーカーは変動します。"
         },
@@ -5318,6 +5566,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "### Why \"out of range\" doesn't mean \"cancer\""
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/tumor-marker-checkup-1.jpg",
+          "caption": "Tumor markers vary with many factors, such as smoking, mild inflammation and age.",
+          "alt": "Diagram showing that tumor markers vary with smoking, inflammation and age",
+          "width": 1600,
+          "height": 900
+        },
+        {
           "kind": "text",
           "text": "Because these tests weren't built for screening, when healthy people without symptoms add them as an optional item, it's not unusual for the result to exceed the normal range even without any cancer present — a false positive. Smoking, mild inflammation, benign polyps or growths, liver or kidney function, age, and even the menstrual cycle for women can all cause tumor marker levels to fluctuate."
         },
@@ -5375,6 +5631,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "### この子は、何科に連れていけばいいんだろう"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/jushin-meiro-1.jpg",
+          "caption": "症状が重なると、どの科に行けばいいか迷うことがあります。",
+          "alt": "内科・耳鼻科・皮膚科・眼科の分かれ道で迷う人の図",
+          "width": 1600,
+          "height": 900
         },
         {
           "kind": "text",
@@ -5470,6 +5734,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "### Which department should I take this child to?"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/jushin-meiro-1.jpg",
+          "caption": "When symptoms overlap, it can be hard to know which department to visit.",
+          "alt": "Illustration of a person unsure which way to go at a signpost for internal medicine, ENT, dermatology and ophthalmology",
+          "width": 1600,
+          "height": 900
         },
         {
           "kind": "text",
@@ -5613,6 +5885,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "### 「症状がない日」も、気管はボヤ状態"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/zensoku-chiryo-1.jpg",
+          "caption": "発作のない日でも、気管の粘膜では炎症が静かにくすぶり続けています。",
+          "alt": "症状がない日も気管の粘膜で炎症がくすぶり続けている図",
+          "width": 1600,
+          "height": 900
+        },
+        {
           "kind": "text",
           "text": "1980年代頃まで、ぜんそくは「発作のときだけ気管支がキュッと狭くなる病気」と考えられ、治療も発作を鎮める薬が中心でした。ところがその後の研究で、**発作のない平穏な日でも、気管の粘膜ではアレルギーによる炎症がずっとくすぶり続けている**ことが分かってきたのです。"
         },
@@ -5687,6 +5967,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "### Even on symptom-free days, the airways are quietly smoldering"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/zensoku-chiryo-1.jpg",
+          "caption": "Even on days without attacks, inflammation keeps quietly smoldering in the airway lining.",
+          "alt": "Diagram of inflammation smoldering in the airway lining even on days without symptoms",
+          "width": 1600,
+          "height": 900
         },
         {
           "kind": "text",
@@ -5788,6 +6076,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "### 「生活習慣病」の定義には、除外されるものがある"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/seikatsu-shukanbyo-gokai-1.jpg",
+          "caption": "同じ病名でも、生活習慣とは別の原因で起こるものがあり、数値の背景には体質が関わることもあります。",
+          "alt": "数値の背景には生活習慣だけでなく体質も関わることの図",
+          "width": 1600,
+          "height": 900
+        },
+        {
           "kind": "text",
           "text": "生活習慣病とは、食事や運動、喫煙、飲酒といった生活習慣が発症や進行に関わる疾患群を指します。そして実は、家族性（遺伝性）のものはこの定義から除かれると、国の資料にも明記されています。つまり同じ病名であっても、生活習慣とは別の原因で起こる病態（病気が起こるしくみや体の状態）が、はっきりと存在するのです。"
         },
@@ -5842,6 +6138,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "### The definition of \"lifestyle disease\" has exclusions"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/seikatsu-shukanbyo-gokai-1.jpg",
+          "caption": "Even with the same diagnosis, some cases have causes other than lifestyle, and constitution can also lie behind the numbers.",
+          "alt": "Diagram of a balance showing that both lifestyle and constitution lie behind health numbers",
+          "width": 1600,
+          "height": 900
         },
         {
           "kind": "text",
@@ -5939,6 +6243,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "### お薬と生活習慣、本当の関係"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/kusuri-yamerarenai-1.jpg",
+          "caption": "お薬はあくまで「今の体を守るためのサポート」。日々の食事や運動、睡眠といった生活習慣に手を入れていくことが根本的な治療になります。",
+          "alt": "お薬は今の体を守るサポートで、食事・運動・睡眠などの生活習慣を整えることが土台になる関係の図",
+          "width": 1600,
+          "height": 900
+        },
+        {
           "kind": "text",
           "text": "現代のお薬はとても優秀です。血圧や血糖値、コレステロールの数値を下げることが得意で、合併症のリスクを確実に減らしてくれます。ただ、ここで一つだけ知っておいていただきたいことがあります。**お薬はあくまで「今の体を守るためのサポート」**だということです。高くなった数値の背景には、日々の食事や運動、睡眠、ストレスといった生活習慣があり、そこに手を入れていくことこそが根本的な治療になります。"
         },
@@ -6001,6 +6313,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "### What medication and lifestyle actually have to do with each other"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/kusuri-yamerarenai-1.jpg",
+          "caption": "Medicine is support to protect your body now; working on daily habits such as diet, exercise and sleep is the fundamental treatment.",
+          "alt": "Diagram showing medicine as support and daily habits such as diet, exercise and sleep as the foundation",
+          "width": 1600,
+          "height": 900
         },
         {
           "kind": "text",
@@ -6120,6 +6440,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "### 胃酸には、実はとても大切な役割があります"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/ppi-chouki-fukuyou-1.jpg",
+          "caption": "強い酸性の胃酸は、食べ物と一緒に入ってくる細菌やカビを退治するバリアの役割を果たしています。",
+          "alt": "胃酸が食べ物と一緒に入る細菌を退治する門番の役割の図",
+          "width": 1600,
+          "height": 900
+        },
+        {
           "kind": "text",
           "text": "胃酸と聞くと「胸やけの原因」というイメージが強いかもしれませんが、本来は体を守るための重要な働きを担っています。"
         },
@@ -6194,6 +6522,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "### Stomach acid actually plays an important protective role"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/ppi-chouki-fukuyou-1.jpg",
+          "caption": "Strongly acidic stomach acid acts as a barrier that kills bacteria and fungi coming in with food.",
+          "alt": "Diagram of stomach acid acting as a gatekeeper against bacteria that come in with food",
+          "width": 1600,
+          "height": 900
         },
         {
           "kind": "text",
@@ -6347,6 +6683,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "### ここからが本題：抗生剤は「腸内細菌」も巻き込む"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/kaze-taisho-ryoho-1.jpg",
+          "caption": "腸内細菌は免疫システムの発達や調整にも深く関わっていると報告されています。",
+          "alt": "腸の中に住む腸内細菌のイメージの図",
+          "width": 1600,
+          "height": 900
+        },
+        {
           "kind": "text",
           "text": "ここ10年ほどの研究で分かってきたことがあります。抗生剤は、狙った悪さをする細菌だけでなく、**腸の中に住んでいる、本来は体に必要な細菌たち（腸内細菌）**も一緒に減らしてしまうのです。そしてこの腸内細菌、実は消化を助けるだけの存在ではありません。免疫システムの発達や調整に深く関わっていることが、近年の研究で次々と報告されています。"
         },
@@ -6439,6 +6783,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "### Here's the twist: antibiotics also take out your gut bacteria"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/kaze-taisho-ryoho-1.jpg",
+          "caption": "Gut bacteria are reported to play an important part in the development and regulation of the immune system.",
+          "alt": "Illustration of the gut bacteria living in the intestines",
+          "width": 1600,
+          "height": 900
+        },
+        {
           "kind": "text",
           "text": "Research over roughly the past decade has revealed something worth knowing. Antibiotics don't just target the harmful bacteria they're aimed at — they also reduce the bacteria living in your gut that your body actually needs (your gut microbiome). And this gut microbiome isn't just about digestion; a growing body of research shows it plays a deep role in the development and regulation of your immune system."
         },
@@ -6526,6 +6878,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "### 「ご自身がどうしたいかですよ」の本当の意味"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/influenza-vaccine-mayoi-1.jpg",
+          "caption": "予防接種は、自分の体をどう守るかを自分で選ぶことです。",
+          "alt": "ワクチンを受けるかどうかを自分で選ぶことをハンドルに例えた図",
+          "width": 1600,
+          "height": 900
+        },
+        {
           "kind": "text",
           "text": "そのようにお伝えするとき、実は突き放しているわけではありません。予防接種は、病気になってから行う「治療」とは少し性質が違います。治療はほとんどの場合、受けることそのものに迷いの余地は少ないものです。けれど予防接種は、**まだ起きていないリスクに対して、自分の体をどう守るかを自分で選ぶ**という、本来あなた自身の権利に属することなのです。"
         },
@@ -6572,6 +6932,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "### What \"it's really up to you\" actually means"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/influenza-vaccine-mayoi-1.jpg",
+          "caption": "Getting vaccinated is your own choice about how to protect your body.",
+          "alt": "Illustration comparing the choice about vaccination to holding a steering wheel",
+          "width": 1600,
+          "height": 900
         },
         {
           "kind": "text",
@@ -6656,6 +7024,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "### 「正常の上限」が続く、というのはどういう状態か"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/seijou-no-jouge-fuan-1.jpg",
+          "caption": "正常範囲の上限寄りの数値が続くのは、今はまだ大丈夫でも今後の生活習慣次第で変わっていく可能性がある分かれ道の状態です。",
+          "alt": "健診の数値が正常範囲の上限寄りに位置する様子の図",
+          "width": 1600,
+          "height": 900
+        },
+        {
           "kind": "text",
           "text": "正常範囲の上限が何年も続いているというのは、「今はまだ大丈夫だけれど、今後の生活習慣次第で変わっていく可能性がある」という、いわば分かれ道に立っている状態です。こうした方の場合、食事内容や運動習慣、ご家族の病歴なども含めてじっくり伺った上で判断し、今すぐお薬が必要でなければ、まずそのことをはっきりお伝えします。"
         },
@@ -6714,6 +7090,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "### What it means when you sit at the \"upper edge of normal\" for years"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/seijou-no-jouge-fuan-1.jpg",
+          "caption": "Values that stay near the upper end of normal are fine for now, but sit at a crossroads where future habits can change them.",
+          "alt": "Diagram of a health checkup value sitting near the upper end of the normal range",
+          "width": 1600,
+          "height": 900
         },
         {
           "kind": "text",
@@ -6828,6 +7212,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "### 今日のまとめ"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/shukketsu-shashin-onegai-1.jpg",
+          "caption": "トイレや洗面器に残ったものを、慌てずにスマホで一枚撮っておいてください。ただし、ただならぬ様子のときは写真より先に、迷わず119番です。",
+          "alt": "血が出たら慌てずスマホで1枚撮ること、ただならぬ様子なら写真より先に119番であることを示す図",
+          "width": 1600,
+          "height": 900
+        },
+        {
           "kind": "text",
           "text": "まとめると、**トイレや洗面器に残ったものを、慌てずにスマホで一枚撮っておいてください。**それだけで、診察の精度がまったく変わってきます。"
         },
@@ -6894,6 +7286,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "### Today's takeaway"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/shukketsu-shashin-onegai-1.jpg",
+          "caption": "Calmly take one photo with your phone of what is left in the toilet or basin. But if something is seriously wrong, call 119 right away before taking any photo.",
+          "alt": "Diagram showing: if you notice blood, calmly take one photo with your phone, but call 119 first if something is seriously wrong",
+          "width": 1600,
+          "height": 900
         },
         {
           "kind": "text",
@@ -7562,6 +7962,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "## 流水で洗って、乾かさない。「湿潤環境（モイストヒーリング）」の3つのよいところ"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/kizu-shoudoku-1.jpg",
+          "caption": "すり傷は流水でしっかり洗い、乾かさずに潤った状態を保ちます。",
+          "alt": "すり傷を流水で洗い、乾かさずに覆う手当ての図",
+          "width": 1600,
+          "height": 900
+        },
+        {
           "kind": "text",
           "text": "### まずは「勢いのある流水」で、しっかり洗い流す"
         },
@@ -7722,6 +8130,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "## Rinse under running water and don't let it dry: the three benefits of \"moist wound healing\""
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/kizu-shoudoku-1.jpg",
+          "caption": "Wash a scrape well under running water and keep it moist instead of letting it dry out.",
+          "alt": "Diagram of washing a scrape under running water and covering it so it does not dry out",
+          "width": 1600,
+          "height": 900
+        },
+        {
           "kind": "text",
           "text": "### First, rinse thoroughly under strong running water"
         },
@@ -7879,6 +8295,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "先にお答えすると、**受診を決める物差しは「熱の高さ」ではなく「子どもの様子」**です。40℃近くあっても、水分がとれて、時々笑ったり遊んだりできるなら、多くは朝まで待てます。反対に、37℃台でも、ぐったりしていたり、呼吸が苦しそうだったりすれば、急いだほうがよいことがあります。"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/kodomo-netsu-jushin-1.jpg",
+          "caption": "受診を決める物差しは熱の高さではなく、子どもの様子です。",
+          "alt": "夜に子どもの様子を見守る親と水分を飲む子どもの図",
+          "width": 1600,
+          "height": 900
+        },
+        {
           "kind": "text",
           "text": "### 熱そのものは、体の守りの反応です"
         },
@@ -7957,6 +8381,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "To give you the answer first: **the yardstick for going to the doctor isn't how high the fever is — it's how your child is doing.** Even close to 40°C, if they're drinking and can still smile or play now and then, most can wait until morning. On the other hand, even at 37-something, if they're limp or struggling to breathe, it may be better to hurry."
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/kodomo-netsu-jushin-1.jpg",
+          "caption": "Whether to see a doctor depends on how the child is doing, not on how high the fever is.",
+          "alt": "Illustration of a parent watching over a child at night while the child drinks",
+          "width": 1600,
+          "height": 900
         },
         {
           "kind": "text",
@@ -8096,6 +8528,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "### 吐いたあと、最初の飲ませ方"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/kodomo-outo-geri-suibun-1.jpg",
+          "caption": "吐いたあとは、スプーン1杯を少しずつこまめに飲ませます。",
+          "alt": "子どもにスプーン1杯ずつ少しずつ水分を飲ませる図",
+          "width": 1600,
+          "height": 900
+        },
+        {
           "kind": "text",
           "text": "吐いた直後の胃は、まだ荒れています。そこに一度にたくさん入れると、胃が驚いてまた吐いてしまいます。"
         },
@@ -8186,6 +8626,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "### The first fluids after vomiting"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/kodomo-outo-geri-suibun-1.jpg",
+          "caption": "After vomiting, give one spoonful at a time, little and often.",
+          "alt": "Illustration of giving a child fluids one spoonful at a time",
+          "width": 1600,
+          "height": 900
         },
         {
           "kind": "text",
@@ -8407,6 +8855,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "### 1. 極端な絶食をやめ、2〜3食に分ける"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/ichinichi-isshoku-yasenai-1.jpg",
+          "caption": "1日の食事は、1食にまとめず2〜3回に分けて食べることから始めてみましょう。",
+          "alt": "食事を朝・昼・夜に分ける図",
+          "width": 1600,
+          "height": 900
+        },
+        {
           "kind": "text",
           "text": "1日の量はそのままで構いません。まずは**2〜3回に分けて食べる**ことから始めてみてください。"
         },
@@ -8563,6 +9019,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "### 1. Stop extreme fasting and split your food into 2–3 meals"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/ichinichi-isshoku-yasenai-1.jpg",
+          "caption": "Start by spreading your food over 2 to 3 meals a day rather than one.",
+          "alt": "Diagram of meals spread across morning, noon and evening",
+          "width": 1600,
+          "height": 900
         },
         {
           "kind": "text",
@@ -8924,6 +9388,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "## お薬だけでは、病気は治りきらない"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/hontou-no-chiryou-1.jpg",
+          "caption": "毎日の食事・運動・睡眠という「土台」が、生活習慣病の治療を支えます。",
+          "alt": "毎日の食事・運動・睡眠が暮らしの土台であることを示す図",
+          "width": 1600,
+          "height": 900
+        },
+        {
           "kind": "text",
           "text": "高血圧、脂質異常症、糖尿病のお薬は、数値を下げる力をしっかり持っています。ただ、お薬にできるのは、主に「数値を整えること」です。"
         },
@@ -9054,6 +9526,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "## Medicine alone can't fully treat the condition"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/hontou-no-chiryou-1.jpg",
+          "caption": "Daily diet, exercise and sleep are the foundation that supports treatment of lifestyle diseases.",
+          "alt": "Diagram showing daily diet, exercise and sleep as the foundation of everyday life",
+          "width": 1600,
+          "height": 900
         },
         {
           "kind": "text",
@@ -9239,6 +9719,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "## センナは、腸を「直接たたいて」動かすお薬"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/senna-choukirenyou-1.jpg",
+          "caption": "センナなどの刺激性下剤は、大腸の粘膜や神経に働きかけて腸を強く収縮させ、便を押し出します。",
+          "alt": "センナなどの刺激性下剤が大腸を強く収縮させて便を押し出す図",
+          "width": 1600,
+          "height": 900
+        },
+        {
           "kind": "text",
           "text": "便秘薬には、大きく分けていくつかのタイプがあります。センナ・センノシド・センナ茶・ビサコジルなどは、**「刺激性下剤」**と呼ばれるタイプです。"
         },
@@ -9415,6 +9903,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "## Senna works by “prodding” the bowel directly"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/senna-choukirenyou-1.jpg",
+          "caption": "Stimulant laxatives such as senna act on the lining and nerves of the large intestine, making it contract strongly to push stool out.",
+          "alt": "Diagram of stimulant laxatives such as senna making the large intestine contract strongly to push stool out",
+          "width": 1600,
+          "height": 900
         },
         {
           "kind": "text",
@@ -9622,6 +10118,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "## 抗アレルギー薬は、大きく分けて「2つのタイプ」があります"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/kyonen-no-allergy-kusuri-1.jpg",
+          "caption": "抗ヒスタミン薬は鳴り続ける「警報ベル」を止める役、抗ロイコトリエン薬は腫れて狭くなった「空気の通り道」を広げる役です。得意な症状が違います。",
+          "alt": "抗アレルギー薬の2つのタイプ、くしゃみ・サラサラ鼻水に強い「警報ベルを止める」タイプと、鼻づまりに強い「空気の通り道を広げる」タイプの図",
+          "width": 1600,
+          "height": 900
+        },
+        {
           "kind": "text",
           "text": "アレルギーの症状は、体の中で出てくる「原因物質」が引き起こしています。代表的なのが**ヒスタミン**と**ロイコトリエン**です。抗アレルギー薬は、どの原因物質を抑えるかによって、得意な症状が違います。"
         },
@@ -9804,6 +10308,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "## Allergy medicines come in two main types"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/kyonen-no-allergy-kusuri-1.jpg",
+          "caption": "Antihistamines switch off the ringing alarm bell, while leukotriene blockers widen a swollen, narrowed airway. Each works best on different symptoms.",
+          "alt": "Diagram of two types of allergy medicine: one that switches off the alarm bell for sneezing and runny nose, and one that widens the airway for a blocked nose",
+          "width": 1600,
+          "height": 900
         },
         {
           "kind": "text",
@@ -10081,6 +10593,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "### 本音を伝えるための、小さなコツ"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/honne-ga-ienai-1.jpg",
+          "caption": "言いたいことは、途中まででも箇条書きでも、メモに書いてきていただいて大丈夫です。",
+          "alt": "言いたいことを書いたメモを手渡し、気持ちを伝えるイメージの図",
+          "width": 1600,
+          "height": 900
+        },
+        {
           "kind": "text",
           "text": "木花のむら診療所では、診察室を「説明を聞く場所」だけでなく、「気持ちを整理する場所」にもしたいと考えています。そのために、患者さんにもお願いしたいことがあります。"
         },
@@ -10186,6 +10706,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "### Small tips for sharing what you really feel"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/honne-ga-ienai-1.jpg",
+          "caption": "It is fine to bring a note of what you want to say, even if it is unfinished or just a list.",
+          "alt": "Illustration of handing over a written note to share what you want to say",
+          "width": 1600,
+          "height": 900
         },
         {
           "kind": "text",
@@ -10515,6 +11043,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "### 上の血圧と下の血圧、何が違うの？"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/shita-no-ketsuatsu-1.jpg",
+          "caption": "上の血圧はポンプ、下の血圧は管。ホースの先のように細い血管がキュッと締まっていると、下の血圧は下がりにくくなります。",
+          "alt": "上の血圧は心臓が血液を押し出すポンプの勢い、下の血圧は細い血管の締まり具合を表す、庭のホースにたとえた図",
+          "width": 1600,
+          "height": 900
+        },
+        {
           "kind": "text",
           "text": "庭の水まきホースを思い浮かべてみてください。"
         },
@@ -10597,6 +11133,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "### What's the difference between the top and bottom numbers?"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/shita-no-ketsuatsu-1.jpg",
+          "caption": "The upper number is the pump, the lower number is the pipes. When small blood vessels are tight like the end of a hose, the lower number is hard to bring down.",
+          "alt": "Diagram comparing blood pressure to a garden hose: the upper number is the pump, the lower number is the tightness of the small vessels",
+          "width": 1600,
+          "height": 900
         },
         {
           "kind": "text",
@@ -10770,6 +11314,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "### 筋肉を育てるのに必要な「材料」と「合図」"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/herashitemo-yasenai-1.jpg",
+          "caption": "筋肉を育てるには、材料のタンパク質と、合図になる運動の2つをセットにすることが大切です。",
+          "alt": "タンパク質と運動を組み合わせる図",
+          "width": 1600,
+          "height": 900
+        },
+        {
           "kind": "text",
           "text": "**材料：タンパク質**\n筋肉はもちろん、食べ物を分解する**消化酵素**や、代謝を調整する**ホルモン**の多くも、タンパク質から作られています。不足が続くと、消化吸収の力や代謝そのものが落ちて、ますます痩せにくくなる悪循環につながります。"
         },
@@ -10908,6 +11460,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "### What muscle needs to grow: “material” and a “signal”"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/herashitemo-yasenai-1.jpg",
+          "caption": "To build muscle, pair protein (the building material) with exercise (the signal).",
+          "alt": "Diagram combining protein foods and exercise",
+          "width": 1600,
+          "height": 900
         },
         {
           "kind": "text",
@@ -11321,6 +11881,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "### 落ち着いているのは「薬が支えている」から"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/kouatsu-kusuri-tsuzukeru-1.jpg",
+          "caption": "メガネをかけると視界がくっきりするように、今の落ち着いた血圧は、多くの場合、薬が支えてくれているからです。",
+          "alt": "メガネが見え方を整えるように、薬が血圧を支えているという例えの図",
+          "width": 1600,
+          "height": 800
+        },
+        {
           "kind": "text",
           "text": "血圧の薬は、飲めば病気が根本から治って「卒業」できるもの、というより、**飲んでいるからこそ安全な数値を保てている**ものです。"
         },
@@ -11425,6 +11993,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "### It's steady because the medicine is supporting it"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/kouatsu-kusuri-tsuzukeru-1.jpg",
+          "caption": "Just as glasses make things look clear, your currently stable blood pressure is in many cases being supported by medicine.",
+          "alt": "Illustration comparing blood pressure medicine to glasses that keep vision clear",
+          "width": 1600,
+          "height": 800
         },
         {
           "kind": "text",
@@ -11580,6 +12156,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "朝晩がぐっと冷え込むようになり、「子どもが熱を出した」「職場でせきをしている人が増えてきた」という声が聞こえてくる季節になりました。この夏、「[宮崎県内で今、増えている感染症は？](/blog/kansen-2026-07)」で県内の感染症の状況をお伝えしましたが、秋が深まり、流行の顔ぶれがすっかり入れ替わってきています。"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/kansen-2026-11-1.jpg",
+          "caption": "インフルエンザ・RSウイルス・マダニの感染症に気をつけましょう。",
+          "alt": "インフルエンザ・RSウイルス・マダニの感染症への注意の図",
+          "width": 1600,
+          "height": 1067
+        },
+        {
           "kind": "text",
           "text": "今日は、今の宮崎でどんな感染症が増えているのか、そしてご家庭でどんなことに気をつければよいのかについてお話しします。最後まで読んでいただくと、きっと「なるほど」と思っていただけるはずです。ひとつずつ見ていきましょう。"
         },
@@ -11674,6 +12258,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "The mornings and evenings have turned chilly, and it's the season when we start hearing “my child has a fever” or “more people at work are coughing.” This summer, in “[What infections are on the rise in Miyazaki right now?](/blog/kansen-2026-07)”, I reported on infections in the prefecture. As autumn deepens, the line-up has changed completely."
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/kansen-2026-11-1.jpg",
+          "caption": "Watch out for influenza, RSV and tick-borne infections.",
+          "alt": "Illustration warning about influenza, RSV and tick-borne infections",
+          "width": 1600,
+          "height": 1067
         },
         {
           "kind": "text",
@@ -11836,6 +12428,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "### 足の神経には「修復する力」がある"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/shibire-shinkei-saisei-1.jpg",
+          "caption": "芯まで傷ついた場合も、新しい芯が1日に1ミリから数ミリほどの速さで少しずつ伸びていきます。",
+          "alt": "末しょう神経の芯が被膜の中でゆっくり伸びて修復する図",
+          "width": 1600,
+          "height": 900
+        },
+        {
           "kind": "text",
           "text": "脳や脊髄（背骨の中を通る太い神経の束）の神経は、一度傷つくと元に戻りにくいことが知られています。一方、腰から足へと伸びる座骨神経などの「末しょう神経」は、傷ついても、もう一度伸びて修復しようとする力を持っています。"
         },
@@ -11938,6 +12538,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "### The nerves in your legs can repair themselves"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/shibire-shinkei-saisei-1.jpg",
+          "caption": "Even when the core is damaged, a new core slowly grows back at about 1 to several millimeters a day.",
+          "alt": "Diagram of the core of a peripheral nerve slowly regrowing inside its sheath",
+          "width": 1600,
+          "height": 900
         },
         {
           "kind": "text",
@@ -12083,6 +12691,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "### ワクチンの効果は、どう変化するのか"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/flu-vaccine-timing-1.jpg",
+          "caption": "ワクチンは接種から約2週間で効き始め、効果はおよそ5か月続くのが目安です。",
+          "alt": "インフルエンザワクチンの接種から約2週間後と約5か月をカレンダーで示したイラスト",
+          "width": 1600,
+          "height": 900
+        },
+        {
           "kind": "text",
           "text": "ワクチンは、打ったその日から効くわけではありません。"
         },
@@ -12181,6 +12797,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "### How the vaccine's effect changes over time"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/flu-vaccine-timing-1.jpg",
+          "caption": "A flu vaccine starts to work about 2 weeks after the shot, and protection lasts roughly 5 months.",
+          "alt": "Illustration with calendars showing about 2 weeks after a flu shot and about 5 months of protection",
+          "width": 1600,
+          "height": 900
         },
         {
           "kind": "text",
@@ -12368,6 +12992,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "### 診察の第一歩は「靴下を脱ぐこと」"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/ashi-nanika-1.jpg",
+          "caption": "靴下を脱いで両足を見て、触って確かめることが、足の診察の第一歩です。",
+          "alt": "靴下を脱いだ患者さんの足を、医師が見て触って確かめているイラスト",
+          "width": 1600,
+          "height": 900
+        },
+        {
           "kind": "text",
           "text": "足の診察は、とてもシンプルなところから始まります。靴下を脱いでいただき、両足をよく見て、触ること。"
         },
@@ -12462,6 +13094,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "### The first step of an exam: “take off your socks”"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/ashi-nanika-1.jpg",
+          "caption": "Taking off your socks so both feet can be seen and touched is the first step of a foot examination.",
+          "alt": "Illustration of a doctor looking at and touching a patient's bare feet after the socks are off",
+          "width": 1600,
+          "height": 900
         },
         {
           "kind": "text",
@@ -12565,6 +13205,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "### 関節の中にたまった「トゲ」が揺さぶられる"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/tsuufuu-hossa-timing-1.jpg",
+          "caption": "尿酸値が急に上がっても下がっても、関節にたまった結晶が崩れたりはがれたりして発作のきっかけになります。",
+          "alt": "尿酸値の急な変化で関節の結晶が揺さぶられるしくみの図",
+          "width": 1600,
+          "height": 900
         },
         {
           "kind": "text",
@@ -12673,6 +13321,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "### “Thorns” built up in the joint get shaken loose"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/tsuufuu-hossa-timing-1.jpg",
+          "caption": "Whether uric acid rises or falls suddenly, crystals in the joint can crumble or come loose and trigger an attack.",
+          "alt": "Diagram of a sudden change in uric acid shaking loose the crystals in a joint",
+          "width": 1600,
+          "height": 900
         },
         {
           "kind": "text",
@@ -12814,6 +13470,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "### 診察室という、日常から少し離れた場所"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/shinsatsushitsu-no-chikara-1.jpg",
+          "caption": "診察室では、仕事や家事から離れて、自分の体のことが話の真ん中に置かれます。",
+          "alt": "日常から少し離れた静かな診察室で、机をはさんで医師と患者が向き合う図",
+          "width": 1600,
+          "height": 900
+        },
+        {
           "kind": "text",
           "text": "日常の暮らしの中には、仕事の締め切りや、家事、家族の予定、テレビやスマートフォン、冷蔵庫の中のおいしいものがあふれています。健康のことは大切だと分かっていても、どうしても後回しになってしまいます。それは意志が弱いからではなく、人として自然なことです。"
         },
@@ -12911,6 +13575,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "### The exam room: a place a little apart from everyday life"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/shinsatsushitsu-no-chikara-1.jpg",
+          "caption": "In the consultation room, away from work and housework, your own body is at the center of the conversation.",
+          "alt": "Illustration of a doctor and patient facing each other across a desk in a quiet consultation room",
+          "width": 1600,
+          "height": 900
         },
         {
           "kind": "text",
@@ -13055,6 +13727,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "### 寛解に近づきやすい、2つの条件"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/tounyoubyou-kankai-1.jpg",
+          "caption": "糖尿病と分かってからの年数が短い方ほど寛解しやすく、体重を減らす場合も急がず続けられるペースが大切です。",
+          "alt": "糖尿病の寛解に近づきやすい、早い段階で気づくこととゆっくり進めることの図",
+          "width": 1600,
+          "height": 900
+        },
+        {
           "kind": "text",
           "text": "**1．早い段階で気づくこと**"
         },
@@ -13153,6 +13833,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "### Two things that make remission more likely"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/tounyoubyou-kankai-1.jpg",
+          "caption": "The sooner after diagnosis, the more likely remission is; when losing weight, a steady pace you can keep up matters.",
+          "alt": "Diagram showing that noticing early and going slowly make diabetes remission more likely",
+          "width": 1600,
+          "height": 900
         },
         {
           "kind": "text",
@@ -13340,6 +14028,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "### 今日からできる、足のセルフチェック"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/ashi-tako-sign-1.jpg",
+          "caption": "お風呂上がりなどに、鏡で足の裏を見て、触って確かめるセルフチェックです。",
+          "alt": "お風呂上がりに手鏡で足の裏を見てセルフチェックする人のイラスト",
+          "width": 1600,
+          "height": 900
+        },
+        {
           "kind": "text",
           "text": "1日1回、お風呂上がりなどに、靴下を脱いで両足を「見て、触って」みてください。"
         },
@@ -13444,6 +14140,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "### A foot self-check you can start today"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/ashi-tako-sign-1.jpg",
+          "caption": "A self-check: after a bath, look at the soles of your feet in a mirror and feel them with your hands.",
+          "alt": "Illustration of a person checking the sole of the foot with a hand mirror after a bath",
+          "width": 1600,
+          "height": 900
+        },
+        {
           "kind": "text",
           "text": "Once a day — after a bath, for example — take off your socks and “look at and touch” both feet."
         },
@@ -13536,6 +14240,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "11月も中旬になり、朝晩の冷え込みがぐっと強くなってきましたね。"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/kansen-2026-11-2-1.jpg",
+          "caption": "お子さんと大人では、注意したい感染症のサインが違います。",
+          "alt": "子どもと大人で注意したい感染症のサインと備えの図",
+          "width": 1600,
+          "height": 900
+        },
+        {
           "kind": "text",
           "text": "先にお伝えすると、**今の宮崎市では、警報や注意報が出るほどの大きな流行はありません。ただ、お子さん、働き世代、ご高齢の方と、世代ごとに気をつけたい感染症のサインが出ています。**"
         },
@@ -13626,6 +14338,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "It's mid-November, and the mornings and evenings have turned much colder."
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/kansen-2026-11-2-1.jpg",
+          "caption": "The infection warning signs to watch for differ between children and adults.",
+          "alt": "Diagram of infection warning signs and preparations for children and adults",
+          "width": 1600,
+          "height": 900
         },
         {
           "kind": "text",
@@ -13957,6 +14677,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "### なぜ、あれほど眠くなるのか"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/sougou-kanyaku-nemuke-1.jpg",
+          "caption": "鼻水を止める抗ヒスタミン成分は、脳の「目を覚ましておく」スイッチまで切ってしまうため、強い眠気が出ます。",
+          "alt": "総合感冒薬の成分が鼻水を抑えると同時に、脳の目覚めのスイッチを切るしくみの図",
+          "width": 1600,
+          "height": 900
+        },
+        {
           "kind": "text",
           "text": "眠気のいちばんの理由は、鼻水を止めるための**抗ヒスタミン成分**です。"
         },
@@ -14043,6 +14771,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "### Why does it make you so sleepy?"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/sougou-kanyaku-nemuke-1.jpg",
+          "caption": "The antihistamine that stops a runny nose also switches off the brain's stay-awake switch, causing strong drowsiness.",
+          "alt": "Diagram of a cold-medicine ingredient that stops a runny nose while also switching off the brain's wake switch",
+          "width": 1600,
+          "height": 900
         },
         {
           "kind": "text",
@@ -14180,6 +14916,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "### プリン体は、体の「設計図のパーツ」"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/purin-tai-yurai-1.jpg",
+          "caption": "細胞が入れ替わるたびに設計図のパーツは分解され、その燃えかすとして最後に残るのが尿酸です。",
+          "alt": "細胞の設計図のパーツであるプリン体が分解されて尿酸になる図",
+          "width": 1600,
+          "height": 900
+        },
+        {
           "kind": "text",
           "text": "プリン体は、私たちの体にとって悪者どころか、生きるために欠かせない成分です。"
         },
@@ -14288,6 +15032,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "### Purines are “parts of the body's blueprints”"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/purin-tai-yurai-1.jpg",
+          "caption": "Each time cells are replaced, parts of the blueprint are broken down, and uric acid is what is finally left over.",
+          "alt": "Diagram of purines, parts of the cell's blueprint, being broken down into uric acid",
+          "width": 1600,
+          "height": 900
         },
         {
           "kind": "text",
@@ -14427,6 +15179,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "### 鉄は、そのままでは体に入りにくい"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/tetsu-vitamin-c-ekiden-1.jpg",
+          "caption": "植物性の鉄やサプリをとるときほど、ビタミンCとの組み合わせが吸収を助けます。",
+          "alt": "鉄分を含む食品とビタミンCを含む果物を組み合わせる食べ合わせの図",
+          "width": 1600,
+          "height": 900
+        },
+        {
           "kind": "text",
           "text": "実は、食べた鉄分のうち、体に吸収されるのはほんの一部です。特に、野菜や海藻、豆類、サプリに多い鉄は、そのままでは腸から入りにくい形をしています。"
         },
@@ -14533,6 +15293,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "### Iron doesn't enter the body easily on its own"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/tetsu-vitamin-c-ekiden-1.jpg",
+          "caption": "Especially when taking plant-based iron or supplements, combining them with vitamin C helps absorption.",
+          "alt": "Diagram of pairing iron-rich foods with fruit rich in vitamin C",
+          "width": 1600,
+          "height": 900
         },
         {
           "kind": "text",
@@ -14690,6 +15458,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "### 特に気をつけたいのは、ご高齢の方の「食べなさすぎ」"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/tounyoubyou-shokuji-1.jpg",
+          "caption": "ご飯は抜かずに量を決め、毎食たんぱく質をとり、野菜は名脇役にします（たんぱく質は肉・魚・卵・大豆製品などの例）",
+          "alt": "ご飯・たんぱく質・野菜をそろえた食事の目安の図",
+          "width": 1600,
+          "height": 900
+        },
+        {
           "kind": "text",
           "text": "年齢を重ねると、何もしなくても筋肉は少しずつ減っていきます。そこに食事の制限が重なると、筋肉が落ちる速さがぐっと上がってしまいます。"
         },
@@ -14784,6 +15560,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "### Watch out especially for older adults “eating too little”"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/tounyoubyou-shokuji-1.jpg",
+          "caption": "Don't skip rice but decide the amount, have protein at every meal, and let vegetables play a strong supporting role (protein such as meat, fish, eggs and soy products).",
+          "alt": "Diagram of a meal guide with rice, protein and vegetables",
+          "width": 1600,
+          "height": 900
         },
         {
           "kind": "text",
@@ -14921,6 +15705,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "### 子どもの頃の靴が、将来の歩きを守る"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/ashi-kutsu-erabi-1.jpg",
+          "caption": "つま先に少しゆとりがあり、かかとがしっかりして、甲を留められる靴を選びましょう。",
+          "alt": "子どもの靴選びの目安（つま先のゆとり・かかと・甲の留め具）の図",
+          "width": 1600,
+          "height": 1067
+        },
+        {
           "kind": "text",
           "text": "最近、足の病気の専門家たちの間では、大人の足のトラブルを治すだけでなく、**子どもの頃からの「足と靴の環境づくり」**に目が向けられるようになってきました。日本フットケア・足病医学会は「足病予防は小児期から」と呼びかけ、2024年には子どもの靴選びの目安をまとめた『小児靴の手引き書』の第2版を出しています。子どもの足の骨は、まだやわらかく、成長の途中にあります。その時期にどんな靴を履いて、どう歩くかが、大人になってからの足の形や歩き方にも関わると考えられているからです。"
         },
@@ -15003,6 +15795,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "### Childhood shoes protect walking in the future"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/ashi-kutsu-erabi-1.jpg",
+          "caption": "Choose shoes with a little room at the toes, a firm heel, and a strap that holds the instep.",
+          "alt": "Diagram of what to look for in children's shoes: toe room, a firm heel and a strap over the instep",
+          "width": 1600,
+          "height": 1067
         },
         {
           "kind": "text",
@@ -15168,6 +15968,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "### スマホを、運動の“相棒”に"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/hosuu-5000-1.jpg",
+          "caption": "スマートフォンで歩数を数えながら、まずは1日5,000歩を目標に歩くことができます。",
+          "alt": "スマートフォンで歩数を見ながら歩く図",
+          "width": 1600,
+          "height": 900
+        },
+        {
           "kind": "text",
           "text": "いまのスマートフォンには、持ち歩くだけで歩数を数えてくれる機能が、もともと入っていることがほとんどです。新しく何かを買わなくても、今日から使えます。"
         },
@@ -15270,6 +16078,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "### Make your smartphone your exercise “buddy”"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/hosuu-5000-1.jpg",
+          "caption": "You can count steps on your smartphone and start with a goal of 5,000 steps a day.",
+          "alt": "Illustration of walking while checking the step count on a smartphone",
+          "width": 1600,
+          "height": 900
         },
         {
           "kind": "text",
@@ -15383,6 +16199,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "### 牛乳の「得意」なところ"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/gyunyu-maiasa-1.jpg",
+          "caption": "牛乳は、たんぱく質やカルシウムなどを手軽にとれる食品です。",
+          "alt": "コップ1杯の牛乳と牛乳瓶、骨やたんぱく質を思わせるモチーフと朝の光のイラスト",
+          "width": 1600,
+          "height": 900
+        },
+        {
           "kind": "text",
           "text": "コップ1杯（約200mL）の普通の牛乳には、次のような栄養が入っています。"
         },
@@ -15469,6 +16293,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "### What milk does well"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/gyunyu-maiasa-1.jpg",
+          "caption": "Milk is an easy way to get protein, calcium and other nutrients.",
+          "alt": "Illustration of a glass and bottle of milk with motifs suggesting bone and protein in morning light",
+          "width": 1600,
+          "height": 900
         },
         {
           "kind": "text",
@@ -15691,6 +16523,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "### 数字より、「自分の目標」を知ること"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/ldl-mokuhyou-nichibei-1.jpg",
+          "caption": "同じ数値でも、この先の危険の高さによって目標は変わります。大切なのは、自分の目標を知ることです。",
+          "alt": "年齢・血圧・食事や運動など、その人の状態に合わせてコレステロールの目標が決まる図",
+          "width": 1600,
+          "height": 900
+        },
+        {
           "kind": "text",
           "text": "健診の「基準値（正常の範囲）」の考え方は「[健診結果の『正常の上限』、どう考える？](/blog/seijou-no-jouge-fuan)」で、体質の影響が大きいことは「[痩せているのに、なぜコレステロールが高いの？](/blog/yasete-iru-noni-ldl)」で、病気そのものは「[脂質異常症](/diseases/dyslipidemia)」のページで解説しています。お薬の心配については「[コレステロールの薬で、筋肉が溶けるって本当？](/blog/statin-kinniku-houkai)」もご覧ください。"
         },
@@ -15823,6 +16663,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "### More than the number: know your own goal"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/ldl-mokuhyou-nichibei-1.jpg",
+          "caption": "Even with the same number, the target changes with your future risk. What matters is knowing your own target.",
+          "alt": "Diagram showing that a cholesterol target is set to fit each person, considering age, blood pressure, diet and exercise",
+          "width": 1600,
+          "height": 900
+        },
+        {
           "kind": "text",
           "text": "I explain how to think about the \"reference range\" on checkups in \"[How should you think about results at the 'upper limit of normal'?](/blog/seijou-no-jouge-fuan)\", why constitution matters so much in \"[Slim, but high cholesterol?](/blog/yasete-iru-noni-ldl)\", and the condition itself on our [dyslipidemia](/diseases/dyslipidemia) page. If you're worried about medication, see also \"[Can cholesterol medicine really melt your muscles?](/blog/statin-kinniku-houkai)\""
         },
@@ -15914,6 +16762,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "### 鼻は、高性能な「エアコン兼加湿器」"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/samui-hanamizu-1.jpg",
+          "caption": "吸い込んだ冷たい空気は、鼻の粘膜に触れるあいだに温められ、たっぷりと湿り気を与えられます。",
+          "alt": "鼻が冷たい空気を温めて潤してから肺へ送るしくみの図",
+          "width": 1600,
+          "height": 1067
         },
         {
           "kind": "text",
@@ -16030,6 +16886,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "### Your nose is a high-performance “air conditioner and humidifier”"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/samui-hanamizu-1.jpg",
+          "caption": "Cold air you breathe in is warmed and given plenty of moisture as it passes over the lining of the nose.",
+          "alt": "Diagram of the nose warming and moistening cold air before it reaches the lungs",
+          "width": 1600,
+          "height": 1067
         },
         {
           "kind": "text",
@@ -16201,6 +17065,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "**① 呼吸の筋肉やお腹の膜が引っ張られる**\n肺の下には、横隔膜（おうかくまく：息を吸ったりはいたりするときに上下に動く、ドーム状の筋肉）があります。走ると呼吸が速くなり、横隔膜は休みなく動きます。そこへ着地の振動で、すぐ下にある重たい肝臓が上下に揺れ、横隔膜やお腹の内側をおおう膜が引っ張られます。足がつるのに近い状態が、わき腹で起きているとイメージしてください。最近は、この膜がこすれて刺激されることが主な原因ではないか、という説が有力です。"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/hashiru-wakibara-itami-1.jpg",
+          "caption": "走ると呼吸が速くなり、着地の振動で肝臓が上下に揺れて、横隔膜やお腹の膜が引っ張られると考えられています。",
+          "alt": "横隔膜の下で肝臓が上下に揺れる図",
+          "width": 1600,
+          "height": 900
+        },
+        {
           "kind": "text",
           "text": "**② ひ臓がギュッと縮む（古くからある説）**\n左のわき腹の奥には、ひ臓という臓器があります。急に走り出すと、筋肉に血液を送ろうとしてひ臓が縮み、その動きが痛みになる、と昔から言われてきました。ただ、今ではこの説の裏付けは弱いと考えられています。"
         },
@@ -16279,6 +17151,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "**1. Your breathing muscle and abdominal lining get pulled**\nBelow your lungs sits the diaphragm, a dome-shaped muscle that moves up and down as you breathe in and out. When you run, your breathing speeds up and the diaphragm works nonstop. On top of that, each footstrike jolts the heavy liver just beneath it, tugging on the diaphragm and the lining on the inside of your abdomen. Think of it as something like a leg cramp, but happening in your side. These days, a leading theory is that irritation from this lining rubbing is the main cause."
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/hashiru-wakibara-itami-1.jpg",
+          "caption": "When you run, breathing speeds up and each landing jolts the liver up and down, which is thought to pull on the diaphragm and abdominal membranes.",
+          "alt": "Diagram of the liver moving up and down below the diaphragm",
+          "width": 1600,
+          "height": 900
         },
         {
           "kind": "text",
@@ -16425,6 +17305,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "### 道や公園のような診療所に"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/iryou-wo-wasurete-kuraseru-1.jpg",
+          "caption": "ふだんは病院の存在を忘れて暮らせる地域を目指します。",
+          "alt": "山と田畑の景色に溶け込む小さな診療所と人々の暮らしの図",
+          "width": 1600,
+          "height": 900
+        },
+        {
           "kind": "text",
           "text": "ビジョンには、「ふだんは病院の存在を忘れていられる、健やかな地域社会をつくる」と書きました。"
         },
@@ -16526,6 +17414,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "### A clinic like a road or a park"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/iryou-wo-wasurete-kuraseru-1.jpg",
+          "caption": "We aim for a community where people can usually go about their lives without thinking about hospitals.",
+          "alt": "Illustration of a small clinic blending into a landscape of mountains and fields with people's daily lives",
+          "width": 1600,
+          "height": 900
         },
         {
           "kind": "text",
@@ -16910,6 +17806,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "### 腸の壁は、数日ごとに生まれ変わっている"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/shukuben-1.jpg",
+          "caption": "腸の壁は数日ごとに生まれ変わっています。壁そのものが入れ替わり続けているので、便が何年も張りついたままになるしくみはありません。",
+          "alt": "大腸の粘膜は数日ごとに入れ替わるため、古い便が何年も腸の壁にこびりつくことはないことを示す図",
+          "width": 1600,
+          "height": 900
+        },
+        {
           "kind": "text",
           "text": "大腸の内側をおおっている粘膜は、表面の細胞が数日ごとに入れ替わっています。古い細胞ははがれ落ち、便と一緒に出ていきます。壁そのものが入れ替わり続けているので、そこに便が何年も張りついたままになるしくみがありません。"
         },
@@ -17014,6 +17918,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "### The bowel lining renews itself every few days"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/shukuben-1.jpg",
+          "caption": "The gut wall renews itself every few days. Because the wall itself keeps being replaced, there is no way for stool to stay stuck to it for years.",
+          "alt": "Diagram showing that the surface cells of the colon lining are renewed every few days, so old stool cannot stick to the wall for years",
+          "width": 1600,
+          "height": 900
         },
         {
           "kind": "text",
@@ -17206,6 +18118,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "### 家族にうつさないために"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/fuyu-shokuchudoku-1.jpg",
+          "caption": "トイレのあと、調理や食事の前は、石けんと流水でていねいに手を洗いましょう。",
+          "alt": "洗面台で石けんと流水でていねいに手を洗う様子のイラスト",
+          "width": 1600,
+          "height": 900
+        },
+        {
           "kind": "text",
           "text": "ノロウイルスは、とても少ない量でもうつります。また、**症状が治まってからも、便の中には1週間ほど、長いと1か月ほどウイルスが出続ける**ことがあります。"
         },
@@ -17306,6 +18226,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "### Keeping it from spreading in the family"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/fuyu-shokuchudoku-1.jpg",
+          "caption": "Wash your hands carefully with soap and running water after using the toilet and before cooking or eating.",
+          "alt": "Illustration of carefully washing hands with soap and running water at a sink",
+          "width": 1600,
+          "height": 900
         },
         {
           "kind": "text",
@@ -17412,6 +18340,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "11月も終わりに近づき、「子どもの学級でインフルエンザが出た」という話を耳にすることが増えてきました。"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/kansen-2026-11-3-1.jpg",
+          "caption": "インフルエンザとみずぼうそうの流行に気をつけましょう。",
+          "alt": "インフルエンザとみずぼうそうが増えていることへの注意の図",
+          "width": 1600,
+          "height": 900
+        },
+        {
           "kind": "text",
           "text": "先にお伝えすると、**宮崎県のインフルエンザは、今シーズン初めて「流行注意報」の目安を超えました。宮崎市でも同じ水準まで増えていて、これから年末にかけて、さらに広がるおそれがあります。**"
         },
@@ -17476,6 +18412,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "As November draws to a close, we're hearing more often that \"flu has shown up in my child's class.\""
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/kansen-2026-11-3-1.jpg",
+          "caption": "Watch out for influenza and chickenpox, which are spreading.",
+          "alt": "Illustration warning that influenza and chickenpox are increasing",
+          "width": 1600,
+          "height": 900
         },
         {
           "kind": "text",
@@ -17604,6 +18548,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "### 善玉コレステロールは「お掃除トラック」"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/hdl-takasugi-1.jpg",
+          "caption": "善玉コレステロールは、血管の中の余分なアブラを集めて肝臓まで持ち帰る「お掃除トラック」のような役目をしています。",
+          "alt": "善玉コレステロールが血管の中のアブラを集めて肝臓へ運ぶ図",
+          "width": 1600,
+          "height": 900
+        },
+        {
           "kind": "text",
           "text": "HDL（善玉）コレステロールは、血管の中の余分なアブラ（コレステロール）を集めて、肝臓まで持ち帰ってくれる**「お掃除トラック」**のような役目をしています。"
         },
@@ -17708,6 +18660,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "### Good cholesterol is a \"garbage truck\""
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/hdl-takasugi-1.jpg",
+          "caption": "Good cholesterol works like a cleaning truck that collects excess fat in the blood vessels and carries it back to the liver.",
+          "alt": "Diagram of good cholesterol collecting fat from blood vessels and carrying it to the liver",
+          "width": 1600,
+          "height": 900
         },
         {
           "kind": "text",
@@ -18082,6 +19042,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "### 大切なのは「長さ」より「翌朝の回復感」"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/suimin-kaifukukan-1.jpg",
+          "caption": "睡眠は「何時間寝たか」だけでは決まらず、朝起きたときに「休めた」と感じられるかが大切な目安です。",
+          "alt": "朝の光が差し込む窓のそばで伸びをして、すっきり目覚める人の図",
+          "width": 1600,
+          "height": 900
+        },
+        {
           "kind": "text",
           "text": "厚生労働省の「健康づくりのための睡眠ガイド2023」は、成人では6時間以上を目安に睡眠時間を確保しつつ、**睡眠で休養がとれている感覚（睡眠休養感）を高めること**をすすめています。"
         },
@@ -18206,6 +19174,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "### Morning recovery matters more than hours"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/suimin-kaifukukan-1.jpg",
+          "caption": "Sleep is not judged only by how many hours you slept; feeling rested when you wake up is an important sign.",
+          "alt": "Illustration of a person stretching by a window with morning light, waking up refreshed",
+          "width": 1600,
+          "height": 900
         },
         {
           "kind": "text",
@@ -18426,6 +19402,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "### 1日5分のリセット習慣"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/me-kata-kubi-reset-1.jpg",
+          "caption": "スマホは目の高さに近づけて持ち、ときどき窓の外など遠くを眺めることが、目・首・肩のリセットになります。",
+          "alt": "スマホを目の高さに持ち、遠くを見るリセット習慣の図",
+          "width": 1600,
+          "height": 1067
+        },
+        {
           "kind": "text",
           "text": "すべてやる必要はありません。気に入ったものを1つからどうぞ。"
         },
@@ -18554,6 +19538,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "### A 5-minute daily reset"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/me-kata-kubi-reset-1.jpg",
+          "caption": "Holding your phone closer to eye level and sometimes gazing at something far away, such as outside a window, helps reset your eyes, neck and shoulders.",
+          "alt": "Illustration of holding a smartphone at eye level and looking into the distance to reset",
+          "width": 1600,
+          "height": 1067
         },
         {
           "kind": "text",
@@ -18726,6 +19718,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "### 「腸活＋たんぱく質」の朝ごはんの例"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/chokatsu-asa-tanpaku-1.jpg",
+          "caption": "発酵食品とたんぱく質を一緒に。朝ごはんの組み合わせ例です。",
+          "alt": "ごはん、納豆、わかめと豆腐のみそ汁、焼き魚、ヨーグルト、ゆで卵が並ぶ朝ごはんのイラスト",
+          "width": 1600,
+          "height": 900
+        },
+        {
           "kind": "text",
           "text": "**ごはん派の方**\n- ごはん＋納豆＋みそ汁（わかめ・豆腐入り）\n- ごはん＋焼き魚（さけ・さばの缶詰でも）＋ぬか漬け"
         },
@@ -18830,6 +19830,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "### Breakfast ideas: gut-friendly food plus protein"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/chokatsu-asa-tanpaku-1.jpg",
+          "caption": "An example breakfast that combines fermented foods with protein.",
+          "alt": "Illustration of a breakfast of rice, natto, miso soup with wakame and tofu, grilled fish, yogurt and a boiled egg",
+          "width": 1600,
+          "height": 900
         },
         {
           "kind": "text",
@@ -18975,6 +19983,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "### 忙しい人のための、すき間の習慣"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/ganbaranai-yojo-1.jpg",
+          "caption": "すき間の小さな習慣の例。深呼吸、朝の光、座りっぱなしを区切る伸び。",
+          "alt": "深呼吸をする人、朝カーテンを開けて光を浴びる人、立ち上がって伸びをする人のイラスト",
+          "width": 1600,
+          "height": 900
+        },
+        {
           "kind": "text",
           "text": "**① ゆっくり深呼吸（30秒）**"
         },
@@ -19099,6 +20115,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "### Habits for busy people, in spare moments"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/ganbaranai-yojo-1.jpg",
+          "caption": "Small habits for spare moments: deep breathing, morning light, and a stretch to break up long sitting.",
+          "alt": "Illustration of a person breathing deeply, a person opening the curtains to morning light, and a person standing up to stretch",
+          "width": 1600,
+          "height": 900
         },
         {
           "kind": "text",
@@ -19291,6 +20315,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "### 朝に高くなる、2つのタイプ"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/asa-ketsuatsu-takai-1.jpg",
+          "caption": "夜も下がりきらないタイプと、明け方に急に上がるタイプがあります。",
+          "alt": "夜から朝にかけて血圧が上がる2つのタイプの図",
+          "width": 1600,
+          "height": 900
+        },
+        {
           "kind": "text",
           "text": "- **夜も下がりきらないタイプ**：眠っている間も血圧が高いまま、朝を迎えます。大きないびきや睡眠中に呼吸が止まる病気（睡眠時無呼吸症候群）、塩分のとりすぎ、腎臓の働きの低下などが隠れていることがあります。\n- **明け方に急に上がるタイプ**：夜は下がっているのに、起きる前後で一気に上がります（モーニングサージ）。年齢とともに血管が硬くなること、寒さ、お酒などが関係します。"
         },
@@ -19387,6 +20419,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "### Two patterns of high morning blood pressure"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/asa-ketsuatsu-takai-1.jpg",
+          "caption": "In one pattern blood pressure does not fall enough at night; in the other it rises sharply around dawn.",
+          "alt": "Graph of two patterns of blood pressure rising from night to morning",
+          "width": 1600,
+          "height": 900
         },
         {
           "kind": "text",
@@ -19526,6 +20566,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "### コンビニ・簡単レシピでの組み合わせ例"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/fuyu-bate-suibun-tanpaku-1.jpg",
+          "caption": "おにぎりにゆで卵とみそ汁を足すような組み合わせで、水分とたんぱく質を手軽にとれます。",
+          "alt": "雪景色の窓辺に、みそ汁・ゆで卵・おにぎり・温かいお茶が並ぶイラスト",
+          "width": 1600,
+          "height": 900
+        },
+        {
           "kind": "text",
           "text": "**コンビニで選ぶなら**\n- おにぎり＋ゆで卵＋みそ汁（インスタントでも）\n- サンドイッチ＋サラダチキン＋野菜スープ\n- 麺類を選ぶ日は、温泉卵や豆腐、ちくわなどを1品足す\n- 間食には、ヨーグルト、チーズ、無塩のナッツ、牛乳や豆乳"
         },
@@ -19614,6 +20662,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "### Easy combinations from the convenience store or the kitchen"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/fuyu-bate-suibun-tanpaku-1.jpg",
+          "caption": "Adding a boiled egg and miso soup to a rice ball is an easy way to get fluid and protein.",
+          "alt": "Illustration of miso soup, a boiled egg, rice balls and hot tea by a snowy window",
+          "width": 1600,
+          "height": 900
         },
         {
           "kind": "text",
@@ -19902,6 +20958,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "### 今夜からの7つのチェックリスト"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/suimin-checklist-7-1.jpg",
+          "caption": "全部に✓がつかなくても大丈夫です。まずは1〜2個から見直してみましょう。",
+          "alt": "眠る人の周りに、朝の光・日中の動き・夕食・カフェイン・お風呂・寝室の環境・窓など7つのチェック項目のアイコンを並べた図",
+          "width": 1600,
+          "height": 900
+        },
+        {
           "kind": "text",
           "text": "**□ 1. 朝起きたら、光を浴びている**"
         },
@@ -20010,6 +21074,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "### A 7-point checklist for tonight"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/suimin-checklist-7-1.jpg",
+          "caption": "You don't need to tick every box. Start by reviewing 1 or 2 items.",
+          "alt": "Diagram of a sleeping person surrounded by 7 checklist icons: morning light, daytime activity, dinner, caffeine, bath, bedroom environment and window",
+          "width": 1600,
+          "height": 900
         },
         {
           "kind": "text",
@@ -20185,6 +21257,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "### ボディマネジメントの3つの柱"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/taiju-yori-condition-1.jpg",
+          "caption": "姿勢を意識し、筋力を保ち、日常の活動量を増やすことが3つの柱です。",
+          "alt": "ボディマネジメントの3つの柱、姿勢・筋力・日常の動きの図",
+          "width": 1600,
+          "height": 900
+        },
+        {
           "kind": "text",
           "text": "**柱1：姿勢を意識する**"
         },
@@ -20309,6 +21389,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "### Three pillars of body management"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/taiju-yori-condition-1.jpg",
+          "caption": "The three pillars are paying attention to posture, keeping your muscle strength, and moving more in daily life.",
+          "alt": "Diagram of the three pillars of body management: posture, muscle strength and everyday movement",
+          "width": 1600,
+          "height": 900
         },
         {
           "kind": "text",
@@ -20457,6 +21545,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "先にお伝えすると、**サプリメントは、使い方しだいで役に立つ道具です。**ただ、その力がいちばん生きるのは、**睡眠・食事・軽い動きという「土台」が整っているとき**です。今日は、サプリを足す前に見直したい3つの基本をお話しします。"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/supplement-mae-kihon-1.jpg",
+          "caption": "サプリメントの力がいちばん生きるのは、睡眠・食事・軽い動きという「土台」が整っているときです。",
+          "alt": "睡眠・食事・軽い動きという3つの土台を、ベッド、主食・主菜・副菜の食卓、散歩する人で示す図",
+          "width": 1600,
+          "height": 900
+        },
+        {
           "kind": "text",
           "text": "### 基本の1つ目「睡眠」——休息と回復の土台"
         },
@@ -20561,6 +21657,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "Here's the short answer: **supplements can be a useful tool, depending on how you use them.** But they work best **when the foundations — sleep, meals and light movement — are in place.** Today we'll go through three basics to review before adding a supplement."
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/supplement-mae-kihon-1.jpg",
+          "caption": "Supplements work best when the foundations of sleep, diet and light activity are in place.",
+          "alt": "Diagram of three foundations, sleep, diet and light activity, shown as a bed, a balanced meal and a walking person",
+          "width": 1600,
+          "height": 900
         },
         {
           "kind": "text",
@@ -20716,6 +21820,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "### なぜ、貼るだけで胃が悪くなるの？"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/shippu-i-arenai-1.jpg",
+          "caption": "湿布の成分は胃に直接触れませんが、血液を通じて胃にも届き、胃を守るバリアを弱めることがあります。",
+          "alt": "湿布の成分が皮膚から血液に入り、血液に乗って胃に届く流れの図",
+          "width": 1600,
+          "height": 900
+        },
+        {
           "kind": "text",
           "text": "湿布に入っている痛み止めの成分は、貼ったところの皮ふから、細い血管を通って**血液の中に入ります。**そして、血液に乗って全身をめぐり、胃にも届きます。"
         },
@@ -20836,6 +21948,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "### Why can a patch upset your stomach?"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/shippu-i-arenai-1.jpg",
+          "caption": "Patch ingredients never touch the stomach directly, but they reach it through the blood and can weaken the stomach's protective barrier.",
+          "alt": "Diagram of the ingredients of a pain-relief patch entering the blood through the skin and reaching the stomach",
+          "width": 1600,
+          "height": 900
         },
         {
           "kind": "text",
@@ -21002,6 +22122,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "### はちみつ大根・はちみつレモン"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/obaachan-chie-kaze-1.jpg",
+          "caption": "はちみつはのどの表面をおおい、大根から出る汁ものどを潤してくれます。",
+          "alt": "はちみつ大根の温かい飲み物がのどを潤す図",
+          "width": 1600,
+          "height": 900
+        },
+        {
           "kind": "text",
           "text": "★はちみつには、のどの表面をおおって、ひりひりした痛みやせきをやわらげる働きがあります。子どものせきについて多くの研究をまとめた報告でも、はちみつは「何もしないより、せきをやわらげるかもしれない」とされています。大根から出るとろりとした汁も、のどを潤してくれます。"
         },
@@ -21106,6 +22234,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "### Honey-soaked radish and honey lemon"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/obaachan-chie-kaze-1.jpg",
+          "caption": "Honey coats the surface of the throat, and the juice from daikon also moistens it.",
+          "alt": "Illustration of a warm honey and daikon drink soothing the throat",
+          "width": 1600,
+          "height": 900
         },
         {
           "kind": "text",
@@ -21268,6 +22404,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "### 大根おろし"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/obaachan-chie-ichou-1.jpg",
+          "caption": "大根にはでんぷんを分解する消化酵素が含まれ、ご飯やおもちの消化を手伝ってくれます。",
+          "alt": "大根おろしの消化酵素がご飯のでんぷんの分解を助ける図",
+          "width": 1600,
+          "height": 900
+        },
+        {
           "kind": "text",
           "text": "★大根には、でんぷんを分解する消化酵素（ジアスターゼなど）が含まれています。要するに、ご飯やおもちの消化を手伝ってくれる働きです。酵素は熱に弱いので、「生のまま、すりおろしてすぐ」という食べ方は、まさに理にかなっています。"
         },
@@ -21368,6 +22512,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "### Grated daikon radish"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/obaachan-chie-ichou-1.jpg",
+          "caption": "Daikon contains a digestive enzyme that breaks down starch and helps digest rice and mochi.",
+          "alt": "Diagram of digestive enzymes in grated daikon helping break down the starch in rice",
+          "width": 1600,
+          "height": 900
         },
         {
           "kind": "text",
@@ -21528,6 +22680,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "### しじみのみそ汁"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/obaachan-chie-hirou-1.jpg",
+          "caption": "二日酔いの朝は水分と塩分が不足しがちで、温かいみそ汁でその両方を補えます。",
+          "alt": "しじみのみそ汁で水分と塩分を補えることの図",
+          "width": 1600,
+          "height": 1067
+        },
+        {
           "kind": "text",
           "text": "★二日酔いの朝は、アルコールで尿が増えたせいで、体の水分と塩分が足りなくなっています。温かいみそ汁は、その両方をやさしく補えるので、とても理にかなっています。しじみに含まれるオルニチンは、アミノ酸（たんぱく質の材料の仲間）の一種で、肝臓の中で、体に不要なものを処理するしくみに関わっています。"
         },
@@ -21616,6 +22776,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "### Clam (shijimi) miso soup"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/obaachan-chie-hirou-1.jpg",
+          "caption": "On a hangover morning you tend to lack water and salt, and warm miso soup can replace both.",
+          "alt": "Illustration of clam miso soup providing both water and salt",
+          "width": 1600,
+          "height": 1067
         },
         {
           "kind": "text",
@@ -21750,6 +22918,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "### ご家庭でできる備え"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/kansen-2026-12-2-1.jpg",
+          "caption": "インフルエンザが増えています。手洗いやマスクで気をつけましょう。",
+          "alt": "インフルエンザが増えていることへの注意の図",
+          "width": 1600,
+          "height": 900
+        },
+        {
           "kind": "text",
           "text": "- **ワクチン**：まだの方は、早めにご検討ください。効き始めるまで2週間ほどかかるので、年末年始を考えると今が一つの区切りです（「[インフルエンザワクチン、いつ打つのが一番いい？](/blog/flu-vaccine-timing)」）\n- **タオルと手洗い**：プール熱は目からもうつります。タオルは家族で分け、外から帰ったら石けんで手洗いを\n- **換気と湿度**：寒くても1時間に数回、窓を少し開け、部屋の湿度は50〜60％くらいに\n- **熱が出たら休む**：「少しだけなら」と登校・出勤すると、周りに広がりやすくなります\n- **年末年始の確認**：休みの日に開いている医療機関や相談の電話番号を、今のうちに調べておくと慌てません"
         },
@@ -21818,6 +22994,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "### What you can do at home"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/kansen-2026-12-2-1.jpg",
+          "caption": "Influenza is increasing. Protect yourself with handwashing and masks.",
+          "alt": "Illustration warning that influenza is increasing, with handwashing",
+          "width": 1600,
+          "height": 900
         },
         {
           "kind": "text",

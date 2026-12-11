@@ -23,6 +23,8 @@ sources:
 
 先にお答えすると、**受診を決める物差しは「熱の高さ」ではなく「子どもの様子」**です。40℃近くあっても、水分がとれて、時々笑ったり遊んだりできるなら、多くは朝まで待てます。反対に、37℃台でも、ぐったりしていたり、呼吸が苦しそうだったりすれば、急いだほうがよいことがあります。
 
+![夜に子どもの様子を見守る親と水分を飲む子どもの図](/blog/figs/kodomo-netsu-jushin-1.jpg "受診を決める物差しは熱の高さではなく、子どもの様子です。")
+
 ### 熱そのものは、体の守りの反応です
 
 子どもの熱の多くは、かぜなどのウイルスと戦うために、体がわざと温度を上げている状態です。熱が高いから脳に悪い、ということは、ふつうのかぜの熱ではまずありません。
@@ -66,6 +68,8 @@ sources:
 You reach over in the night and your child feels hot. The thermometer reads 38.9°C. "Should I wait until morning? But what if something's wrong?" Many parents have sat in a dark room, alone, trying to decide.
 
 To give you the answer first: **the yardstick for going to the doctor isn't how high the fever is — it's how your child is doing.** Even close to 40°C, if they're drinking and can still smile or play now and then, most can wait until morning. On the other hand, even at 37-something, if they're limp or struggling to breathe, it may be better to hurry.
+
+![Illustration of a parent watching over a child at night while the child drinks](/blog/figs/kodomo-netsu-jushin-1.jpg "Whether to see a doctor depends on how the child is doing, not on how high the fever is.")
 
 ### A fever itself is the body defending itself
 

@@ -105,17 +105,20 @@ export default function BlogArticle({ relatedDiseases = [] }: { relatedDiseases?
                     className={`relative overflow-hidden rounded-2xl shadow-card ${
                       block.width && block.height && block.height > block.width
                         ? "mx-auto w-full max-w-[420px]"
-                        : "aspect-[16/9]"
+                        : block.width && block.height
+                          ? "w-full"
+                          : "aspect-[16/9]"
                     }`}
                     style={
-                      block.width && block.height && block.height > block.width
+                      // 縦長の写真や 3:2 の挿絵も切らずに出す（幅・高さが分かる画像はその比率で）
+                      block.width && block.height
                         ? { aspectRatio: `${block.width} / ${block.height}` }
                         : undefined
                     }
                   >
                     <Image
                       src={block.src}
-                      alt={block.caption ?? ""}
+                      alt={block.alt ?? block.caption ?? ""}
                       fill
                       sizes="(max-width: 768px) 100vw, 768px"
                       className="object-cover"

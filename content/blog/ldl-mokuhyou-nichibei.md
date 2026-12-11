@@ -81,6 +81,8 @@ sources:
 
 ### 数字より、「自分の目標」を知ること
 
+![年齢・血圧・食事や運動など、その人の状態に合わせてコレステロールの目標が決まる図](/blog/figs/ldl-mokuhyou-nichibei-1.jpg "同じ数値でも、この先の危険の高さによって目標は変わります。大切なのは、自分の目標を知ることです。")
+
 健診の「基準値（正常の範囲）」の考え方は「[健診結果の『正常の上限』、どう考える？](/blog/seijou-no-jouge-fuan)」で、体質の影響が大きいことは「[痩せているのに、なぜコレステロールが高いの？](/blog/yasete-iru-noni-ldl)」で、病気そのものは「[脂質異常症](/diseases/dyslipidemia)」のページで解説しています。お薬の心配については「[コレステロールの薬で、筋肉が溶けるって本当？](/blog/statin-kinniku-houkai)」もご覧ください。
 
 健診で「要受診」「要精密検査」と書かれていた方は、ニュースの数字にかかわらず、一度受診して、ご自身の目標を確かめてください。すでにお薬を飲んでいる方は、自己判断で増やしたり、やめたりしないでください。
@@ -150,6 +152,8 @@ Japan estimates risk using data from people in Japan, and the U.S. uses data fro
 The U.S. "under 55" you may see in the news is a goal for preventing another event in people who have already had a heart attack or similar event. It's a different goal from the one for someone told at a checkup that their cholesterol is "a little high."
 
 ### More than the number: know your own goal
+
+![Diagram showing that a cholesterol target is set to fit each person, considering age, blood pressure, diet and exercise](/blog/figs/ldl-mokuhyou-nichibei-1.jpg "Even with the same number, the target changes with your future risk. What matters is knowing your own target.")
 
 I explain how to think about the "reference range" on checkups in "[How should you think about results at the 'upper limit of normal'?](/blog/seijou-no-jouge-fuan)", why constitution matters so much in "[Slim, but high cholesterol?](/blog/yasete-iru-noni-ldl)", and the condition itself on our [dyslipidemia](/diseases/dyslipidemia) page. If you're worried about medication, see also "[Can cholesterol medicine really melt your muscles?](/blog/statin-kinniku-houkai)"
 

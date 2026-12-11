@@ -29,6 +29,8 @@ sources:
 
 健診で「血圧が少し高め」と書かれていた。職場や薬局の血圧計で測ったら、思ったより高かった。でも、痛くもかゆくもないし、仕事も忙しい。「まだ40代だし、そのうち考えよう」——そう思って、そのままになっていませんか。
 
+![朝に血圧を測る習慣のイメージの図](/blog/figs/ketsuatsu-130-asa-1.jpg "40代・50代からは、朝の1回の血圧測定が大切です。")
+
 後回しにしたくなる気持ちは、よく分かります。ただ、血圧はまさに「何も感じないうちに進む」ものです。今日は、忙しい方でも始めやすい**最初の一歩**をお伝えします。
 
 ### 気づかないうちに進むのが、血圧の特徴
@@ -74,6 +76,8 @@ sources:
 ## en
 
 Your checkup said your blood pressure was "slightly high." The monitor at work or at the pharmacy showed a higher number than you expected. But nothing hurts, and work is busy. "I'm only in my 40s — I'll think about it later." Has it stayed that way?
+
+![Illustration of the habit of measuring blood pressure in the morning](/blog/figs/ketsuatsu-130-asa-1.jpg "From your 40s and 50s, one blood pressure reading each morning is important.")
 
 I understand the urge to put it off. But blood pressure is exactly the kind of thing that progresses while you feel nothing. Today I'd like to share a **first step** that's easy to start even when you're busy.
 

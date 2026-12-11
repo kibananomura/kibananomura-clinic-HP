@@ -22,6 +22,8 @@ sources:
 
 ### 「生活習慣病」の定義には、除外されるものがある
 
+![数値の背景には生活習慣だけでなく体質も関わることの図](/blog/figs/seikatsu-shukanbyo-gokai-1.jpg "同じ病名でも、生活習慣とは別の原因で起こるものがあり、数値の背景には体質が関わることもあります。")
+
 生活習慣病とは、食事や運動、喫煙、飲酒といった生活習慣が発症や進行に関わる疾患群を指します。そして実は、家族性（遺伝性）のものはこの定義から除かれると、国の資料にも明記されています。つまり同じ病名であっても、生活習慣とは別の原因で起こる病態（病気が起こるしくみや体の状態）が、はっきりと存在するのです。
 
 ### 生活習慣とは関係なく起こる代表的な例
@@ -49,6 +51,8 @@ Throughout my career, when I've explained checkup results, some patients have ap
 Reading this may ease some of that self-blame. Let me give you the answer first: **not everyone diagnosed with high blood pressure, diabetes, or dyslipidemia actually has a lifestyle disease.** Here's why, with some concrete examples.
 
 ### The definition of "lifestyle disease" has exclusions
+
+![Diagram of a balance showing that both lifestyle and constitution lie behind health numbers](/blog/figs/seikatsu-shukanbyo-gokai-1.jpg "Even with the same diagnosis, some cases have causes other than lifestyle, and constitution can also lie behind the numbers.")
 
 A lifestyle disease is defined as a condition whose onset and progression are influenced by habits such as diet, exercise, smoking, and drinking. What's less well known is that official guidance explicitly excludes familial (hereditary) conditions from this definition. In other words, even under the same diagnosis name, there are clearly cases caused by something other than lifestyle.
 

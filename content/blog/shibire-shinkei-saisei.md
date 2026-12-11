@@ -33,6 +33,8 @@ sources:
 
 ### 足の神経には「修復する力」がある
 
+![末しょう神経の芯が被膜の中でゆっくり伸びて修復する図](/blog/figs/shibire-shinkei-saisei-1.jpg "芯まで傷ついた場合も、新しい芯が1日に1ミリから数ミリほどの速さで少しずつ伸びていきます。")
+
 脳や脊髄（背骨の中を通る太い神経の束）の神経は、一度傷つくと元に戻りにくいことが知られています。一方、腰から足へと伸びる座骨神経などの「末しょう神経」は、傷ついても、もう一度伸びて修復しようとする力を持っています。
 
 神経は、電気コードのようなものです。中に信号を伝える「芯」があり、その周りを「被膜」が包んでいます。圧迫が軽く、傷んだのが主に被膜であれば、数週間ほどでしびれが軽くなっていくこともあります。
@@ -92,6 +94,8 @@ Here's what I'll cover:
 - Signs you should see a doctor right away
 
 ### The nerves in your legs can repair themselves
+
+![Diagram of the core of a peripheral nerve slowly regrowing inside its sheath](/blog/figs/shibire-shinkei-saisei-1.jpg "Even when the core is damaged, a new core slowly grows back at about 1 to several millimeters a day.")
 
 Nerves in the brain and spinal cord (the thick bundle of nerves running inside your spine) are known to be hard to restore once damaged. But “peripheral nerves,” such as the sciatic nerve running from your lower back down your leg, try to grow back and repair themselves after injury.
 

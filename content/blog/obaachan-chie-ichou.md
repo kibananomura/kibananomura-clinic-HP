@@ -35,6 +35,8 @@ sources:
 
 ### 大根おろし
 
+![大根おろしの消化酵素がご飯のでんぷんの分解を助ける図](/blog/figs/obaachan-chie-ichou-1.jpg "大根にはでんぷんを分解する消化酵素が含まれ、ご飯やおもちの消化を手伝ってくれます。")
+
 ★大根には、でんぷんを分解する消化酵素（ジアスターゼなど）が含まれています。要するに、ご飯やおもちの消化を手伝ってくれる働きです。酵素は熱に弱いので、「生のまま、すりおろしてすぐ」という食べ方は、まさに理にかなっています。
 
 ▲一方で、大根の辛み成分は胃への刺激になることもあり、胸やけがあるときに大量に食べると、かえってつらくなる方もいます。二日酔いに効くという点は、はっきり確かめられていません。
@@ -85,6 +87,8 @@ In a time without enough refrigerators or stomach medicines, people watched clos
 ▲Umeboshi's ability to suppress bacteria is limited to the area right around it. Putting one in a lunch box won't protect the whole meal from food poisoning. The basics of prevention are keeping food cold, cooking it thoroughly, and washing your hands. Traditional umeboshi are also very salty — one can contain about 2 g of salt. People with high blood pressure or kidney disease should keep the number low.
 
 ### Grated daikon radish
+
+![Diagram of digestive enzymes in grated daikon helping break down the starch in rice](/blog/figs/obaachan-chie-ichou-1.jpg "Daikon contains a digestive enzyme that breaks down starch and helps digest rice and mochi.")
 
 ★Daikon contains digestive enzymes that break down starch (such as diastase). In short, they help digest rice and mochi. Enzymes are sensitive to heat, so eating it raw and right after grating is exactly the right approach.
 

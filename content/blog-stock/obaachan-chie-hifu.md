@@ -29,6 +29,8 @@ sources:
 
 冬は空気が乾き、手あれや小さなけがが増える季節です。昔の家では、庭のアロエや台所の野菜が、ちょっとした肌のトラブルの「救急箱」でした。
 
+![アロエ・卵の薄皮・きゅうりパックという肌とけがの知恵の図](/blog/figs/obaachan-chie-hifu-1.jpg "肌とけがの知恵として知られる、アロエ・卵の薄皮・きゅうりパック。")
+
 外科医として傷を診てきた立場から見ても、先人の知恵には、今の手当てに通じる鋭い発想が隠れています。★理にかなった点と▲気をつけたい点を見ていきましょう。
 
 ### アロエ（医者いらず）
@@ -72,6 +74,8 @@ sources:
 ## en
 
 Winter's dry air brings more chapped hands and small injuries. In old homes, the aloe in the garden and vegetables in the kitchen served as a first-aid kit for minor skin troubles.
+
+![Illustration of folk remedies for skin and minor injuries: aloe, eggshell membrane and cucumber packs](/blog/figs/obaachan-chie-hifu-1.jpg "Folk wisdom for skin and injuries: aloe, eggshell membrane and cucumber packs.")
 
 As a surgeon who has treated many wounds, I find sharp ideas in this wisdom that connect with today's care. Let's look at ★what makes sense and ▲what to watch out for.
 

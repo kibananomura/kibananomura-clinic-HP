@@ -36,6 +36,8 @@ sources:
 
 ### 寛解に近づきやすい、2つの条件
 
+![糖尿病の寛解に近づきやすい、早い段階で気づくこととゆっくり進めることの図](/blog/figs/tounyoubyou-kankai-1.jpg "糖尿病と分かってからの年数が短い方ほど寛解しやすく、体重を減らす場合も急がず続けられるペースが大切です。")
+
 **1．早い段階で気づくこと**
 
 2型糖尿病は、血糖を下げるホルモン（インスリン）を出す力が、年月とともに少しずつ弱っていく病気です。まだその力が十分に残っているうちに手を打てば、体は回復しやすくなります。研究でも、**糖尿病と分かってからの年数が短い方ほど、寛解しやすい**ことが分かっています。
@@ -83,6 +85,8 @@ In recent years, large studies overseas reported that many people with type 2 di
 From “it never goes away” to “you can sometimes get back to a good state” — that's a big shift in how we think about diabetes.
 
 ### Two things that make remission more likely
+
+![Diagram showing that noticing early and going slowly make diabetes remission more likely](/blog/figs/tounyoubyou-kankai-1.jpg "The sooner after diagnosis, the more likely remission is; when losing weight, a steady pace you can keep up matters.")
 
 **1. Noticing early**
 

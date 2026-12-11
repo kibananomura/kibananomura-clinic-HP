@@ -27,6 +27,8 @@ sources:
 
 「先生、実はAIに聞いてきたんですが…」。最近、こんなふうに話を切り出す方が増えてきたと、医師の仲間うちでもよく話題になります。健診の血圧の数字や、飲んでいるお薬の名前をAIに入れて、意味を調べてから受診される方です。
 
+![AIで調べたメモを持って診察室で相談するイメージの図](/blog/figs/ai-shirabete-jushin-1.jpg "血圧やお薬をAIで調べたあとは、診察室で相談してください。")
+
 少し遠慮がちに話される方が多いのですが、私は**大歓迎**です。ご自分の体に関心を持って調べてくださるのは、とても素晴らしいことだからです。そのうえで、AIの答えとどう付き合えばよいか、医師の目線からお話しします。
 
 ### AIで調べる、よいところ
@@ -75,6 +77,8 @@ AIは、上手に使えば心強い下調べ役です。でも最後に「あな
 ## en
 
 "Doctor, I actually asked an AI before coming..." Among fellow doctors, we often talk about how more and more people start a visit this way. They type their checkup blood pressure numbers or the names of their medicines into an AI and look up what they mean before coming in.
+
+![Illustration of bringing notes from an AI search to talk them over in the consultation room](/blog/figs/ai-shirabete-jushin-1.jpg "After looking up blood pressure or medicines with AI, talk it over in the consultation room.")
 
 Many people mention it a little apologetically, but I **welcome it**. Taking an interest in your own body and looking things up is a wonderful thing. With that in mind, let me share a doctor's view on how to work with AI's answers.
 

@@ -39,6 +39,8 @@ sources:
 
 ## センナは、腸を「直接たたいて」動かすお薬
 
+![センナなどの刺激性下剤が大腸を強く収縮させて便を押し出す図](/blog/figs/senna-choukirenyou-1.jpg "センナなどの刺激性下剤は、大腸の粘膜や神経に働きかけて腸を強く収縮させ、便を押し出します。")
+
 便秘薬には、大きく分けていくつかのタイプがあります。センナ・センノシド・センナ茶・ビサコジルなどは、**「刺激性下剤」**と呼ばれるタイプです。
 
 - 大腸の粘膜や、腸の動きをつかさどる神経に働きかけて
@@ -136,6 +138,8 @@ Here's what I'll cover:
 - See us soon if…
 
 ## Senna works by “prodding” the bowel directly
+
+![Diagram of stimulant laxatives such as senna making the large intestine contract strongly to push stool out](/blog/figs/senna-choukirenyou-1.jpg "Stimulant laxatives such as senna act on the lining and nerves of the large intestine, making it contract strongly to push stool out.")
 
 There are several main types of laxatives. Senna, sennosides, senna tea and bisacodyl belong to the **“stimulant laxative”** type.
 

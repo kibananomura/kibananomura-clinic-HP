@@ -58,6 +58,8 @@ related: [shinsatsushitsu-no-chikara, nagaku-tsukiau-iryou]
 
 ### 本音を伝えるための、小さなコツ
 
+![言いたいことを書いたメモを手渡し、気持ちを伝えるイメージの図](/blog/figs/honne-ga-ienai-1.jpg "言いたいことは、途中まででも箇条書きでも、メモに書いてきていただいて大丈夫です。")
+
 木花のむら診療所では、診察室を「説明を聞く場所」だけでなく、「気持ちを整理する場所」にもしたいと考えています。そのために、患者さんにもお願いしたいことがあります。
 
 - **言いたいことを、メモに書いてきてください。** 途中まででも、箇条書きでもかまいません。
@@ -118,6 +120,8 @@ Feeling that something isn't fair isn't selfish, and it isn't a sign of weakness
 These things only become clear once we hear how you feel. For example, with cholesterol that stays high even when you eat carefully, [constitution can matter as much as effort](/blog/yasete-iru-noni-ldl). Once you know that, there's no need to blame yourself.
 
 ### Small tips for sharing what you really feel
+
+![Illustration of handing over a written note to share what you want to say](/blog/figs/honne-ga-ienai-1.jpg "It is fine to bring a note of what you want to say, even if it is unfinished or just a list.")
 
 At Kibana Nomura Clinic, we want the exam room to be a place not only for hearing explanations, but also for sorting through feelings. Here's what we'd ask of you:
 

@@ -38,6 +38,8 @@ sources:
 
 ### やり方は「料理」ではなく「食材や色」を変えるだけで十分
 
+![魚・豆腐・鶏肉など、食材と色を日替わりで変える食事の図](/blog/figs/mainichi-chigau-mono-1.jpg "毎日違う料理を作らなくても、主菜の食材や野菜の色を日替わりで変えるだけで十分です。")
+
 「毎日違う料理を一から作る」と考えると、それこそ負担になってしまいます。意識していただきたいのは、**食卓に並ぶ「食材」や「色」を変える**ことだけです。
 
 主菜であれば、月曜日は豚肉、火曜日は青魚、水曜日は豆腐料理と、たんぱく質の種類を日替わりでローテーションしてみる。野菜であれば、緑（ほうれん草・ブロッコリー）、赤（トマト・にんじん）、黄（かぼちゃ・卵）、黒（ひじき・きのこ）と、昨日とは違う色を一品加えてみる。それくらいで十分です。「昨日は魚だったから今日は鶏肉と納豆にしよう」「昨日は緑の野菜が多かったから今日は赤いトマトを添えよう」というくらいの気持ちで、ゲーム感覚で続けていただくのがちょうどいいと思います。
@@ -73,6 +75,8 @@ People are sometimes surprised that's all there is to it, but keeping that one i
 Once, when I asked someone about their meals, they told me, “I've eaten the same thing every morning for years.” Patterns like this are so ordinary to the person that they're hard to notice.
 
 ### No need to change the cooking — just the ingredients and the colors
+
+![Diagram of rotating the main ingredient and vegetable colors each day, such as fish, tofu and chicken](/blog/figs/mainichi-chigau-mono-1.jpg "You don't need to cook a different dish every day; changing the main ingredient and the colors of vegetables day by day is enough.")
 
 Thinking "I have to cook something completely different every day" would be its own burden. All I'm really asking is that you vary **the ingredients and the colors on the table.**
 

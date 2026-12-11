@@ -42,6 +42,8 @@ sources:
 
 ## 流水で洗って、乾かさない。「湿潤環境（モイストヒーリング）」の3つのよいところ
 
+![すり傷を流水で洗い、乾かさずに覆う手当ての図](/blog/figs/kizu-shoudoku-1.jpg "すり傷は流水でしっかり洗い、乾かさずに潤った状態を保ちます。")
+
 ### まずは「勢いのある流水」で、しっかり洗い流す
 
 傷を負ったら、まず大切なのは**水道水で洗うこと**です。
@@ -128,6 +130,8 @@ In my clinics over the years, a great many people came in a few days after caref
 With gauze, the fluid from the wound soaks into it and dries, and when you peel it off, **the new skin that was just starting to form can come away with it.** That sting when you pull off gauze? Part of it is new skin being torn away.
 
 ## Rinse under running water and don't let it dry: the three benefits of "moist wound healing"
+
+![Diagram of washing a scrape under running water and covering it so it does not dry out](/blog/figs/kizu-shoudoku-1.jpg "Wash a scrape well under running water and keep it moist instead of letting it dry out.")
 
 ### First, rinse thoroughly under strong running water
 

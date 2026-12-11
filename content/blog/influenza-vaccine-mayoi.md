@@ -22,6 +22,8 @@ sources:
 
 ### 「ご自身がどうしたいかですよ」の本当の意味
 
+![ワクチンを受けるかどうかを自分で選ぶことをハンドルに例えた図](/blog/figs/influenza-vaccine-mayoi-1.jpg "予防接種は、自分の体をどう守るかを自分で選ぶことです。")
+
 そのようにお伝えするとき、実は突き放しているわけではありません。予防接種は、病気になってから行う「治療」とは少し性質が違います。治療はほとんどの場合、受けることそのものに迷いの余地は少ないものです。けれど予防接種は、**まだ起きていないリスクに対して、自分の体をどう守るかを自分で選ぶ**という、本来あなた自身の権利に属することなのです。
 
 正直に言うと、私も医師として「このワクチンを打てば絶対に安全です」「絶対にかかりません」とは言えません。インフルエンザワクチンは発症や重症化のリスクを下げてくれますが、100%防ぐものではない。この「100%ではない」という事実こそが、最終的な判断をご自身にお任せする理由です。
@@ -43,6 +45,8 @@ sources:
 By the end of this post, you'll be able to choose — not because someone told you to, but because **you've reached your own conclusion.**
 
 ### What "it's really up to you" actually means
+
+![Illustration comparing the choice about vaccination to holding a steering wheel](/blog/figs/influenza-vaccine-mayoi-1.jpg "Getting vaccinated is your own choice about how to protect your body.")
 
 When I say this, I'm not brushing you off. A vaccine is different in nature from treatment given after you're already sick. With treatment, there's usually little real room for hesitation. A vaccine, though, is about **choosing, for yourself, how to protect your body against a risk that hasn't happened yet** — something that, by its nature, belongs to you.
 

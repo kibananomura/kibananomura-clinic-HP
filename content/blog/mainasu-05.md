@@ -17,6 +17,8 @@ excerpt_en: “It's not bad enough for the hospital, but I just feel kind of hea
 
 病院というのは、大きな病気やケガ、いわば「マイナス5」の状態になってから駆け込み、「ゼロ」、つまり異常なしの状態に戻す場所だと思われがちです。それも医療の大切な役割のひとつですが、私がずっと気になっているのは、その手前の時間です。検査には引っかからないけれど、本人は確かに「なんとなく調子が悪い」と感じている。**その「マイナス0.5」くらいの段階こそ、実は一番大事なのではないか**と思っています。
 
+![検査では異常なしの「ゼロ」の手前、「マイナス0.5」のなんとなくの不調の図](/blog/figs/mainasu-05-1.jpg "検査には引っかからなくても、本人が「なんとなく調子が悪い」と感じる「マイナス0.5」の段階があります。")
+
 「なんとなく疲れが取れない」は内科の領域、「長時間座っていると腰がつらい」は外科の領域。普段は別々の科として語られがちですが、日常のちょっとした不調は、内臓の疲れと体の使い方のクセが、互いに影響し合っていることがほとんどです。**当院が内科と外科の両方を掲げているのは、たまたまではありません。**代謝や内臓の状態と、姿勢や関節・筋肉の状態、その両方から「なんとなくの不調」を見ていきたいからです。ゼロで終わらせず、そこからもう一歩踏み込んで、日々を気持ちよく過ごせる「プラス」の状態を一緒に目指していけたらと思っています。
 
 実際に、暮らしの事情を伺って初めて、原因の糸口が見えてくることがよくあります。「最近部署が変わって、仕事のペースがつかめない」「子育てや介護で、夜の睡眠が途切れている」。そんなひと言が、だるさの理由を教えてくれることもあります。また、「健康診断では異常なしと言われたのに、ずっとだるさが抜けない」という方に、睡眠の状態を調べる検査や問診票など、狙いを絞った追加の検査や聞き取りを行うことで、ようやく原因が分かったこともあります。
@@ -36,6 +38,8 @@ excerpt_en: “It's not bad enough for the hospital, but I just feel kind of hea
 Here's the short answer: that nagging feeling isn't "just your imagination" or something you have to quietly put up with. **The reason our clinic covers both internal medicine and surgery is precisely to address this kind of "something feels off" discomfort.** By the end of this post, you'll understand why discomfort that doesn't show up on a test happens in the first place, and how to think about it.
 
 People tend to think of a hospital as a place you rush to once something has gone seriously wrong, a "minus 5," and where treatment brings you back to "zero," meaning no abnormalities. That's one of medicine's important roles, but what I keep coming back to is the stretch of time before that. The tests don't catch anything, yet the person genuinely feels something is a little off. **I believe that "minus 0.5" stage matters more than we usually give it credit for.**
+
+![Diagram of a minus 0.5 stage of feeling vaguely unwell, just short of zero where tests show nothing abnormal](/blog/figs/mainasu-05-1.jpg "Even when tests find nothing, there can be a minus 0.5 stage where you feel somehow unwell.")
 
 "I can't seem to shake this tiredness" is the domain of internal medicine. "My lower back hurts after sitting too long" is the domain of surgery. These tend to be treated as two separate specialties, but in everyday life, fatigue in the body's internal systems and habits in how we move and hold ourselves tend to affect each other. **It's no accident that our clinic covers both internal medicine and surgery** — I want to look at everyday discomfort from both angles, metabolism and internal organ health on one side, posture, joints, and muscles on the other. Rather than stopping at zero, I want to help take that next step, together, toward a "plus" — days that genuinely feel good.
 

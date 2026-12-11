@@ -51,6 +51,8 @@ sources:
 
 ### 朝に高くなる、2つのタイプ
 
+![夜から朝にかけて血圧が上がる2つのタイプの図](/blog/figs/asa-ketsuatsu-takai-1.jpg "夜も下がりきらないタイプと、明け方に急に上がるタイプがあります。")
+
 - **夜も下がりきらないタイプ**：眠っている間も血圧が高いまま、朝を迎えます。大きないびきや睡眠中に呼吸が止まる病気（睡眠時無呼吸症候群）、塩分のとりすぎ、腎臓の働きの低下などが隠れていることがあります。
 - **明け方に急に上がるタイプ**：夜は下がっているのに、起きる前後で一気に上がります（モーニングサージ）。年齢とともに血管が硬くなること、寒さ、お酒などが関係します。
 
@@ -102,6 +104,8 @@ Some people are normal at the clinic but high at home ("masked hypertension"). C
 Strokes and heart attacks are known to happen more often in the morning hours. One study found that people whose blood pressure rose more sharply at dawn had more disease of the blood vessels in the brain.
 
 ### Two patterns of high morning blood pressure
+
+![Graph of two patterns of blood pressure rising from night to morning](/blog/figs/asa-ketsuatsu-takai-1.jpg "In one pattern blood pressure does not fall enough at night; in the other it rises sharply around dawn.")
 
 - **It never comes down at night**: blood pressure stays high through sleep and into the morning. Loud snoring or pauses in breathing during sleep (sleep apnea), too much salt, or weaker kidneys may be behind it.
 - **It shoots up at dawn**: blood pressure falls at night but jumps around waking (the "morning surge"). Stiffer blood vessels with age, cold, and alcohol play a part.

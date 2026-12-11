@@ -29,6 +29,8 @@ sources:
 
 ### 牛乳の「得意」なところ
 
+![コップ1杯の牛乳と牛乳瓶、骨やたんぱく質を思わせるモチーフと朝の光のイラスト](/blog/figs/gyunyu-maiasa-1.jpg "牛乳は、たんぱく質やカルシウムなどを手軽にとれる食品です。")
+
 コップ1杯（約200mL）の普通の牛乳には、次のような栄養が入っています。
 
 - **たんぱく質**：約7g。体を作る材料になる、質のよいたんぱく質です
@@ -75,6 +77,8 @@ You hear that milk is good for your bones, and you also hear that it's bad for y
 Let me start with the answer: **milk isn't simply good or bad. It has strengths — an easy source of nutrition — and weak points that don't suit everyone. The best approach is to decide how to use it based on what suits your own body.**
 
 ### What milk does well
+
+![Illustration of a glass and bottle of milk with motifs suggesting bone and protein in morning light](/blog/figs/gyunyu-maiasa-1.jpg "Milk is an easy way to get protein, calcium and other nutrients.")
 
 One glass (about 200 mL) of regular milk contains:
 

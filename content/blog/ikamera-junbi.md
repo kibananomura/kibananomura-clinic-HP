@@ -19,6 +19,8 @@ excerpt_en: “How late can I eat dinner the night before?” “Can I eat right
 
 ### 結論から言うと
 
+![胃カメラの前日・当日の朝・検査後の過ごし方の流れ図](/blog/figs/ikamera-junbi-1.jpg "前日は軽めの夕食、当日の朝は水かお茶だけ、検査後はしばらく飲食を控えます。")
+
 押さえておきたいのは、次の4つです。
 
 - **前日**：夕食は21時までに、消化のよいものを軽めに。お酒は控えめに
@@ -99,6 +101,8 @@ excerpt_en: “How late can I eat dinner the night before?” “Can I eat right
 In fact, the key to a smooth, thorough gastroscopy lies less in the exam itself and more in **how you spend the day before and the morning of.** Read this, and you should be able to go in calm and prepared instead of scrambling on the day.
 
 ### The short version
+
+![Flow diagram of what to do the day before, the morning of, and after a gastroscopy](/blog/figs/ikamera-junbi-1.jpg "Have a light dinner the day before, only water or tea on the morning of the test, and avoid eating and drinking for a while afterwards.")
 
 Here are the four things to keep in mind:
 
