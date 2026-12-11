@@ -12,6 +12,7 @@ import InlineRichText from "../../components/InlineRichText";
 import PollenCalendarKyushu from "../../components/PollenCalendarKyushu";
 import AllergenSourcesIllustration from "../../components/AllergenSourcesIllustration";
 import { useSite } from "../../lib/site";
+import { DISEASE_FIGURES, type DiseaseFigure } from "../../lib/disease-figures";
 import {
   DISEASE_CATEGORY_LABEL,
   DISEASE_DISCLAIMER_INTRO,
@@ -47,16 +48,39 @@ const UI_TEXT = {
   },
 };
 
+function Figures({ figures, lang }: { figures?: DiseaseFigure[]; lang: "ja" | "en" }) {
+  if (!figures?.length) return null;
+  return (
+    <>
+      {figures.map((f) => {
+        const caption = lang === "en" ? f.captionEn ?? f.caption : f.caption;
+        return (
+          <figure key={f.src} className="mt-4">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src={f.src} alt={lang === "en" ? f.altEn ?? f.alt : f.alt} loading="lazy" className="w-full rounded-2xl" />
+            {caption && <figcaption className="mt-2 text-center text-xs text-ink/60">{caption}</figcaption>}
+          </figure>
+        );
+      })}
+    </>
+  );
+}
+
 function Block({
   heading,
   body,
+  figures,
+  lang = "ja",
 }: {
   heading: string;
   body: string;
+  figures?: DiseaseFigure[];
+  lang?: "ja" | "en";
 }) {
   return (
     <div className="mt-6">
       <h2 className="text-lg font-bold text-primary-dark">{heading}</h2>
+      <Figures figures={figures} lang={lang} />
       <p className="mt-2 text-[15px] leading-relaxed text-ink/80">
         <InlineRichText text={body} />
       </p>
@@ -78,6 +102,7 @@ export default function DiseasePageClient({
   }
 
   const c = getDiseaseContent(disease, lang);
+  const figs = DISEASE_FIGURES[disease.slug] ?? [];
   const ui = UI_TEXT[lang];
 
   return (
@@ -115,10 +140,11 @@ export default function DiseasePageClient({
           </FadeIn>
 
           <FadeIn delay={0.06} className="rounded-[1.75rem] bg-surface/90 p-7 shadow-card">
-            <Block heading={ui.pathology} body={c.pathology} />
-            <Block heading={ui.tests} body={c.tests} />
-            <Block heading={ui.treatment} body={c.treatment} />
+            <Block heading={ui.pathology} body={c.pathology} lang={lang} figures={figs.filter((f) => f.section === "pathology")} />
+            <Block heading={ui.tests} body={c.tests} lang={lang} figures={figs.filter((f) => f.section === "tests")} />
+            <Block heading={ui.treatment} body={c.treatment} lang={lang} figures={figs.filter((f) => f.section === "treatment")} />
             <div className="mt-6 rounded-2xl bg-accent/50 p-5">
+              <Figures figures={figs.filter((f) => f.section === "tip")} lang={lang} />
               <h2 className="text-sm font-bold text-primary-dark">{ui.tip}</h2>
               <p className="mt-2 text-[15px] leading-relaxed text-ink/80">
                 <InlineRichText text={c.tip} />
