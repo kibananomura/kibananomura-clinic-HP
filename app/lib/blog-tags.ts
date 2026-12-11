@@ -43,6 +43,7 @@ export const BLOG_TAGS: Record<string, BlogTags> = {
   "kansen-2026-07": { ja: ["感染症週報", "感染症の流行", "夏の感染症"], en: ["Weekly infection report", "Infection trends", "Summer infections"] },
   "kansen-2026-11-2": { ja: ["感染症週報", "感染症の流行", "手足口病", "胃腸炎", "長引くせき", "インフルエンザ"], en: ["Weekly infection report", "Infection trends", "Hand, foot and mouth disease", "Gastroenteritis", "Lingering cough", "Influenza"] },
   "kansen-2026-11-3": { ja: ["感染症週報", "感染症の流行", "インフルエンザ", "みずぼうそう"], en: ["Weekly infection report", "Infection trends", "Influenza", "Chickenpox"] },
+  "kansen-2026-12-2": { ja: ["感染症週報", "感染症の流行", "インフルエンザ", "プール熱", "溶連菌"], en: ["Weekly infection report", "Infection trends", "Influenza", "Pharyngoconjunctival fever", "Strep throat"] },
   "kansen-2026-12": { ja: ["感染症週報", "感染症の流行", "インフルエンザ", "プール熱", "溶連菌"], en: ["Weekly infection report", "Infection trends", "Influenza", "Pharyngoconjunctival fever", "Strep throat"] },
   "kansen-2026-11": { ja: ["感染症週報", "感染症の流行", "インフルエンザ", "RSウイルス", "マダニ"], en: ["Weekly infection report", "Infection trends", "Influenza", "RSV", "Ticks"] },
   "kaze-taisho-ryoho": { ja: ["風邪", "抗生剤"], en: ["Common cold", "Antibiotics"] },
