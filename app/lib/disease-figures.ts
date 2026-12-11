@@ -220,4 +220,40 @@ export const DISEASE_FIGURES: Record<string, DiseaseFigure[]> = {
   "wound-care": [
     { section: "treatment", src: "/diseases/wound-care-1.jpg", alt: "傷を水道水でしっかり洗い、保護材で覆う初期対応の図", caption: "感染予防には、まず水道水でしっかり洗うことが大切です。", altEn: "Diagram of first aid: washing a wound well with tap water and covering it with a dressing", captionEn: "To prevent infection, the first step is to wash the wound well with tap water." },
   ],
+  "diabetes": [
+    { section: "pathology", src: "/diseases/diabetes-1.jpg", alt: "インスリンが細胞の入口に働いて糖が細胞へ入るしくみと、働きが弱いと糖が血液に残るしくみを左右に並べた図", caption: "インスリンの働きが低下すると、糖が細胞へ入りにくくなり、血液の中に残って血糖値が高くなります。", altEn: "Side-by-side diagram: insulin opens the cell's entrance so sugar moves in from the blood, and when insulin works poorly the sugar stays in the blood", captionEn: "When insulin works poorly, sugar has trouble entering cells and stays in the blood, raising blood sugar." },
+  ],
+  "chronic-cystitis": [
+    { section: "tests", src: "/diseases/chronic-cystitis-1.jpg", alt: "尿検査の容器と、下腹部にプローブを当てて膀胱を画面に映す超音波検査の図", caption: "繰り返す場合は、尿検査に加えて背景の評価を行います。", altEn: "A urine sample cup and an ultrasound probe placed on the lower abdomen showing the bladder on the screen", captionEn: "When cystitis keeps coming back, a urine test and an evaluation of the underlying cause are done." },
+  ],
+  "stomatitis": [
+    { section: "pathology", src: "/diseases/stomatitis-1.jpg", alt: "下唇の内側の粘膜にできた、白っぽい丸い浅いくぼみと赤いふちの口内炎の図", caption: "アフタ性口内炎では、頬の内側や唇の裏、舌の縁などに、境界のはっきりした浅い潰瘍ができます。", altEn: "A mouth ulcer on the inner lower lip: a round, shallow whitish sore with a red rim", captionEn: "In aphthous stomatitis, shallow, well-defined sores form inside the cheeks or lips or on the edge of the tongue." },
+  ],
+  "ischemic-colitis": [
+    { section: "pathology", src: "/diseases/ischemic-colitis-1.jpg", alt: "お腹の中の大腸のうち、体の左側の大腸への血流が弱まり赤く炎症を起こす図", caption: "大腸の血流が一時的に不足すると、粘膜に炎症や潰瘍が生じることがあります。", altEn: "The large intestine seen from the front, with the left side of the colon inflamed because its blood flow is reduced", captionEn: "When blood flow to the colon drops temporarily, the lining can become inflamed or ulcerated." },
+  ],
+  "herpes-zoster": [
+    { section: "pathology", src: "/diseases/herpes-zoster-1.jpg", alt: "背中から脇腹を通ってお腹の前まで、体の片側だけに帯状に発疹が出る帯状疱疹の図（背中側と前側）", caption: "帯状疱疹では、体の片側に神経の走行に沿って帯状に発疹が現れます。", altEn: "Shingles rash in a band on one side of the trunk, from the back around the flank to the front (back and front views)", captionEn: "In shingles, a band-shaped rash appears on one side of the body along a nerve." },
+  ],
+  "angina-ischemic-heart-disease": [
+    { section: "pathology", src: "/diseases/angina-ischemic-heart-disease-1.jpg", alt: "心臓の表面を走る冠動脈の内側が狭くなった所と、階段で胸を押さえる人の図", caption: "冠動脈が狭くなると心臓の筋肉に十分な血液が届かなくなり、坂道や階段で胸が締め付けられるような違和感が出ることがあります。", altEn: "A coronary artery on the heart's surface narrowed from the inside, and a person holding their chest while climbing stairs", captionEn: "When a coronary artery narrows, the heart muscle does not get enough blood, and chest tightness may appear on slopes or stairs." },
+  ],
+  "urticaria": [
+    { section: "pathology", src: "/diseases/urticaria-1.jpg", alt: "腕の皮膚に淡いピンク色の膨疹が出て、多くは24時間以内に跡形なく消えることを示す図", caption: "かゆみを伴う紅斑・膨疹が、多くは24時間以内に跡形なく消えることを繰り返すのが特徴です。", altEn: "Pale pink wheals on the skin of an arm that, in most cases, disappear within 24 hours", captionEn: "Itchy red patches and wheals repeatedly appear and, in most cases, disappear without a trace within 24 hours." },
+  ],
+  "asthma": [
+    { section: "pathology", src: "/diseases/asthma-1.jpg", alt: "ふつうの気道と、炎症で壁が厚くなり、たんがたまって通り道が狭くなった気道の輪切りを並べた図", caption: "気道の慢性的な炎症により、気道が過敏になって狭くなりやすい状態です。", altEn: "Cross-sections of a normal airway and an inflamed airway whose wall is thickened and partly filled with mucus, narrowing the passage", captionEn: "Chronic inflammation makes the airways oversensitive and prone to narrowing." },
+  ],
+  "functional-dyspepsia": [
+    { section: "pathology", src: "/diseases/functional-dyspepsia-1.jpg", alt: "機能性ディスペプシアの食後のもたれとみぞおちの痛みの2つのタイプの図", caption: "食後の胃もたれや早期満腹感が中心のタイプと、みぞおちの痛みや焼ける感じが中心のタイプがあります。", altEn: "Two types of functional dyspepsia: heaviness after meals, and pain in the pit of the stomach", captionEn: "One type centers on heaviness after meals or feeling full quickly; the other on pain or burning in the pit of the stomach." },
+  ],
+  "hemorrhoids": [
+    { section: "pathology", src: "/diseases/hemorrhoids-1.jpg", alt: "お尻を横から見た断面で、肛門の少し内側の壁がふくらんだ痔核の図", caption: "痔核は肛門の内側の血管を含む組織が膨らんだ状態です。", altEn: "Side cross-section of the buttocks showing a hemorrhoid bulging from the wall just inside the anus", captionEn: "A hemorrhoid is a swelling of the tissue, including blood vessels, just inside the anus." },
+  ],
+  "peptic-ulcer": [
+    { section: "pathology", src: "/diseases/peptic-ulcer-1.jpg", alt: "胃と十二指腸の内側の粘膜に、くぼみ（潰瘍）がそれぞれ1つずつできた図", caption: "胃潰瘍・十二指腸潰瘍は、粘膜が深く傷ついてくぼんだ状態です。", altEn: "The stomach and duodenum, each with one ulcer (a hollow in the lining)", captionEn: "Gastric and duodenal ulcers are deep injuries that leave a hollow in the lining." },
+  ],
+  "anal-fistula": [
+    { section: "pathology", src: "/diseases/anal-fistula-1.jpg", alt: "お尻を横から見た断面で、肛門の内側から膿のたまりができ、皮膚の表面へ管がつながった痔ろうの図", caption: "痔ろうは肛門の周りに膿がたまり、管ができてしまう状態です。", altEn: "Side cross-section showing an abscess forming from inside the anus, with a tract (fistula) leading to an opening on the skin", captionEn: "An anal fistula is a tunnel that forms after pus collects near the anus." },
+  ],
 };

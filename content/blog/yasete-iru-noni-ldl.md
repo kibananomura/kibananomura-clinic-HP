@@ -25,6 +25,8 @@ sources:
 
 ### コレステロールの「2：8の法則」
 
+![コレステロールの粒10個のうち、食事から来るのは2〜3個、肝臓が作るのは7〜8個であることを示す図](/blog/figs/yasete-iru-noni-ldl-1.jpg "食事から入ってくるのは全体の2〜3割ほどで、残りの7〜8割は肝臓が毎日自分で作っています。")
+
 体の中のコレステロールのうち、食事から入ってくるのは**全体の2〜3割ほど**にすぎません。残りの**7〜8割は、肝臓という工場が毎日自分で作っています**。
 
 ラーメン屋さんに例えてみます。
@@ -74,6 +76,8 @@ Slim, and still high? It's natural to feel puzzled — and a little discouraged,
 This article explains why, and how to get along well with your medicine. By the end, I hope it will all make sense. Let's look at it one step at a time.
 
 ### The “20:80 rule” of cholesterol
+
+![Of 10 cholesterol particles, 2 to 3 come from food and 7 to 8 are made by the liver](/blog/figs/yasete-iru-noni-ldl-1.jpg "Only about 20 to 30% comes from food; the remaining 70 to 80% is made by the liver every day.")
 
 Only about **20–30% of the cholesterol in your body comes from food**. The remaining **70–80% is made every day by a factory called your liver**.
 

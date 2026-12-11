@@ -29,6 +29,8 @@ sources:
 
 ### なぜ「鼻から」接種するのか
 
+![子どもの鼻の穴に噴霧器の先を軽く入れ、鼻の粘膜にワクチンをスプレーする図](/blog/figs/furumisuto-hana-no-jotai-1.jpg "鼻の粘膜に直接スプレーして接種するワクチンです。")
+
 通常の注射のワクチン（不活化ワクチン）は、腕に接種して、血液の中に抗体をつくることで備えます。一方のフルミストは、毒性を弱めたウイルスを使う**「生ワクチン」**で、インフルエンザウイルスが実際に入り込んでくる入り口である**鼻の粘膜**に、直接スプレーして接種します。
 
 そうすることで、ウイルスの「玄関口」そのものに免疫（IgA抗体）をつくり、入ってこようとするウイルスをその場で迎え撃つ、という考え方のワクチンです。ただし、この仕組みがうまく働くには、**スプレーした液が鼻の粘膜にしっかり触れて、とどまる**ことが前提になります。
@@ -81,6 +83,8 @@ Here's what I'll cover:
 - What to check before the appointment
 
 ### Why go through the nose?
+
+![A nasal sprayer tip placed lightly in a child's nostril to spray the vaccine onto the nasal lining](/blog/figs/furumisuto-hana-no-jotai-1.jpg "This vaccine is given by spraying it directly onto the lining of the nose.")
 
 A standard flu shot (an inactivated vaccine) is injected into the arm and prepares the body by building antibodies in the blood. FluMist, on the other hand, is a **live vaccine** made from a weakened virus, and it's sprayed directly onto the **lining of the nose** — the very entry point where the flu virus actually gets in.
 

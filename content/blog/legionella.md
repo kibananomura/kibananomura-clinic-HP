@@ -81,6 +81,8 @@ sources:
 
 ### ご家庭でできる予防のポイント
 
+![加湿器のタンクの水を毎日入れ替え、タンクとトレーをブラシで洗う家庭での予防の図](/blog/figs/legionella-1.jpg "加湿器の水は毎日入れ替え、タンクやトレーはヌメリが出る前に定期的に洗いましょう。")
+
 - **加湿器の水は毎日入れ替える**：前日の水を継ぎ足して使うのは避けましょう
 - **タンクやトレーは定期的に洗う**：ヌメリが出る前に、説明書に沿ってこまめに洗浄を
 - **シーズンオフにはしっかり乾かして保管**：水が残ったまま片付けないように
@@ -165,6 +167,8 @@ The same applies at home. A home humidifier or 24-hour bath can become a small b
 ## What to watch for in daily life
 
 ### Prevention you can do at home
+
+![Home prevention: replace the humidifier tank water every day and scrub the tank and tray with a brush](/blog/figs/legionella-1.jpg "Replace humidifier water every day, and wash the tank and tray regularly before slime forms.")
 
 - **Change the humidifier water every day**: avoid topping up yesterday's water
 - **Wash the tank and tray regularly**: clean them often, following the instructions, before slime forms

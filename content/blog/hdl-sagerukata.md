@@ -33,6 +33,8 @@ sources:
 
 ### タイプ別・向き合い方
 
+![善玉コレステロールが高くなる3つのタイプ（お酒・運動・体質）の図](/blog/figs/hdl-sagerukata-1.jpg "善玉コレステロールが高い理由は、お酒・運動・体質などタイプによって異なります。")
+
 **① お酒をよく飲む方 → 休肝日と節酒で、自然に下がってきます**
 
 お酒で善玉が上がっている場合は、お酒の量を減らすと、数か月の単位で数値が下がってくることが多いです。これが、いちばん確かな「下げる方法」ですね。
@@ -83,6 +85,8 @@ Here's the short answer: **there is no pill that lowers the HDL number itself, a
 What matters isn't making the number look lower. It's **protecting your blood vessels in a way that fits why your HDL is high.** Let's go through each type.
 
 ### What to do, by type
+
+![Three types of high HDL (good) cholesterol: alcohol, exercise, and constitution](/blog/figs/hdl-sagerukata-1.jpg "The reason HDL cholesterol is high differs by type: alcohol, exercise, or constitution.")
 
 **1. If you drink often → alcohol-free days and cutting back will bring it down naturally**
 

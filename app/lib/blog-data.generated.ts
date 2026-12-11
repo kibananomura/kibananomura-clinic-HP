@@ -7370,6 +7370,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "### なぜ「鼻から」接種するのか"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/furumisuto-hana-no-jotai-1.jpg",
+          "caption": "鼻の粘膜に直接スプレーして接種するワクチンです。",
+          "alt": "子どもの鼻の穴に噴霧器の先を軽く入れ、鼻の粘膜にワクチンをスプレーする図",
+          "width": 1600,
+          "height": 904
+        },
+        {
           "kind": "text",
           "text": "通常の注射のワクチン（不活化ワクチン）は、腕に接種して、血液の中に抗体をつくることで備えます。一方のフルミストは、毒性を弱めたウイルスを使う**「生ワクチン」**で、インフルエンザウイルスが実際に入り込んでくる入り口である**鼻の粘膜**に、直接スプレーして接種します。"
         },
@@ -7464,6 +7472,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "### Why go through the nose?"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/furumisuto-hana-no-jotai-1.jpg",
+          "caption": "This vaccine is given by spraying it directly onto the lining of the nose.",
+          "alt": "A nasal sprayer tip placed lightly in a child's nostril to spray the vaccine onto the nasal lining",
+          "width": 1600,
+          "height": 904
         },
         {
           "kind": "text",
@@ -7687,6 +7703,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "### ご家庭でできる予防のポイント"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/legionella-1.jpg",
+          "caption": "加湿器の水は毎日入れ替え、タンクやトレーはヌメリが出る前に定期的に洗いましょう。",
+          "alt": "加湿器のタンクの水を毎日入れ替え、タンクとトレーをブラシで洗う家庭での予防の図",
+          "width": 1600,
+          "height": 900
+        },
+        {
           "kind": "text",
           "text": "- **加湿器の水は毎日入れ替える**：前日の水を継ぎ足して使うのは避けましょう\n- **タンクやトレーは定期的に洗う**：ヌメリが出る前に、説明書に沿ってこまめに洗浄を\n- **シーズンオフにはしっかり乾かして保管**：水が残ったまま片付けないように\n- **24時間風呂は、フィルターの清掃・交換と、定期的な湯の入れ替えを**\n- **ご高齢の方や持病のある方がいるご家庭**では、特にこまめな手入れを心がけましょう。加湿器を選ぶ際は、水を加熱して蒸気にするタイプも選択肢のひとつです"
         },
@@ -7837,6 +7861,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "### Prevention you can do at home"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/legionella-1.jpg",
+          "caption": "Replace humidifier water every day, and wash the tank and tray regularly before slime forms.",
+          "alt": "Home prevention: replace the humidifier tank water every day and scrub the tank and tray with a brush",
+          "width": 1600,
+          "height": 900
         },
         {
           "kind": "text",
@@ -10802,6 +10834,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "### コレステロールの「2：8の法則」"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/yasete-iru-noni-ldl-1.jpg",
+          "caption": "食事から入ってくるのは全体の2〜3割ほどで、残りの7〜8割は肝臓が毎日自分で作っています。",
+          "alt": "コレステロールの粒10個のうち、食事から来るのは2〜3個、肝臓が作るのは7〜8個であることを示す図",
+          "width": 1600,
+          "height": 900
+        },
+        {
           "kind": "text",
           "text": "体の中のコレステロールのうち、食事から入ってくるのは**全体の2〜3割ほど**にすぎません。残りの**7〜8割は、肝臓という工場が毎日自分で作っています**。"
         },
@@ -10900,6 +10940,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "### The “20:80 rule” of cholesterol"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/yasete-iru-noni-ldl-1.jpg",
+          "caption": "Only about 20 to 30% comes from food; the remaining 70 to 80% is made by the liver every day.",
+          "alt": "Of 10 cholesterol particles, 2 to 3 come from food and 7 to 8 are made by the liver",
+          "width": 1600,
+          "height": 900
         },
         {
           "kind": "text",
@@ -11628,6 +11676,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "### 白血球を助ける、もうひとつの守り役「補体」"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/hotai-card-1.jpg",
+          "caption": "補体はばい菌に目印をつけて、白血球がつかまえて食べやすくします。",
+          "alt": "補体がばい菌に目印をつけ、白血球が近づいてつかまえる図",
+          "width": 1600,
+          "height": 900
+        },
+        {
           "kind": "text",
           "text": "そこで活躍するのが補体です。補体は細胞ではなく、血液の中に溶けている**たんぱく質のチーム**です。ふだんは静かに流れていますが、ばい菌に触れると、ドミノ倒しのように次々と動き出します。"
         },
@@ -11746,6 +11802,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "### Complement: the second guardian that helps white blood cells"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/hotai-card-1.jpg",
+          "caption": "Complement tags bacteria so white blood cells can catch and eat them more easily.",
+          "alt": "Complement marks bacteria with tags so a white blood cell can approach and catch them",
+          "width": 1600,
+          "height": 900
         },
         {
           "kind": "text",
@@ -18815,6 +18879,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "### タイプ別・向き合い方"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/hdl-sagerukata-1.jpg",
+          "caption": "善玉コレステロールが高い理由は、お酒・運動・体質などタイプによって異なります。",
+          "alt": "善玉コレステロールが高くなる3つのタイプ（お酒・運動・体質）の図",
+          "width": 1600,
+          "height": 900
+        },
+        {
           "kind": "text",
           "text": "**① お酒をよく飲む方 → 休肝日と節酒で、自然に下がってきます**"
         },
@@ -18911,6 +18983,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "### What to do, by type"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/hdl-sagerukata-1.jpg",
+          "caption": "The reason HDL cholesterol is high differs by type: alcohol, exercise, or constitution.",
+          "alt": "Three types of high HDL (good) cholesterol: alcohol, exercise, and constitution",
+          "width": 1600,
+          "height": 900
         },
         {
           "kind": "text",
@@ -20770,6 +20850,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "先にお伝えすると、**宮崎市のインフルエンザは、この1週間で約1.4倍に増えました。県内の延岡・日南では、警報の目安も超えています。これからの年末年始に向けて、さらに広がるおそれがあります。**"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/kansen-2026-12-1.jpg",
+          "caption": "宮崎・延岡・日南など、県内各地でインフルエンザに気をつけましょう。",
+          "alt": "延岡・宮崎・日南の札と海、マスクをした人で、県内各地のインフルエンザへの注意を表した図",
+          "width": 1600,
+          "height": 900
+        },
+        {
           "kind": "text",
           "text": "今回のもとになっているのは、12月3日に発表された「宮崎県感染症週報」（11月23日〜29日のデータ）です。「定点あたり」は、「決められた1つの医療機関に、1週間で何人来たか」という意味です。[前回の続報](/blog/kansen-2026-11-3)とあわせてお読みください。"
         },
@@ -20838,6 +20926,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "Here's the short answer: **flu in Miyazaki City rose about 1.4 times in the past week. In Nobeoka and Nichinan, it has passed the warning threshold. It may spread further over the year-end and New Year holidays.**"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/kansen-2026-12-1.jpg",
+          "caption": "Be careful of the flu across the prefecture, including Miyazaki, Nobeoka, and Nichinan.",
+          "alt": "Signs for Nobeoka, Miyazaki, and Nichinan by the sea, and a person wearing a mask: be careful of flu across the prefecture",
+          "width": 1600,
+          "height": 900
         },
         {
           "kind": "text",

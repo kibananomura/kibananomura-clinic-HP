@@ -38,6 +38,8 @@ sources:
 
 ### 白血球を助ける、もうひとつの守り役「補体」
 
+![補体がばい菌に目印をつけ、白血球が近づいてつかまえる図](/blog/figs/hotai-card-1.jpg "補体はばい菌に目印をつけて、白血球がつかまえて食べやすくします。")
+
 そこで活躍するのが補体です。補体は細胞ではなく、血液の中に溶けている**たんぱく質のチーム**です。ふだんは静かに流れていますが、ばい菌に触れると、ドミノ倒しのように次々と動き出します。
 
 補体の仕事は、大きく分けて3つです。
@@ -106,6 +108,8 @@ If you've had a blood test at a checkup or when you had a cold, you may have bee
 But police officers have a weak spot. The body is huge and germs are tiny, so finding the enemy alone is hard work. And some germs have slippery surfaces that make them hard to grab.
 
 ### Complement: the second guardian that helps white blood cells
+
+![Complement marks bacteria with tags so a white blood cell can approach and catch them](/blog/figs/hotai-card-1.jpg "Complement tags bacteria so white blood cells can catch and eat them more easily.")
 
 That's where complement comes in. Complement isn't a cell — it's a **team of proteins dissolved in your blood**. Normally it flows quietly, but once it touches germs, it springs into action one after another, like falling dominoes.
 

@@ -37,6 +37,8 @@ sources:
 
 ### 日数より大切な、腸閉塞のサイン
 
+![便が出ない日数より大切な、腸閉塞の4つのサイン（おならが出ない・お腹の張り・吐き気・強い腹痛）の図](/blog/figs/benpi-nannichi-kiken-1.jpg "便が出ないときは、日数よりも、おならが出ない・お腹の張り・吐き気・強い腹痛といったサインが大切です。")
+
 腸閉塞（腸の中身が先に進めなくなる状態）では、便だけでなく**ガスも止まります。**次のような様子があるときは、日数にかかわらず、その日のうちに受診してください。
 
 - **おならも出なくなった**
@@ -90,6 +92,8 @@ In a British study of bowel habits in the general population, the large majority
 Japan's constipation guideline also says constipation isn't defined by frequency alone, but by whether you're bothered by difficulty passing stool, bloating or a feeling of not being finished. **If you go every two or three days without discomfort, there's no need to worry.**
 
 ### Signs of bowel obstruction matter more than the number of days
+
+![Four warning signs of bowel obstruction that matter more than the number of days without a bowel movement: no gas, bloating, nausea, severe abdominal pain](/blog/figs/benpi-nannichi-kiken-1.jpg "When you can't pass stool, signs such as no gas, bloating, nausea, and severe abdominal pain matter more than the number of days.")
 
 In bowel obstruction (when the contents of the intestine can't move forward), **gas stops too**, not just stool. If you notice any of the following, see a doctor the same day, however many days it has been:
 
