@@ -1,7 +1,7 @@
 /**
  * 公式LINEで送る「発熱外来 到着受付」のリンク先。
- * LINEは院内のアドレス（http://192.168.…）をリンクとして扱えないため、いったんこのHTTPSのURLを開いてもらい、
- * 院内サイネージの fever.html（FEVER_SIGNAGE_URL）へ転送する。目印（lt）と区画番号（slot）はそのまま引き継ぐ。
+ * LINEは診療所内のアドレス（http://192.168.…）をリンクとして扱えないため、いったんこのHTTPSのURLを開いてもらい、
+ * 診療所内のサイネージの fever.html（FEVER_SIGNAGE_URL）へ転送する。目印（lt）と区画番号（slot）はそのまま引き継ぐ。
  */
 export function GET(request: Request) {
   // 設定の打ち間違い（先頭の h が抜けた「ttp://」、http:// なし）も受け付ける

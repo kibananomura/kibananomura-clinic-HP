@@ -274,7 +274,7 @@ export default function ServicesPageClient() {
           </div>
         </FadeIn>
 
-        {/* 院内検査・設備リンク */}
+        {/* 診療所内の検査・設備リンク */}
         <FadeIn delay={0.12} className="mt-6">
           <div className="rounded-[1.75rem] bg-surface/90 p-7 shadow-card sm:p-9">
             <div className="flex items-center gap-3">

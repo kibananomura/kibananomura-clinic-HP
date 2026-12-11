@@ -2,7 +2,7 @@ import { timingSafeEqual } from "node:crypto";
 import { pushFeverNotice } from "../../../lib/fever-line";
 
 /**
- * 院内サイネージ（Clinic_signage）から呼ぶ。薬局が「調剤済み」を押したとき、
+ * 診療所内のサイネージ（Clinic_signage）から呼ぶ。薬局が「調剤済み」を押したとき、
  * 発熱外来の車の方（公式LINEから到着受付を開いた方）に公式LINEでお知らせする。
  * Authorization: Bearer <SIGNAGE_NOTIFY_SECRET> がない依頼は受け付けない。
  */

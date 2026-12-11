@@ -37,7 +37,7 @@ export default function EquipmentPageClient() {
           <FadeIn delay={0.07}>
             <div className="mx-auto mt-8 max-w-4xl overflow-x-auto rounded-2xl border border-primary/10">
               <table className="w-full min-w-[560px] border-collapse text-left text-sm">
-                <caption className="sr-only">院内で即日実施可能な主な検査一覧</caption>
+                <caption className="sr-only">診療所内で即日実施可能な主な検査一覧</caption>
                 <thead>
                   <tr className="bg-primary/10 text-primary-dark">
                     <th scope="col" className="whitespace-nowrap px-4 py-3 font-bold">検査名</th>
