@@ -101,7 +101,7 @@ export default function KodomoNetsuClient() {
           </div>
 
           <p className="mt-5 text-xs leading-relaxed text-muted">
-            この資料は一般的な目安です。「いつもと比べて、なんだかおかしい」というご家族の感覚も大切な情報です。木花のむら診療所は2027年10月1日開院予定（開院前）です。いまお困りの方は、かかりつけ医などにご相談ください。
+            この資料は一般的な目安です。「いつもと比べて、なんだかおかしい」というご家族の感覚も大切な情報です。木花のむら診療所は2027年10月1日開所予定（開所前）です。いまお困りの方は、かかりつけ医などにご相談ください。
           </p>
 
           <div className="mt-8 flex flex-wrap justify-center gap-3 print:hidden">

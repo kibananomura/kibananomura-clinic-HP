@@ -33,7 +33,7 @@ export default function Hero() {
         <div className="relative -mx-5 mb-7 h-52 overflow-hidden sm:hidden">
           <Image
             src="/hero-site.jpg"
-            alt="木花のむら診療所の開院予定地（宮崎市熊野）"
+            alt="木花のむら診療所の開所予定地（宮崎市熊野）"
             fill
             priority
             fetchPriority="high"

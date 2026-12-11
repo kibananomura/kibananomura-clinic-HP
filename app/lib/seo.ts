@@ -9,7 +9,7 @@ export const BASE_URL = "https://www.kibananomura.jp";
  */
 export const INDEXNOW_KEY = "2ec2e28bd96afcd60ba2951334e48fbc";
 
-const titleSuffix = "宮崎市熊野（木花）内科・小児科・外科 2027年10月1日開院";
+const titleSuffix = "宮崎市熊野（木花）内科・小児科・外科 2027年10月1日開所";
 
 export const SITE_SEO = {
   title: `${BRAND.ja.primary} | ${titleSuffix}`,

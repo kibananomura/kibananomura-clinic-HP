@@ -56,22 +56,22 @@ const scheduleText = SCHEDULE.map((d, i) => {
 }).join("、");
 
 const BASIC_INFO: KnowledgeChunk = {
-  title: "診療所の基本情報（所在地・診療時間・開院日・連絡先）",
+  title: "診療所の基本情報（所在地・診療時間・開所日・連絡先）",
   url: "/",
   text: [
     `名称：${BRAND.ja.primary}`,
     `英語名：${BRAND.en.primary}`,
     BRAND.ja.seoDescription,
     "所在地：〒889-2151 宮崎県宮崎市熊野5233-2（現在建設準備中）",
-    "開院：2027年10月1日予定。現在は建設準備中のため、診療は行っていません。ご予約の受付は開院前に開始予定です。",
-    `受付時間（開院後の予定）：${scheduleText}。土曜・日曜・祝日は休診。`,
-    "電話番号：開院後に設定いたします。",
+    "開所：2027年10月1日予定。現在は建設準備中のため、診療は行っていません。ご予約の受付は開所前に開始予定です。",
+    `受付時間（開所後の予定）：${scheduleText}。土曜・日曜・祝日は休診。`,
+    "電話番号：開所後に設定いたします。",
     `お問い合わせ：ホームページの「お問い合わせ」ページ（/contact）、またはLINE公式アカウント（${LINE_URL}）。`,
     "診療科：内科・外科・小児科を中心に対応予定。",
     // 駐車場・駐輪場はアクセス欄の行（site.tsx の PARKING_STATUS 等から生成）をそのまま使う。言い回しの違う質問（「車は何台とめられますか」など）にも答えられるように基本情報に入れる
     ...SITE_TEXT_CHUNKS.flatMap((c) => c.text.split("\n")).filter((l) => /^(駐車場|駐輪場)：/.test(l)),
     // HPには載せていない、キバナビだけが答える情報（聞かれたときだけ答える）
-    "お支払い方法：現金・クレジットカード（開院後）。QRコード決済（PayPay等）について聞かれた場合は「QRコード決済は対応の予定はありません」と答える。",
+    "お支払い方法：現金・クレジットカード（開所後）。QRコード決済（PayPay等）について聞かれた場合は「QRコード決済は対応の予定はありません」と答える。",
   ].join("\n"),
 };
 
@@ -85,7 +85,7 @@ const PARKING_QA: KnowledgeChunk = {
   url: "/#access",
   text: [
     "Q. 駐車場はありますか？車で行けますか？何台とめられますか？",
-    `A. はい、あります。駐車場は${PARKING_STATUS.ja_short}です（2027年10月の開院時）。発熱の方専用の5台は、発熱・感染症の症状がある方のための区画です。`,
+    `A. はい、あります。駐車場は${PARKING_STATUS.ja_short}です（2027年10月の開所時）。発熱の方専用の5台は、発熱・感染症の症状がある方のための区画です。`,
     "Q. 自転車・バイクはとめられますか？",
     "A. はい。駐輪場を正面玄関の右横に設置予定です（自転車・バイク）。",
   ].join("\n"),
@@ -278,7 +278,7 @@ export function searchKnowledge(query: string, limit = 5, maxChars = 5000): Know
     .filter((s) => s.score > 0)
     .sort((a, b) => b.score - a.score);
 
-  // 基本情報は常に最初に入れる（開院前であること・連絡先を必ず参照できるように）
+  // 基本情報は常に最初に入れる（開所前であること・連絡先を必ず参照できるように）
   const picked: KnowledgeChunk[] = [BASIC_INFO];
   let total = BASIC_INFO.text.length;
   for (const rule of TOPIC_RULES) {

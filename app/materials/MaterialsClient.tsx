@@ -38,7 +38,7 @@ export default function MaterialsClient() {
             ))}
           </ul>
           <p className="mt-8 text-center text-xs leading-relaxed text-muted">
-            資料は一般的な目安です。お子さんやご自身の体調で迷うときは、かかりつけ医などにご相談ください（当院は2027年10月1日開院予定です）。
+            資料は一般的な目安です。お子さんやご自身の体調で迷うときは、かかりつけ医などにご相談ください（当院は2027年10月1日開所予定です）。
           </p>
           <div className="mt-8 text-center">
             <Link href="/" className="inline-flex items-center gap-1.5 rounded-full bg-surface px-5 py-2.5 text-sm font-bold text-primary-dark shadow-card">

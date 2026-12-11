@@ -59,7 +59,7 @@ export default function SelfPayPageClient() {
 
           <FadeIn delay={0.03}>
             <p className="mt-6 rounded-2xl bg-surface/90 p-4 text-sm leading-relaxed text-ink/70 shadow-card">
-              <strong className="mb-1 block text-ink/80">2027年10月開院予定のため、現在は診療を行っていません。このページは開院後の予定をお知らせするものです。</strong>
+              <strong className="mb-1 block text-ink/80">2027年10月開所予定のため、現在は診療を行っていません。このページは開所後の予定をお知らせするものです。</strong>
               {SELFPAY_DISCLAIMER_INTRO}
             </p>
           </FadeIn>

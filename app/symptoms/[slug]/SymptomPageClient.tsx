@@ -324,7 +324,7 @@ export default function SymptomPageClient({
             </p>
           </FadeIn>
 
-          {/* 開院前アラート */}
+          {/* 開所前アラート */}
           <FadeIn delay={0.19}>
             <PreOpeningAlert />
           </FadeIn>

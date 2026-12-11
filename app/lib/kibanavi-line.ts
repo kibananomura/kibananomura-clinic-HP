@@ -21,7 +21,7 @@ const MAX_LINKS = 3;
 const START_WORDS = ["キバナビに質問する", "キバナビに質問", "キバナビ"];
 const END_WORDS = ["キバナビを終了", "終了"];
 const END_LABEL = "キバナビを終了";
-const EXAMPLES = ["駐車場はありますか？", "熱があるときの受診方法は？", "開院はいつですか？"];
+const EXAMPLES = ["駐車場はありますか？", "熱があるときの受診方法は？", "開所はいつですか？"];
 
 const TEXT = {
   greeting:

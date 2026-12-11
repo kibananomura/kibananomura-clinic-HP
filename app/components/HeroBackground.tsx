@@ -1,10 +1,10 @@
 /**
- * Hero 背景。開院予定地の写真を使用。
+ * Hero 背景。開所予定地の写真を使用。
  */
 export default function HeroBackground() {
   return (
     <div className="absolute inset-0 -z-10 overflow-hidden" aria-hidden="true">
-      {/* 開院予定地の写真 */}
+      {/* 開所予定地の写真 */}
       <div
         className="absolute inset-0 bg-no-repeat"
         style={{

@@ -31,7 +31,7 @@ export default function SnsFollowLinks({ className = "" }: { className?: string 
   return (
     <div className={`rounded-3xl bg-surface/90 p-5 text-center shadow-card sm:p-6 ${className}`}>
       <p className="text-sm font-bold text-ink">
-        {en ? "Follow us for new posts and our road to opening" : "新しい記事や開院までの様子は、SNSでもお届けしています"}
+        {en ? "Follow us for new posts and our road to opening" : "新しい記事や開所までの様子は、SNSでもお届けしています"}
       </p>
       <div className="mt-4 grid grid-cols-3 gap-2 sm:gap-3">
         {links.map((l) => (

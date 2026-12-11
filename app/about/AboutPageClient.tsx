@@ -69,7 +69,7 @@ export default function AboutPageClient({ diseaseGroups }: { diseaseGroups: Abou
           </div>
         </div>
 
-        {/* 開院までの歩み */}
+        {/* 開所までの歩み */}
         <div className="mx-auto mt-12 max-w-2xl">
           <h2 id="story" className="text-lg font-bold text-ink sm:text-xl">{o.historyHeading}</h2>
           <div className="mt-4 space-y-4 text-[15px] leading-[1.9] text-ink/80">

@@ -88,7 +88,7 @@ export default function ClinicJsonLd() {
       postalCode: "889-2151",
       addressCountry: "JP",
     },
-    // 緯度経度（geo）・電話番号（telephone）は、開院準備中のため未確定。
+    // 緯度経度（geo）・電話番号（telephone）は、開所準備中のため未確定。
     // 確定情報が入り次第、架空の値を作らずここに追加すること。
     email: "contact@kibananomura.jp",
     areaServed: {

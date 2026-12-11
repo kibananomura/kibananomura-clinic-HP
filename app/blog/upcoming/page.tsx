@@ -5,7 +5,7 @@ import UpcomingPageClient from "./UpcomingPageClient";
 export const metadata: Metadata = {
   title: `近日公開の所長ブログ（早く読みたい記事を教えてください） | ${BRAND.ja.titleSuffix}`,
   description:
-    "木花のむら診療所（2027年10月1日開院予定）の所長ブログで、これから公開する記事の一覧です。早く読みたい記事のボタンを押してください。リクエストの多い記事は、公開を早めることがあります。",
+    "木花のむら診療所（2027年10月1日開所予定）の所長ブログで、これから公開する記事の一覧です。早く読みたい記事のボタンを押してください。リクエストの多い記事は、公開を早めることがあります。",
   alternates: {
     canonical: "/blog/upcoming",
   },

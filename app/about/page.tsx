@@ -5,9 +5,9 @@ import { DISEASES } from "../lib/diseases-data";
 import { DISEASE_GROUPS } from "./about-overview";
 
 export const metadata: Metadata = {
-  title: `診療所について（概要・主な病気・開院までの歩み・当院の想い） | ${BRAND.ja.titleSuffix}`,
+  title: `診療所について（概要・主な病気・開所までの歩み・当院の想い） | ${BRAND.ja.titleSuffix}`,
   description:
-    "木花のむら診療所（宮崎市熊野、2027年10月1日開院予定）の概要。内科・外科・小児科、CT・胃カメラ、駐車場32台、診察する主な病気と症状、木花に決まるまでの歩み、パーパス「医療を忘れて暮らせる明日」をご紹介します。",
+    "木花のむら診療所（宮崎市熊野、2027年10月1日開所予定）の概要。内科・外科・小児科、CT・胃カメラ、駐車場32台、診察する主な病気と症状、木花に決まるまでの歩み、パーパス「医療を忘れて暮らせる明日」をご紹介します。",
   alternates: {
     canonical: "/about",
   },

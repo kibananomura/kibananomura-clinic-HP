@@ -9,7 +9,7 @@ type LineButtonProps = {
 
 /**
  * LINE登録CTAボタン。LINEブランドカラー(#06C755)を使用。
- * 実際のLINE公式アカウントURLは開院準備時に href に設定する想定。
+ * 実際のLINE公式アカウントURLは開所準備時に href に設定する想定。
  */
 /**
  * ラベルを「本文」と「（括弧）」に分割し、それぞれ inline-block で囲う。
