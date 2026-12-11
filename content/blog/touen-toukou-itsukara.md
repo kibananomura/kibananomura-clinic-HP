@@ -50,6 +50,8 @@ sources:
 
 両方の条件を満たすのは、**日曜日から**。つまり、登園は週明けの月曜日からになります。2つの条件のうち、**遅いほうに合わせる**と覚えておくと迷いません。
 
+![月曜に熱が出て水曜に熱が下がった幼児のインフルエンザで、発症後5日と解熱後3日を数え、翌週の月曜から登園できることを示す図](/blog/figs/touen-toukou-itsukara-1.jpg "症状が出た日・熱が下がった日を「0日目」と数え、2つの条件のうち遅いほうに合わせます。この例では登園は週明けの月曜日からです。")
+
 ### 証明書や届けは、園や学校ごとに違います
 
 登園・登校のときに、医師が書く「治癒証明書」や、保護者が書く「登園届」が必要かどうかは、園や学校、地域によって違います。休み始めたときに、**何を出せばよいか**を先に確認しておくと、あとで慌てずにすみます。
@@ -95,6 +97,8 @@ For example, take a preschooler with influenza whose **fever started on Monday**
 - "3 days have passed since the fever went down": Wednesday is day 0, so day 3 is Saturday. They stay home until the end of Saturday
 
 Both conditions are met **from Sunday** — so they can go back to daycare on Monday. Remember to **go by whichever date comes later**, and you won't get confused.
+
+![Flu in a young child with fever starting Monday and going down Wednesday: count 5 days after onset and 3 days after the fever goes down; daycare resumes the next Monday](/blog/figs/touen-toukou-itsukara-1.jpg "Count the day symptoms start and the day the fever goes down as day 0, and go by whichever condition ends later. In this example, daycare resumes the following Monday.")
 
 ### Certificates and forms vary by daycare and school
 

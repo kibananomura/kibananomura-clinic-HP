@@ -256,4 +256,16 @@ export const DISEASE_FIGURES: Record<string, DiseaseFigure[]> = {
   "anal-fistula": [
     { section: "pathology", src: "/diseases/anal-fistula-1.jpg", alt: "お尻を横から見た断面で、肛門の内側から膿のたまりができ、皮膚の表面へ管がつながった痔ろうの図", caption: "痔ろうは肛門の周りに膿がたまり、管ができてしまう状態です。", altEn: "Side cross-section showing an abscess forming from inside the anus, with a tract (fistula) leading to an opening on the skin", captionEn: "An anal fistula is a tunnel that forms after pus collects near the anus." },
   ],
+  "croup": [
+    { section: "pathology", src: "/diseases/croup-1.jpg", alt: "赤ちゃんの横顔の断面で、喉頭が腫れて空気の通り道（気道）が狭くなる様子の図", caption: "喉頭から気管にかけて炎症が起こり、気道が狭くなります。", altEn: "Side cross-section of a baby's head and neck showing the larynx swollen and the airway narrowed", captionEn: "Inflammation from the larynx to the trachea narrows the airway." },
+  ],
+  "megaloblastic-anemia": [
+    { section: "pathology", src: "/diseases/megaloblastic-anemia-1.jpg", alt: "ビタミンB12・葉酸が不足すると、ふつうの赤血球より大きな赤血球が作られることを示す図", caption: "ビタミンB12・葉酸が不足すると、骨髄で作られる赤血球が異常に大きくなり、正常に機能しないまま壊れてしまうため貧血が起こります。", altEn: "When vitamin B12 or folate is lacking, red blood cells larger than normal are made", captionEn: "When vitamin B12 or folate is lacking, red blood cells made in the bone marrow become abnormally large and break down before working properly, causing anemia." },
+  ],
+  "ear-infection": [
+    { section: "pathology", src: "/diseases/ear-infection-1.jpg", alt: "耳の断面で、耳の入り口側の外耳、鼓膜、その奥の中耳（小さな骨3つ）の位置を示す図", caption: "耳の痛みは、鼓膜の内側の中耳の炎症か、耳の入り口側の外耳の炎症かで、原因も治療も異なります。", altEn: "Cross-section of the ear showing the outer ear canal, the eardrum, and the middle ear with three tiny bones behind it", captionEn: "Ear pain has different causes and treatments depending on whether the middle ear behind the eardrum or the outer ear canal is inflamed." },
+  ],
+  "bppv": [
+    { section: "pathology", src: "/diseases/bppv-1.jpg", alt: "内耳の小さな袋にある耳石がはがれて、三半規管の中に入り込む様子の図", caption: "内耳の耳石が本来の場所からはがれて三半規管に入り込むと、頭の位置を変えたときにめまいが起こります。", altEn: "Inner ear: ear crystals (otoliths) come loose from the small sac and drift into a semicircular canal", captionEn: "When ear crystals in the inner ear come loose and enter the semicircular canals, changing head position causes dizziness." },
+  ],
 };

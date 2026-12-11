@@ -776,7 +776,7 @@ export const generatedPosts: BlogPost[] = [
           "caption": "大腸カメラでは、大腸全体を直接見て確認します（模式図）。",
           "alt": "大腸と、大腸の内側を映す大腸カメラのモニターを示す模式図",
           "width": 1600,
-          "height": 900
+          "height": 1067
         },
         {
           "kind": "text",
@@ -868,7 +868,7 @@ export const generatedPosts: BlogPost[] = [
           "caption": "A colonoscopy lets the doctor look directly at the whole large intestine (schematic).",
           "alt": "Schematic diagram of the large intestine and a colonoscopy monitor showing its inner lining",
           "width": 1600,
-          "height": 900
+          "height": 1067
         },
         {
           "kind": "text",
@@ -1185,7 +1185,7 @@ export const generatedPosts: BlogPost[] = [
           "caption": "ポリープは、大腸の粘膜の一部が盛り上がったものです。",
           "alt": "大腸の粘膜の一部が小さくいぼのように盛り上がったポリープのイラスト",
           "width": 1600,
-          "height": 1067
+          "height": 900
         },
         {
           "kind": "text",
@@ -1273,7 +1273,7 @@ export const generatedPosts: BlogPost[] = [
           "caption": "A polyp is a raised bump on part of the lining of the large intestine.",
           "alt": "Illustration of a polyp: a small wart-like bump on the lining of the large intestine",
           "width": 1600,
-          "height": 1067
+          "height": 900
         },
         {
           "kind": "text",
@@ -1431,6 +1431,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "両方の条件を満たすのは、**日曜日から**。つまり、登園は週明けの月曜日からになります。2つの条件のうち、**遅いほうに合わせる**と覚えておくと迷いません。"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/touen-toukou-itsukara-1.jpg",
+          "caption": "症状が出た日・熱が下がった日を「0日目」と数え、2つの条件のうち遅いほうに合わせます。この例では登園は週明けの月曜日からです。",
+          "alt": "月曜に熱が出て水曜に熱が下がった幼児のインフルエンザで、発症後5日と解熱後3日を数え、翌週の月曜から登園できることを示す図",
+          "width": 1600,
+          "height": 900
+        },
+        {
           "kind": "text",
           "text": "### 証明書や届けは、園や学校ごとに違います"
         },
@@ -1509,6 +1517,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "Both conditions are met **from Sunday** — so they can go back to daycare on Monday. Remember to **go by whichever date comes later**, and you won't get confused."
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/touen-toukou-itsukara-1.jpg",
+          "caption": "Count the day symptoms start and the day the fever goes down as day 0, and go by whichever condition ends later. In this example, daycare resumes the following Monday.",
+          "alt": "Flu in a young child with fever starting Monday and going down Wednesday: count 5 days after onset and 3 days after the fever goes down; daycare resumes the next Monday",
+          "width": 1600,
+          "height": 900
         },
         {
           "kind": "text",
@@ -5499,7 +5515,7 @@ export const generatedPosts: BlogPost[] = [
           "caption": "喫煙、軽い炎症、年齢など、さまざまな要因で腫瘍マーカーは変動します。",
           "alt": "腫瘍マーカーが喫煙・炎症・年齢などで変動することの図",
           "width": 1600,
-          "height": 900
+          "height": 904
         },
         {
           "kind": "text",
@@ -5571,7 +5587,7 @@ export const generatedPosts: BlogPost[] = [
           "caption": "Tumor markers vary with many factors, such as smoking, mild inflammation and age.",
           "alt": "Diagram showing that tumor markers vary with smoking, inflammation and age",
           "width": 1600,
-          "height": 900
+          "height": 904
         },
         {
           "kind": "text",
@@ -6248,7 +6264,7 @@ export const generatedPosts: BlogPost[] = [
           "caption": "お薬はあくまで「今の体を守るためのサポート」。日々の食事や運動、睡眠といった生活習慣に手を入れていくことが根本的な治療になります。",
           "alt": "お薬は今の体を守るサポートで、食事・運動・睡眠などの生活習慣を整えることが土台になる関係の図",
           "width": 1600,
-          "height": 900
+          "height": 1067
         },
         {
           "kind": "text",
@@ -6320,7 +6336,7 @@ export const generatedPosts: BlogPost[] = [
           "caption": "Medicine is support to protect your body now; working on daily habits such as diet, exercise and sleep is the fundamental treatment.",
           "alt": "Diagram showing medicine as support and daily habits such as diet, exercise and sleep as the foundation",
           "width": 1600,
-          "height": 900
+          "height": 1067
         },
         {
           "kind": "text",
@@ -7217,7 +7233,7 @@ export const generatedPosts: BlogPost[] = [
           "caption": "トイレや洗面器に残ったものを、慌てずにスマホで一枚撮っておいてください。ただし、ただならぬ様子のときは写真より先に、迷わず119番です。",
           "alt": "血が出たら慌てずスマホで1枚撮ること、ただならぬ様子なら写真より先に119番であることを示す図",
           "width": 1600,
-          "height": 900
+          "height": 1067
         },
         {
           "kind": "text",
@@ -7293,7 +7309,7 @@ export const generatedPosts: BlogPost[] = [
           "caption": "Calmly take one photo with your phone of what is left in the toilet or basin. But if something is seriously wrong, call 119 right away before taking any photo.",
           "alt": "Diagram showing: if you notice blood, calmly take one photo with your phone, but call 119 first if something is seriously wrong",
           "width": 1600,
-          "height": 900
+          "height": 1067
         },
         {
           "kind": "text",
@@ -10155,7 +10171,7 @@ export const generatedPosts: BlogPost[] = [
           "caption": "抗ヒスタミン薬は鳴り続ける「警報ベル」を止める役、抗ロイコトリエン薬は腫れて狭くなった「空気の通り道」を広げる役です。得意な症状が違います。",
           "alt": "抗アレルギー薬の2つのタイプ、くしゃみ・サラサラ鼻水に強い「警報ベルを止める」タイプと、鼻づまりに強い「空気の通り道を広げる」タイプの図",
           "width": 1600,
-          "height": 900
+          "height": 1067
         },
         {
           "kind": "text",
@@ -10347,7 +10363,7 @@ export const generatedPosts: BlogPost[] = [
           "caption": "Antihistamines switch off the ringing alarm bell, while leukotriene blockers widen a swollen, narrowed airway. Each works best on different symptoms.",
           "alt": "Diagram of two types of allergy medicine: one that switches off the alarm bell for sneezing and runny nose, and one that widens the airway for a blocked nose",
           "width": 1600,
-          "height": 900
+          "height": 1067
         },
         {
           "kind": "text",
@@ -11096,7 +11112,7 @@ export const generatedPosts: BlogPost[] = [
           "caption": "上の血圧はポンプ、下の血圧は管。ホースの先のように細い血管がキュッと締まっていると、下の血圧は下がりにくくなります。",
           "alt": "上の血圧は心臓が血液を押し出すポンプの勢い、下の血圧は細い血管の締まり具合を表す、庭のホースにたとえた図",
           "width": 1600,
-          "height": 900
+          "height": 1067
         },
         {
           "kind": "text",
@@ -11188,7 +11204,7 @@ export const generatedPosts: BlogPost[] = [
           "caption": "The upper number is the pump, the lower number is the pipes. When small blood vessels are tight like the end of a hose, the lower number is hard to bring down.",
           "alt": "Diagram comparing blood pressure to a garden hose: the upper number is the pump, the lower number is the tightness of the small vessels",
           "width": 1600,
-          "height": 900
+          "height": 1067
         },
         {
           "kind": "text",
@@ -11950,7 +11966,7 @@ export const generatedPosts: BlogPost[] = [
           "caption": "メガネをかけると視界がくっきりするように、今の落ち着いた血圧は、多くの場合、薬が支えてくれているからです。",
           "alt": "メガネが見え方を整えるように、薬が血圧を支えているという例えの図",
           "width": 1600,
-          "height": 800
+          "height": 900
         },
         {
           "kind": "text",
@@ -12064,7 +12080,7 @@ export const generatedPosts: BlogPost[] = [
           "caption": "Just as glasses make things look clear, your currently stable blood pressure is in many cases being supported by medicine.",
           "alt": "Illustration comparing blood pressure medicine to glasses that keep vision clear",
           "width": 1600,
-          "height": 800
+          "height": 900
         },
         {
           "kind": "text",
@@ -17875,7 +17891,7 @@ export const generatedPosts: BlogPost[] = [
           "caption": "腸の壁は数日ごとに生まれ変わっています。壁そのものが入れ替わり続けているので、便が何年も張りついたままになるしくみはありません。",
           "alt": "大腸の粘膜は数日ごとに入れ替わるため、古い便が何年も腸の壁にこびりつくことはないことを示す図",
           "width": 1600,
-          "height": 900
+          "height": 1067
         },
         {
           "kind": "text",
@@ -17989,7 +18005,7 @@ export const generatedPosts: BlogPost[] = [
           "caption": "The gut wall renews itself every few days. Because the wall itself keeps being replaced, there is no way for stool to stay stuck to it for years.",
           "alt": "Diagram showing that the surface cells of the colon lining are renewed every few days, so old stool cannot stick to the wall for years",
           "width": 1600,
-          "height": 900
+          "height": 1067
         },
         {
           "kind": "text",
