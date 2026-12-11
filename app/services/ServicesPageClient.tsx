@@ -5,7 +5,7 @@ import FadeIn from "../components/FadeIn";
 import SectionHeading from "../components/SectionHeading";
 import { SoftBlob, Blossom } from "../components/Decor";
 import { useSite } from "../lib/site";
-import { SCHEDULE, WED_PM_INDEX } from "../lib/schedule";
+import { CONSULT_SCHEDULE, WED_PM_INDEX } from "../lib/schedule";
 import { PATIENT_LINK_PAGE } from "../lib/patient-links";
 import LineLink from "../components/LineLink";
 
@@ -328,13 +328,13 @@ export default function ServicesPageClient() {
 
                 <ScheduleRow
                   label={t.services.amLabel}
-                  slots={SCHEDULE.map((d) => d.am)}
+                  slots={CONSULT_SCHEDULE.map((d) => d.am)}
                   openLabel={t.services.legendOpen}
                   closedLabel={t.services.legendClosed}
                 />
                 <ScheduleRow
                   label={t.services.pmLabel}
-                  slots={SCHEDULE.map((d) => d.pm)}
+                  slots={CONSULT_SCHEDULE.map((d) => d.pm)}
                   highlightIndex={WED_PM_INDEX}
                   openLabel={t.services.legendOpen}
                   closedLabel={t.services.legendClosed}

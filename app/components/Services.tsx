@@ -5,7 +5,7 @@ import FadeIn from "./FadeIn";
 import SectionHeading from "./SectionHeading";
 import { SoftBlob, Blossom } from "./Decor";
 import { useSite } from "../lib/site";
-import { SCHEDULE } from "../lib/schedule";
+import { CONSULT_SCHEDULE } from "../lib/schedule";
 import { PATIENT_LINK_PAGE } from "../lib/patient-links";
 
 const DEPT_ICON_PROPS = {
@@ -117,7 +117,7 @@ export default function Services() {
         </div>
 
         <FadeIn delay={0.15} className="mt-6">
-          <div className="rounded-[1.75rem] bg-surface/90 p-5 shadow-card sm:p-7">
+          <div id="hours" className="rounded-[1.75rem] bg-surface/90 p-5 shadow-card sm:p-7">
             <h3 className="text-lg font-bold text-ink">
               {t.services.scheduleTitle}
             </h3>
@@ -138,13 +138,13 @@ export default function Services() {
 
                 <SchedulePeriodRow
                   label={t.services.amLabel}
-                  slots={SCHEDULE.map((d) => d.am)}
+                  slots={CONSULT_SCHEDULE.map((d) => d.am)}
                   openLabel={t.services.legendOpen}
                   closedLabel={t.services.legendClosed}
                 />
                 <SchedulePeriodRow
                   label={t.services.pmLabel}
-                  slots={SCHEDULE.map((d) => d.pm)}
+                  slots={CONSULT_SCHEDULE.map((d) => d.pm)}
                   openLabel={t.services.legendOpen}
                   closedLabel={t.services.legendClosed}
                 />

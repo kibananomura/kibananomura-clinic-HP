@@ -71,7 +71,7 @@ export default function AboutPageClient({ diseaseGroups }: { diseaseGroups: Abou
 
         {/* 開院までの歩み */}
         <div className="mx-auto mt-12 max-w-2xl">
-          <h2 className="text-lg font-bold text-ink sm:text-xl">{o.historyHeading}</h2>
+          <h2 id="story" className="text-lg font-bold text-ink sm:text-xl">{o.historyHeading}</h2>
           <div className="mt-4 space-y-4 text-[15px] leading-[1.9] text-ink/80">
             {o.history.map((p, i) => (
               <p key={i}>{p}</p>
@@ -108,7 +108,7 @@ export default function AboutPageClient({ diseaseGroups }: { diseaseGroups: Abou
         {/* なぜ（パーパスの意味） */}
         <FadeIn delay={0.1}>
           <div className="mx-auto mt-12 max-w-2xl">
-            <h2 className="text-lg font-bold text-ink sm:text-xl">{a.whyHeading}</h2>
+            <h2 id="philosophy" className="text-lg font-bold text-ink sm:text-xl">{a.whyHeading}</h2>
             <div className="mt-4 space-y-4 text-[15px] leading-[1.9] text-ink/80">
               {a.whyBody.map((p, i) => (
                 <p key={i}>{p}</p>

@@ -480,7 +480,7 @@ export default function CareersPageClient() {
 
         <FadeIn delay={0.26}>
           <div className="mx-auto mt-10 max-w-3xl rounded-3xl bg-surface/90 p-7 text-center shadow-card sm:p-10">
-            <h2 className="text-lg font-bold text-ink">{copy.applyHeading}</h2>
+            <h2 id="apply" className="text-lg font-bold text-ink">{copy.applyHeading}</h2>
             <p className="mt-3 text-sm leading-relaxed text-ink/75">
               {copy.applyBody}
             </p>

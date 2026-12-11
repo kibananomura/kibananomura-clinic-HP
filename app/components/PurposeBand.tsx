@@ -8,7 +8,7 @@ import { useSite } from "../lib/site";
 export default function PurposeBand() {
   const { t } = useSite();
   return (
-    <section className="bg-cream pt-12 sm:pt-16" aria-label={t.about.bandLabel}>
+    <section id="purpose" className="bg-cream pt-12 sm:pt-16" aria-label={t.about.bandLabel}>
       <FadeIn>
         <div className="container-page text-center">
           <p className="text-xs font-bold tracking-wide text-primary-dark">{t.about.bandLabel}</p>
