@@ -268,4 +268,7 @@ export const DISEASE_FIGURES: Record<string, DiseaseFigure[]> = {
   "bppv": [
     { section: "pathology", src: "/diseases/bppv-1.jpg", alt: "内耳の小さな袋にある耳石がはがれて、三半規管の中に入り込む様子の図", caption: "内耳の耳石が本来の場所からはがれて三半規管に入り込むと、頭の位置を変えたときにめまいが起こります。", altEn: "Inner ear: ear crystals (otoliths) come loose from the small sac and drift into a semicircular canal", captionEn: "When ear crystals in the inner ear come loose and enter the semicircular canals, changing head position causes dizziness." },
   ],
+  "sas": [
+    { section: "pathology", src: "/diseases/sas-1.jpg", alt: "起きているときと眠っているときの、のどの縦の断面を並べ、眠ると舌のつけ根が後ろへ下がって空気の通り道が細くなることを示す図", caption: "睡眠中に上気道（のど）が狭くなったり塞がったりすることで、無呼吸・低呼吸を繰り返します。", altEn: "Side-by-side cross-sections of the throat awake and asleep: during sleep the base of the tongue falls back and narrows the airway", captionEn: "During sleep, the upper airway (throat) narrows or closes, causing repeated pauses or shallow breathing." },
+  ],
 };

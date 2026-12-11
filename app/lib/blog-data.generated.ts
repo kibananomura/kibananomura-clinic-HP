@@ -17671,6 +17671,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "### 血液検査で分かること"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/usuge-koujousen-tetsu-1.jpg",
+          "caption": "血液検査では、甲状腺の働き、貧血の有無、体の鉄のたくわえ（フェリチン）などを調べることができます。",
+          "alt": "抜け毛の原因を調べるために、血液検査で甲状腺の働きと鉄を確認することを示す図",
+          "width": 1600,
+          "height": 900
+        },
+        {
           "kind": "text",
           "text": "血液検査では、甲状腺の働き（TSH・甲状腺ホルモン）、貧血の有無、体の鉄のたくわえ（フェリチン）などを調べることができます。原因が見つかれば、その病気を治すことで、髪の状態も落ち着いてくることがあります。"
         },
@@ -17791,6 +17799,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "### What a blood test can show"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/usuge-koujousen-tetsu-1.jpg",
+          "caption": "A blood test can check thyroid function, anemia, and the body's iron stores (ferritin).",
+          "alt": "A blood test checks thyroid function and iron levels to look for causes of hair loss",
+          "width": 1600,
+          "height": 900
         },
         {
           "kind": "text",

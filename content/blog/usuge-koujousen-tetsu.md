@@ -74,6 +74,8 @@ sources:
 
 ### 血液検査で分かること
 
+![抜け毛の原因を調べるために、血液検査で甲状腺の働きと鉄を確認することを示す図](/blog/figs/usuge-koujousen-tetsu-1.jpg "血液検査では、甲状腺の働き、貧血の有無、体の鉄のたくわえ（フェリチン）などを調べることができます。")
+
 血液検査では、甲状腺の働き（TSH・甲状腺ホルモン）、貧血の有無、体の鉄のたくわえ（フェリチン）などを調べることができます。原因が見つかれば、その病気を治すことで、髪の状態も落ち着いてくることがあります。
 
 薄毛の治療を始める前に、まずこうした原因がないかを確かめておくことが大切です。
@@ -144,6 +146,8 @@ That said, it hasn't been clearly shown that taking iron will bring your hair ba
 Pattern hair loss usually thins gradually at the hairline, the crown or the part. On the other hand, **if your hair has started falling out all over, suddenly, over the past few months, it's worth considering a cause inside the body.**
 
 ### What a blood test can show
+
+![A blood test checks thyroid function and iron levels to look for causes of hair loss](/blog/figs/usuge-koujousen-tetsu-1.jpg "A blood test can check thyroid function, anemia, and the body's iron stores (ferritin).")
 
 A blood test can check your thyroid function (TSH and thyroid hormone), whether you're anemic, and your iron stores (ferritin). If a cause is found, treating that condition can help your hair settle down too.
 
