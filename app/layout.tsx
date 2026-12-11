@@ -5,6 +5,7 @@ import "./globals.css";
 import SiteShell from "./components/SiteShell";
 import ClinicJsonLd from "./components/ClinicJsonLd";
 import GoogleAnalytics from "./components/GoogleAnalytics";
+import ScrollToHash from "./components/ScrollToHash";
 import { BRAND } from "./lib/brand";
 import { BASE_URL, SITE_SEO } from "./lib/seo";
 
@@ -66,6 +67,7 @@ export default function RootLayout({
       <body>
         <ClinicJsonLd />
         <GoogleAnalytics />
+        <ScrollToHash />
         <SiteShell>{children}</SiteShell>
         <Analytics />
       </body>
