@@ -314,7 +314,7 @@ export default function ServicesPageClient() {
 
             <div className="mt-5 overflow-x-auto">
               <div className="overflow-hidden rounded-2xl border border-accent">
-                <div className="grid grid-cols-[38px_repeat(6,minmax(0,1fr))] bg-accent text-center text-xs font-bold sm:grid-cols-[64px_repeat(6,1fr)] sm:text-sm">
+                <div className="grid grid-cols-[38px_repeat(5,minmax(0,1fr))] bg-accent text-center text-xs font-bold sm:grid-cols-[64px_repeat(5,1fr)] sm:text-sm">
                   <div className="py-2.5" aria-hidden="true" />
                   {t.services.days.map((day, i) => (
                     <div
@@ -425,7 +425,7 @@ function ScheduleRow({
   closedLabel: string;
 }) {
   return (
-    <div className="grid grid-cols-[38px_repeat(6,minmax(0,1fr))] border-t border-accent text-center sm:grid-cols-[64px_repeat(6,1fr)]">
+    <div className="grid grid-cols-[38px_repeat(5,minmax(0,1fr))] border-t border-accent text-center sm:grid-cols-[64px_repeat(5,1fr)]">
       <div className="flex items-center justify-center bg-accent/40 py-3 text-xs font-bold text-ink">
         {label}
       </div>
