@@ -293,6 +293,7 @@ export const CAREER_POSITIONS: CareerPosition[] = [
           "心電図・ホルター心電図（解析は外注）の検査（正確な電極の装着、回収、異常波形の初期トリアージ）",
           "血管が出にくい方の末梢静脈路確保（ルートキープ）",
           "一次救命処置（BLS）・アナフィラキシーの初期対応",
+          "SNS・動画での情報発信（写真や短い動画の撮影・編集、Instagram・YouTubeなどへの投稿）。開所までの準備の様子や健康の情報を、地域の方に一緒に届けていただける方を歓迎します",
         ],
         note:
           "※ こうした手技・経験を生かして「外来処置の中心として活躍したい」「特定の専門分野を伸ばしたい」という方からのご応募を、心よりお待ちしています。しばらく離れている手技も、サポートしますので、お気軽にご相談ください。",
@@ -340,6 +341,7 @@ export const CAREER_POSITIONS: CareerPosition[] = [
           "ECG and Holter ECG tests (analysis outsourced): accurate electrode placement, collection, initial triage of abnormal waveforms",
           "Peripheral IV access in patients with difficult veins",
           "Basic life support (BLS) and initial response to anaphylaxis",
+          "Sharing information on social media and video (taking and editing photos and short videos, posting to Instagram, YouTube and similar). We welcome people who would like to help share our preparations and health information with the local community",
         ],
         note:
           "* We warmly welcome applications from people who want to use these skills to be at the center of outpatient procedures, or to grow in a particular specialty. If it has been a while since you last performed a procedure, we'll support you — please feel free to ask.",
