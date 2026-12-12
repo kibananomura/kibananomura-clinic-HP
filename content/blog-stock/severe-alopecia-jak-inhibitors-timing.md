@@ -1,6 +1,6 @@
 ---
 date: 2027.01.01
-cover: /blog/kibana-landscape.jpg
+cover: /blog/severe-alopecia-jak-inhibitors-timing.jpg
 category_ja: 健康・予防の話
 category_en: Health and prevention
 subcategory_ja: 髪・皮膚
