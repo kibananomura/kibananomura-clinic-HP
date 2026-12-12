@@ -15485,6 +15485,13 @@ export const generatedPosts: BlogPost[] = [
         "ja": "抜け毛が増えたのは、年齢のせい？　髪の前に、体のサインを見てみませんか",
         "en": "More hair in the drain — is it just age? Before treating your hair, check what your body is telling you"
       }
+    ],
+    "upcoming": [
+      {
+        "slug": "female-hair-loss-systemic-signs",
+        "ja": "女性の薄毛は「髪だけの問題」じゃない？——生理や貧血との、意外な関係",
+        "en": "Is women's hair thinning just about hair? — The surprising links to periods and anemia"
+      }
     ]
   },
   {
@@ -17861,6 +17868,18 @@ export const generatedPosts: BlogPost[] = [
         "slug": "tumor-marker-checkup",
         "ja": "健診のオプションで「腫瘍マーカー」が高かった方へ",
         "en": "If your optional tumor marker test came back high"
+      }
+    ],
+    "upcoming": [
+      {
+        "slug": "hair-loss-2-3-months-ago",
+        "ja": "急に抜け毛が増えたら、思い出してほしいのは「2〜3か月前」のこと",
+        "en": "If your hair suddenly starts falling out, think back two to three months"
+      },
+      {
+        "slug": "female-hair-loss-collection-tips",
+        "ja": "「最近、髪が減った気がする」——その直感は、たいてい正しい",
+        "en": "\"I feel like my hair is thinning\" — that instinct is usually right"
       }
     ]
   },
@@ -23591,6 +23610,146 @@ export const generatedUpcoming: UpcomingPost[] = [
       "title": "A \"phlegm medicine\" for a runny nose? — It's for healing and clearing, not just stopping",
       "excerpt": "\"This one loosens phlegm,\" says the pharmacist. But it's your nose that's running.",
       "subcategory": "Lungs, breathing and allergies"
+    }
+  },
+  {
+    "slug": "alopecia-areata-stress-myth",
+    "date": "2026.12.26",
+    "ja": {
+      "title": "円形脱毛症は「ストレスのせい」？——自分を責めなくていい理由",
+      "excerpt": "「ストレスをためこんだ自分のせいだ」。そう思いこんでいませんか。",
+      "subcategory": "髪・皮膚"
+    },
+    "en": {
+      "title": "Is alopecia areata caused by stress? — Why you don't need to blame yourself",
+      "excerpt": "\"It's my fault for letting stress build up.\" Is that what you've been telling yourself?",
+      "subcategory": "Hair & skin"
+    }
+  },
+  {
+    "slug": "hair-loss-2-3-months-ago",
+    "date": "2026.12.27",
+    "ja": {
+      "title": "急に抜け毛が増えたら、思い出してほしいのは「2〜3か月前」のこと",
+      "excerpt": "排水口の髪の量にどきっとしたら、カレンダーを2〜3か月さかのぼってみてください。",
+      "subcategory": "髪・皮膚"
+    },
+    "en": {
+      "title": "If your hair suddenly starts falling out, think back two to three months",
+      "excerpt": "If the hair in the drain gives you a jolt, flip your calendar back two or three months.",
+      "subcategory": "Hair & skin"
+    }
+  },
+  {
+    "slug": "circular-hair-loss-differential",
+    "date": "2026.12.28",
+    "ja": {
+      "title": "丸く髪が抜けたら、円形脱毛症？——ほかの病気がかくれていることもあります",
+      "excerpt": "「10円ハゲ」と決めつけて、家にある塗り薬を使う前に。",
+      "subcategory": "髪・皮膚"
+    },
+    "en": {
+      "title": "A round bald patch means alopecia areata? — Sometimes another condition is hiding",
+      "excerpt": "Before you decide it's \"just a bald spot\" and reach for a cream at home.",
+      "subcategory": "Hair & skin"
+    }
+  },
+  {
+    "slug": "female-hair-loss-collection-tips",
+    "date": "2026.12.29",
+    "ja": {
+      "title": "「最近、髪が減った気がする」——その直感は、たいてい正しい",
+      "excerpt": "「気のせいですよ」と言われても、自分の髪のことは自分がいちばん知っています。",
+      "subcategory": "髪・皮膚"
+    },
+    "en": {
+      "title": "\"I feel like my hair is thinning\" — that instinct is usually right",
+      "excerpt": "Even if someone says \"it's your imagination,\" no one knows your hair better than you.",
+      "subcategory": "Hair & skin"
+    }
+  },
+  {
+    "slug": "female-hair-loss-systemic-signs",
+    "date": "2026.12.30",
+    "ja": {
+      "title": "女性の薄毛は「髪だけの問題」じゃない？——生理や貧血との、意外な関係",
+      "excerpt": "育毛剤を変えても変わらない。そんなときは、髪ではなく体の声を聞いてみませんか。",
+      "subcategory": "髪・皮膚"
+    },
+    "en": {
+      "title": "Is women's hair thinning just about hair? — The surprising links to periods and anemia",
+      "excerpt": "Switching hair tonics isn't helping? Maybe it's time to listen to your body instead of your hair.",
+      "subcategory": "Hair & skin"
+    }
+  },
+  {
+    "slug": "hair-transplant-medical-rules",
+    "date": "2026.12.31",
+    "ja": {
+      "title": "植毛や美容医療を考える前に——知っておきたい「医学のルール」",
+      "excerpt": "植毛の広告に、つい目がとまる。その気持ち、よく分かります。",
+      "subcategory": "髪・皮膚"
+    },
+    "en": {
+      "title": "Before you consider a hair transplant — the \"medical rules\" worth knowing",
+      "excerpt": "Hair transplant ads catch your eye. I understand that feeling well.",
+      "subcategory": "Hair & skin"
+    }
+  },
+  {
+    "slug": "severe-alopecia-jak-inhibitors-timing",
+    "date": "2027.01.01",
+    "ja": {
+      "title": "円形脱毛症の治療は、大きく進んでいます——新しい飲み薬と「相談のタイミング」",
+      "excerpt": "「どうせ治らない」とあきらめる前に、知ってほしい新しい選択肢があります。",
+      "subcategory": "髪・皮膚"
+    },
+    "en": {
+      "title": "Treatment for alopecia areata has come a long way — new oral medicines and when to seek help",
+      "excerpt": "Before you give up thinking \"it'll never get better,\" there's a new option you should know about.",
+      "subcategory": "Hair & skin"
+    }
+  },
+  {
+    "slug": "pediatric-alopecia-parents-guide",
+    "date": "2027.01.02",
+    "ja": {
+      "title": "子どもが円形脱毛症になったら——親御さんに知っておいてほしい「言葉かけ」と治療のこと",
+      "excerpt": "わが子の髪が抜けているのに気づいた夜。いちばん眠れないのは、親御さんかもしれません。",
+      "subcategory": "子どもの健康"
+    },
+    "en": {
+      "title": "When your child has alopecia areata — what parents should know about words, support and treatment",
+      "excerpt": "The night you notice your child's hair falling out, the one who can't sleep may be you.",
+      "subcategory": "Children's health"
+    }
+  },
+  {
+    "slug": "drug-induced-hair-loss",
+    "date": "2027.01.03",
+    "ja": {
+      "title": "その抜け毛、飲みはじめたお薬の影響かも？——自分でやめてはいけない理由",
+      "excerpt": "抜け毛が増えた時期と、新しいお薬を始めた時期。3か月ずらして見比べてみてください。",
+      "subcategory": "髪・皮膚"
+    },
+    "en": {
+      "title": "Could your hair loss be from a medicine you started? — Why you shouldn't stop it on your own",
+      "excerpt": "Compare when your hair loss increased with when you started a new medicine — but shift the timeline by three months.",
+      "subcategory": "Hair & skin"
+    }
+  },
+  {
+    "slug": "hair-loss-mental-health-support",
+    "date": "2027.01.04",
+    "ja": {
+      "title": "「抜け毛くらいで病院なんて」と思っていませんか——心の負担を軽くするためにできること",
+      "excerpt": "たかが髪、と言われても。毎朝の鏡がつらいのは、あなただけではありません。",
+      "subcategory": "髪・皮膚"
+    },
+    "en": {
+      "title": "\"Going to the doctor over hair loss?\" — What you can do to ease the emotional burden",
+      "excerpt": "\"It's only hair,\" they say. But you're not the only one who dreads the mirror each morning.",
+      "subcategory": "Hair & skin"
     }
   }
 ];

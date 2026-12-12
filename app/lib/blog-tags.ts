@@ -112,6 +112,18 @@ export const BLOG_TAGS: Record<string, BlogTags> = {
   "tumor-marker-checkup": { ja: ["腫瘍マーカー", "健診"], en: ["Tumor markers", "Health checkup"] },
   "usuge-koujousen-tetsu": { ja: ["抜け毛", "甲状腺", "貧血"], en: ["Hair loss", "Thyroid", "Anemia"] },
 
+  // 髪・皮膚
+  "alopecia-areata-stress-myth": { ja: ["円形脱毛症", "抜け毛", "ストレス"], en: ["Alopecia areata", "Hair loss", "Stress"] },
+  "hair-loss-2-3-months-ago": { ja: ["抜け毛", "休止期脱毛症", "産後の抜け毛"], en: ["Hair loss", "Telogen effluvium", "Hair loss after childbirth"] },
+  "circular-hair-loss-differential": { ja: ["円形脱毛症", "抜毛症", "梅毒", "頭皮の病気"], en: ["Alopecia areata", "Trichotillomania", "Syphilis", "Scalp conditions"] },
+  "female-hair-loss-collection-tips": { ja: ["女性の薄毛", "抜け毛", "受診のコツ"], en: ["Female hair thinning", "Hair loss", "Tips for your visit"] },
+  "female-hair-loss-systemic-signs": { ja: ["女性の薄毛", "多のう胞性卵巣症候群", "鉄不足", "甲状腺"], en: ["Female hair thinning", "PCOS", "Iron deficiency", "Thyroid"] },
+  "hair-transplant-medical-rules": { ja: ["薄毛", "AGA", "植毛"], en: ["Hair thinning", "AGA", "Hair transplant"] },
+  "severe-alopecia-jak-inhibitors-timing": { ja: ["円形脱毛症", "JAK阻害薬", "新しい治療"], en: ["Alopecia areata", "JAK inhibitors", "New treatments"] },
+  "pediatric-alopecia-parents-guide": { ja: ["子どもの円形脱毛症", "円形脱毛症", "学校"], en: ["Alopecia areata in children", "Alopecia areata", "School"] },
+  "drug-induced-hair-loss": { ja: ["抜け毛", "薬の副作用", "休止期脱毛症"], en: ["Hair loss", "Medicine side effects", "Telogen effluvium"] },
+  "hair-loss-mental-health-support": { ja: ["抜け毛", "薄毛の悩み", "ウィッグ", "心のケア"], en: ["Hair loss", "Worries about thinning hair", "Wigs", "Emotional care"] },
+
   // 睡眠・休養
   "me-kata-kubi-reset": { ja: ["目の疲れ", "肩こり", "首のこり"], en: ["Eye strain", "Stiff shoulders", "Neck stiffness"] },
   "suimin-kaifukukan": { ja: ["睡眠", "疲れ"], en: ["Sleep", "Fatigue"] },
