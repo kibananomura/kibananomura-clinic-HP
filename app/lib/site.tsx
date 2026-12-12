@@ -861,7 +861,7 @@ const ja: SiteDict = {
         body: [
           "近年、WordPressなどPHPで動くホームページの弱点を突いた改ざんや情報漏えいが多く報告されています。当診療所のホームページは、PHPやWordPressを使わず、Next.jsという仕組みで作り、Vercel社（米国）のサーバーから配信しています。PHPやWordPressの弱点を狙った攻撃の影響は受けない構成です。",
           "・ホームページとの通信は、すべて暗号化（HTTPS）しています。",
-          "・このホームページには、会員登録やお問い合わせフォームなど、お名前・ご住所・電話番号・保険の情報などを登録していただく機能はありません。お問い合わせは、お電話・LINE公式アカウント・メールでお受けしています。",
+          "・このホームページには、会員登録やお問い合わせフォームなど、お名前・ご住所・電話番号・保険の情報などを登録していただく機能はありません。お問い合わせは、LINE公式アカウント・メールでお受けしています（電話番号は開所前に決まり次第お知らせします）。",
           "・電子カルテなど、診療の情報を扱うシステムは、このホームページとはつながっていません。",
           "・インターネット上の安全に「絶対」はないため、使っている仕組みを最新の状態に保ち、見直しを続けます。",
         ],
@@ -1848,7 +1848,7 @@ const en: SiteDict = {
         body: [
           "In recent years, many cases of website defacement and data leaks exploiting weaknesses in websites that run on PHP, such as WordPress, have been reported. Our website does not use PHP or WordPress: it is built with Next.js and served from the servers of Vercel (United States), so it is not affected by attacks that target weaknesses in PHP or WordPress.",
           "• All communication with this website is encrypted (HTTPS).",
-          "• This website has no feature, such as member registration or an inquiry form, for registering your name, address, phone number or insurance details. We accept inquiries by phone, via our official LINE account and by email.",
+          "• This website has no feature, such as member registration or an inquiry form, for registering your name, address, phone number or insurance details. We accept inquiries via our official LINE account and by email (our phone number will be announced as soon as it is set, before opening).",
           "• Systems that handle medical information, such as electronic medical records, are not connected to this website.",
           "• As nothing on the internet is ever absolutely safe, we keep the systems we use up to date and continue to review them.",
         ],
