@@ -1,6 +1,6 @@
 import { BRAND } from "../lib/brand";
 import { BASE_URL, SITE_SEO } from "../lib/seo";
-import { SCHEDULE } from "../lib/schedule";
+import { CONSULT_SCHEDULE } from "../lib/schedule";
 import { FACEBOOK_URL, INSTAGRAM_URL, LINE_URL, YOUTUBE_URL } from "../lib/site-config";
 
 const DAY_OF_WEEK = [
@@ -17,7 +17,8 @@ const DAY_OF_WEEK = [
  * 午前・午後の間（昼休み）は一旦closedとして分割表現する。
  */
 function buildOpeningHoursSpecification() {
-  return SCHEDULE.flatMap((day, index) => {
+  // 診療時間（受付終了の15分後まで）を出す。受付時間は本文の注記で案内（2026-12-13）
+  return CONSULT_SCHEDULE.flatMap((day, index) => {
     const dayOfWeek = DAY_OF_WEEK[index];
     const specs: Array<{
       "@type": "OpeningHoursSpecification";
