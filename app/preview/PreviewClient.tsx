@@ -260,7 +260,11 @@ function PreviewFeedback() {
   );
 }
 
+// メニューの中身。所長ブログは主画面に置かず、ここからたどる（受付・問診を主役にする。2026-12-13 Muse案）
+const MENU = ["初めての方へ", "診療案内", "症状から探す", "病気について調べる", "診療時間", "所長ブログ", "よくある質問", "アクセス", "採用情報"];
+
 function Preview() {
+  const [menu, setMenu] = useState(false);
   return (
     <div className="min-h-screen bg-cream pb-20 text-ink sm:pb-0">
       <div className="bg-ink py-1.5 text-center text-[11px] font-bold text-white">見本（開所後のイメージ）・写真や日付は仮です</div>
@@ -280,7 +284,31 @@ function Preview() {
             <svg viewBox="0 0 24 24" className="h-5 w-5" {...ICON}><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2" /></svg>
             <span className="hidden lg:ml-2 lg:inline">0985-XX-XXXX</span>
           </a>
+          <button
+            type="button"
+            onClick={() => setMenu((m) => !m)}
+            aria-expanded={menu}
+            className="flex h-10 flex-col items-center justify-center rounded-xl px-1 text-primary-dark"
+          >
+            <svg viewBox="0 0 24 24" className="h-6 w-6" {...ICON}>
+              <path d={menu ? "M6 6l12 12M18 6L6 18" : "M4 7h16M4 12h16M4 17h16"} />
+            </svg>
+            <span className="text-[9px] font-bold leading-none">メニュー</span>
+          </button>
         </div>
+        {menu && (
+          <nav className="border-t border-ink/5 bg-white">
+            <ul className="mx-auto grid max-w-6xl grid-cols-2 gap-2 px-4 py-4 sm:grid-cols-3 lg:grid-cols-5">
+              {MENU.map((m) => (
+                <li key={m}>
+                  <a onClick={() => setMenu(false)} className="flex items-center justify-between rounded-xl bg-[#f4f8f5] px-4 py-3 text-sm font-bold text-primary-dark">
+                    {m} <span aria-hidden>›</span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </nav>
+        )}
       </header>
 
       {/* 最初の画面：写真＋一言＋受付状況＋主ボタン1つ */}
