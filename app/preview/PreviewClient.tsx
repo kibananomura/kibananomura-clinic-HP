@@ -131,6 +131,13 @@ function Calendar() {
 
 function Hours() {
   const dot = <span className="text-lg text-primary">●</span>;
+  // 今日の列に色を付ける（月=0〜金=4、土日=5）。まゆみ泌尿器科内科クリニックの「今日」の列を参考に
+  const [today, setToday] = useState(-1);
+  useEffect(() => {
+    const g = new Date().getDay();
+    setToday(g === 0 || g === 6 ? 5 : g - 1);
+  }, []);
+  const td = (i: number) => (i === today ? "bg-primary/10" : "");
   return (
     <div>
       <h3 className="text-base font-bold text-primary-dark">診療時間</h3>
@@ -138,21 +145,26 @@ function Hours() {
         <thead>
           <tr className="text-xs text-ink/50">
             <th />
-            {["月", "火", "水", "木", "金", "土日"].map((w) => <th key={w} className="py-1">{w}</th>)}
+            {["月", "火", "水", "木", "金", "土日"].map((w, i) => (
+              <th key={w} className={`py-1 align-bottom ${i === today ? "rounded-t-lg bg-primary/10 text-primary-dark" : ""}`}>
+                {i === today && <span className="mx-auto mb-0.5 block w-fit rounded-full bg-primary px-1.5 text-[9px] leading-4 text-white">今日</span>}
+                {w}
+              </th>
+            ))}
           </tr>
         </thead>
         <tbody>
           <tr className="border-t border-ink/10">
             <th className="py-2 text-left text-xs leading-tight">午前<br /><span className="font-normal">8:30〜12:30</span></th>
-            {[0, 1, 2, 3, 4].map((i) => <td key={i}>{dot}</td>)}
-            <td className="text-xs font-bold text-[#f08c2e]">※</td>
+            {[0, 1, 2, 3, 4].map((i) => <td key={i} className={td(i)}>{dot}</td>)}
+            <td className={`text-xs font-bold text-[#f08c2e] ${td(5)}`}>※</td>
           </tr>
           <tr className="border-t border-ink/10">
             <th className="py-2 text-left text-xs leading-tight">午後<br /><span className="font-normal">15:00〜18:30</span></th>
-            {[0, 1].map((i) => <td key={i}>{dot}</td>)}
-            <td className="text-lg text-[#f08c2e]">▲</td>
-            {[3, 4].map((i) => <td key={i}>{dot}</td>)}
-            <td className="text-xs font-bold text-[#f08c2e]">※</td>
+            {[0, 1].map((i) => <td key={i} className={td(i)}>{dot}</td>)}
+            <td className={`text-lg text-[#f08c2e] ${td(2)}`}>▲</td>
+            {[3, 4].map((i) => <td key={i} className={td(i)}>{dot}</td>)}
+            <td className={`text-xs font-bold text-[#f08c2e] ${td(5)}`}>※</td>
           </tr>
         </tbody>
       </table>
@@ -186,11 +198,20 @@ function Preview() {
 
       {/* 最初の画面：写真＋一言＋受付状況＋主ボタン1つ */}
       <section className="relative">
-        <img src="/blog/kibana-landscape.jpg" alt="" className="h-56 w-full object-cover sm:h-[340px]" />
-        <div className="absolute inset-0 bg-gradient-to-t from-black/45 via-black/5 to-transparent" />
-        <p className="absolute bottom-5 left-4 right-4 mx-auto max-w-6xl text-2xl font-bold leading-snug text-white drop-shadow sm:text-4xl">
-          何科か迷ったら、<br />まず相談を。
-        </p>
+        <img src="/blog/kibana-landscape.jpg" alt="" className="h-72 w-full object-cover sm:h-[380px]" />
+        <div className="absolute inset-0 bg-gradient-to-t from-black/55 via-black/10 to-transparent" />
+        <div className="absolute bottom-7 left-4 right-4 mx-auto max-w-6xl">
+          <p className="text-2xl font-bold leading-snug text-white drop-shadow sm:text-4xl">
+            何科か迷ったら、<br />まず相談を。
+          </p>
+          <div className="mt-3 flex gap-2">
+            {[["土日も", "けが外来"], ["CT・", "内視鏡"], ["駐車場", "あり"]].map(([a, b]) => (
+              <span key={b} className="flex h-[68px] w-[68px] flex-col items-center justify-center rounded-full border-2 border-white/80 bg-white/90 text-[11px] font-bold leading-tight text-primary-dark sm:h-20 sm:w-20 sm:text-xs">
+                {a}<br />{b}
+              </span>
+            ))}
+          </div>
+        </div>
       </section>
 
       <div className="mx-auto max-w-6xl px-4">
@@ -212,9 +233,20 @@ function Preview() {
             <div className="mt-3 grid grid-cols-2 gap-3 sm:grid-cols-3">
               {TILES.map((t) => <Tile key={t.label} {...t} />)}
             </div>
-            <a className="mt-3 flex items-center justify-between rounded-2xl bg-[#fff1e6] px-4 py-3 text-sm font-bold text-[#a0521a]">
-              熱・せきのある方は来所前にお知らせください <span aria-hidden>›</span>
-            </a>
+            <div className="mt-3 grid gap-3">
+              {[
+                { t: "熱・せきのある方", s: "来所前にWeb問診でお知らせください", c: "bg-[#f08c2e] text-white", sub: "text-white/85" },
+                { t: "はじめての方へ", s: "受付からお会計までの流れ", c: "border-2 border-primary/30 bg-white text-primary-dark", sub: "text-ink/60" },
+              ].map((q) => (
+                <a key={q.t} className={`flex items-center gap-3 rounded-2xl px-5 py-4 shadow-soft ${q.c}`}>
+                  <span className="min-w-0">
+                    <b className="block text-base">{q.t}</b>
+                    <span className={`block text-xs ${q.sub}`}>{q.s}</span>
+                  </span>
+                  <span className="ml-auto text-xl" aria-hidden>›</span>
+                </a>
+              ))}
+            </div>
           </section>
 
           {/* PCでは受付時間とカレンダーを並べる。スマホは下に */}
