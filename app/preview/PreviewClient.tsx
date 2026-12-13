@@ -176,6 +176,78 @@ function Hours() {
   );
 }
 
+/* ---------- 見本へのアンケート（3問・押すだけ。自由記述はLINEで） ---------- */
+const QS: { k: "found" | "amount" | "want"; q: string; opts: [string, string | boolean][] }[] = [
+  { k: "found", q: "受付のボタンは、すぐ見つかりましたか？", opts: [["はい", true], ["いいえ", false]] },
+  { k: "amount", q: "文字の量はどうでしたか？", opts: [["ちょうどいい", "just"], ["多い", "many"], ["少ない", "few"]] },
+  {
+    k: "want",
+    q: "いちばん知りたい情報はどれですか？",
+    opts: [["今の受付状況", "status"], ["診療時間・カレンダー", "hours"], ["症状から探す", "symptoms"], ["アクセス", "access"], ["その他", "other"]],
+  },
+];
+const FB_KEY = "kibana-preview-feedback";
+
+function PreviewFeedback() {
+  const [a, setA] = useState<Record<string, string | boolean>>({});
+  const [done, setDone] = useState(false);
+  useEffect(() => setDone(localStorage.getItem(FB_KEY) === "1"), []);
+  const ready = QS.every((q) => q.k in a);
+  const send = () => {
+    const device = window.matchMedia("(min-width: 1024px)").matches ? "pc" : "mobile";
+    fetch("/api/preview-feedback", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ found: a.found, amount: a.amount, want: a.want, device }),
+    }).catch(() => {});
+    localStorage.setItem(FB_KEY, "1");
+    setDone(true);
+  };
+  return (
+    <section className="mt-8 rounded-[1.75rem] bg-white p-5 shadow-card sm:p-7">
+      <h2 className="text-center text-base font-bold text-primary-dark">この見本、どうでしたか？</h2>
+      {done ? (
+        <p className="mt-3 text-center text-sm leading-relaxed text-ink/70">
+          ありがとうございます。開所後のホームページづくりに生かします。
+          <br />
+          ほかにお気づきのことは <Link href="/line" className="font-bold text-primary underline">公式LINE</Link> でお聞かせください。
+        </p>
+      ) : (
+        <>
+          <p className="mt-1 text-center text-xs text-ink/55">押すだけの3問です（お名前などは記録しません）</p>
+          <div className="mt-4 grid gap-5 lg:grid-cols-3">
+            {QS.map((q, i) => (
+              <div key={q.k}>
+                <p className="text-sm font-bold">{i + 1}. {q.q}</p>
+                <div className="mt-2 flex flex-wrap gap-2">
+                  {q.opts.map(([label, v]) => (
+                    <button
+                      key={label}
+                      type="button"
+                      onClick={() => setA((o) => ({ ...o, [q.k]: v }))}
+                      className={`rounded-full border-2 px-4 py-2 text-sm font-bold ${a[q.k] === v ? "border-primary bg-primary text-white" : "border-primary/25 bg-white text-primary-dark"}`}
+                    >
+                      {label}
+                    </button>
+                  ))}
+                </div>
+              </div>
+            ))}
+          </div>
+          <button
+            type="button"
+            disabled={!ready}
+            onClick={send}
+            className="mx-auto mt-5 block w-full max-w-xs rounded-full bg-primary py-3 font-bold text-white disabled:opacity-40"
+          >
+            送る
+          </button>
+        </>
+      )}
+    </section>
+  );
+}
+
 function Preview() {
   return (
     <div className="min-h-screen bg-cream pb-20 text-ink sm:pb-0">
@@ -282,11 +354,8 @@ function Preview() {
           </a>
         </section>
 
-        <p className="mt-8 pb-10 text-center text-xs text-ink/50">
-          これは開所後のホームページの見本です。分かりにくいところやご意見は、
-          <Link href="/line" className="font-bold text-primary underline">公式LINE</Link>
-          でお聞かせください。
-        </p>
+        <PreviewFeedback />
+        <p className="mt-6 pb-10 text-center text-xs text-ink/50">これは開所後のホームページの見本です。写真や日付は仮です。</p>
       </div>
 
       {/* スマホの下の固定ボタン：3つだけ */}
