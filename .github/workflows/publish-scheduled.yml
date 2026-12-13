@@ -41,3 +41,8 @@ jobs:
           git add content/blog content/blog-stock
           git commit -m "院長ブログの予約公開: $(echo "${{ steps.move.outputs.moved }}" | tr '\n' ' ')"
           git push
+      - name: 公開が済んだら検索エンジンへ知らせる（IndexNow）
+        if: steps.move.outputs.moved != ''
+        env:
+          MOVED: ${{ steps.move.outputs.moved }}
+        run: node scripts/indexnow-after-deploy.mjs $MOVED

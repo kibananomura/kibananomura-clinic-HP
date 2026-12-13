@@ -47,7 +47,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const blogRoutes: MetadataRoute.Sitemap = generatedPosts.map((post) => ({
     url: `${BASE_URL}/blog/${post.slug}`,
-    lastModified: new Date(post.date.replace(/\./g, "-")),
+    // 書き直した記事は updated の日付を出す（Google に直したことを伝える）
+    lastModified: new Date((post.updated ?? post.date).replace(/\./g, "-")),
   }));
 
   const selfPayRoutes: MetadataRoute.Sitemap = SELFPAY_ITEMS.map((entry) => ({
