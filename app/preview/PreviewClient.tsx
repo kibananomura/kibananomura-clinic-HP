@@ -88,7 +88,8 @@ function Tile({ label, d }: { label: string; d: string }) {
   );
 }
 
-// 2027年11月（1日は月曜）。土日のけが外来・祝日・一部休診は見本
+// 2027年11月（1日は月曜）。土日のけが外来・祝日・一部休診は見本。
+// けが外来は所長が対応できる土日だけ。毎週あるように見える書き方（「土日も けが外来」など）はしない（2026-12-13 所長）
 const CAL = Array.from({ length: 30 }, (_, i) => {
   const d = i + 1;
   const dow = i % 7; // 0=月
@@ -125,7 +126,7 @@ function Calendar() {
         ))}
       </div>
       <p className="mt-2 flex flex-wrap gap-x-3 gap-y-1 text-[11px] text-ink/60">
-        <span><i className="mr-1 inline-block h-2.5 w-2.5 rounded-sm bg-[#f08c2e]" />土日のけが外来 17:30〜18:30</span>
+        <span><i className="mr-1 inline-block h-2.5 w-2.5 rounded-sm bg-[#f08c2e]" />けが外来の日（土日の一部）17:30〜18:30</span>
         <span><i className="mr-1 inline-block h-2.5 w-2.5 rounded-sm bg-[#ffe7dc]" />休診</span>
       </p>
     </div>
@@ -171,7 +172,7 @@ function Hours() {
           </tr>
         </tbody>
       </table>
-      <p className="mt-2 text-[11px] leading-relaxed text-ink/60">▲ 水曜は16:00〜19:30　※ 土日はけが外来の日のみ　受付は終了の15分前まで　祝日休診</p>
+      <p className="mt-2 text-[11px] leading-relaxed text-ink/60">▲ 水曜は16:00〜19:30　※ 土日はカレンダーのけが外来の日だけ　受付は終了の15分前まで　祝日休診</p>
     </div>
   );
 }
@@ -280,7 +281,7 @@ function Preview() {
             何科か迷ったら、<br />まず相談を。
           </p>
           <div className="mt-3 flex gap-2">
-            {[["土日も", "けが外来"], ["CT・", "内視鏡"], ["駐車場", "あり"]].map(([a, b]) => (
+            {[["CT・", "内視鏡"], ["駐車場", "あり"], ["隣に", "調剤薬局"]].map(([a, b]) => (
               <span key={b} className="flex h-[68px] w-[68px] flex-col items-center justify-center rounded-full border-2 border-white/80 bg-white/90 text-[11px] font-bold leading-tight text-primary-dark sm:h-20 sm:w-20 sm:text-xs">
                 {a}<br />{b}
               </span>
