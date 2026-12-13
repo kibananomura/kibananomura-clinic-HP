@@ -1,5 +1,6 @@
 "use client";
 
+import BlogLineCta from "../../components/BlogLineCta";
 import Link from "next/link";
 import Image from "next/image";
 import { notFound, useParams } from "next/navigation";
@@ -292,7 +293,9 @@ export default function BlogArticle({ relatedDiseases = [] }: { relatedDiseases?
             </div>
           )}
 
-          <BlogFeedback slug={post.slug} className="mt-12" />
+          <BlogLineCta lang={lang === "en" ? "en" : "ja"} className="mt-12" />
+
+          <BlogFeedback slug={post.slug} className="mt-8" />
 
           <SnsFollowLinks className="mt-6" />
 

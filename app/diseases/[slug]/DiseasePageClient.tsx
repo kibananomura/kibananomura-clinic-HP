@@ -251,7 +251,7 @@ export default function DiseasePageClient({
           <FadeIn delay={0.16} className="mt-8 rounded-[1.75rem] bg-surface/90 p-7 text-center shadow-card">
             <p className="text-sm font-bold text-primary-dark">{t.register.heading}</p>
             <p className="mt-2 text-sm leading-relaxed text-ink/70">{t.register.body}</p>
-            <LineLink className="mt-5 inline-flex items-center gap-2 whitespace-nowrap rounded-full bg-primary px-7 py-3.5 font-bold text-white shadow-soft transition-transform hover:scale-105 hover:bg-primary-dark">
+            <LineLink place="disease" className="mt-5 inline-flex items-center gap-2 whitespace-nowrap rounded-full bg-primary px-7 py-3.5 font-bold text-white shadow-soft transition-transform hover:scale-105 hover:bg-primary-dark">
               {t.register.button}
               <span aria-hidden="true">→</span>
             </LineLink>

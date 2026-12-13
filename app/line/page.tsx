@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { BRAND } from "../lib/brand";
 import LineLink from "../components/LineLink";
+import LineQr from "../components/LineQr";
 
 // Instagram のプロフィールに line.me のリンクを直接入れられないため（2026-12-13）、
 // プロフィールからはこのページへ案内し、ここから公式LINEの友だち追加へ進んでもらう。
@@ -30,9 +31,10 @@ export default function LinePage() {
           <p className="mt-4 text-[15px] leading-relaxed text-ink/75">
             下のボタンから友だち追加できます。お知らせは必要なときだけお届けします。
           </p>
-          <LineLink className="mt-6 inline-flex items-center justify-center rounded-full bg-[#06C755] px-8 py-4 text-lg font-bold text-white shadow-card transition-transform hover:scale-[1.03]">
+          <LineLink place="line_page" className="mt-6 inline-flex items-center justify-center rounded-full bg-[#06C755] px-8 py-4 text-lg font-bold text-white shadow-card transition-transform hover:scale-[1.03]">
             LINEで友だち追加する
           </LineLink>
+          <LineQr caption="パソコンでご覧の方は、スマホのLINEでこのQRコードを読み取ってください" className="mt-6 text-ink/70" />
           <ul className="mt-10 grid gap-4 text-left">
             {BENEFITS.map((b) => (
               <li key={b.title} className="rounded-[1.5rem] bg-surface/90 p-5 shadow-card">

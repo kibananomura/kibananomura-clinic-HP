@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
+import { trackLineClick } from "../lib/line-track";
 import { useSite } from "../lib/site";
 import { BRAND } from "../lib/brand";
 import LanguageToggle from "./LanguageToggle";
@@ -85,7 +86,8 @@ export default function Header() {
           ))}
           <LanguageToggle className="shrink-0" />
           <Link
-            href="/#register"
+            href="/line"
+            onClick={() => trackLineClick("header_to_line")}
             className="shrink-0 whitespace-nowrap rounded-full bg-primary px-4 py-2.5 text-[13px] font-bold text-white shadow-soft transition-transform hover:scale-105 hover:bg-primary-dark min-[1680px]:px-5 min-[1680px]:text-sm"
           >
             {t.headerCta}
@@ -144,8 +146,11 @@ export default function Header() {
             </Link>
           ))}
           <Link
-            href="/#register"
-            onClick={() => setOpen(false)}
+            href="/line"
+            onClick={() => {
+              trackLineClick("menu_to_line");
+              setOpen(false);
+            }}
             className="mt-2 rounded-full bg-primary px-5 py-3 text-center text-base font-bold text-white"
           >
             {t.headerCta}

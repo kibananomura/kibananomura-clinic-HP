@@ -2,6 +2,7 @@
 
 import FadeIn from "./FadeIn";
 import LineButton from "./LineButton";
+import LineQr from "./LineQr";
 import { useSite } from "../lib/site";
 
 export default function RegisterCTA() {
@@ -26,8 +27,9 @@ export default function RegisterCTA() {
             {t.register.body}
           </p>
 
-          <div className="mt-9 flex justify-center">
-            <LineButton label={t.register.button} size="lg" className="!bg-line shadow-xl" />
+          <div className="mt-9 flex flex-wrap items-center justify-center gap-8">
+            <LineButton label={t.register.button} size="lg" className="!bg-line shadow-xl" place="register" />
+            <LineQr caption={t.register.qrCaption} className="text-white/85" />
           </div>
 
           <p className="mt-5 text-xs text-white/70">{t.register.note}</p>

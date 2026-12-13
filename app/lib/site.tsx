@@ -196,6 +196,7 @@ export interface SiteDict {
     heading: string;
     body: string;
     button: string;
+    qrCaption: string;
     note: string;
   };
   footer: {
@@ -790,6 +791,7 @@ const ja: SiteDict = {
     heading: "開所情報を、いち早くお届けします",
     body: "2027年10月1日の開所に向けて、準備状況・内覧会情報・予約開始のお知らせを、LINE公式アカウントでご連絡します。",
     button: "LINE で登録する",
+    qrCaption: "パソコンの方はスマホのLINEで読み取り",
     note: "※ 現在は建設準備中のため、ご予約の受付は開所前に開始いたします。",
   },
   footer: {
@@ -1762,6 +1764,7 @@ const en: SiteDict = {
     heading: "Be the first to hear our opening news",
     body: "Ahead of our October 2027 opening, we'll share construction updates, open-house information and booking start dates via our official LINE account.",
     button: "Register on LINE",
+    qrCaption: "On a computer? Scan with LINE on your phone",
     note: "* As we are still under construction, booking will begin before we open.",
   },
   footer: {

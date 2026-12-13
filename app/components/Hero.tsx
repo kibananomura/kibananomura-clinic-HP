@@ -120,7 +120,7 @@ export default function Hero() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.3 }}
           >
-            <LineButton label={t.hero.ctaLine} size="lg" />
+            <LineButton label={t.hero.ctaLine} size="lg" place="hero" />
             <button
               type="button"
               onClick={() => setOpenGuide((v) => !v)}
