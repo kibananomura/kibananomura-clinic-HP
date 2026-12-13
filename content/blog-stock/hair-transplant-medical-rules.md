@@ -37,6 +37,8 @@ sources:
 
 ### 植えた毛は残り、周りの毛は薄くなる
 
+![後頭部の毛を薄くなった場所に移す様子、植えた毛だけが島のように残る様子、まず自分の脱毛のタイプを知る順番を並べた3コマの図](/blog/figs/hair-transplant-medical-rules-1.jpg "植毛は薄毛の進行を止める治療ではありません。植えた毛の周りの毛は薄くなり続けることがあるため、まず自分の脱毛のタイプを知ることが大切です。")
+
 男性の薄毛（AGA）は、男性ホルモンの影響で、生え際や頭のてっぺんの毛が少しずつ細く、短くなっていく病気です。年齢とともに進んでいく性質があります。
 
 一方、後頭部の毛は、この影響を受けにくい性質をもっています。植毛では、この後頭部の毛を移すので、植えた毛は長く残りやすいのです。
@@ -97,6 +99,8 @@ Hair transplantation using your own hair (surgery that moves hair from places li
 But a transplant is not a treatment that stops hair loss from progressing. **If you have only a transplant and no treatment to slow progression, the original hair around the transplanted hair may keep thinning.**
 
 ### Transplanted hair stays; surrounding hair thins
+
+![Three panels: moving hair from the back of the head, transplanted hair remaining like an island as surrounding hair thins, and the steps starting with diagnosing your type of hair loss.](/blog/figs/hair-transplant-medical-rules-1.jpg "A transplant does not stop hair loss from progressing; the hair around it may keep thinning. Knowing your type of hair loss comes first.")
 
 Male pattern hair loss (AGA) is a condition in which, under the influence of male hormones, hair at the hairline and crown gradually becomes finer and shorter. It tends to progress with age.
 

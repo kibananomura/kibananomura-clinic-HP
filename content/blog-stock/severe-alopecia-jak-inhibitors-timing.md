@@ -39,6 +39,8 @@ sources:
 
 ### どんな薬なのか
 
+![新しい飲み薬が攻撃の指令を伝える道すじをおさえるしくみ、使える方の条件、長く放っておくと毛を生み出す工場が小さく縮むこともある様子を並べた3コマの図](/blog/figs/severe-alopecia-jak-inhibitors-timing-1.jpg "新しい飲み薬は、免疫の攻撃の指令を伝える道すじをおさえて、毛根への炎症を静めます。使える方には条件があり、長く放っておくと効きにくくなることもあります。")
+
 円形脱毛症は、免疫が毛根を攻撃してしまう病気です（[円形脱毛症とストレスの話](/blog/alopecia-areata-stress-myth)もご覧ください）。
 
 JAK阻害薬は、この攻撃の「指令」を細胞の中で伝える道すじをおさえることで、毛根への炎症を静める飲み薬です。現在、日本では2種類が使われていて、そのうち1種類は12歳以上のお子さんにも使えます。
@@ -103,6 +105,8 @@ The Japanese Dermatological Association's alopecia areata guidelines, revised in
 They're not a cure-all that works for everyone, though. And **when you seek help can affect the outcome**.
 
 ### What kind of medicine is it?
+
+![Three panels: an oral medicine blocking the attack signal pathway inside a cell, who it is for (half or more of scalp hair lost, no regrowth for about six months), and hair follicles shrinking when hair loss lasts a very long time.](/blog/figs/severe-alopecia-jak-inhibitors-timing-1.jpg "The new oral medicine blocks the pathway that relays the immune attack signal, calming inflammation around hair roots. There are conditions for use, and leaving hair loss too long can make it less effective.")
 
 Alopecia areata is a condition in which the immune system attacks the hair roots (see also [alopecia areata and stress](/blog/alopecia-areata-stress-myth)).
 

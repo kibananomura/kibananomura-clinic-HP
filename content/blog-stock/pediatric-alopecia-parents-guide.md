@@ -41,6 +41,8 @@ sources:
 
 ### 子どもは、大人の表情をよく見ている
 
+![やりたいことを続けていく日常を支える親子、声のかけ方の例、学校への伝え方を並べた3コマの図](/blog/figs/pediatric-alopecia-parents-guide-1.jpg "子どもが円形脱毛症になったら、やりたいことを続けていく日常を支えることが大切です。学校には、うつる病気ではないこと、本人のせいではないことを伝えます。")
+
 子ども自身は、意外とけろっとしていることも少なくありません。ところが、まわりの大人が深刻な顔をしたり、何度も頭をのぞきこんだりすると、子どもは「これは隠さなければいけないことなんだ」と受け取ります。
 
 髪のことで、友だちと遊ぶのをためらったり、学校に行きづらくなったりすることもあります。
@@ -110,6 +112,8 @@ If adults panic — "This is terrible, we have to hide it" — a child may feel 
 Treatment options are also broader than before. Please don't carry this alone; talk to your doctor about anything.
 
 ### Children watch adults' faces closely
+
+![Three panels: a parent supporting a child's everyday life, examples of supportive words, and telling the school with a doctor's letter.](/blog/figs/pediatric-alopecia-parents-guide-1.jpg "When a child has alopecia areata, supporting everyday life matters most. Tell the school it is not contagious and not the child's fault.")
 
 Children themselves are often surprisingly unbothered. But when the adults around them look grave or keep checking their scalp, children take it to mean "this is something I must hide."
 

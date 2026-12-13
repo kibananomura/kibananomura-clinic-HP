@@ -47,6 +47,8 @@ sources:
 
 ### 受診のときに役立つ、少し意外な方法
 
+![分け目が全体的に少しずつ薄くなる様子、同じ条件で洗ったときの抜け毛を集める様子、日付ごとに袋に入れて並べる様子を並べた3コマの図](/blog/figs/female-hair-loss-collection-tips-1.jpg "同じ条件で髪を洗ったときの抜け毛を、日付ごとに集めて持っていくと、量の増減がひと目で分かり、受診のときに役立ちます。")
+
 とはいえ、診察室では「なんとなく減った気がする」を、うまく言葉にしにくいものです。そこで、皮膚科で勧められることがある方法を紹介します。
 
 **同じ条件で髪を洗ったときの抜け毛を、日付ごとに集めて持っていく**、という方法です。
@@ -105,6 +107,8 @@ In fact, a study of women who had experienced hair shedding for more than six mo
 You see yourself in the mirror and wash your hair every day. That makes you the "earliest observer" — the person most able to notice subtle changes.
 
 ### A slightly surprising tip for your appointment
+
+![Three panels: a widening part, collecting shed hair when washing under the same conditions, and dated bags lined up to compare.](/blog/figs/female-hair-loss-collection-tips-1.jpg "Collecting the hair shed when washing under the same conditions, dated day by day, makes increases and decreases easy to see at your appointment.")
 
 Still, "I feel like it's thinning" can be hard to put into words in the exam room. Here's a method some dermatologists recommend:
 

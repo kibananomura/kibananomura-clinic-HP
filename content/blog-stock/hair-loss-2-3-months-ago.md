@@ -37,6 +37,8 @@ sources:
 
 ### 髪には「季節」がある
 
+![髪の成長期・退行期・休止期・抜け落ちるまでの流れを、地肌の断面図で並べた4コマの図](/blog/figs/hair-loss-2-3-months-ago-1.jpg "髪は成長期・退行期・休止期をくり返します。休止期は2〜3か月ほど続くため、体の負担から少し遅れて、まとめて抜けることがあります。")
+
 髪の毛は、1本1本が次のような流れをくり返しています。
 
 - **成長期**：毛がぐんぐん伸びる時期。数年続きます
@@ -103,6 +105,8 @@ When hair loss suddenly increases evenly across the whole scalp, **the cause is 
 This type of hair loss is called telogen effluvium. And while hair is coming out in handfuls, **a new hair is often already growing deep in the root**.
 
 ### Hair has "seasons"
+
+![Four cross-section panels showing the growth, transition and resting phases of hair, and a hair falling out as a new one begins.](/blog/figs/hair-loss-2-3-months-ago-1.jpg "Hair cycles through growth, transition and resting phases. Because the resting phase lasts about two to three months, shedding can come a while after strain on the body.")
 
 Each hair repeats a cycle:
 

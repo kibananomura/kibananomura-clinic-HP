@@ -41,6 +41,8 @@ sources:
 
 ### 見分けたい病気
 
+![丸く髪が抜ける病気として、梅毒・かびや細菌の感染症・こう原病・抜毛症・はんこん性脱毛症・髪の結び方による脱毛を、頭のてっぺんの模式図で並べた6コマの図](/blog/figs/circular-hair-loss-differential-1.jpg "丸く髪が抜けても、原因はいろいろです。梅毒や感染症、抜毛症、毛根が壊れる病気などもあり、一度は皮膚科で診断を受けることが大切です。")
+
 **① 梅毒による脱毛**
 
 梅毒は、性行為などでうつる感染症です。日本では、ここ10年ほどで報告がとても増えています。病気が進むと、頭の毛が「虫に食われたように」まだらに抜けることがあります。
@@ -108,6 +110,8 @@ A round patch of hair loss can have **many different causes**: infections, other
 That's why it's important to **get a proper diagnosis from a dermatologist at least once**.
 
 ### Conditions to rule out
+
+![Six schematic top-of-head panels: syphilis, fungal or bacterial infection, connective tissue disease, trichotillomania, scarring alopecia, and hair loss from tight hairstyles.](/blog/figs/circular-hair-loss-differential-1.jpg "A round patch of hair loss can have many causes, including syphilis, infections, hair pulling and conditions that destroy the root. A dermatologist's diagnosis matters.")
 
 **1. Hair loss from syphilis**
 

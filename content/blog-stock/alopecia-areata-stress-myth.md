@@ -39,6 +39,8 @@ sources:
 
 ### 免疫の「勘ちがい」で起きる
 
+![免疫が見張り役として働く様子、毛根を敵と勘ちがいして炎症が起きる様子、毛を生み出す工場は残っている様子を並べた3コマの図](/blog/figs/alopecia-areata-stress-myth-1.jpg "円形脱毛症は、免疫が毛根をまちがえて攻撃して炎症を起こす病気です。毛を生み出す工場そのものは、多くの場合壊れていません。")
+
 免疫は、ウイルスや細菌から体を守る見張り役です。ところが円形脱毛症では、この見張り役が、伸びている途中の毛の根もと（毛球部）を「敵」と勘ちがいして、炎症を起こします。
 
 炎症を受けた毛は、成長を止めて抜けてしまいます。ただ、多くの場合、毛を生み出す「工場」そのものは壊れていません。炎症がおさまれば、また毛が生えてくる力が残っています。
@@ -102,6 +104,8 @@ The real cause of alopecia areata is **the immune system, which is supposed to p
 Stress is **only one possible trigger**. This is not a disease that happens because you are mentally weak.
 
 ### A "misunderstanding" by the immune system
+
+![Three panels: the immune system guarding the body, mistakenly attacking a hair root and causing inflammation, and the hair-making factory remaining intact.](/blog/figs/alopecia-areata-stress-myth-1.jpg "Alopecia areata happens when the immune system mistakenly attacks hair roots. In most cases, the factory that makes hair is not destroyed.")
 
 The immune system is the body's guard against viruses and bacteria. In alopecia areata, this guard mistakes the root of growing hairs (the hair bulb) for an enemy and causes inflammation there.
 

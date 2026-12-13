@@ -35,6 +35,8 @@ sources:
 
 ### 飲みはじめて「すぐ」ではなく「約3か月後」
 
+![新しいお薬を飲みはじめて2〜4か月ほどたって抜け毛が増えるしくみ、自分で薬をやめてはいけないこと、安全に相談するための3つのステップを並べた3コマの図](/blog/figs/drug-induced-hair-loss-1.jpg "お薬による抜け毛は、飲みはじめてすぐではなく、2〜4か月ほどたって増えることがあります。持病のお薬は自分の判断でやめず、医師に相談してください。")
+
 お薬による抜け毛のいちばんの特徴は、**飲みはじめてすぐではなく、2〜4か月ほどたってから、抜け毛が増えてくる**ことです。
 
 髪は、伸びる時期・休む時期・抜ける時期をくり返しています。お薬の影響で、多くの毛がいっせいに「休む時期」に入り、その時期が2〜3か月続いたあとで、まとめて抜けるのです（くわしくは[2〜3か月前を思い出す話](/blog/hair-loss-2-3-months-ago)へ）。
@@ -100,6 +102,8 @@ Some people make the connection — "Could it be that medicine?" — and become 
 But **even if hair loss bothers you, suddenly stopping medicine for a chronic condition on your own is very dangerous**. Always talk to a doctor first.
 
 ### Not "right away," but "about three months later"
+
+![Three panels: hair loss increasing two to four months after starting a new medicine as hairs enter the resting phase, not stopping medicine on your own, and three steps for getting advice safely.](/blog/figs/drug-induced-hair-loss-1.jpg "Medicine-related hair loss often increases two to four months after starting, not right away. Never stop medicine for a chronic condition on your own; talk to a doctor.")
 
 The defining feature of medicine-related hair loss is that **it increases not right after starting, but about two to four months later**.
 

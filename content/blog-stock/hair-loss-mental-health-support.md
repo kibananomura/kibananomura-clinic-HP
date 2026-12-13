@@ -50,6 +50,8 @@ sources:
 
 ### 受診すると、何が変わるのか
 
+![受診で今の状態を知ること、原因と道すじが分かること、生活を守る方法を一緒に考えること、ひとりではないと知ることを並べた4コマの図](/blog/figs/hair-loss-mental-health-support-1.jpg "受診すると、拡大鏡で今の状態を知り、原因とこれからの道すじが分かります。ウィッグや帽子で生活を守る方法や、同じ悩みをもつ人とのつながりも、心の負担を軽くします。")
+
 「すぐに髪を生やすのは難しいなら、行っても意味がないのでは」と思うかもしれません。でも、受診には、髪を生やすこと以外にも大切な意味があります。
 
 **① 今の状態を、目で見て知ることができる**
@@ -113,6 +115,8 @@ Hair is seen by others every day and expresses who you are, how young and how we
 This isn't because you're weak. It's a natural reaction that can happen to anyone.
 
 ### What changes when you see a doctor?
+
+![Four panels: examining the scalp with a magnifier, seeing the cause and the road ahead, protecting daily life with a wig or hat, and knowing you are not alone.](/blog/figs/hair-loss-mental-health-support-1.jpg "A visit lets you see your current state with a magnifier and learn the cause and road ahead. Wigs, hats and people with the same worries can ease the burden.")
 
 You may think, "If it's hard to regrow my hair right away, what's the point of going?" But a visit offers important things besides regrowing hair.
 

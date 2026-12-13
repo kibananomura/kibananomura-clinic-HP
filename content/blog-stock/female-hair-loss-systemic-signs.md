@@ -43,6 +43,8 @@ sources:
 
 ### かくれていることがある、3つの原因
 
+![女性の薄毛のうしろにかくれていることがある、多のう胞性卵巣症候群・鉄不足・甲状腺の病気の3つを並べた図](/blog/figs/female-hair-loss-systemic-signs-1.jpg "女性の薄毛では、多のう胞性卵巣症候群、生理が重いことによる鉄不足、甲状腺の病気など、体の中の原因がかくれていることがあります。")
+
 **① 多のう胞性卵巣症候群（PCOS）**
 
 卵巣の中で、排卵の準備がうまく進まなくなる病気です。若い女性に比較的よく見られます。女性の体にも少しある男性ホルモンが、やや多めになることがあり、それが髪に影響します。
@@ -114,6 +116,8 @@ Male pattern hair loss (AGA) is mainly driven by male hormones and progresses fr
 Women's thinning, by contrast, affects the crown and part, thinning the whole area gradually, and **often has several overlapping causes rather than a single one**. Besides constitution and age, the following internal changes may play a role.
 
 ### Three causes that may be hiding
+
+![Three panels: polycystic ovary syndrome (uterus and ovaries), low iron stores (ferritin), and the thyroid gland in the front of the neck around the windpipe.](/blog/figs/female-hair-loss-systemic-signs-1.jpg "Women's hair thinning can hide internal causes: polycystic ovary syndrome, iron deficiency from heavy periods, or thyroid disease.")
 
 **1. Polycystic ovary syndrome (PCOS)**
 
