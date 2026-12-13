@@ -216,7 +216,9 @@ function PreviewFeedback() {
     setDone(true);
   };
   return (
-    <section className="mt-8 rounded-[1.75rem] bg-white p-5 shadow-card sm:p-7">
+    // 囲いは緑の太い枠＋「お願い」の札＋薄い黄色（2026-12-13 所長決定。黄色と黒のしまは不安に見えるので使わない）
+    <section className="relative mt-10 rounded-[1.75rem] border-[3px] border-primary bg-[#fffbe6] p-5 pt-7 shadow-card sm:p-7 sm:pt-8">
+      <span className="absolute -top-3.5 left-1/2 -translate-x-1/2 rounded-full bg-primary px-4 py-1 text-xs font-bold text-white shadow-soft">お願い</span>
       <h2 className="text-center text-base font-bold text-primary-dark">この見本、どうでしたか？</h2>
       {done ? (
         <p className="mt-3 text-center text-sm leading-relaxed text-ink/70">
