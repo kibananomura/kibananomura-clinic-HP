@@ -1,0 +1,271 @@
+"use client";
+/* eslint-disable @next/next/no-img-element */
+
+import { useEffect, useState } from "react";
+import Link from "next/link";
+
+/**
+ * 開所後のトップページの見本（/preview）。公式LINEの友だちだけが合言葉で開ける「先行公開」。
+ * 見本なので中身は秘密ではない（合言葉は特別感のため。公開リポジトリに照合用の記号だけ置く）。
+ * スマホは「写真＋一言＋今の受付状況＋主ボタン1つ＋絵のタイル」だけにして、文字を減らす（2026-12-13 所長：midoricho.jp のスマホを参考に）。
+ * 数字・日付・ボタンは仮。開所前に本番のトップへ作り替える。
+ */
+const HASH = "3a3837a6f281876e6b98426b3e86ed18e89350a8305b4595c8deab3fddddb90d";
+const KEY = "kibana-preview-ok";
+
+async function sha256(text: string) {
+  const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(text));
+  return Array.from(new Uint8Array(buf)).map((b) => b.toString(16).padStart(2, "0")).join("");
+}
+
+export default function PreviewClient() {
+  const [ok, setOk] = useState<boolean | null>(null);
+  const [code, setCode] = useState("");
+  const [err, setErr] = useState(false);
+  useEffect(() => setOk(localStorage.getItem(KEY) === "1"), []);
+  if (ok === null) return <div className="min-h-screen bg-cream" />;
+  if (!ok)
+    return (
+      <main className="flex min-h-screen items-center justify-center bg-cream px-6">
+        <form
+          className="w-full max-w-sm rounded-[1.75rem] bg-white p-7 text-center shadow-card"
+          onSubmit={async (e) => {
+            e.preventDefault();
+            const h = await sha256(`kibana-preview:${code.trim().toLowerCase()}`);
+            if (h === HASH) {
+              localStorage.setItem(KEY, "1");
+              setOk(true);
+            } else setErr(true);
+          }}
+        >
+          <img src="/logo-emblem.png" alt="" className="mx-auto h-14 w-auto" />
+          <h1 className="mt-3 text-lg font-bold text-ink">開所後のホームページを先行公開中</h1>
+          <p className="mt-2 text-sm leading-relaxed text-ink/70">公式LINEでお知らせした合言葉を入れてください。</p>
+          <input
+            value={code}
+            onChange={(e) => {
+              setCode(e.target.value);
+              setErr(false);
+            }}
+            className="mt-5 w-full rounded-full border border-ink/15 px-5 py-3 text-center text-base"
+            placeholder="合言葉"
+            autoComplete="off"
+          />
+          {err && <p className="mt-2 text-xs font-bold text-[#b34a1a]">合言葉がちがうようです</p>}
+          <button className="mt-4 w-full rounded-full bg-primary py-3 font-bold text-white">見る</button>
+          <p className="mt-5 text-xs text-ink/50">
+            合言葉は <Link href="/line" className="font-bold text-primary underline">公式LINE</Link> の友だちにお届けしています
+          </p>
+        </form>
+      </main>
+    );
+  return <Preview />;
+}
+
+/* ---------- ここから見本 ---------- */
+
+const ICON = { fill: "none", stroke: "currentColor", strokeWidth: 1.6, strokeLinecap: "round" as const, strokeLinejoin: "round" as const };
+const TILES: { label: string; d: string }[] = [
+  { label: "熱・せき", d: "M14 14.5V5a2 2 0 10-4 0v9.5a4 4 0 104 0zM12 9v7" },
+  { label: "おなか", d: "M12 21a8 8 0 01-8-8c0-4 3-6 5-6h6c2 0 5 2 5 6a8 8 0 01-8 8zM12 12v2" },
+  { label: "けが・やけど", d: "M5 15l10-10 4 4-10 10H5v-4zM12 8l4 4" },
+  { label: "子ども", d: "M12 10a3 3 0 100-6 3 3 0 000 6zM7 21v-4a5 5 0 0110 0v4M10 7h.01M14 7h.01" },
+  { label: "健診の結果", d: "M7 3h10v18H7zM10 8h4M10 12h4M10 16h2" },
+  { label: "何科か迷う", d: "M9 9a3 3 0 115 2c-1 1-2 1.5-2 3M12 18h.01M12 22a10 10 0 100-20 10 10 0 000 20z" },
+];
+
+function Tile({ label, d }: { label: string; d: string }) {
+  return (
+    <a className="flex flex-col items-center justify-center gap-2 rounded-2xl border-2 border-primary/25 bg-white py-5 text-primary-dark">
+      <svg viewBox="0 0 24 24" className="h-10 w-10" {...ICON}>
+        <path d={d} />
+      </svg>
+      <span className="text-sm font-bold">{label}</span>
+    </a>
+  );
+}
+
+// 2027年11月（1日は月曜）。土日のけが外来・祝日・一部休診は見本
+const CAL = Array.from({ length: 30 }, (_, i) => {
+  const d = i + 1;
+  const dow = i % 7; // 0=月
+  if (d === 3 || d === 23) return { d, k: "h", s: "休診" };
+  if (d === 13 || d === 27) return { d, k: "sp", s: "けが" };
+  if (dow >= 5) return { d, k: "c", s: "" };
+  if (d === 26) return { d, k: "hf", s: "午後休" };
+  return { d, k: "n", s: "" };
+});
+const CAL_CLS: Record<string, string> = {
+  n: "bg-[#f4f8f5] text-ink",
+  c: "bg-[#f1f1f1] text-ink/35",
+  h: "bg-[#ffe7dc] text-[#b34a1a]",
+  sp: "bg-[#f08c2e] text-white",
+  hf: "bg-[#fff4e5] text-[#8a4b00]",
+};
+
+function Calendar() {
+  return (
+    <div>
+      <div className="flex items-baseline justify-between">
+        <h3 className="text-base font-bold text-primary-dark">診療カレンダー</h3>
+        <span className="text-xs font-bold text-ink/60">‹ 2027年11月 ›</span>
+      </div>
+      <div className="mt-3 grid grid-cols-7 gap-1 text-center text-[11px]">
+        {["月", "火", "水", "木", "金", "土", "日"].map((w, i) => (
+          <div key={w} className={`font-bold ${i === 5 ? "text-[#2f6fb5]" : i === 6 ? "text-[#c0392b]" : "text-ink/50"}`}>{w}</div>
+        ))}
+        {CAL.map((c) => (
+          <div key={c.d} className={`min-h-[42px] rounded-lg px-0.5 py-1 leading-tight ${CAL_CLS[c.k]} ${c.d === 18 ? "outline outline-2 outline-primary" : ""}`}>
+            <b className="block text-[13px]">{c.d}</b>
+            <span className="text-[9px] font-bold">{c.s}</span>
+          </div>
+        ))}
+      </div>
+      <p className="mt-2 flex flex-wrap gap-x-3 gap-y-1 text-[11px] text-ink/60">
+        <span><i className="mr-1 inline-block h-2.5 w-2.5 rounded-sm bg-[#f08c2e]" />土日のけが外来 17:30〜18:30</span>
+        <span><i className="mr-1 inline-block h-2.5 w-2.5 rounded-sm bg-[#ffe7dc]" />休診</span>
+      </p>
+    </div>
+  );
+}
+
+function Hours() {
+  const dot = <span className="text-lg text-primary">●</span>;
+  return (
+    <div>
+      <h3 className="text-base font-bold text-primary-dark">診療時間</h3>
+      <table className="mt-3 w-full text-center text-sm">
+        <thead>
+          <tr className="text-xs text-ink/50">
+            <th />
+            {["月", "火", "水", "木", "金", "土日"].map((w) => <th key={w} className="py-1">{w}</th>)}
+          </tr>
+        </thead>
+        <tbody>
+          <tr className="border-t border-ink/10">
+            <th className="py-2 text-left text-xs leading-tight">午前<br /><span className="font-normal">8:30〜12:30</span></th>
+            {[0, 1, 2, 3, 4].map((i) => <td key={i}>{dot}</td>)}
+            <td className="text-xs font-bold text-[#f08c2e]">※</td>
+          </tr>
+          <tr className="border-t border-ink/10">
+            <th className="py-2 text-left text-xs leading-tight">午後<br /><span className="font-normal">15:00〜18:30</span></th>
+            {[0, 1].map((i) => <td key={i}>{dot}</td>)}
+            <td className="text-lg text-[#f08c2e]">▲</td>
+            {[3, 4].map((i) => <td key={i}>{dot}</td>)}
+            <td className="text-xs font-bold text-[#f08c2e]">※</td>
+          </tr>
+        </tbody>
+      </table>
+      <p className="mt-2 text-[11px] leading-relaxed text-ink/60">▲ 水曜は16:00〜19:30　※ 土日はけが外来の日のみ　受付は終了の15分前まで　祝日休診</p>
+    </div>
+  );
+}
+
+function Preview() {
+  return (
+    <div className="min-h-screen bg-cream pb-20 text-ink sm:pb-0">
+      <div className="bg-ink py-1.5 text-center text-[11px] font-bold text-white">見本（開所後のイメージ）・写真や日付は仮です</div>
+
+      {/* ヘッダー：スマホはロゴと電話だけ */}
+      <header className="sticky top-0 z-20 border-b border-ink/5 bg-white/95 backdrop-blur">
+        <div className="mx-auto flex h-16 max-w-6xl items-center gap-4 px-4">
+          <img src="/logo-emblem.png" alt="" className="h-10 w-auto" />
+          <div className="leading-tight">
+            <p className="text-base font-bold text-primary-dark sm:text-lg">木花のむら診療所</p>
+            <p className="text-[11px] text-ink/60">内科・外科・小児科</p>
+          </div>
+          <nav className="ml-auto hidden gap-6 text-sm font-bold text-ink/70 lg:flex">
+            <a>初めての方へ</a><a>診療案内</a><a>症状から探す</a><a>アクセス</a>
+          </nav>
+          <a className="ml-auto flex h-10 w-10 items-center justify-center rounded-full bg-accent text-primary-dark lg:ml-4 lg:w-auto lg:px-4 lg:font-bold" aria-label="電話">
+            <svg viewBox="0 0 24 24" className="h-5 w-5" {...ICON}><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2" /></svg>
+            <span className="hidden lg:ml-2 lg:inline">0985-XX-XXXX</span>
+          </a>
+        </div>
+      </header>
+
+      {/* 最初の画面：写真＋一言＋受付状況＋主ボタン1つ */}
+      <section className="relative">
+        <img src="/blog/kibana-landscape.jpg" alt="" className="h-56 w-full object-cover sm:h-[340px]" />
+        <div className="absolute inset-0 bg-gradient-to-t from-black/45 via-black/5 to-transparent" />
+        <p className="absolute bottom-5 left-4 right-4 mx-auto max-w-6xl text-2xl font-bold leading-snug text-white drop-shadow sm:text-4xl">
+          何科か迷ったら、<br />まず相談を。
+        </p>
+      </section>
+
+      <div className="mx-auto max-w-6xl px-4">
+        <div className="-mt-4 relative z-10 flex items-center gap-2 rounded-2xl bg-white px-4 py-3 shadow-card">
+          <span className="h-3 w-3 shrink-0 rounded-full bg-[#22b35e] shadow-[0_0_0_5px_rgba(34,179,94,0.18)]" />
+          <b className="text-base">ただいま受付中</b>
+          <span className="ml-auto text-sm text-ink/60">18:15まで</span>
+        </div>
+
+        <a className="mt-4 block rounded-2xl bg-primary py-4 text-center text-lg font-bold text-white shadow-soft sm:mx-auto sm:max-w-md">
+          Web受付・問診をはじめる
+        </a>
+        <p className="mt-2 text-center text-xs text-ink/60">準備が整った方から、診察室へご案内します</p>
+
+        <div className="mt-6 grid gap-6 lg:grid-cols-[1fr_1.1fr]">
+          {/* 症状のタイル（絵と短い言葉だけ） */}
+          <section>
+            <h2 className="text-base font-bold text-primary-dark">どうされましたか？</h2>
+            <div className="mt-3 grid grid-cols-2 gap-3 sm:grid-cols-3">
+              {TILES.map((t) => <Tile key={t.label} {...t} />)}
+            </div>
+            <a className="mt-3 flex items-center justify-between rounded-2xl bg-[#fff1e6] px-4 py-3 text-sm font-bold text-[#a0521a]">
+              熱・せきのある方は来所前にお知らせください <span aria-hidden>›</span>
+            </a>
+          </section>
+
+          {/* PCでは受付時間とカレンダーを並べる。スマホは下に */}
+          <section className="grid gap-6 rounded-[1.75rem] bg-white p-5 shadow-card sm:grid-cols-2 lg:grid-cols-1 xl:grid-cols-2">
+            <Hours />
+            <Calendar />
+          </section>
+        </div>
+
+        <section className="mt-6 grid gap-4 sm:grid-cols-2">
+          <a className="flex items-center gap-4 rounded-[1.75rem] bg-white p-4 shadow-card">
+            <img src="/director.png" alt="" className="h-20 w-16 rounded-xl object-cover object-top" />
+            <div>
+              <p className="text-xs font-bold text-primary">所長</p>
+              <p className="text-base font-bold">野村信介</p>
+              <p className="text-xs text-ink/60">外科専門医・消化器外科専門医</p>
+            </div>
+            <span className="ml-auto text-primary" aria-hidden>›</span>
+          </a>
+          <a className="flex items-center gap-4 rounded-[1.75rem] bg-white p-4 shadow-card">
+            <span className="flex h-16 w-16 items-center justify-center rounded-xl bg-accent text-primary-dark">
+              <svg viewBox="0 0 24 24" className="h-8 w-8" {...ICON}><path d="M12 21s-7-6.2-7-11a7 7 0 0114 0c0 4.8-7 11-7 11z" /><circle cx="12" cy="10" r="2.5" /></svg>
+            </span>
+            <div>
+              <p className="text-xs font-bold text-primary">アクセス</p>
+              <p className="text-base font-bold">宮崎市熊野5233-2</p>
+              <p className="text-xs text-ink/60">駐車場32台・隣に調剤薬局</p>
+            </div>
+            <span className="ml-auto text-primary" aria-hidden>›</span>
+          </a>
+        </section>
+
+        <p className="mt-8 pb-10 text-center text-xs text-ink/50">
+          これは開所後のホームページの見本です。分かりにくいところやご意見は、
+          <Link href="/line" className="font-bold text-primary underline">公式LINE</Link>
+          でお聞かせください。
+        </p>
+      </div>
+
+      {/* スマホの下の固定ボタン：3つだけ */}
+      <nav className="fixed inset-x-0 bottom-0 z-30 grid grid-cols-3 border-t border-ink/10 bg-white text-center text-xs font-bold sm:hidden">
+        <a className="flex flex-col items-center gap-1 bg-primary py-2.5 text-white">
+          <svg viewBox="0 0 24 24" className="h-6 w-6" {...ICON}><path d="M8 4h8v3H8zM6 6H5v15h14V6h-1M9 12l2 2 4-4" /></svg>Web受付・問診
+        </a>
+        <a className="flex flex-col items-center gap-1 py-2.5 text-primary-dark">
+          <svg viewBox="0 0 24 24" className="h-6 w-6" {...ICON}><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2" /></svg>電話
+        </a>
+        <a className="flex flex-col items-center gap-1 bg-line py-2.5 text-white">
+          <svg viewBox="0 0 24 24" className="h-6 w-6" fill="currentColor"><path d="M12 2C6.48 2 2 5.69 2 10.23c0 4.07 3.58 7.48 8.41 8.12.33.07.78.22.89.5.1.26.07.66.03.92l-.14.86c-.04.26-.2 1.01.89.55 1.09-.46 5.86-3.45 8-5.91 1.47-1.62 2.18-3.27 2.18-5.04C22 5.69 17.52 2 12 2Z" /></svg>公式LINE
+        </a>
+      </nav>
+    </div>
+  );
+}
