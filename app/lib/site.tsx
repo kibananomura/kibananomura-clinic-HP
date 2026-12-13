@@ -1231,7 +1231,7 @@ const ja: SiteDict = {
   survey: {
     badge: "開所準備アンケート",
     heading: "どの時間帯に通いたいですか？",
-    body: "2027年10月1日の開所に向けて、診療時間を決めるためのアンケートを実施しています。30秒で答えられます。ぜひご協力ください。",
+    body: "2027年10月1日の開所に向けて、診療時間を決めるためのアンケートを実施しています。押すだけ・約1分で答えられます。ぜひご協力ください。",
     responses: "すでに地域の方からご回答をいただいています。いただいた声は、診療時間を決めるときに生かします。",
     cta: "アンケートに答える",
     dismiss: "閉じる",
@@ -2184,7 +2184,7 @@ const en: SiteDict = {
   survey: {
     badge: "Pre-opening survey",
     heading: "What time of day works best for you?",
-    body: "We're deciding our clinic hours and want to hear from you. It takes just 30 seconds — please help us get it right.",
+    body: "We're deciding our clinic hours and want to hear from you. It takes about a minute — please help us get it right.",
     responses: "We've already received answers from people in the community. Your voices will help us decide our clinic hours.",
     cta: "Answer the survey",
     dismiss: "Dismiss",
