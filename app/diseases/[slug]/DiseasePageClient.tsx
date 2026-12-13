@@ -12,6 +12,7 @@ import InlineRichText from "../../components/InlineRichText";
 import PollenCalendarKyushu from "../../components/PollenCalendarKyushu";
 import AllergenSourcesIllustration from "../../components/AllergenSourcesIllustration";
 import { useSite } from "../../lib/site";
+import BlogFeedback from "../../components/BlogFeedback";
 import { DISEASE_FIGURES, type DiseaseFigure } from "../../lib/disease-figures";
 import {
   DISEASE_CATEGORY_LABEL,
@@ -233,6 +234,8 @@ export default function DiseasePageClient({
           )}
 
           <ShareButtons path={`/diseases/${disease.slug}`} title={c.title} lang={lang} kind="page" />
+
+          <BlogFeedback slug={disease.slug} kind="disease" className="mt-8" />
 
           <FadeIn delay={0.12} className="mt-10">
             <p className="rounded-2xl bg-surface/90 p-4 text-sm leading-relaxed text-ink/70 shadow-card">

@@ -8,10 +8,20 @@ import { OPEN_CHAT_EVENT } from "./chat-events";
  * ブログ記事の最後の「この記事は役に立ちましたか？」。押した数はHPには出さず、所長がダッシュボードで見る。
  * 一度押した記事は、この端末では「ありがとうございます」を表示したままにする（押し直しはしない）。
  */
-export default function BlogFeedback({ slug, className = "" }: { slug: string; className?: string }) {
+export default function BlogFeedback({
+  slug,
+  kind = "blog",
+  className = "",
+}: {
+  slug: string;
+  /** blog＝ブログ記事、disease・symptom＝病気・症状の解説ページ（2026-12-13 所長：病気と症状のページにも入れる） */
+  kind?: "blog" | "disease" | "symptom";
+  className?: string;
+}) {
   const { t } = useSite();
-  const f = t.blog.feedback;
-  const storageKey = `blog-feedback:${slug}`;
+  const base = t.blog.feedback;
+  const f = kind === "blog" ? base : { ...base, question: base.pageQuestion, note: base.pageNote, thanks: base.pageThanks };
+  const storageKey = kind === "blog" ? `blog-feedback:${slug}` : `page-feedback:${kind}:${slug}`;
   // この端末で前に押した答え（サーバー描画時は「未回答」）。保存できない環境でも、ボタンはそのまま使える
   const saved = useSyncExternalStore(
     () => () => {},
@@ -37,7 +47,7 @@ export default function BlogFeedback({ slug, className = "" }: { slug: string; c
     fetch("/api/blog-feedback", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ slug, helpful }),
+      body: JSON.stringify({ slug, helpful, kind }),
     }).catch(() => {});
   };
 

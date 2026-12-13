@@ -257,7 +257,7 @@ export interface SiteDict {
     };
     /** ブログの題材のご要望をキバナビで受け付ける案内（キバナビが所長に届ける） */
     requestNote: { body: string; button: string; facebook: string };
-    feedback: { question: string; yes: string; no: string; note: string; thanks: string; noFollow: string; noButton: string };
+    feedback: { question: string; yes: string; no: string; note: string; thanks: string; noFollow: string; noButton: string; pageQuestion: string; pageNote: string; pageThanks: string };
   };
   news: {
     eyebrow: string;
@@ -944,6 +944,9 @@ const ja: SiteDict = {
       thanks: "ありがとうございます。今後の記事づくりの参考にします。",
       noFollow: "どこが分かりにくかったか、キバナビで教えていただけるとうれしいです。どなたからのご意見かが所長に伝わることはありません。",
       noButton: "キバナビで伝える",
+      pageQuestion: "このページで、知りたいことは分かりましたか？",
+      pageNote: "押していただくと、ページを直すときの参考にします（お名前などは記録しません）。",
+      pageThanks: "ありがとうございます。ページを直すときの参考にします。",
     },
   },
   news: {
@@ -1917,6 +1920,9 @@ const en: SiteDict = {
       thanks: "Thank you. We'll use this to improve our articles.",
       noFollow: "We'd love to hear what was unclear — please tell Kibanavi. Your identity is never shared with our director.",
       noButton: "Tell Kibanavi",
+      pageQuestion: "Did this page answer your question?",
+      pageNote: "Your answer helps us improve this page (we don't record your name).",
+      pageThanks: "Thank you. We'll use this to improve the page.",
     },
   },
   news: {
