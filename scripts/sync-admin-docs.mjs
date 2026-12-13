@@ -29,7 +29,8 @@ const HASH_CACHE_PATH = path.join(PROJECT_ROOT, ".cache", "admin-docs-sync.json"
 const BLOB_TOKEN = process.env.BLOB_READ_WRITE_TOKEN;
 
 // Folders under 資料 that must never be published (personal/identity documents).
-const EXCLUDE_DIRS = new Set(["院長資格証明書"]);
+// 所長向け研修資料：スタッフに見せないため載せない（2026-12-13 所長指示）
+const EXCLUDE_DIRS = new Set(["院長資格証明書", "所長向け研修資料"]);
 
 // Individual files that must never be published even if their parent folder is included.
 const EXCLUDE_FILES = new Set([
