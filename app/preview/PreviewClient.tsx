@@ -90,11 +90,21 @@ function Tile({ label, d }: { label: string; d: string }) {
 
 // 2027年11月（1日は月曜）。土日のけが外来・祝日・一部休診は見本。
 // けが外来は所長が対応できる土日だけ。毎週あるように見える書き方（「土日も けが外来」など）はしない（2026-12-13 所長）
+// けが外来の日と時間（見本。日によって 17:00〜18:30 と 17:30〜19:00 を織り交ぜる。2026-12-13 所長）
+const INJURY: Record<number, [string, string]> = {
+  6: ["17:00", "18:30"],
+  7: ["17:30", "19:00"],
+  13: ["17:30", "19:00"],
+  14: ["17:00", "18:30"],
+  20: ["17:00", "18:30"],
+  27: ["17:30", "19:00"],
+  28: ["17:00", "18:30"],
+};
 const CAL = Array.from({ length: 30 }, (_, i) => {
   const d = i + 1;
   const dow = i % 7; // 0=月
   if (d === 3 || d === 23) return { d, k: "h", s: "休診" };
-  if (d === 13 || d === 27) return { d, k: "sp", s: "けが" };
+  if (INJURY[d]) return { d, k: "sp", s: INJURY[d][0], e: `〜${INJURY[d][1]}` };
   if (dow >= 5) return { d, k: "c", s: "" };
   if (d === 26) return { d, k: "hf", s: "午後休" };
   return { d, k: "n", s: "" };
@@ -121,12 +131,13 @@ function Calendar() {
         {CAL.map((c) => (
           <div key={c.d} className={`min-h-[42px] rounded-lg px-0.5 py-1 leading-tight ${CAL_CLS[c.k]} ${c.d === 18 ? "outline outline-2 outline-primary" : ""}`}>
             <b className="block text-[13px]">{c.d}</b>
-            <span className="text-[9px] font-bold">{c.s}</span>
+            <span className="block text-[9px] font-bold">{c.s}</span>
+            {"e" in c && c.e && <span className="block text-[9px] font-bold">{c.e}</span>}
           </div>
         ))}
       </div>
       <p className="mt-2 flex flex-wrap gap-x-3 gap-y-1 text-[11px] text-ink/60">
-        <span><i className="mr-1 inline-block h-2.5 w-2.5 rounded-sm bg-[#f08c2e]" />けが外来の日（土日の一部）17:30〜18:30</span>
+        <span><i className="mr-1 inline-block h-2.5 w-2.5 rounded-sm bg-[#f08c2e]" />けが外来の日（土日の一部。時間は日によってちがいます）</span>
         <span><i className="mr-1 inline-block h-2.5 w-2.5 rounded-sm bg-[#ffe7dc]" />休診</span>
       </p>
     </div>
@@ -172,7 +183,7 @@ function Hours() {
           </tr>
         </tbody>
       </table>
-      <p className="mt-2 text-[11px] leading-relaxed text-ink/60">▲ 水曜は16:00〜19:30　※ 土日はカレンダーのけが外来の日だけ　受付は終了の15分前まで　祝日休診</p>
+      <p className="mt-2 text-[11px] leading-relaxed text-ink/60">▲ 水曜は16:00〜19:30　※ 土日はカレンダーのけが外来の日だけ（時間は日によってちがいます）　受付は終了の15分前まで　祝日休診</p>
     </div>
   );
 }
