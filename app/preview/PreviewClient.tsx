@@ -66,10 +66,13 @@ export default function PreviewClient() {
 
 const ICON = { fill: "none", stroke: "currentColor", strokeWidth: 1.6, strokeLinecap: "round" as const, strokeLinejoin: "round" as const };
 const TILES: { label: string; d: string }[] = [
-  { label: "熱・せき", d: "M14 14.5V5a2 2 0 10-4 0v9.5a4 4 0 104 0zM12 9v7" },
+  // 「熱」と「せき」は分ける（せきだけの方はぜんそく等のこともあり、発熱外来へ行くか迷わせない。2026-12-13 所長）
+  { label: "熱がある", d: "M14 14.5V5a2 2 0 10-4 0v9.5a4 4 0 104 0zM12 9v7" },
+  { label: "せき・息苦しい", d: "M12 3v8M12 11c-2 0-3-2-5-2-2 0-3 3-3 7 0 3 1 5 3 5 3 0 5-3 5-6M12 11c2 0 3-2 5-2 2 0 3 3 3 7 0 3-1 5-3 5-3 0-5-3-5-6" },
   { label: "おなか", d: "M12 21a8 8 0 01-8-8c0-4 3-6 5-6h6c2 0 5 2 5 6a8 8 0 01-8 8zM12 12v2" },
   { label: "けが・やけど", d: "M5 15l10-10 4 4-10 10H5v-4zM12 8l4 4" },
   { label: "子ども", d: "M12 10a3 3 0 100-6 3 3 0 000 6zM7 21v-4a5 5 0 0110 0v4M10 7h.01M14 7h.01" },
+  { label: "血圧・血糖", d: "M3 12h4l2-5 4 10 2-5h6" },
   { label: "健診の結果", d: "M7 3h10v18H7zM10 8h4M10 12h4M10 16h2" },
   { label: "何科か迷う", d: "M9 9a3 3 0 115 2c-1 1-2 1.5-2 3M12 18h.01M12 22a10 10 0 100-20 10 10 0 000 20z" },
 ];
@@ -230,12 +233,12 @@ function Preview() {
           {/* 症状のタイル（絵と短い言葉だけ） */}
           <section>
             <h2 className="text-base font-bold text-primary-dark">どうされましたか？</h2>
-            <div className="mt-3 grid grid-cols-2 gap-3 sm:grid-cols-3">
+            <div className="mt-3 grid grid-cols-2 gap-3 sm:grid-cols-4">
               {TILES.map((t) => <Tile key={t.label} {...t} />)}
             </div>
             <div className="mt-3 grid gap-3">
               {[
-                { t: "熱・せきのある方", s: "来所前にWeb問診でお知らせください", c: "bg-[#f08c2e] text-white", sub: "text-white/85" },
+                { t: "発熱外来", s: "熱のある方は、来所前にWeb問診でお知らせください", c: "bg-[#f08c2e] text-white", sub: "text-white/85" },
                 { t: "はじめての方へ", s: "受付からお会計までの流れ", c: "border-2 border-primary/30 bg-white text-primary-dark", sub: "text-ink/60" },
               ].map((q) => (
                 <a key={q.t} className={`flex items-center gap-3 rounded-2xl px-5 py-4 shadow-soft ${q.c}`}>
