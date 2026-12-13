@@ -1327,61 +1327,6 @@ export const SYMPTOMS: SymptomEntry[] = [
 
   // ==================== 自費診療系 ====================
   {
-    slug: "weight-glp1",
-    title: "体重が減らない・肥満（GLP-1治療）",
-    category: "selfpay",
-    summary: "肥満治療（GLP-1受容体作動薬）の自費診療について",
-  lastReviewed: "2026-09-15",
-    possibleCauses: [
-      {
-        name: "生活習慣に関連する体重増加",
-        note: "食事・運動・睡眠など生活習慣が背景にあることが多いです。GLP-1治療は肥満症・2型糖尿病等の適応を医師が判断したうえで検討する治療であり、単なる痩身目的の治療ではありません。",
-      },
-    ],
-    relatedTests: [AVAILABLE_TESTS.blood],
-    treatmentOverview: [
-      "まずは保険診療の範囲で、生活習慣の見直しや、必要に応じた検査（血液検査等）による評価を行います。",
-      "その上で選択肢の一つとして、自費診療のGLP-1受容体作動薬による治療をご案内することがあります。",
-    ],
-    whenToVisit: [
-      "健診等で体重・血糖値の異常を指摘された場合は、まず保険診療でのご相談をおすすめします。",
-    ],
-    selfPay: {
-      isSelfPayNote:
-        "GLP-1受容体作動薬による治療は自由診療（公的医療保険の適用外・全額自己負担）であり、標準治療として保険診療に代わるものではありません。",
-      priceItems: [{ name: "GLP-1受容体作動薬による肥満治療（少量から開始）", price: "準備中" }],
-      risks:
-        "食欲抑制作用があるとされ、血糖値コントロールのサポートも期待されます。消化器症状（吐き気・下痢など）が現れる場合があるほか、まれに急性膵炎・胆嚢炎等の重篤な副作用が報告されているため、強い腹痛がある場合は速やかに受診してください。効果には個人差があり、医師が継続的な体重管理をサポートします。",
-      contactNote: "詳しい費用・リスクは、初回診察時に医師よりご説明します。ご不明な点はLINE・お電話（開所後）でお問い合わせください。",
-    },
-    en: {
-      title: "Not losing weight / obesity (GLP-1 treatment)",
-      summary: "Self-pay obesity treatment with GLP-1 receptor agonists",
-      possibleCauses: [
-        {
-          name: "Weight gain related to lifestyle",
-          note: "Diet, exercise, and sleep habits are often behind it. GLP-1 treatment is something a doctor considers only after judging it's indicated for obesity or type 2 diabetes — it isn't offered simply for cosmetic weight loss.",
-        },
-      ],
-      relatedTests: ["Blood test"],
-      treatmentOverview: [
-        "We start within insurance-covered care — reviewing lifestyle habits and evaluating with tests (blood work, etc.) as needed.",
-        "From there, self-pay treatment with a GLP-1 receptor agonist may be introduced as one option.",
-      ],
-      whenToVisit: [
-        "If a checkup has flagged abnormal weight or blood sugar, we recommend starting with an insurance-covered consultation.",
-      ],
-      selfPay: {
-        isSelfPayNote:
-          "Treatment with a GLP-1 receptor agonist is self-pay care (not covered by public health insurance — paid entirely out of pocket) and is not a substitute for standard insurance-covered treatment.",
-        priceItems: [{ name: "GLP-1 weight loss plan (low-dose starter)", price: "Coming soon" }],
-        risks:
-          "Thought to suppress appetite, with hoped-for support for blood sugar control as well. Digestive symptoms (nausea, diarrhea, etc.) can occur, and rare but serious side effects such as acute pancreatitis or cholecystitis have been reported — please come in promptly if you have severe abdominal pain. Results vary from person to person, and your doctor will support you with ongoing weight management.",
-        contactNote: "We'll explain the detailed costs and risks at your first visit. For questions, please reach out via LINE or by phone (once we're open).",
-      },
-    },
-  },
-  {
     slug: "hair-loss-aga",
     title: "薄毛が気になる（AGA治療）",
     category: "selfpay",

@@ -405,7 +405,7 @@ const ja: SiteDict = {
       },
       {
         title: "自費診療",
-        body: "GLP-1受容体作動薬（肥満治療）、AGA・FAGA、ED治療、TRT など。",
+        body: "AGA・FAGA、ED治療、TRT など。",
       },
       {
         title: "診療時間",
@@ -672,7 +672,6 @@ const ja: SiteDict = {
     selfpayBadge: "自費診療",
     selfpayTitle: "お悩みに合わせて",
     selfpayItems: [
-      { label: "GLP-1受容体作動薬（肥満治療）", slug: "glp1" },
       { label: "AGA（男性型脱毛症）", slug: "aga" },
       { label: "LOH症候群・TRT", slug: "loh-trt" },
       { label: "FAGA（女性の薄毛）", slug: "faga" },
@@ -747,8 +746,8 @@ const ja: SiteDict = {
       },
       {
         title: "自費診療",
-        body: "肥満治療（GLP-1）・AGA・ED治療など、保険がきかないお悩みのご相談にも応じます。",
-        tags: ["GLP-1", "AGA", "ED治療", "花粉症注射"],
+        body: "AGA・ED治療など、保険がきかないお悩みのご相談にも応じます。",
+        tags: ["AGA", "ED治療", "花粉症注射"],
         href: "/services#selfpay",
         link: "自費診療を見る →",
       },
@@ -985,15 +984,6 @@ const ja: SiteDict = {
         title: "自費診療",
         items: [
           {
-            name: "GLP-1受容体作動薬による肥満治療（少量から開始）",
-            price: "準備中",
-            overview: "GLP-1受容体作動薬を少量から用いる、医師管理下の体重マネジメント治療です。",
-            risks:
-              "吐き気・嘔吐・下痢・便秘等の消化器症状が比較的高頻度にみられるほか、まれに低血糖、急性膵炎・胆嚢炎等の重篤な副作用が報告されています。効果・体重減少の程度には個人差があります。",
-            approval:
-              "使用する薬剤によっては、肥満治療としての国内適応外使用、または国内未承認薬の使用に該当する場合があります。使用薬剤の国内承認状況・入手経路は、治療開始前に医師より個別にご説明します。",
-          },
-          {
             name: "AGA治療（フィナステリド）",
             price: "6,200円（税込・30日分・初診料と再診料を含む・予定）",
             overview: "男性型脱毛症（AGA）に対する、国内承認薬の内服治療です。3か月ごとに受診して効果と副作用を確かめます。",
@@ -1193,11 +1183,6 @@ const ja: SiteDict = {
       "保険診療では対応が難しい治療・予防医療について、自費診療（公的医療保険の適用外・全額自己負担）として対応します。初回に医師が主なリスク・副作用・標準的な費用を十分にご説明したうえで治療方針を決定します。ご相談だけでもお気軽にどうぞ。料金は準備中のものが多く、確定次第こちらに掲載いたします。",
     selfpayItems: [
       {
-        name: "GLP-1受容体作動薬（肥満治療）",
-        desc: "食欲抑制作用があるとされ、血糖値コントロールのサポートも期待されます。消化器症状（吐き気・下痢など）が現れる場合があるほか、まれに急性膵炎・胆嚢炎等の重篤な副作用が報告されているため、強い腹痛がある場合は速やかに受診してください。効果には個人差があり、医師が継続的な体重管理をサポートします。",
-        slug: "glp1",
-      },
-      {
         name: "AGA（男性型脱毛症）",
         desc: "フィナステリド・デュタステリドの飲み薬を中心に、ご希望に応じてミノキシジルの塗り薬（国内未承認品）も扱います。性機能への影響・肝機能障害、塗り薬では頭皮のかゆみ・かぶれなどが報告されています。3か月ごとに効果と副作用を確かめます。",
         slug: "aga",
@@ -1266,7 +1251,7 @@ const ja: SiteDict = {
       "お支払い：現金・クレジットカード（開所後）",
     ],
     insuranceHeading: "保険診療について",
-    insuranceBody: "各種健康保険・国民健康保険・後期高齢者医療保険に対応予定です。保険の確認は、**マイナ保険証（マイナンバーカード）**または**資格確認書**で行います（従来の健康保険証は使えなくなりました）。労災・自賠責にも対応いたします。**子ども医療費の助成制度**もご利用いただけますので、受診の際は子ども医療費受給資格証などの医療証をお持ちください。自費診療（GLP-1・AGAなど）については別途ご案内します。",
+    insuranceBody: "各種健康保険・国民健康保険・後期高齢者医療保険に対応予定です。保険の確認は、**マイナ保険証（マイナンバーカード）**または**資格確認書**で行います（従来の健康保険証は使えなくなりました）。労災・自賠責にも対応いたします。**子ども医療費の助成制度**もご利用いただけますので、受診の際は子ども医療費受給資格証などの医療証をお持ちください。自費診療（AGAなど）については別途ご案内します。",
     noteHeading: "ご来所の際のお願い",
     notes: [
       "__発熱・感染症の症状がある方は、上の「発熱・感染症の症状がある方へ」の流れでご来所ください__",
@@ -1321,7 +1306,7 @@ const ja: SiteDict = {
       { label: "電話番号", value: "開所後に公開予定" },
       { label: "メールアドレス", value: "contact@kibananomura.jp" },
       { label: "診療時間", value: "月〜金：午前・午後  土・日・祝：休診" },
-      { label: "提供サービス", value: "自費診療（GLP-1受容体作動薬、AGA/FAGA治療、LOH症候群・TRT、ED治療薬、花粉症ステロイド注射 ほか）" },
+      { label: "提供サービス", value: "自費診療（AGA/FAGA治療、LOH症候群・TRT、ED治療薬、花粉症ステロイド注射 ほか）" },
       { label: "料金", value: "開所後に確定次第掲載します。初回診察時に医師より詳細をご説明します。表示価格はすべて税込予定。" },
       { label: "支払方法", value: "現金・クレジットカード（開所後に対応予定）" },
       { label: "支払時期", value: "診察・処置終了後、当日お支払い" },
@@ -1387,7 +1372,7 @@ const en: SiteDict = {
       },
       {
         title: "Self-pay care",
-        body: "GLP-1 receptor agonists (weight loss), AGA / FAGA, ED treatment, TRT and more.",
+        body: "AGA / FAGA, ED treatment, TRT and more.",
       },
       {
         title: "Clinic hours",
@@ -1659,7 +1644,6 @@ const en: SiteDict = {
     selfpayBadge: "Self-pay",
     selfpayTitle: "Tailored to your needs",
     selfpayItems: [
-      { label: "GLP-1 receptor agonists (weight loss)", slug: "glp1" },
       { label: "AGA (male pattern hair loss)", slug: "aga" },
       { label: "LOH syndrome / TRT", slug: "loh-trt" },
       { label: "FAGA (female hair loss)", slug: "faga" },
@@ -1734,8 +1718,8 @@ const en: SiteDict = {
       },
       {
         title: "Self-pay care",
-        body: "We also offer consultations for concerns not covered by insurance, such as weight management (GLP-1), AGA and ED.",
-        tags: ["GLP-1", "AGA", "ED", "Hay fever injection"],
+        body: "We also offer consultations for concerns not covered by insurance, such as AGA and ED.",
+        tags: ["AGA", "ED", "Hay fever injection"],
         href: "/services#selfpay",
         link: "See self-pay care →",
       },
@@ -1984,13 +1968,6 @@ const en: SiteDict = {
         title: "Self-pay care",
         items: [
           {
-            name: "GLP-1 receptor agonists (weight loss)",
-            price: "Coming soon",
-            overview: "Physician-supervised weight management using low-dose GLP-1 receptor agonists.",
-            risks: "Nausea, vomiting, diarrhea and constipation are common; rare but serious risks include hypoglycemia, acute pancreatitis and gallbladder inflammation.",
-            approval: "Depending on the medication used, this may involve off-label use for weight loss or a drug not approved in Japan. Approval status and sourcing will be explained individually before treatment begins.",
-          },
-          {
             name: "AGA (male pattern hair loss)",
             price: "Coming soon",
             overview: "Mainly oral finasteride or dutasteride. On request, we also prescribe topical minoxidil (a product not approved in Japan). We do not prescribe oral minoxidil. Results and side effects are checked every 3 months.",
@@ -2155,11 +2132,6 @@ const en: SiteDict = {
       "For treatments and preventive medicine not covered by insurance, we offer self-pay options. All self-pay treatments are not covered by public health insurance and are paid fully out-of-pocket. On the first visit, the physician will explain the treatment plan, standard costs and main risks and side effects in full before starting treatment. You are welcome to come just for a consultation. Pricing is still being finalised and will be published here when confirmed.",
     selfpayItems: [
       {
-        name: "GLP-1 receptor agonists (weight loss)",
-        desc: "Appetite-regulating hormones suppress hunger and support blood-glucose control. Common side effects include nausea and gastrointestinal symptoms. A physician monitors your progress throughout treatment.",
-        slug: "glp1",
-      },
-      {
         name: "AGA (male pattern hair loss)",
         desc: "Mainly oral finasteride or dutasteride. On request, we also prescribe topical minoxidil (a product not approved in Japan); we do not prescribe oral minoxidil. Reported risks include effects on sexual function and liver, and scalp irritation with topical minoxidil. We check results and side effects every 3 months.",
         slug: "aga",
@@ -2228,7 +2200,7 @@ const en: SiteDict = {
       "Payment: cash or credit card (after opening)",
     ],
     insuranceHeading: "Insurance",
-    insuranceBody: "We plan to accept national health insurance, employees' health insurance and the late-stage elderly medical care system. Insurance is confirmed with a **My Number insurance card (My Number Card)** or an **eligibility certificate** (the old health insurance cards can no longer be used). Workers' compensation and CALI are also accepted. The **children's medical expense subsidy** can be used — please bring your child's medical certificate (such as the subsidy eligibility card). Self-pay treatments (GLP-1, AGA, etc.) are detailed separately.",
+    insuranceBody: "We plan to accept national health insurance, employees' health insurance and the late-stage elderly medical care system. Insurance is confirmed with a **My Number insurance card (My Number Card)** or an **eligibility certificate** (the old health insurance cards can no longer be used). Workers' compensation and CALI are also accepted. The **children's medical expense subsidy** can be used — please bring your child's medical certificate (such as the subsidy eligibility card). Self-pay treatments (AGA, etc.) are detailed separately.",
     noteHeading: "Please note",
     notes: [
       "__If you have a fever or possible infection, please follow the steps under \"If you have a fever\" above.__",
@@ -2283,7 +2255,7 @@ const en: SiteDict = {
       { label: "Phone", value: "To be published after opening" },
       { label: "Email", value: "contact@kibananomura.jp" },
       { label: "Clinic hours", value: "Mon–Fri: morning and afternoon  Sat, Sun & holidays: closed" },
-      { label: "Services", value: "Self-pay treatments: GLP-1 receptor agonists, AGA, FAGA, LOH/TRT, ED medication, steroid injection for hay fever, and others" },
+      { label: "Services", value: "Self-pay treatments: AGA, FAGA, LOH/TRT, ED medication, steroid injection for hay fever, and others" },
       { label: "Pricing", value: "Full pricing will be published after opening. The physician will provide detailed costs at your first consultation. All prices will be tax-inclusive." },
       { label: "Payment", value: "Cash and credit card (card payment planned after opening)" },
       { label: "Payment timing", value: "Payment is due on the day of consultation/treatment." },

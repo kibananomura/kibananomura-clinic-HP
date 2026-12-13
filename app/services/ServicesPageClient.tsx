@@ -38,11 +38,6 @@ const DEPT_ICONS = [
 ];
 
 const SELFPAY_ICONS = [
-  // weight / GLP-1
-  <svg key="glp" viewBox="0 0 24 24" {...DEPT_ICON_PROPS}>
-    <path d="M12 2a7 7 0 100 14A7 7 0 0012 2z" />
-    <path d="M12 9v3l2 2M8 21h8M12 16v5" />
-  </svg>,
   // hair / AGA
   <svg key="aga" viewBox="0 0 24 24" {...DEPT_ICON_PROPS}>
     <path d="M12 3C8 3 5 6 5 10c0 2.5 1.2 4.7 3 6.1V19h8v-2.9c1.8-1.4 3-3.6 3-6.1 0-4-3-7-7-7z" />

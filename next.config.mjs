@@ -30,6 +30,9 @@ const nextConfig = {
         destination: SURVEY_FORM_URL,
         permanent: false,
       },
+      // GLP-1のページは載せない（2026-12-09 決定、12-13 所長判断で削除）。来た人は一覧へ
+      { source: "/self-pay/glp1", destination: "/symptoms", permanent: true },
+      { source: "/symptoms/weight-glp1", destination: "/symptoms", permanent: true },
     ];
   },
   webpack: (config, { dev }) => {
