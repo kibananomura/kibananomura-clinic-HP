@@ -281,7 +281,7 @@ function Preview() {
             何科か迷ったら、<br />まず相談を。
           </p>
           <div className="mt-3 flex gap-2">
-            {[["CT・", "内視鏡"], ["駐車場", "あり"], ["隣に", "調剤薬局"]].map(([a, b]) => (
+            {[["CT・", "内視鏡"], ["駐車場", "32台"], ["隣に", "調剤薬局"]].map(([a, b]) => (
               <span key={b} className="flex h-[68px] w-[68px] flex-col items-center justify-center rounded-full border-2 border-white/80 bg-white/90 text-[11px] font-bold leading-tight text-primary-dark sm:h-20 sm:w-20 sm:text-xs">
                 {a}<br />{b}
               </span>
