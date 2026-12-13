@@ -179,7 +179,7 @@ function Hours() {
 
 /* ---------- 見本へのアンケート（3問・押すだけ。自由記述はLINEで） ---------- */
 const QS: { k: "found" | "amount" | "want"; q: string; opts: [string, string | boolean][] }[] = [
-  { k: "found", q: "受付のボタンは、すぐ見つかりましたか？", opts: [["はい", true], ["いいえ", false]] },
+  { k: "found", q: "受付・問診のボタンは、すぐ見つかりましたか？", opts: [["はい", true], ["いいえ", false]] },
   { k: "amount", q: "文字の量はどうでしたか？", opts: [["ちょうどいい", "just"], ["多い", "many"], ["少ない", "few"]] },
   {
     k: "want",
@@ -297,10 +297,16 @@ function Preview() {
           <span className="ml-auto text-sm text-ink/60">18:15まで</span>
         </div>
 
-        <a className="mt-4 block rounded-2xl bg-primary py-4 text-center text-lg font-bold text-white shadow-soft sm:mx-auto sm:max-w-md">
-          Web受付・問診をはじめる
+        {/* 受付・問診はふだんはLINEから。LINEをお持ちでない方だけ、文字のリンクで受付・問診のページへ直接（2026-12-13 所長）。
+            順番はLINEで知らせず、診療所内のサイネージ（スマホでも見られる）で確かめてもらう */}
+        <a className="mt-4 flex items-center justify-center gap-2 rounded-2xl bg-line py-4 text-center text-lg font-bold text-white shadow-soft sm:mx-auto sm:max-w-md">
+          <svg viewBox="0 0 24 24" className="h-6 w-6" fill="currentColor"><path d="M12 2C6.48 2 2 5.69 2 10.23c0 4.07 3.58 7.48 8.41 8.12.33.07.78.22.89.5.1.26.07.66.03.92l-.14.86c-.04.26-.2 1.01.89.55 1.09-.46 5.86-3.45 8-5.91 1.47-1.62 2.18-3.27 2.18-5.04C22 5.69 17.52 2 12 2Z" /></svg>
+          LINEで受付・問診をはじめる
         </a>
-        <p className="mt-2 text-center text-xs text-ink/60">準備が整った方から、診察室へご案内します</p>
+        <p className="mt-2 text-center text-sm">
+          <a className="font-bold text-primary-dark underline underline-offset-4">LINEをお持ちでない方はこちら</a>
+        </p>
+        <p className="mt-1 text-center text-xs text-ink/60">準備が整った方から、診察室へご案内します</p>
 
         <div className="mt-6 grid gap-6 lg:grid-cols-[1fr_1.1fr]">
           {/* 症状のタイル（絵と短い言葉だけ） */}
@@ -361,14 +367,14 @@ function Preview() {
 
       {/* スマホの下の固定ボタン：3つだけ */}
       <nav className="fixed inset-x-0 bottom-0 z-30 grid grid-cols-3 border-t border-ink/10 bg-white text-center text-xs font-bold sm:hidden">
-        <a className="flex flex-col items-center gap-1 bg-primary py-2.5 text-white">
-          <svg viewBox="0 0 24 24" className="h-6 w-6" {...ICON}><path d="M8 4h8v3H8zM6 6H5v15h14V6h-1M9 12l2 2 4-4" /></svg>Web受付・問診
+        <a className="flex flex-col items-center gap-1 bg-line py-2.5 text-white">
+          <svg viewBox="0 0 24 24" className="h-6 w-6" fill="currentColor"><path d="M12 2C6.48 2 2 5.69 2 10.23c0 4.07 3.58 7.48 8.41 8.12.33.07.78.22.89.5.1.26.07.66.03.92l-.14.86c-.04.26-.2 1.01.89.55 1.09-.46 5.86-3.45 8-5.91 1.47-1.62 2.18-3.27 2.18-5.04C22 5.69 17.52 2 12 2Z" /></svg>LINEで受付・問診
         </a>
         <a className="flex flex-col items-center gap-1 py-2.5 text-primary-dark">
           <svg viewBox="0 0 24 24" className="h-6 w-6" {...ICON}><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2" /></svg>電話
         </a>
-        <a className="flex flex-col items-center gap-1 bg-line py-2.5 text-white">
-          <svg viewBox="0 0 24 24" className="h-6 w-6" fill="currentColor"><path d="M12 2C6.48 2 2 5.69 2 10.23c0 4.07 3.58 7.48 8.41 8.12.33.07.78.22.89.5.1.26.07.66.03.92l-.14.86c-.04.26-.2 1.01.89.55 1.09-.46 5.86-3.45 8-5.91 1.47-1.62 2.18-3.27 2.18-5.04C22 5.69 17.52 2 12 2Z" /></svg>公式LINE
+        <a className="flex flex-col items-center gap-1 py-2.5 text-primary-dark">
+          <svg viewBox="0 0 24 24" className="h-6 w-6" {...ICON}><path d="M12 21s-7-6.2-7-11a7 7 0 0114 0c0 4.8-7 11-7 11z" /><circle cx="12" cy="10" r="2.5" /></svg>アクセス
         </a>
       </nav>
     </div>
