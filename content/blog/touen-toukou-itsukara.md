@@ -9,6 +9,8 @@ title_ja: 熱が下がったのに、まだ登園できないの？〜「出席�
 title_en: The fever's gone, so why can't they go back to daycare yet? — How to count "attendance suspension" days
 excerpt_ja: 熱は下がって、本人は元気いっぱい。それなのに「まだ登園はできません」と言われて困った——その日数には、ちゃんとした理由と数え方があります。
 excerpt_en: The fever's gone and your child is bursting with energy — yet you're told they can't go back to daycare yet. There's a real reason for those days, and a set way of counting them.
+seo_description_ja: "熱が下がって元気なのに、まだ登園・登校できないのはなぜ？ インフルエンザ・新型コロナ・水ぼうそう・おたふくかぜなどの「出席停止」の目安と、症状が出た日を0日目とする日数の数え方を、例を使って医師が分かりやすく解説します。"
+seo_description_en: "The fever is gone and your child feels fine, so why can't they go back yet? A doctor explains the attendance-suspension rules for flu, COVID-19, chickenpox, mumps and more, and how to count the days, starting from day zero, with a worked example."
 related: [kodomo-netsu-jushin]
 sources:
   - label: "e-Gov法令検索「学校保健安全法施行規則」"

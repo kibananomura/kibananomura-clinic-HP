@@ -9,6 +9,8 @@ title_ja: 風邪の抗生剤、実は「未来の免疫力」まで削ってい�
 title_en: That antibiotic for your cold might be borrowing against your future immunity
 excerpt_ja: 「風邪に抗生剤は効かない」——もうご存じの方も多いかもしれません。では、「効かないだけでなく、実は損をしている」としたらどうでしょうか。
 excerpt_en: Antibiotics don't work on colds — many of you probably already know that. But what if taking them anyway didn't just fail to help, but actually cost you something?
+seo_description_ja: "風邪に抗生剤が効かないのはなぜ？ 風邪を治しているのは薬ではなく自分の免疫であること、抗生剤が腸内細菌まで減らし、元に戻るまで数か月以上かかることがあるという研究、抗生剤が本当に必要な溶連菌などの見分けを医師が解説します。"
+seo_description_en: "Why don't antibiotics help a cold? A doctor explains that your own immune system does the healing, research showing antibiotics also deplete gut bacteria that can take months or longer to recover, and when antibiotics really are needed, as with strep throat."
 sources:
   - label: "厚生労働省「抗微生物薬適正使用の手引き 第二版」"
     url: "https://www.mhlw.go.jp/content/10900000/000573655.pdf"

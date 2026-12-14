@@ -9,6 +9,8 @@ title_ja: 生活習慣病の本当の治療は、診察室の外にあります
 title_en: The real treatment for lifestyle diseases happens outside the consultation room
 excerpt_ja: 「薬は毎日飲んでいるのに、数値がなかなか良くならない」——その答えは、お薬の外、毎日の暮らしの中にあるかもしれません。
 excerpt_en: “I take my medicine every day, but my numbers just won't improve” — the answer may lie outside the pills, in your daily life.
+seo_description_ja: "薬を毎日飲んでいるのに、血圧や血糖の数値が良くならないのはなぜ？ 生活習慣病の治療の中心が日々の暮らしにある理由、「意識すること」が体を変えたホテル客室係の研究、月に一度の通院で数字と生活を振り返る意味を医師が解説します。"
+seo_description_en: "Taking your pills every day, yet your blood pressure or blood sugar won't improve? A doctor explains why daily life sits at the center of treating lifestyle diseases, a hotel-housekeeper study on the power of awareness, and why a monthly visit to review numbers and habits helps."
 sources:
   - label: "Crum AJ, Langer EJ. Mind-set matters: exercise and the placebo effect. Psychol Sci. 2007;18:165-171"
     url: "https://doi.org/10.1111/j.1467-9280.2007.01867.x"

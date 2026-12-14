@@ -7,6 +7,8 @@ title_ja: 「がん治療認定医」を、更新しないと決めた日
 title_en: The day I decided not to renew my cancer treatment certification
 excerpt_ja: 「先生、昔は何をされていたんですか」。診察の合間に、そう聞かれることがあります。かつて手にした資格を、あえて手放した日の話をします。
 excerpt_en: Doctor, what did you used to do before this? I'm sometimes asked that between patients. This is the story of the day I chose to let go of a credential I once held.
+seo_description_ja: "消化器外科医として取った「がん治療認定医」の資格を、なぜ更新しなかったのか。小さな診療所で抗がん剤治療を安全に続ける体制の難しさ、手放すと決めたときの思い、資格がなくなっても消えない内視鏡や腹痛の診療の経験を所長がつづります。"
+seo_description_en: "Why I chose not to renew my cancer treatment certification as a gastrointestinal surgeon: the difficulty of running chemotherapy safely in a small clinic, how the decision felt, and the endoscopy and abdominal-care experience that stays with me."
 related: [hikari-onnetsu-kenkyu, i-gekai-kara-kakaritsukei, kara-no-michi-2]
 ---
 

@@ -9,6 +9,8 @@ title_ja: 寒いと血管は縮むはずなのに、なぜ鼻水が出るの？�
 title_en: "If cold makes blood vessels narrow, why does your nose run in the cold? — The “air conditioner” and the “condensation” inside your nose"
 excerpt_ja: 冬の朝、外に出たとたんにタラーッと垂れてくる透明な鼻水。実はそれ、あなたの鼻が一生懸命働いている証拠かもしれません。
 excerpt_en: That clear drip the moment you step out on a winter morning may actually be a sign your nose is hard at work.
+seo_description_ja: "寒いと血管は縮むのに、なぜ外に出ると鼻水が出るの？ 冷たい空気を温めて潤す鼻の「エアコン」の働きと、鼻の入り口で起きる「結露」の仕組み、心配いらない鼻水と、アレルギーや副鼻くう炎などで受診を考えたい鼻水の見分け方を医師が解説します。"
+seo_description_en: "If cold makes blood vessels narrow, why does your nose run when you step outside? A doctor explains how the nose warms and humidifies cold air, the condensation at the nostrils, and how to tell a harmless drip from one that may point to allergies or sinusitis."
 sources:
   - label: "日本耳鼻咽喉科頭頸部外科学会「鼻科・嗅覚・アレルギー」"
     url: "https://www.jibika.or.jp/modules/disease/index.php?content_id=9"

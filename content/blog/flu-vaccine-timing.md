@@ -9,6 +9,8 @@ title_ja: "インフルエンザワクチン、いつ打つのが一番いい？
 title_en: "When is the best time to get a flu shot? — planning backward from exams and other important days"
 excerpt_ja: "「先生、インフルエンザワクチンって、いつ打つのが一番いいですか？」——受験や結婚式など、絶対に休めない日を控えた方ほど、悩む質問です。"
 excerpt_en: "“Doctor, when's the best time to get a flu shot?” It's a question that weighs most on people with a day they absolutely can't miss, like an exam or a wedding."
+seo_description_ja: "インフルエンザワクチンは打ってから約2週間で効き始め、効果はおよそ5か月続きます。受験や結婚式など大切な日から逆算した接種の時期、13歳未満の2回接種のスケジュール、「直前に打てば長持ち」の落とし穴を医師が解説します。"
+seo_description_en: "A flu shot starts working about two weeks after the injection and lasts roughly five months. A doctor explains how to time it backward from exams, weddings and other big days, the two-dose schedule for children under 13, and the pitfall of waiting until the last minute."
 related: [influenza-vaccine-mayoi, furumisuto-hana-no-jotai, kansen-2026-11]
 sources:
   - label: "厚生労働省「令和8年度冬季 急性呼吸器感染症（ARI）総合対策に関するQ&A」"

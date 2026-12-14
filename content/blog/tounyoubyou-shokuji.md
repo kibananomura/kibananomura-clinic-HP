@@ -9,6 +9,8 @@ title_ja: "糖尿病だから、ご飯は抜くべき？〜「我慢の食事」
 title_en: "I have diabetes — should I skip rice? — from “eating by enduring” to “eating well to protect your body”"
 excerpt_ja: "「糖尿病だから、ご飯もパンも食べないようにしています」——その頑張り、実は体の負担になっているかもしれません。"
 excerpt_en: "“I have diabetes, so I avoid rice and bread completely.” That effort may actually be putting a strain on your body."
+seo_description_ja: "糖尿病だからご飯を抜く、は正しい？ いまの食事療法は「減らす」より「必要な栄養をしっかりとる」へ変わってきています。ご高齢の方の食べなさすぎの心配、1日3食とたんぱく質のとり方、極端な糖質制限の注意点を医師が解説します。"
+seo_description_en: "Should you skip rice because you have diabetes? Diet therapy has shifted from cutting back to getting the nutrition your body needs. A doctor explains the risk of older adults eating too little, three meals a day with enough protein, and the cautions around extreme carb cutting."
 related: [tounyoubyou-kankai, herashitemo-yasenai, mainichi-chigau-mono]
 sources:
   - label: "日本糖尿病学会「糖尿病診療ガイドライン2024」"

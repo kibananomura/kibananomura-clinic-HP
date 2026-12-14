@@ -10,6 +10,8 @@ title_ja: 健診のコレステロール、アメリカならどう見られる�
 title_en: "How would your checkup cholesterol be judged in the U.S.? Why the goals differ from Japan"
 excerpt_ja: 健診で悪玉コレステロールが130。同じ数字でも、日本とアメリカでは受けとめ方が少し違います。
 excerpt_en: "LDL cholesterol of 130 at your checkup: the same number is read a little differently in Japan and the U.S."
+seo_description_ja: "健診のLDL（悪玉）コレステロールが130のとき、日本とアメリカで見方はどう違う？ 健診の基準と治療の目標の違い、危険の高さで決まる日本の目標、2026年のアメリカの新しいガイドライン、国によって差が出る理由を医師が解説します。"
+seo_description_en: "Your checkup shows LDL cholesterol of 130. How would Japan and the U.S. see it? A doctor explains the gap between screening cutoffs and treatment goals, Japan's risk-based targets, the new 2026 U.S. guideline, and why the two countries differ."
 sources:
   - label: "日本動脈硬化学会「動脈硬化性疾患予防ガイドライン2022年版」"
     url: "https://www.j-athero.org/jp/jas_gl2022/"

@@ -7,6 +7,8 @@ title_ja: 「光でがんを温める」研究に打ち込んでいた頃の話
 title_en: Back when I was researching how to heat cancer with light
 excerpt_ja: 今年7月、「がん細胞を光の熱で壊す」研究がニュースになりました。実はこの治療、私が大学院時代に打ち込んでいた研究テーマでもあります。
 excerpt_en: This July, research on destroying cancer cells with heat from light made the news. As it happens, this was the very treatment I devoted myself to researching in graduate school.
+seo_description_ja: "近赤外光でがんを温める「光温熱治療」は、光の量より、がんの温度を43℃以上に保てたかで効果が分かれていました。所長が大学院で取り組んだマウスの研究と、温度を測りながら光を自動で調整する仕組みを紹介します（人の治療としては未承認）。"
+seo_description_en: "In photothermal therapy, which heats tumors with near-infrared light, success depended less on the light dose than on keeping the tumor above 43°C. The director describes his graduate mouse research and a system that adjusts the light while measuring temperature (not an approved human treatment)."
 related: [kara-no-michi, gan-ninteii-koushin, kara-no-michi-2]
 ---
 

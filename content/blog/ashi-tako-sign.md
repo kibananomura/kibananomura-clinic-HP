@@ -9,6 +9,8 @@ title_ja: "その足のタコや小さな傷、「たかが」で済ませてい
 title_en: "Are you brushing off those calluses and small cuts on your feet? — your feet mirror your whole body: a self-check you can start today"
 excerpt_ja: "足のタコやウオノメ、小さな傷。忙しいと、ついそのままにしてしまいますよね。でも、その小さなトラブルが、大切なサインのことがあります。"
 excerpt_en: "Calluses, corns and small cuts on your feet — when you're busy, it's easy to leave them be. But those small troubles can be important signs."
+seo_description_ja: "足のタコやウオノメ、小さな傷は、糖尿病や足の血のめぐりの病気のサインのことがあります。手入れされていない足が招くこと、毎日の「見る・触る・確かめる」セルフチェックのやり方、早めに相談したい足の変化を医師が解説します。"
+seo_description_en: "Calluses, corns and small cuts on your feet can be early signs of diabetes or poor circulation. A doctor explains what neglected feet can lead to, a daily look-touch-check routine, and which changes are worth having checked early."
 related: [ashi-nanika, ashi-kutsu-erabi, tounyoubyou-kankai, kizu-shoudoku]
 sources:
   - label: "日本フットケア・足病医学会「重症化予防のための足病診療ガイドライン」"

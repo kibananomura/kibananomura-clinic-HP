@@ -9,6 +9,8 @@ title_ja: 子どもの熱、何度になったら受診する？〜夜中に迷�
 title_en: How high does a child's fever need to be before you see a doctor? — How to tell, even in the middle of the night
 excerpt_ja: 夜中に子どもの体が熱い。体温計は38.9℃。「朝まで待っていい？今すぐ行くべき？」——実は、見てほしいのは熱の数字より、別のところです。
 excerpt_en: It's the middle of the night, your child feels hot, and the thermometer says 38.9°C. "Can this wait until morning, or should we go now?" What matters most isn't actually the number.
+seo_description_ja: "子どもの熱は何度で受診すればいい？ 見てほしいのは熱の高さより子どもの様子です。夜間でもすぐ受診したいサイン、翌日の診療時間でよいことが多いとき、解熱剤の使い方、迷ったときの子ども医療電話相談（#8000）を医師が解説します。"
+seo_description_en: "How high does a child's fever need to be before you see a doctor? What matters most is how your child looks and acts, not the number. A doctor explains signs that need care even at night, when the next day is usually fine, how to use fever medicine, and calling #8000 when unsure."
 related: [touen-toukou-itsukara, flu-vaccine-timing, kodomo-outo-geri-suibun]
 sources:
   - label: "日本小児科学会 監修「こどもの救急（ONLINE-QQ）」"

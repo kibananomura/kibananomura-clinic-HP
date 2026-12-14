@@ -9,6 +9,8 @@ title_ja: 大腸カメラ、いちばん大変なのは「前の日」でした�
 title_en: The hardest part of a colonoscopy is the day before — What to expect from preparation to aftercare
 excerpt_ja: 「大腸カメラが痛そうで怖い」とよく言われます。でも、受けた方に聞くと「大変だったのは検査より、下剤を飲む準備のほう」という声が多いのです。
 excerpt_en: People often tell me colonoscopies sound painful and scary. But ask those who've had one, and many say the hard part wasn't the exam — it was drinking the bowel prep.
+seo_description_ja: "大腸カメラは検査より前日の準備が大変？ 2〜3日前からの食事、当日朝の下剤（腸管洗浄液）の飲み方、検査にかかる時間と鎮静剤、ポリープを取ったあとの注意、事前に伝えてほしい薬まで、準備から検査後までの流れを医師が解説します。"
+seo_description_en: "Is the prep harder than the colonoscopy itself? A doctor walks through the diet two to three days before, drinking the bowel prep that morning, how long the exam takes, sedation, care after polyp removal, and which medicines to mention in advance."
 sources:
   - label: "国立がん研究センター がん情報サービス「大腸がん検診について」"
     url: "https://ganjoho.jp/public/pre_scr/screening/colon.html"

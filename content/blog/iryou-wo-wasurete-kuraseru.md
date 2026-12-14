@@ -7,6 +7,8 @@ title_ja: "「医療を忘れて暮らせる明日」を創る〜私たちが、
 title_en: "Creating “a tomorrow where you can live without thinking about medical care” — how we arrived at these words"
 excerpt_ja: "病院のことを、ふだんは忘れていてほしい。診療所をつくる人間が、なぜそんなことを願うのか。その理由をお話しします。"
 excerpt_en: "We hope you can forget about hospitals most of the time. Why would people building a clinic wish for that? Here's why."
+seo_description_ja: "木花のむら診療所がパーパス（診療所がある理由）に掲げた「医療を忘れて暮らせる明日」を創る。最初の案「医療がいらない明日」から言葉を変えた理由、薬を飲み続けて体を守る方への思い、道や公園のような診療所をめざす考えを所長がつづります。"
+seo_description_en: "Kibana Nomura Clinic's purpose is to create a tomorrow where you can live without thinking about medical care. The director explains why the first draft, a tomorrow without medicine, was changed, his thoughts on people who rely on ongoing medication, and the idea of a clinic as familiar as a road or a park."
 related: [hontou-no-chiryou, kouatsu-kusuri-tsuzukeru, kusuri-yamerarenai, nagaku-tsukiau-iryou, kibana-no-namae]
 ---
 

@@ -9,6 +9,8 @@ title_ja: "足が痛い、むくむ。でも、何科に行けばいいの？〜
 title_en: "My feet hurt and swell — but which department should I see? — Japan's late start in “foot medicine,” and tips for getting care"
 excerpt_ja: "足の痛み、しびれ、むくみ、タコ、爪のトラブル。「何科に行けばいいのか分からなくて」と、我慢していませんか。"
 excerpt_en: "Foot pain, numbness, swelling, calluses, nail problems — are you putting up with them because you don't know where to go?"
+seo_description_ja: "足の痛み・しびれ・むくみ・タコ・爪のトラブルは何科に行けばいい？ 日本で足の医療が遅れていた理由、血のめぐりや神経、全身の病気が隠れていることがある5つのサイン、診察で靴下を脱ぐ大切さと、迷ったときの相談先を医師が解説します。"
+seo_description_en: "Foot pain, numbness, swelling, calluses or nail trouble: which department should you see? A doctor explains why foot care lagged behind in Japan, five signs that can point to circulation, nerve or whole-body problems, and where to start when unsure."
 related: [ashi-tako-sign, ashi-kutsu-erabi, jushin-meiro, shibire-shinkei-saisei]
 sources:
   - label: "日本フットケア・足病医学会「学会について」"

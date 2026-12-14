@@ -7,6 +7,8 @@ title_ja: "「木花健康フェスタ」は体育館で〜握力測定のボラ
 title_en: "The Kibana Health Festa moves indoors — what I felt as a grip-strength volunteer"
 excerpt_ja: "雨の予報で体育館に移した会場。ふたを開けてみれば朝9時には晴れ渡り、ブースの近さがかえって熱気を生んでいました。"
 excerpt_en: "Moved indoors because of the rain forecast, the festa opened at 9 under clear skies — and the close-together booths made the energy all the more vivid."
+seo_description_ja: "2026年11月15日、学園木花台小学校で開かれた「木花健康フェスタ」。雨の予報で会場は体育館に変わりましたが、当日は晴天に。開所前の所長が握力測定のボランティアをして感じた、木花の方々の健康への意識と、来年への思いをつづります。"
+seo_description_en: "The Kibana Health Festa on November 15, 2026 moved into the school gym because of a rain forecast, then the sun came out. Before the clinic's opening, the director volunteered at the grip-strength booth and writes about the community's health awareness and his hopes for next year."
 related: [kibana-no-namae, isseisan-daikangei]
 ---
 

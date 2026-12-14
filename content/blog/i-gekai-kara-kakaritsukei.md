@@ -7,6 +7,8 @@ title_ja: 元・消化器外科医が、木花で「かかりつけ医」にな�
 title_en: Why a former gastrointestinal surgeon chose to become your family doctor, here in Kibana
 excerpt_ja: 青島が近いこの木花で、旅先での急な不調も、一見さんも、大歓迎です。胃がん治療の最前線から、あえて離れた一人の外科医の話をします。
 excerpt_en: Here in Kibana, close to Aoshima, we welcome sudden troubles on a trip and first-time visitors alike. This is the story of one surgeon who chose to step away from the front line of cancer care.
+seo_description_ja: "胃がんの手術を専門にしていた消化器外科医が、なぜ木花で「かかりつけ医」になる道を選んだのか。都城のクリニックで気づいたこと、自衛隊の医官の経験、旅先での急な不調や初めての方も受け止めたいという思いを所長がつづります。"
+seo_description_en: "Why a gastrointestinal surgeon who specialized in stomach cancer chose to become a family doctor in Kibana: what he learned at a busy clinic in Miyakonojo, his years as a Self-Defense Forces medical officer, and his wish to welcome travelers and first-time patients alike."
 related: [kara-no-michi-2, iryou-wo-wasurete-kuraseru, kibana-no-namae]
 ---
 

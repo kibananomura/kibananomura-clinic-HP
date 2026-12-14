@@ -7,6 +7,8 @@ title_ja: 「もうやれることはやったのに」——その言葉、診�
 title_en: “I've already done everything I can” — it's okay to say that in the exam room
 excerpt_ja: 診察の最後、ドアに手をかけたところで、ようやく出てくる本音があります。言えなかったのは、あなたの勇気が足りなかったからではありません。
 excerpt_en: Some feelings only come out at the very end of a visit, with a hand already on the door. If you couldn't say it sooner, it wasn't because you lacked courage.
+seo_description_ja: "「頑張ったのに数値が良くならない」「納得できない」という気持ちを、診察室で言えずに帰っていませんか。本音が最後にしか出てこない理由、言えなかった気持ちが治療の大切な手がかりになるわけ、メモやWeb問診を使った伝え方のコツを医師が書きました。"
+seo_description_en: "Do you leave the exam room without saying that you tried hard and the numbers still didn't improve? A doctor explains why those feelings come out only at the door, why they matter for treatment, and simple ways to share them, from notes to the online questionnaire."
 related: [shinsatsushitsu-no-chikara, nagaku-tsukiau-iryou]
 ---
 

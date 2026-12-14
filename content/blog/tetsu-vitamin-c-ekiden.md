@@ -9,6 +9,8 @@ title_ja: "鉄分をとっているのに、貧血が良くならない？〜カ
 title_en: "Taking iron, but your anemia isn't improving? — vitamin C is the key, plus why young runners often become anemic and a simple eyelid self-check"
 excerpt_ja: "「貧血なので、鉄分をたくさんとっています！」——その心がけ、ちょっとした組み合わせの工夫で、もっと生かせるかもしれません。"
 excerpt_en: "“I'm anemic, so I'm getting lots of iron!” A small change in what you pair it with may help that effort go further."
+seo_description_ja: "鉄分をとっているのに貧血が良くならないのはなぜ？ ビタミンCと一緒にとると鉄が吸収されやすくなる仕組み、駅伝や長距離走の子に貧血が多い4つの理由、まぶたの裏の色を見るセルフチェック、鉄だけでは解決しない貧血を医師が解説します。"
+seo_description_en: "Taking iron but your anemia isn't improving? A doctor explains how vitamin C helps your body absorb iron, four reasons young distance runners often become anemic, a simple inner-eyelid color check, and anemia that iron alone won't fix."
 related: [seijou-no-jouge-fuan, hosuu-5000, hashiru-wakibara-itami]
 sources:
   - label: "日本鉄バイオサイエンス学会「鉄欠乏性貧血の診療指針」（2024年改訂）"

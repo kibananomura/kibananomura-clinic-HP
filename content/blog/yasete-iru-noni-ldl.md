@@ -9,6 +9,8 @@ title_ja: 痩せているのに、なぜコレステロールが高いの？—�
 title_en: Slim, but high cholesterol? The real reason your numbers bounce back when you stop the medicine
 excerpt_ja: 「太っていないし、食事も気をつけているのに……」——実は、コレステロールの7〜8割は、食べ物ではなくご自身の肝臓が作っています。
 excerpt_en: “I'm not overweight, and I watch what I eat…” In fact, 70–80% of your cholesterol isn't from food — your own liver makes it.
+seo_description_ja: "痩せているのに、なぜLDL（悪玉）コレステロールが高いの？ コレステロールの7〜8割は肝臓が作っていること、体質や年齢の影響、薬をやめると数値が戻る理由、薬が将来の心筋こうそくや脳こうそくから血管を守る役目を医師が解説します。"
+seo_description_en: "Slim, but your LDL cholesterol is high? A doctor explains that the liver makes 70 to 80 percent of your cholesterol, how genes and age shape it, why levels bounce back when you stop medicine, and how the medicine protects your arteries against future heart attacks and strokes."
 youtube: xhlr0E9nWo8
 sources:
   - label: "日本動脈硬化学会「動脈硬化性疾患予防ガイドライン2022年版」"

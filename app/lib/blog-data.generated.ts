@@ -931,6 +931,7 @@ export const generatedPosts: BlogPost[] = [
       "subcategory": "胃腸・消化器",
       "title": "大腸カメラ、いちばん大変なのは「前の日」でした〜準備から検査後までの流れ〜",
       "excerpt": "「大腸カメラが痛そうで怖い」とよく言われます。でも、受けた方に聞くと「大変だったのは検査より、下剤を飲む準備のほう」という声が多いのです。",
+      "seoDescription": "大腸カメラは検査より前日の準備が大変？ 2〜3日前からの食事、当日朝の下剤（腸管洗浄液）の飲み方、検査にかかる時間と鎮静剤、ポリープを取ったあとの注意、事前に伝えてほしい薬まで、準備から検査後までの流れを医師が解説します。",
       "body": [
         {
           "kind": "text",
@@ -1031,6 +1032,7 @@ export const generatedPosts: BlogPost[] = [
       "subcategory": "Stomach & digestion",
       "title": "The hardest part of a colonoscopy is the day before — What to expect from preparation to aftercare",
       "excerpt": "People often tell me colonoscopies sound painful and scary. But ask those who've had one, and many say the hard part wasn't the exam — it was drinking the bowel prep.",
+      "seoDescription": "Is the prep harder than the colonoscopy itself? A doctor walks through the diet two to three days before, drinking the bowel prep that morning, how long the exam takes, sedation, care after polyp removal, and which medicines to mention in advance.",
       "body": [
         {
           "kind": "text",
@@ -1377,6 +1379,7 @@ export const generatedPosts: BlogPost[] = [
       "subcategory": "子どもの健康",
       "title": "熱が下がったのに、まだ登園できないの？〜「出席停止」の日数の数え方〜",
       "excerpt": "熱は下がって、本人は元気いっぱい。それなのに「まだ登園はできません」と言われて困った——その日数には、ちゃんとした理由と数え方があります。",
+      "seoDescription": "熱が下がって元気なのに、まだ登園・登校できないのはなぜ？ インフルエンザ・新型コロナ・水ぼうそう・おたふくかぜなどの「出席停止」の目安と、症状が出た日を0日目とする日数の数え方を、例を使って医師が分かりやすく解説します。",
       "body": [
         {
           "kind": "text",
@@ -1465,6 +1468,7 @@ export const generatedPosts: BlogPost[] = [
       "subcategory": "Children's health",
       "title": "The fever's gone, so why can't they go back to daycare yet? — How to count \"attendance suspension\" days",
       "excerpt": "The fever's gone and your child is bursting with energy — yet you're told they can't go back to daycare yet. There's a real reason for those days, and a set way of counting them.",
+      "seoDescription": "The fever is gone and your child feels fine, so why can't they go back yet? A doctor explains the attendance-suspension rules for flu, COVID-19, chickenpox, mumps and more, and how to count the days, starting from day zero, with a worked example.",
       "body": [
         {
           "kind": "text",
@@ -1572,6 +1576,7 @@ export const generatedPosts: BlogPost[] = [
       "category": "所長の歩み",
       "title": "「光でがんを温める」研究に打ち込んでいた頃の話",
       "excerpt": "今年7月、「がん細胞を光の熱で壊す」研究がニュースになりました。実はこの治療、私が大学院時代に打ち込んでいた研究テーマでもあります。",
+      "seoDescription": "近赤外光でがんを温める「光温熱治療」は、光の量より、がんの温度を43℃以上に保てたかで効果が分かれていました。所長が大学院で取り組んだマウスの研究と、温度を測りながら光を自動で調整する仕組みを紹介します（人の治療としては未承認）。",
       "body": [
         {
           "kind": "text",
@@ -1711,6 +1716,7 @@ export const generatedPosts: BlogPost[] = [
       "category": "The director's journey",
       "title": "Back when I was researching how to heat cancer with light",
       "excerpt": "This July, research on destroying cancer cells with heat from light made the news. As it happens, this was the very treatment I devoted myself to researching in graduate school.",
+      "seoDescription": "In photothermal therapy, which heats tumors with near-infrared light, success depended less on the light dose than on keeping the tumor above 43°C. The director describes his graduate mouse research and a system that adjusts the light while measuring temperature (not an approved human treatment).",
       "body": [
         {
           "kind": "text",
@@ -1876,6 +1882,7 @@ export const generatedPosts: BlogPost[] = [
       "subcategory": "胃腸・消化器",
       "title": "胃カメラの前日・当日・検査後、どう過ごせばいい？",
       "excerpt": "「前日の夜ごはん、何時まで食べていいの？」「終わったらすぐ食べられる？」——胃カメラの予約をした方から、いちばん多くいただく質問です。",
+      "seoDescription": "胃カメラの前日の夕食は何時まで？ 当日の朝は水やお茶は飲める？ 普段の薬（血圧・糖尿病・血液をさらさらにする薬）の注意、のどの麻酔が切れるまでの飲食、組織を取った日の過ごし方まで、前日・当日・検査後の流れを医師が解説します。",
       "body": [
         {
           "kind": "text",
@@ -2036,6 +2043,7 @@ export const generatedPosts: BlogPost[] = [
       "subcategory": "Stomach & digestion",
       "title": "Getting a gastroscopy? How to spend the day before, the day of, and after",
       "excerpt": "“How late can I eat dinner the night before?” “Can I eat right after?” These are the questions I hear most from people who've just booked a gastroscopy.",
+      "seoDescription": "How late can you eat the night before a gastroscopy, and can you drink water that morning? A doctor explains what to do with blood pressure, diabetes and blood-thinning medicines, eating after the throat anesthetic wears off, and how to spend the day if a biopsy was taken.",
       "body": [
         {
           "kind": "text",
@@ -4662,6 +4670,7 @@ export const generatedPosts: BlogPost[] = [
       "category": "診療で大切にしていること",
       "title": "「治す」だけでなく、「長く付き合う」医療について",
       "excerpt": "「一生このお薬と付き合うんですか」。高血圧や糖尿病の患者さんから、よくそう聞かれます。その問いに、私がどう向き合っているかをお話しします。",
+      "seoDescription": "「一生この薬と付き合うんですか」。高血圧や糖尿病で長く通う方の不安に、医師はどう向き合うのか。「治らない」と「悪くならない」の違い、無理なく続けられる治療の距離感、数値の裏にある暮らしを見ることの大切さを所長がつづります。",
       "body": [
         {
           "kind": "text",
@@ -4725,6 +4734,7 @@ export const generatedPosts: BlogPost[] = [
       "category": "What I value in care",
       "title": "Medicine isn't only about curing — it's also about staying alongside you",
       "excerpt": "Am I going to be on this medication for the rest of my life? I've heard that question often from patients with high blood pressure or diabetes throughout my career — here's how I think about it.",
+      "seoDescription": "Will I be on this medicine for life? The director describes how he answers people living with high blood pressure or diabetes: the difference between not being cured and not getting worse, a pace of treatment you can keep up, and paying attention to the life behind the numbers.",
       "body": [
         {
           "kind": "text",
@@ -5144,6 +5154,7 @@ export const generatedPosts: BlogPost[] = [
       "category": "所長の歩み",
       "title": "元・消化器外科医が、木花で「かかりつけ医」になった理由",
       "excerpt": "青島が近いこの木花で、旅先での急な不調も、一見さんも、大歓迎です。胃がん治療の最前線から、あえて離れた一人の外科医の話をします。",
+      "seoDescription": "胃がんの手術を専門にしていた消化器外科医が、なぜ木花で「かかりつけ医」になる道を選んだのか。都城のクリニックで気づいたこと、自衛隊の医官の経験、旅先での急な不調や初めての方も受け止めたいという思いを所長がつづります。",
       "body": [
         {
           "kind": "text",
@@ -5183,6 +5194,7 @@ export const generatedPosts: BlogPost[] = [
       "category": "The director's journey",
       "title": "Why a former gastrointestinal surgeon chose to become your family doctor, here in Kibana",
       "excerpt": "Here in Kibana, close to Aoshima, we welcome sudden troubles on a trip and first-time visitors alike. This is the story of one surgeon who chose to step away from the front line of cancer care.",
+      "seoDescription": "Why a gastrointestinal surgeon who specialized in stomach cancer chose to become a family doctor in Kibana: what he learned at a busy clinic in Miyakonojo, his years as a Self-Defense Forces medical officer, and his wish to welcome travelers and first-time patients alike.",
       "body": [
         {
           "kind": "text",
@@ -5257,6 +5269,7 @@ export const generatedPosts: BlogPost[] = [
       "category": "所長の歩み",
       "title": "「がん治療認定医」を、更新しないと決めた日",
       "excerpt": "「先生、昔は何をされていたんですか」。診察の合間に、そう聞かれることがあります。かつて手にした資格を、あえて手放した日の話をします。",
+      "seoDescription": "消化器外科医として取った「がん治療認定医」の資格を、なぜ更新しなかったのか。小さな診療所で抗がん剤治療を安全に続ける体制の難しさ、手放すと決めたときの思い、資格がなくなっても消えない内視鏡や腹痛の診療の経験を所長がつづります。",
       "body": [
         {
           "kind": "text",
@@ -5296,6 +5309,7 @@ export const generatedPosts: BlogPost[] = [
       "category": "The director's journey",
       "title": "The day I decided not to renew my cancer treatment certification",
       "excerpt": "Doctor, what did you used to do before this? I'm sometimes asked that between patients. This is the story of the day I chose to let go of a credential I once held.",
+      "seoDescription": "Why I chose not to renew my cancer treatment certification as a gastrointestinal surgeon: the difficulty of running chemotherapy safely in a small clinic, how the decision felt, and the endoscopy and abdominal-care experience that stays with me.",
       "body": [
         {
           "kind": "text",
@@ -6649,6 +6663,7 @@ export const generatedPosts: BlogPost[] = [
       "subcategory": "感染症・ワクチン",
       "title": "風邪の抗生剤、実は「未来の免疫力」まで削っているかもしれません",
       "excerpt": "「風邪に抗生剤は効かない」——もうご存じの方も多いかもしれません。では、「効かないだけでなく、実は損をしている」としたらどうでしょうか。",
+      "seoDescription": "風邪に抗生剤が効かないのはなぜ？ 風邪を治しているのは薬ではなく自分の免疫であること、抗生剤が腸内細菌まで減らし、元に戻るまで数か月以上かかることがあるという研究、抗生剤が本当に必要な溶連菌などの見分けを医師が解説します。",
       "body": [
         {
           "kind": "text",
@@ -6749,6 +6764,7 @@ export const generatedPosts: BlogPost[] = [
       "subcategory": "Infections & vaccines",
       "title": "That antibiotic for your cold might be borrowing against your future immunity",
       "excerpt": "Antibiotics don't work on colds — many of you probably already know that. But what if taking them anyway didn't just fail to help, but actually cost you something?",
+      "seoDescription": "Why don't antibiotics help a cold? A doctor explains that your own immune system does the healing, research showing antibiotics also deplete gut bacteria that can take months or longer to recover, and when antibiotics really are needed, as with strep throat.",
       "body": [
         {
           "kind": "text",
@@ -7022,6 +7038,7 @@ export const generatedPosts: BlogPost[] = [
       "subcategory": "健診・検査",
       "title": "健診結果の「正常の上限」、どう考える？",
       "excerpt": "「周りの友達が薬を飲み始めたけど、私も必要なのかな」。健診では異常なしだったのに、そんな不安を抱える方は少なくありません。",
+      "seoDescription": "健診は「異常なし」でも、コレステロールや血圧が正常の上限近くで続くと不安になりませんか。正常の範囲内かどうかと薬が必要かどうかは別であること、上限が続く状態の考え方、血管の検査で今の状態を知るという選択肢を医師が解説します。",
       "body": [
         {
           "kind": "text",
@@ -7090,6 +7107,7 @@ export const generatedPosts: BlogPost[] = [
       "subcategory": "Checkups & tests",
       "title": "Your checkup came back \"normal, but at the upper edge\" — what does that mean?",
       "excerpt": "My friends have started taking medication, so do I need to as well — many people carry that worry even when their checkup came back with no abnormalities.",
+      "seoDescription": "Your checkup says normal, but your cholesterol or blood pressure keeps landing near the upper edge. A doctor explains why being in range and needing medicine are separate questions, how to think about a lasting upper-edge result, and the option of checking your arteries.",
       "body": [
         {
           "kind": "text",
@@ -7178,6 +7196,7 @@ export const generatedPosts: BlogPost[] = [
       "subcategory": "足・腰・けが",
       "title": "血が出たら、まずスマホで一枚撮ってください",
       "excerpt": "便に血が混じっていた、吐いたものに血が混じっていた——そんなとき、つい忘れがちな「ある行動」が、実は診察をものすごく助けてくれます。",
+      "seoDescription": "便や吐いたものに血が混じっていたら、まずスマホで一枚撮ってください。「赤かった」という記憶だけでは分からないこと、スイカや赤い食材、鉄剤による見まちがい、せきと一緒の血の注意点、すぐ119番が必要なときを医師が解説します。",
       "body": [
         {
           "kind": "text",
@@ -7254,6 +7273,7 @@ export const generatedPosts: BlogPost[] = [
       "subcategory": "Feet, back & injuries",
       "title": "If you're bleeding, snap a photo on your phone first",
       "excerpt": "Blood in your stool, blood in what you threw up — there's one easy thing people almost always forget to do, and it genuinely helps us a lot.",
+      "seoDescription": "If you see blood in your stool or vomit, take a photo on your phone first. A doctor explains why a memory of red is not enough, look-alikes such as watermelon, red foods and iron pills, why coughing up blood needs extra care, and when to call an ambulance right away.",
       "body": [
         {
           "kind": "text",
@@ -7327,6 +7347,11 @@ export const generatedPosts: BlogPost[] = [
     },
     "related": [
       {
+        "slug": "obaachan-chie-hifu",
+        "ja": "アロエ、卵の薄皮、きゅうりパック——肌とけがの「おばあちゃんの知恵」を医師が確かめました",
+        "en": "Aloe, eggshell membrane, cucumber packs — a doctor checks grandma's remedies for skin and minor injuries"
+      },
+      {
         "slug": "obaachan-chie-itami",
         "ja": "里芋湿布、キャベツの葉、しゃっくり止め——体の痛みの「おばあちゃんの知恵」を医師が確かめました",
         "en": "Taro compresses, cabbage leaves, hiccup tricks — a doctor checks grandma's remedies for aches and pains"
@@ -7335,11 +7360,6 @@ export const generatedPosts: BlogPost[] = [
         "slug": "obaachan-chie-hie",
         "ja": "ゆず湯、しょうが湿布、唐辛子の足湯——冷えとしもやけの「おばあちゃんの知恵」を医師が確かめました",
         "en": "Yuzu baths, ginger compresses, chili foot baths — a doctor checks grandma's remedies for cold hands, feet and chilblains"
-      },
-      {
-        "slug": "ashi-kutsu-erabi",
-        "ja": "足が痛いのは、年齢や遺伝のせい？〜外反母趾・扁平足と「靴」の深い関係。子どもの靴選びから見直そう〜",
-        "en": "Is foot pain just age or genes? — the close link between bunions, flat feet and shoes, starting with how we choose children's shoes"
       }
     ]
   },
@@ -8301,9 +8321,7 @@ export const generatedPosts: BlogPost[] = [
         "slug": "hotai-card",
         "ja": "とげが刺さったところが、赤く腫れて自然におさまるのはなぜ？〜白血球と、もうひとつの“見えない守り役”補体の話〜",
         "en": "Why does a splinter spot swell up and then settle down on its own? — white blood cells, and another “invisible guardian” called complement"
-      }
-    ],
-    "upcoming": [
+      },
       {
         "slug": "obaachan-chie-hifu",
         "ja": "アロエ、卵の薄皮、きゅうりパック——肌とけがの「おばあちゃんの知恵」を医師が確かめました",
@@ -8333,6 +8351,7 @@ export const generatedPosts: BlogPost[] = [
       "subcategory": "子どもの健康",
       "title": "子どもの熱、何度になったら受診する？〜夜中に迷ったときの見分け方〜",
       "excerpt": "夜中に子どもの体が熱い。体温計は38.9℃。「朝まで待っていい？今すぐ行くべき？」——実は、見てほしいのは熱の数字より、別のところです。",
+      "seoDescription": "子どもの熱は何度で受診すればいい？ 見てほしいのは熱の高さより子どもの様子です。夜間でもすぐ受診したいサイン、翌日の診療時間でよいことが多いとき、解熱剤の使い方、迷ったときの子ども医療電話相談（#8000）を医師が解説します。",
       "body": [
         {
           "kind": "text",
@@ -8421,6 +8440,7 @@ export const generatedPosts: BlogPost[] = [
       "subcategory": "Children's health",
       "title": "How high does a child's fever need to be before you see a doctor? — How to tell, even in the middle of the night",
       "excerpt": "It's the middle of the night, your child feels hot, and the thermometer says 38.9°C. \"Can this wait until morning, or should we go now?\" What matters most isn't actually the number.",
+      "seoDescription": "How high does a child's fever need to be before you see a doctor? What matters most is how your child looks and acts, not the number. A doctor explains signs that need care even at night, when the next day is usually fine, how to use fever medicine, and calling #8000 when unsure.",
       "body": [
         {
           "kind": "text",
@@ -8554,6 +8574,7 @@ export const generatedPosts: BlogPost[] = [
       "subcategory": "子どもの健康",
       "title": "吐いたあと、すぐに水を飲ませていませんか？〜子どものおう吐・下痢のときの水分のとり方〜",
       "excerpt": "吐いたあと、「脱水が心配だから」とコップの水を渡したら、またすぐに吐いてしまった——実は、飲ませ方には「量」と「間隔」のコツがあります。",
+      "seoDescription": "子どもが吐いたあと、すぐにコップで水を飲ませていませんか。30分〜1時間胃を休ませ、スプーン1杯を5分おきに飲ませるコツ、経口補水液の選び方、食事を再開する時期、脱水などで受診したいサイン、家族にうつさない工夫を医師が解説します。",
       "body": [
         {
           "kind": "text",
@@ -8654,6 +8675,7 @@ export const generatedPosts: BlogPost[] = [
       "subcategory": "Children's health",
       "title": "Giving water right after your child vomits? — How to give fluids when children have vomiting and diarrhea",
       "excerpt": "Your child has just vomited, so you hand them a glass of water — and they throw it straight back up. There's a knack to giving fluids, and it comes down to amount and timing.",
+      "seoDescription": "Giving a cup of water right after your child vomits? A doctor explains resting the stomach for 30 to 60 minutes, then one spoonful every five minutes, choosing an oral rehydration solution, when to restart food, signs of dehydration that need care, and how to keep it from spreading at home.",
       "body": [
         {
           "kind": "text",
@@ -9418,6 +9440,7 @@ export const generatedPosts: BlogPost[] = [
       "subcategory": "糖尿病・生活習慣病",
       "title": "生活習慣病の本当の治療は、診察室の外にあります",
       "excerpt": "「薬は毎日飲んでいるのに、数値がなかなか良くならない」——その答えは、お薬の外、毎日の暮らしの中にあるかもしれません。",
+      "seoDescription": "薬を毎日飲んでいるのに、血圧や血糖の数値が良くならないのはなぜ？ 生活習慣病の治療の中心が日々の暮らしにある理由、「意識すること」が体を変えたホテル客室係の研究、月に一度の通院で数字と生活を振り返る意味を医師が解説します。",
       "body": [
         {
           "kind": "text",
@@ -9558,6 +9581,7 @@ export const generatedPosts: BlogPost[] = [
       "subcategory": "Diabetes & lifestyle diseases",
       "title": "The real treatment for lifestyle diseases happens outside the consultation room",
       "excerpt": "“I take my medicine every day, but my numbers just won't improve” — the answer may lie outside the pills, in your daily life.",
+      "seoDescription": "Taking your pills every day, yet your blood pressure or blood sugar won't improve? A doctor explains why daily life sits at the center of treating lifestyle diseases, a hotel-housekeeper study on the power of awareness, and why a monthly visit to review numbers and habits helps.",
       "body": [
         {
           "kind": "text",
@@ -10144,6 +10168,7 @@ export const generatedPosts: BlogPost[] = [
       "subcategory": "肺・呼吸器・アレルギー",
       "title": "去年の残りの薬でしのいでいませんか？——抗アレルギー薬の組み合わせと、自己判断の落とし穴",
       "excerpt": "「去年の薬がまだ何種類か残っているから、とりあえず飲んでおこう」——その引き出しの中の薬、実は「効く相手」がそれぞれ違うかもしれません。",
+      "seoDescription": "去年の残りの抗アレルギー薬、なんとなく飲んでいませんか。くしゃみ・サラサラ鼻水に強い抗ヒスタミン薬と、鼻づまりに強い抗ロイコトリエン薬の違い、症状に合った組み合わせの考え方、残った薬を自己判断で飲むときの落とし穴を医師が解説します。",
       "body": [
         {
           "kind": "text",
@@ -10336,6 +10361,7 @@ export const generatedPosts: BlogPost[] = [
       "subcategory": "Lungs, breathing & allergies",
       "title": "Getting by on last year's leftover pills? How allergy medicines work together — and the pitfalls of choosing your own",
       "excerpt": "“There are still a few kinds left from last year, so I'll just take those” — but the medicines in that drawer may each be aimed at a different target.",
+      "seoDescription": "Taking last year's leftover allergy pills? A doctor explains the difference between antihistamines, which work best on sneezing and runny noses, and leukotriene blockers, which ease a stuffy nose, how to match them to your symptoms, and the pitfalls of choosing on your own.",
       "body": [
         {
           "kind": "text",
@@ -10559,6 +10585,7 @@ export const generatedPosts: BlogPost[] = [
       "category": "診療で大切にしていること",
       "title": "「もうやれることはやったのに」——その言葉、診察室で言っていいんです",
       "excerpt": "診察の最後、ドアに手をかけたところで、ようやく出てくる本音があります。言えなかったのは、あなたの勇気が足りなかったからではありません。",
+      "seoDescription": "「頑張ったのに数値が良くならない」「納得できない」という気持ちを、診察室で言えずに帰っていませんか。本音が最後にしか出てこない理由、言えなかった気持ちが治療の大切な手がかりになるわけ、メモやWeb問診を使った伝え方のコツを医師が書きました。",
       "body": [
         {
           "kind": "text",
@@ -10674,6 +10701,7 @@ export const generatedPosts: BlogPost[] = [
       "category": "What I value in care",
       "title": "“I've already done everything I can” — it's okay to say that in the exam room",
       "excerpt": "Some feelings only come out at the very end of a visit, with a hand already on the door. If you couldn't say it sooner, it wasn't because you lacked courage.",
+      "seoDescription": "Do you leave the exam room without saying that you tried hard and the numbers still didn't improve? A doctor explains why those feelings come out only at the door, why they matter for treatment, and simple ways to share them, from notes to the online questionnaire.",
       "body": [
         {
           "kind": "text",
@@ -10832,6 +10860,7 @@ export const generatedPosts: BlogPost[] = [
       "subcategory": "コレステロール・尿酸",
       "title": "痩せているのに、なぜコレステロールが高いの？——薬をやめると数値が戻ってしまう本当の理由",
       "excerpt": "「太っていないし、食事も気をつけているのに……」——実は、コレステロールの7〜8割は、食べ物ではなくご自身の肝臓が作っています。",
+      "seoDescription": "痩せているのに、なぜLDL（悪玉）コレステロールが高いの？ コレステロールの7〜8割は肝臓が作っていること、体質や年齢の影響、薬をやめると数値が戻る理由、薬が将来の心筋こうそくや脳こうそくから血管を守る役目を医師が解説します。",
       "body": [
         {
           "kind": "text",
@@ -10940,6 +10969,7 @@ export const generatedPosts: BlogPost[] = [
       "subcategory": "Cholesterol & uric acid",
       "title": "Slim, but high cholesterol? The real reason your numbers bounce back when you stop the medicine",
       "excerpt": "“I'm not overweight, and I watch what I eat…” In fact, 70–80% of your cholesterol isn't from food — your own liver makes it.",
+      "seoDescription": "Slim, but your LDL cholesterol is high? A doctor explains that the liver makes 70 to 80 percent of your cholesterol, how genes and age shape it, why levels bounce back when you stop medicine, and how the medicine protects your arteries against future heart attacks and strokes.",
       "body": [
         {
           "kind": "text",
@@ -11089,6 +11119,7 @@ export const generatedPosts: BlogPost[] = [
       "subcategory": "血圧",
       "title": "「上はいいのに、下だけ下がらない」のはなぜ？〜上の血圧と下の血圧、表しているものが違います〜",
       "excerpt": "「薬で上は下がったのに、下がなかなか下がらないんです」。上と下の血圧は、実は体の別々の働きを映しています。",
+      "seoDescription": "薬で上の血圧は下がったのに、下の血圧だけ下がらないのはなぜ？ 上（収縮期）と下（拡張期）の血圧が表すものの違い、細い血管の緊張と交感神経の関係、入浴・睡眠・カリウム・有酸素運動など今日からできる工夫を医師が解説します。",
       "body": [
         {
           "kind": "text",
@@ -11181,6 +11212,7 @@ export const generatedPosts: BlogPost[] = [
       "subcategory": "Blood pressure",
       "title": "“My top number is fine, so why won't the bottom one come down?” — the two numbers measure different things",
       "excerpt": "“The medicine brought my top number down, but the bottom one just won't budge.” The two numbers actually reflect two different parts of how your body works.",
+      "seoDescription": "Your top blood pressure number came down with medicine, so why won't the bottom one? A doctor explains what systolic and diastolic pressure each reflect, how tense small vessels and the stress nervous system keep the lower number up, and everyday steps like baths, sleep, potassium and walking.",
       "body": [
         {
           "kind": "text",
@@ -12712,14 +12744,14 @@ export const generatedPosts: BlogPost[] = [
         "en": "My feet hurt and swell — but which department should I see? — Japan's late start in “foot medicine,” and tips for getting care"
       },
       {
+        "slug": "obaachan-chie-hifu",
+        "ja": "アロエ、卵の薄皮、きゅうりパック——肌とけがの「おばあちゃんの知恵」を医師が確かめました",
+        "en": "Aloe, eggshell membrane, cucumber packs — a doctor checks grandma's remedies for skin and minor injuries"
+      },
+      {
         "slug": "obaachan-chie-itami",
         "ja": "里芋湿布、キャベツの葉、しゃっくり止め——体の痛みの「おばあちゃんの知恵」を医師が確かめました",
         "en": "Taro compresses, cabbage leaves, hiccup tricks — a doctor checks grandma's remedies for aches and pains"
-      },
-      {
-        "slug": "obaachan-chie-hie",
-        "ja": "ゆず湯、しょうが湿布、唐辛子の足湯——冷えとしもやけの「おばあちゃんの知恵」を医師が確かめました",
-        "en": "Yuzu baths, ginger compresses, chili foot baths — a doctor checks grandma's remedies for cold hands, feet and chilblains"
       }
     ]
   },
@@ -12753,6 +12785,7 @@ export const generatedPosts: BlogPost[] = [
       "subcategory": "感染症・ワクチン",
       "title": "インフルエンザワクチン、いつ打つのが一番いい？〜受験や大切な日から「逆算」する接種スケジュール〜",
       "excerpt": "「先生、インフルエンザワクチンって、いつ打つのが一番いいですか？」——受験や結婚式など、絶対に休めない日を控えた方ほど、悩む質問です。",
+      "seoDescription": "インフルエンザワクチンは打ってから約2週間で効き始め、効果はおよそ5か月続きます。受験や結婚式など大切な日から逆算した接種の時期、13歳未満の2回接種のスケジュール、「直前に打てば長持ち」の落とし穴を医師が解説します。",
       "body": [
         {
           "kind": "text",
@@ -12861,6 +12894,7 @@ export const generatedPosts: BlogPost[] = [
       "subcategory": "Infections & vaccines",
       "title": "When is the best time to get a flu shot? — planning backward from exams and other important days",
       "excerpt": "“Doctor, when's the best time to get a flu shot?” It's a question that weighs most on people with a day they absolutely can't miss, like an exam or a wedding.",
+      "seoDescription": "A flu shot starts working about two weeks after the injection and lasts roughly five months. A doctor explains how to time it backward from exams, weddings and other big days, the two-dose schedule for children under 13, and the pitfall of waiting until the last minute.",
       "body": [
         {
           "kind": "text",
@@ -13018,6 +13052,7 @@ export const generatedPosts: BlogPost[] = [
       "subcategory": "足・腰・けが",
       "title": "足が痛い、むくむ。でも、何科に行けばいいの？〜日本で遅れていた「足の医療」と、受診のコツ〜",
       "excerpt": "足の痛み、しびれ、むくみ、タコ、爪のトラブル。「何科に行けばいいのか分からなくて」と、我慢していませんか。",
+      "seoDescription": "足の痛み・しびれ・むくみ・タコ・爪のトラブルは何科に行けばいい？ 日本で足の医療が遅れていた理由、血のめぐりや神経、全身の病気が隠れていることがある5つのサイン、診察で靴下を脱ぐ大切さと、迷ったときの相談先を医師が解説します。",
       "body": [
         {
           "kind": "text",
@@ -13122,6 +13157,7 @@ export const generatedPosts: BlogPost[] = [
       "subcategory": "Feet, back & injuries",
       "title": "My feet hurt and swell — but which department should I see? — Japan's late start in “foot medicine,” and tips for getting care",
       "excerpt": "Foot pain, numbness, swelling, calluses, nail problems — are you putting up with them because you don't know where to go?",
+      "seoDescription": "Foot pain, numbness, swelling, calluses or nail trouble: which department should you see? A doctor explains why foot care lagged behind in Japan, five signs that can point to circulation, nerve or whole-body problems, and where to start when unsure.",
       "body": [
         {
           "kind": "text",
@@ -13516,6 +13552,7 @@ export const generatedPosts: BlogPost[] = [
       "category": "診療で大切にしていること",
       "title": "同じ言葉なのに、診察室だと心に届くのはなぜ？〜「場」が持つ、もうひとつの治療の力〜",
       "excerpt": "歯医者さんで歯みがきの仕方を教わった日の夜だけは、いつもより丁寧に磨いてしまう。そんな経験はありませんか。",
+      "seoDescription": "診察室で聞いた話は心に届くのに、家に帰ると元の生活に戻ってしまうのはなぜ？ 自分の体と向き合うスイッチが入る「場」の力、同じ言葉でも響き方が変わる理由、月に一度の通院を生活のリセットに生かす考え方を所長がつづります。",
       "body": [
         {
           "kind": "text",
@@ -13623,6 +13660,7 @@ export const generatedPosts: BlogPost[] = [
       "category": "What I value in care",
       "title": "Why do the same words reach you differently in the exam room? — the other healing power of a “place”",
       "excerpt": "On the night after the dentist shows you how to brush, you somehow brush more carefully than usual. Ever had that happen?",
+      "seoDescription": "Why does advice sink in during a visit, yet fade once you are home? The director writes about the power of the exam room as a place that switches on attention to your own health, why the same words land differently there, and how to use a monthly visit to reset daily habits.",
       "body": [
         {
           "kind": "text",
@@ -14042,6 +14080,7 @@ export const generatedPosts: BlogPost[] = [
       "subcategory": "足・腰・けが",
       "title": "その足のタコや小さな傷、「たかが」で済ませていませんか？〜足は全身の鏡。今日からできるセルフチェック〜",
       "excerpt": "足のタコやウオノメ、小さな傷。忙しいと、ついそのままにしてしまいますよね。でも、その小さなトラブルが、大切なサインのことがあります。",
+      "seoDescription": "足のタコやウオノメ、小さな傷は、糖尿病や足の血のめぐりの病気のサインのことがあります。手入れされていない足が招くこと、毎日の「見る・触る・確かめる」セルフチェックのやり方、早めに相談したい足の変化を医師が解説します。",
       "body": [
         {
           "kind": "text",
@@ -14154,6 +14193,7 @@ export const generatedPosts: BlogPost[] = [
       "subcategory": "Feet, back & injuries",
       "title": "Are you brushing off those calluses and small cuts on your feet? — your feet mirror your whole body: a self-check you can start today",
       "excerpt": "Calluses, corns and small cuts on your feet — when you're busy, it's easy to leave them be. But those small troubles can be important signs.",
+      "seoDescription": "Calluses, corns and small cuts on your feet can be early signs of diabetes or poor circulation. A doctor explains what neglected feet can lead to, a daily look-touch-check routine, and which changes are worth having checked early.",
       "body": [
         {
           "kind": "text",
@@ -14314,6 +14354,7 @@ export const generatedPosts: BlogPost[] = [
       "subcategory": "感染症・ワクチン",
       "title": "宮崎市の感染症、世代ごとの「注意サイン」〜お子さんは手足口病・胃腸炎、大人は長引くせき、そしてインフルエンザに備えを〜",
       "excerpt": "警報は出ていない今だからこそ、知っておきたいサインがあります。お子さん・大人・ご高齢の方、世代ごとに気をつけたいことをまとめました。",
+      "seoDescription": "宮崎県の感染症週報（2026年11月）から、宮崎市で世代ごとに気をつけたいサインをまとめました。子どもの手足口病・溶連菌・胃腸炎、大人の百日せき、ご高齢の方の水痘と帯状ほうしんのワクチン、これから増えるインフルエンザへの備えを医師が解説します。",
       "body": [
         {
           "kind": "text",
@@ -14414,6 +14455,7 @@ export const generatedPosts: BlogPost[] = [
       "subcategory": "Infections & vaccines",
       "title": "Infections in Miyazaki City: warning signs for each generation — hand, foot and mouth disease in kids, lingering coughs in adults, and getting ready for flu",
       "excerpt": "There are no alerts right now — which makes this the right time to know the signs. Here's what to watch for, generation by generation.",
+      "seoDescription": "Highlights from Miyazaki Prefecture's November 2026 infectious disease report for Miyazaki City, by generation: hand, foot and mouth disease, strep throat and stomach bugs in children, whooping cough in adults, chickenpox and shingles vaccines for older adults, and getting ready for flu.",
       "body": [
         {
           "kind": "text",
@@ -14543,6 +14585,7 @@ export const generatedPosts: BlogPost[] = [
       "category": "診療所づくり",
       "title": "「木花健康フェスタ」は体育館で〜握力測定のボランティアをして感じた、木花の健康への意識〜",
       "excerpt": "雨の予報で体育館に移した会場。ふたを開けてみれば朝9時には晴れ渡り、ブースの近さがかえって熱気を生んでいました。",
+      "seoDescription": "2026年11月15日、学園木花台小学校で開かれた「木花健康フェスタ」。雨の予報で会場は体育館に変わりましたが、当日は晴天に。開所前の所長が握力測定のボランティアをして感じた、木花の方々の健康への意識と、来年への思いをつづります。",
       "body": [
         {
           "kind": "text",
@@ -14616,6 +14659,7 @@ export const generatedPosts: BlogPost[] = [
       "category": "Building the clinic",
       "title": "The Kibana Health Festa moves indoors — what I felt as a grip-strength volunteer",
       "excerpt": "Moved indoors because of the rain forecast, the festa opened at 9 under clear skies — and the close-together booths made the energy all the more vivid.",
+      "seoDescription": "The Kibana Health Festa on November 15, 2026 moved into the school gym because of a rain forecast, then the sun came out. Before the clinic's opening, the director volunteered at the grip-strength booth and writes about the community's health awareness and his hopes for next year.",
       "body": [
         {
           "kind": "text",
@@ -15237,6 +15281,7 @@ export const generatedPosts: BlogPost[] = [
       "subcategory": "健診・検査",
       "title": "鉄分をとっているのに、貧血が良くならない？〜カギはビタミンC。走る子に貧血が多い理由と、まぶたのセルフチェック〜",
       "excerpt": "「貧血なので、鉄分をたくさんとっています！」——その心がけ、ちょっとした組み合わせの工夫で、もっと生かせるかもしれません。",
+      "seoDescription": "鉄分をとっているのに貧血が良くならないのはなぜ？ ビタミンCと一緒にとると鉄が吸収されやすくなる仕組み、駅伝や長距離走の子に貧血が多い4つの理由、まぶたの裏の色を見るセルフチェック、鉄だけでは解決しない貧血を医師が解説します。",
       "body": [
         {
           "kind": "text",
@@ -15353,6 +15398,7 @@ export const generatedPosts: BlogPost[] = [
       "subcategory": "Checkups & tests",
       "title": "Taking iron, but your anemia isn't improving? — vitamin C is the key, plus why young runners often become anemic and a simple eyelid self-check",
       "excerpt": "“I'm anemic, so I'm getting lots of iron!” A small change in what you pair it with may help that effort go further.",
+      "seoDescription": "Taking iron but your anemia isn't improving? A doctor explains how vitamin C helps your body absorb iron, four reasons young distance runners often become anemic, a simple inner-eyelid color check, and anemia that iron alone won't fix.",
       "body": [
         {
           "kind": "text",
@@ -15519,6 +15565,7 @@ export const generatedPosts: BlogPost[] = [
       "subcategory": "糖尿病・生活習慣病",
       "title": "糖尿病だから、ご飯は抜くべき？〜「我慢の食事」から「しっかり食べて体を守る食事」へ〜",
       "excerpt": "「糖尿病だから、ご飯もパンも食べないようにしています」——その頑張り、実は体の負担になっているかもしれません。",
+      "seoDescription": "糖尿病だからご飯を抜く、は正しい？ いまの食事療法は「減らす」より「必要な栄養をしっかりとる」へ変わってきています。ご高齢の方の食べなさすぎの心配、1日3食とたんぱく質のとり方、極端な糖質制限の注意点を医師が解説します。",
       "body": [
         {
           "kind": "text",
@@ -15623,6 +15670,7 @@ export const generatedPosts: BlogPost[] = [
       "subcategory": "Diabetes & lifestyle diseases",
       "title": "I have diabetes — should I skip rice? — from “eating by enduring” to “eating well to protect your body”",
       "excerpt": "“I have diabetes, so I avoid rice and bread completely.” That effort may actually be putting a strain on your body.",
+      "seoDescription": "Should you skip rice because you have diabetes? Diet therapy has shifted from cutting back to getting the nutrition your body needs. A doctor explains the risk of older adults eating too little, three meals a day with enough protein, and the cautions around extreme carb cutting.",
       "body": [
         {
           "kind": "text",
@@ -16500,6 +16548,7 @@ export const generatedPosts: BlogPost[] = [
       "subcategory": "コレステロール・尿酸",
       "title": "健診のコレステロール、アメリカならどう見られる？　日本と目標が違うわけ",
       "excerpt": "健診で悪玉コレステロールが130。同じ数字でも、日本とアメリカでは受けとめ方が少し違います。",
+      "seoDescription": "健診のLDL（悪玉）コレステロールが130のとき、日本とアメリカで見方はどう違う？ 健診の基準と治療の目標の違い、危険の高さで決まる日本の目標、2026年のアメリカの新しいガイドライン、国によって差が出る理由を医師が解説します。",
       "body": [
         {
           "kind": "text",
@@ -16640,6 +16689,7 @@ export const generatedPosts: BlogPost[] = [
       "subcategory": "Cholesterol & uric acid",
       "title": "How would your checkup cholesterol be judged in the U.S.? Why the goals differ from Japan",
       "excerpt": "LDL cholesterol of 130 at your checkup: the same number is read a little differently in Japan and the U.S.",
+      "seoDescription": "Your checkup shows LDL cholesterol of 130. How would Japan and the U.S. see it? A doctor explains the gap between screening cutoffs and treatment goals, Japan's risk-based targets, the new 2026 U.S. guideline, and why the two countries differ.",
       "body": [
         {
           "kind": "text",
@@ -16829,6 +16879,7 @@ export const generatedPosts: BlogPost[] = [
       "subcategory": "肺・呼吸器・アレルギー",
       "title": "寒いと血管は縮むはずなのに、なぜ鼻水が出るの？〜鼻の中の「エアコン」と「結露」のお話〜",
       "excerpt": "冬の朝、外に出たとたんにタラーッと垂れてくる透明な鼻水。実はそれ、あなたの鼻が一生懸命働いている証拠かもしれません。",
+      "seoDescription": "寒いと血管は縮むのに、なぜ外に出ると鼻水が出るの？ 冷たい空気を温めて潤す鼻の「エアコン」の働きと、鼻の入り口で起きる「結露」の仕組み、心配いらない鼻水と、アレルギーや副鼻くう炎などで受診を考えたい鼻水の見分け方を医師が解説します。",
       "body": [
         {
           "kind": "text",
@@ -16953,6 +17004,7 @@ export const generatedPosts: BlogPost[] = [
       "subcategory": "Lungs, breathing & allergies",
       "title": "If cold makes blood vessels narrow, why does your nose run in the cold? — The “air conditioner” and the “condensation” inside your nose",
       "excerpt": "That clear drip the moment you step out on a winter morning may actually be a sign your nose is hard at work.",
+      "seoDescription": "If cold makes blood vessels narrow, why does your nose run when you step outside? A doctor explains how the nose warms and humidifies cold air, the condensation at the nostrils, and how to tell a harmless drip from one that may point to allergies or sinusitis.",
       "body": [
         {
           "kind": "text",
@@ -17322,6 +17374,7 @@ export const generatedPosts: BlogPost[] = [
       "category": "診療で大切にしていること",
       "title": "「医療を忘れて暮らせる明日」を創る〜私たちが、この言葉にたどり着くまで〜",
       "excerpt": "病院のことを、ふだんは忘れていてほしい。診療所をつくる人間が、なぜそんなことを願うのか。その理由をお話しします。",
+      "seoDescription": "木花のむら診療所がパーパス（診療所がある理由）に掲げた「医療を忘れて暮らせる明日」を創る。最初の案「医療がいらない明日」から言葉を変えた理由、薬を飲み続けて体を守る方への思い、道や公園のような診療所をめざす考えを所長がつづります。",
       "body": [
         {
           "kind": "text",
@@ -17433,6 +17486,7 @@ export const generatedPosts: BlogPost[] = [
       "category": "What I value in care",
       "title": "Creating “a tomorrow where you can live without thinking about medical care” — how we arrived at these words",
       "excerpt": "We hope you can forget about hospitals most of the time. Why would people building a clinic wish for that? Here's why.",
+      "seoDescription": "Kibana Nomura Clinic's purpose is to create a tomorrow where you can live without thinking about medical care. The director explains why the first draft, a tomorrow without medicine, was changed, his thoughts on people who rely on ongoing medication, and the idea of a clinic as familiar as a road or a park.",
       "body": [
         {
           "kind": "text",
@@ -23643,36 +23697,261 @@ export const generatedPosts: BlogPost[] = [
         "en": "Yuzu baths, ginger compresses, chili foot baths — a doctor checks grandma's remedies for cold hands, feet and chilblains"
       },
       {
+        "slug": "obaachan-chie-hifu",
+        "ja": "アロエ、卵の薄皮、きゅうりパック——肌とけがの「おばあちゃんの知恵」を医師が確かめました",
+        "en": "Aloe, eggshell membrane, cucumber packs — a doctor checks grandma's remedies for skin and minor injuries"
+      },
+      {
         "slug": "shippu-i-arenai",
         "ja": "「貼り薬だから安心」は本当？——湿布で胃が悪くなる理由と、正しい使い方",
         "en": "Is a pain patch always safe? Why patches can upset your stomach, and how to use them properly"
       }
+    ]
+  },
+  {
+    "slug": "obaachan-chie-hifu",
+    "date": "2026.12.14",
+    "cover": "/blog/obaachan-chie-hifu.jpg",
+    "coverVersion": "adc9df84",
+    "coverWidth": 1600,
+    "coverHeight": 900,
+    "sources": [
+      {
+        "label": "日本皮膚科学会「皮膚科Q&A やけど」",
+        "url": "https://www.dermatol.or.jp/qa/qa8/index.html"
+      },
+      {
+        "label": "日本皮膚科学会「皮膚科Q&A 日焼け」",
+        "url": "https://www.dermatol.or.jp/qa/qa2/index.html"
+      },
+      {
+        "label": "日本皮膚科学会「皮膚科Q&A 虫さされ」",
+        "url": "https://www.dermatol.or.jp/qa/qa16/index.html"
+      },
+      {
+        "label": "日本皮膚科学会「皮膚科Q&A かぶれ」",
+        "url": "https://www.dermatol.or.jp/qa/qa4/index.html"
+      }
+    ],
+    "ja": {
+      "category": "健康・予防の話",
+      "subcategory": "足・腰・けが",
+      "title": "アロエ、卵の薄皮、きゅうりパック——肌とけがの「おばあちゃんの知恵」を医師が確かめました",
+      "excerpt": "傷に卵の薄皮を貼る知恵は、実は今の「乾かさない手当て」と同じ発想でした。ただし、そのまま真似するのは待ってください。",
+      "seoTitle": "肌・けがの民間療法を医師が検証｜アロエ・お茶パック・きゅうり・卵の薄皮・桃の葉風呂",
+      "seoDescription": "アロエ（医者いらず）、緑茶パック、きゅうりやじゃがいもの湿布、切り傷に卵の薄皮やはちみつ、あせもに桃の葉・びわの葉風呂。肌やけがのおばあちゃんの知恵の理にかなった点と、かぶれや細菌の感染、やけどの冷やし方など気をつけたい点を医師が解説します。",
+      "body": [
+        {
+          "kind": "text",
+          "text": "冬は空気が乾き、手あれや小さなけがが増える季節です。昔の家では、庭のアロエや台所の野菜が、ちょっとした肌のトラブルの「救急箱」でした。"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/obaachan-chie-hifu-1.jpg",
+          "caption": "肌とけがの知恵として知られる、アロエ・卵の薄皮・きゅうりパック。",
+          "alt": "アロエ・卵の薄皮・きゅうりパックという肌とけがの知恵の図",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "kind": "text",
+          "text": "外科医として傷を診てきた立場から見ても、先人の知恵には、今の手当てに通じる鋭い発想が隠れています。★理にかなった点と▲気をつけたい点を見ていきましょう。"
+        },
+        {
+          "kind": "text",
+          "text": "### アロエ（医者いらず）"
+        },
+        {
+          "kind": "text",
+          "text": "★アロエの葉の中のゼリーは、水分が多く、ひんやりとして肌を潤します。「医者いらず」と呼ばれ、庭先で大切に育てられてきたのも分かります。"
+        },
+        {
+          "kind": "text",
+          "text": "▲葉の皮のすぐ内側にある黄色い汁は刺激が強く、かぶれを起こすことがあります。また、庭のアロエは清潔ではないので、傷口に塗ると細菌が入るおそれがあります。**やけどをしたら、まずはすぐに水道の流水で冷やすことが何より大切です。**水ぶくれはつぶさず、広い範囲のやけどや、顔・関節のやけどは受診してください。"
+        },
+        {
+          "kind": "text",
+          "text": "### 緑茶パック・冷茶パック"
+        },
+        {
+          "kind": "text",
+          "text": "★冷たさで、目の疲れや虫さされのかゆみ・腫れがやわらぎます。お茶のカテキンには、菌の働きを弱める性質もあります。"
+        },
+        {
+          "kind": "text",
+          "text": "▲飲み終えたお茶のパックは、時間がたつと菌が増えやすくなります。冷蔵庫で冷やし、その日のうちに使いましょう。目が赤い、痛い、目やにが多いときは、目の病気のこともあるので眼科へ。虫さされのあとに、息苦しさやじんましんが出たときは、すぐに救急車を呼んでください。"
+        },
+        {
+          "kind": "text",
+          "text": "### きゅうりパック・じゃがいも湿布"
+        },
+        {
+          "kind": "text",
+          "text": "★日焼けは、実は軽いやけどです。**「まず冷やす」という発想は、まさに正解**です。"
+        },
+        {
+          "kind": "text",
+          "text": "▲ただ、野菜の汁で肌がかぶれる方もいますし、日焼けで傷んだ肌に生の野菜をのせると、細菌が入ることもあります。冷やすだけなら、ぬらした清潔なタオルで十分です。水ぶくれができた、広い範囲がひりひりする、熱が出るときは受診してください。"
+        },
+        {
+          "kind": "text",
+          "text": "### 切り傷に卵の薄皮・はちみつ"
+        },
+        {
+          "kind": "text",
+          "text": "★卵の薄皮で傷をおおう知恵は、**傷を乾かさずに守ることで早くきれいに治す、今の「湿潤療法」と同じ方向の発想**です。昔の人が経験だけでここにたどり着いたことに、本当に驚かされます。"
+        },
+        {
+          "kind": "text",
+          "text": "▲ただ、卵の殻や膜には、食中毒の原因になるサルモネラ菌がついていることがあります。今は、傷を乾かさずに守る清潔な傷用のシートがあるので、そちらを使いましょう。手当ての前に、まず水道水で傷をよく洗い流すことが大切です。はちみつも、家庭のものは傷に使う前提で清潔に保たれているわけではありません。"
+        },
+        {
+          "kind": "text",
+          "text": "### あせもに桃の葉・びわの葉風呂"
+        },
+        {
+          "kind": "text",
+          "text": "★あせもは、汗の出口がつまって起こります。お風呂で汗を流し、肌を清潔に保つこと自体が、あせもの手当ての基本です。"
+        },
+        {
+          "kind": "text",
+          "text": "▲葉の成分で、かぶれる方もいます。煮出した汁は傷みやすいので、作り置きはせず、その日のうちに使いましょう。赤みが広がる、うみを持つときは受診してください。"
+        },
+        {
+          "kind": "text",
+          "text": "### 上手に付き合うために"
+        },
+        {
+          "kind": "text",
+          "text": "肌の知恵の多くは「冷やす・清潔にする・乾かさずに守る」という、今の手当ての基本にかなっています。ただ、次のようなときは、かかりつけ医などにご相談ください（開所後は当診療所へ）。"
+        },
+        {
+          "kind": "text",
+          "text": "- 傷が深い、血が止まらない、汚れが取れない\n- 傷のまわりが赤く腫れて熱を持つ、うみが出る\n- 動物にかまれた、さびた物でけがをした"
+        }
+      ]
+    },
+    "en": {
+      "category": "Health and prevention",
+      "subcategory": "Feet, back & injuries",
+      "title": "Aloe, eggshell membrane, cucumber packs — a doctor checks grandma's remedies for skin and minor injuries",
+      "excerpt": "Covering a cut with eggshell membrane follows the same idea as today's \"keep it moist\" wound care. But please don't copy it as is.",
+      "seoTitle": "Japanese folk remedies for skin and minor injuries, checked by a doctor: aloe, tea bags, eggshell membrane",
+      "seoDescription": "Aloe, chilled tea bags, cucumber and potato packs, eggshell membrane or honey on cuts, and peach- or loquat-leaf baths for heat rash: what makes sense, and what to watch, such as skin reactions, infection and how to cool a burn.",
+      "body": [
+        {
+          "kind": "text",
+          "text": "Winter's dry air brings more chapped hands and small injuries. In old homes, the aloe in the garden and vegetables in the kitchen served as a first-aid kit for minor skin troubles."
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/obaachan-chie-hifu-1.jpg",
+          "caption": "Folk wisdom for skin and injuries: aloe, eggshell membrane and cucumber packs.",
+          "alt": "Illustration of folk remedies for skin and minor injuries: aloe, eggshell membrane and cucumber packs",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "kind": "text",
+          "text": "As a surgeon who has treated many wounds, I find sharp ideas in this wisdom that connect with today's care. Let's look at ★what makes sense and ▲what to watch out for."
+        },
+        {
+          "kind": "text",
+          "text": "### Aloe (\"no need for a doctor\")"
+        },
+        {
+          "kind": "text",
+          "text": "★The gel inside aloe leaves is watery, cool and moisturizing. No wonder it was called \"no need for a doctor\" and carefully grown by the doorstep."
+        },
+        {
+          "kind": "text",
+          "text": "▲The yellow sap just inside the leaf's skin is irritating and can cause rashes. Garden aloe also isn't clean, so applying it to an open wound risks infection. **For a burn, the most important first step is to cool it straight away under running tap water.** Don't pop blisters, and see a doctor for large burns or burns on the face or joints."
+        },
+        {
+          "kind": "text",
+          "text": "### Chilled green tea bags"
+        },
+        {
+          "kind": "text",
+          "text": "★The coolness eases tired eyes and the itching and swelling of insect bites. Tea catechins can also weaken bacteria."
+        },
+        {
+          "kind": "text",
+          "text": "▲Used tea bags grow bacteria easily as time passes. Chill them in the refrigerator and use them the same day. If your eye is red or painful, or there's a lot of discharge, it may be an eye condition — see an eye doctor. If you develop difficulty breathing or hives after an insect sting, call an ambulance right away."
+        },
+        {
+          "kind": "text",
+          "text": "### Cucumber packs and potato compresses"
+        },
+        {
+          "kind": "text",
+          "text": "★Sunburn is actually a mild burn. **The idea of \"cool it first\" is exactly right.**"
+        },
+        {
+          "kind": "text",
+          "text": "▲But some people react to vegetable juice, and putting raw vegetables on sun-damaged skin can let bacteria in. For cooling, a clean wet towel is plenty. See a doctor if blisters form, a large area stings, or you develop a fever."
+        },
+        {
+          "kind": "text",
+          "text": "### Eggshell membrane or honey on cuts"
+        },
+        {
+          "kind": "text",
+          "text": "★Covering a wound with eggshell membrane follows **the same idea as today's \"moist wound healing\" — protecting the wound without letting it dry out so it heals faster and more cleanly.** It's truly remarkable that people reached this through experience alone."
+        },
+        {
+          "kind": "text",
+          "text": "▲However, eggshells and their membranes can carry *Salmonella*, a cause of food poisoning. Today we have clean wound dressings that keep wounds moist, so please use those. Before any dressing, rinse the wound well under tap water. Household honey, too, isn't kept clean with wounds in mind."
+        },
+        {
+          "kind": "text",
+          "text": "### Peach- or loquat-leaf baths for heat rash"
+        },
+        {
+          "kind": "text",
+          "text": "★Heat rash happens when sweat ducts get blocked. Washing away sweat in the bath and keeping skin clean is itself the basis of caring for it."
+        },
+        {
+          "kind": "text",
+          "text": "▲Some people react to compounds in the leaves. The brewed liquid spoils easily, so don't make it in advance; use it the same day. If redness spreads or pus forms, see a doctor."
+        },
+        {
+          "kind": "text",
+          "text": "### Getting along well with grandma's wisdom"
+        },
+        {
+          "kind": "text",
+          "text": "Most of these skin remedies follow the basics of today's care: cool, keep clean, and protect without drying out. But talk to your family doctor (or to us, once we open) if:"
+        },
+        {
+          "kind": "text",
+          "text": "- A wound is deep, keeps bleeding, or dirt won't come out\n- The area around a wound is red, swollen and hot, or oozing pus\n- You were bitten by an animal or injured by something rusty"
+        }
+      ]
+    },
+    "related": [
+      {
+        "slug": "kizu-shoudoku",
+        "ja": "すり傷に消毒、実は逆効果？——「洗って、乾かさない」が早くきれいに治すコツ",
+        "en": "Is disinfecting a scrape actually counterproductive? Why “wash it, and don't let it dry out” heals faster and cleaner"
+      },
+      {
+        "slug": "obaachan-chie-itami",
+        "ja": "里芋湿布、キャベツの葉、しゃっくり止め——体の痛みの「おばあちゃんの知恵」を医師が確かめました",
+        "en": "Taro compresses, cabbage leaves, hiccup tricks — a doctor checks grandma's remedies for aches and pains"
+      }
     ],
     "upcoming": [
       {
-        "slug": "obaachan-chie-hifu",
-        "ja": "アロエ、卵の薄皮、きゅうりパック——肌とけがの「おばあちゃんの知恵」を医師が確かめました",
-        "en": "Aloe, eggshell membrane, cucumber packs — a doctor checks grandma's remedies for skin and minor injuries"
+        "slug": "obaachan-chie-yojo",
+        "ja": "朝の白湯、あずきカイロ、鼻血の止め方——毎日の養生の「おばあちゃんの知恵」を医師が確かめました",
+        "en": "Morning hot water, azuki bean warmers, stopping nosebleeds — a doctor checks grandma's everyday wisdom"
       }
     ]
   }
 ];
 
 export const generatedUpcoming: UpcomingPost[] = [
-  {
-    "slug": "obaachan-chie-hifu",
-    "date": "2026.12.14",
-    "ja": {
-      "title": "アロエ、卵の薄皮、きゅうりパック——肌とけがの「おばあちゃんの知恵」を医師が確かめました",
-      "excerpt": "傷に卵の薄皮を貼る知恵は、実は今の「乾かさない手当て」と同じ発想でした。ただし、そのまま真似するのは待ってください。",
-      "subcategory": "足・腰・けが"
-    },
-    "en": {
-      "title": "Aloe, eggshell membrane, cucumber packs — a doctor checks grandma's remedies for skin and minor injuries",
-      "excerpt": "Covering a cut with eggshell membrane follows the same idea as today's \"keep it moist\" wound care. But please don't copy it as is.",
-      "subcategory": "Feet, back & injuries"
-    }
-  },
   {
     "slug": "obaachan-chie-yojo",
     "date": "2026.12.15",

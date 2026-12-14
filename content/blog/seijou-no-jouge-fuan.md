@@ -9,6 +9,8 @@ title_ja: 健診結果の「正常の上限」、どう考える？
 title_en: Your checkup came back "normal, but at the upper edge" — what does that mean?
 excerpt_ja: 「周りの友達が薬を飲み始めたけど、私も必要なのかな」。健診では異常なしだったのに、そんな不安を抱える方は少なくありません。
 excerpt_en: My friends have started taking medication, so do I need to as well — many people carry that worry even when their checkup came back with no abnormalities.
+seo_description_ja: "健診は「異常なし」でも、コレステロールや血圧が正常の上限近くで続くと不安になりませんか。正常の範囲内かどうかと薬が必要かどうかは別であること、上限が続く状態の考え方、血管の検査で今の状態を知るという選択肢を医師が解説します。"
+seo_description_en: "Your checkup says normal, but your cholesterol or blood pressure keeps landing near the upper edge. A doctor explains why being in range and needing medicine are separate questions, how to think about a lasting upper-edge result, and the option of checking your arteries."
 sources:
   - label: "日本高血圧学会「高血圧管理・治療ガイドライン2025」"
     url: "https://www.jpnsh.jp/guideline.html"

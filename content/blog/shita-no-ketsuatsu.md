@@ -9,6 +9,8 @@ title_ja: 「上はいいのに、下だけ下がらない」のはなぜ？〜�
 title_en: “My top number is fine, so why won't the bottom one come down?” — the two numbers measure different things
 excerpt_ja: 「薬で上は下がったのに、下がなかなか下がらないんです」。上と下の血圧は、実は体の別々の働きを映しています。
 excerpt_en: “The medicine brought my top number down, but the bottom one just won't budge.” The two numbers actually reflect two different parts of how your body works.
+seo_description_ja: "薬で上の血圧は下がったのに、下の血圧だけ下がらないのはなぜ？ 上（収縮期）と下（拡張期）の血圧が表すものの違い、細い血管の緊張と交感神経の関係、入浴・睡眠・カリウム・有酸素運動など今日からできる工夫を医師が解説します。"
+seo_description_en: "Your top blood pressure number came down with medicine, so why won't the bottom one? A doctor explains what systolic and diastolic pressure each reflect, how tense small vessels and the stress nervous system keep the lower number up, and everyday steps like baths, sleep, potassium and walking."
 sources:
   - label: "日本高血圧学会「高血圧管理・治療ガイドライン2025」"
     url: "https://www.jpnsh.jp/guideline.html"

@@ -10,6 +10,8 @@ title_en: Giving water right after your child vomits? — How to give fluids whe
 excerpt_ja: 吐いたあと、「脱水が心配だから」とコップの水を渡したら、またすぐに吐いてしまった——実は、飲ませ方には「量」と「間隔」のコツがあります。
 related: [kodomo-netsu-jushin, touen-toukou-itsukara]
 excerpt_en: Your child has just vomited, so you hand them a glass of water — and they throw it straight back up. There's a knack to giving fluids, and it comes down to amount and timing.
+seo_description_ja: "子どもが吐いたあと、すぐにコップで水を飲ませていませんか。30分〜1時間胃を休ませ、スプーン1杯を5分おきに飲ませるコツ、経口補水液の選び方、食事を再開する時期、脱水などで受診したいサイン、家族にうつさない工夫を医師が解説します。"
+seo_description_en: "Giving a cup of water right after your child vomits? A doctor explains resting the stomach for 30 to 60 minutes, then one spoonful every five minutes, choosing an oral rehydration solution, when to restart food, signs of dehydration that need care, and how to keep it from spreading at home."
 sources:
   - label: "日本小児救急医学会「エビデンスに基づいた子どもの腹部救急診療ガイドライン2017 第I部 小児急性胃腸炎診療ガイドライン」（Minds）"
     url: "https://minds.jcqhc.or.jp/summary/c00577/"
