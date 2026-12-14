@@ -7,7 +7,7 @@ import Gate, { SubHeader } from "../Gate";
 /**
  * 無料Wi-Fiのつなぎ方（見本）。患者さん用Wi-Fiは診療所の敷地内（玄関・駐車場）だけで届く。
  * 患者さん用Wi-Fiから開けるのは、呼び出し状況（mobile.html）と発熱外来の到着受付（fever.html）だけ（2026-11-01 所長と合意）。
- * パスワードのない無料Wi-Fi（2026-12-14 所長）。つなぎ方は「設定のWi-Fiで名前を押すだけ」を基本にし、看板のQRコードは呼び出し状況の1つだけにする（QRが2つあると迷うため）。
+ * パスワードのない無料Wi-Fi（2026-12-14 所長）。つなぎ方は「設定のWi-Fiで名前を押すだけ」を基本にし、呼び出し状況はこのページ（と公式LINEのメニュー）のボタンから開くので、QRコードは使わない（2026-12-14 所長）。ボタンの行き先は院内のアドレス（敷地内のWi-Fiでだけ開く）。発熱区画の看板のQRは区画番号入りなので残す。
  * ルーターが対応していれば、パスワードなしでも通信を暗号化できる方式（Enhanced Open／OWE）にする（2027年9月のルーター選定で確認）。Wi-Fiの名前は仮。
  */
 const SSID = "KIBANA-FREE";
@@ -33,11 +33,11 @@ export default function WifiClient() {
 
           <section className="mt-6 rounded-[1.75rem] bg-white p-5 shadow-card">
             <p className="text-xs font-bold text-primary">パスワードはいりません</p>
-            <h2 className="mt-1 text-lg font-bold text-primary-dark">2つの手順で、呼び出し状況が見られます</h2>
+            <h2 className="mt-1 text-lg font-bold text-primary-dark">名前を押して、ボタンを押すだけ</h2>
             <ol className="mt-3 space-y-3">
               {[
                 `スマホの「設定」→「Wi-Fi」で、「${SSID}」を押す（パスワードを聞かれることはありません）`,
-                "玄関や駐車場の看板の「呼び出し状況」のQRコードを、スマホのカメラで読む",
+                "下の「呼び出し状況を見る」を押す（公式LINEのメニューからも開けます）",
               ].map((t, i) => (
                 <li key={t} className="flex gap-3">
                   <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-primary text-sm font-bold text-white">{i + 1}</span>
@@ -45,14 +45,7 @@ export default function WifiClient() {
                 </li>
               ))}
             </ol>
-            <div className="mt-4 flex items-center gap-4 rounded-2xl bg-[#f4f8f5] p-4">
-              <div className="grid h-20 w-20 shrink-0 grid-cols-5 grid-rows-5 gap-0.5 rounded-lg bg-white p-1.5" aria-hidden>
-                {Array.from({ length: 25 }, (_, i) => (
-                  <span key={i} className={[0, 1, 3, 4, 5, 7, 9, 12, 15, 17, 19, 20, 21, 23, 24].includes(i) ? "bg-ink" : ""} />
-                ))}
-              </div>
-              <p className="text-xs leading-relaxed text-ink/70">看板のイメージ（<b className="text-[#b34a1a]">見本のため読めません</b>）<br />① Wi-Fiの名前：<b className="text-ink">{SSID}</b>（仮）<br />② 呼び出し状況のQRコード</p>
-            </div>
+            <p className="mt-4 rounded-2xl bg-[#f4f8f5] px-4 py-3 text-xs leading-relaxed text-ink/70">玄関と駐車場の看板にも、Wi-Fiの名前「<b className="text-ink">{SSID}</b>」（仮）を書いておきます。</p>
           </section>
 
           <section className="mt-6 rounded-[1.75rem] bg-white p-5 shadow-card">
