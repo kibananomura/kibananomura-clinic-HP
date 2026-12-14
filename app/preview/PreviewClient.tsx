@@ -263,6 +263,8 @@ function PreviewFeedback() {
 }
 
 // メニューの中身。所長ブログは主画面に置かず、ここからたどる（受付・問診を主役にする。2026-12-13 Muse案）
+// ページの最後の入口は、よく使う順（診療時間・アクセス・初めての方へを上に。2026-12-14 Muse案）
+const MENU_BOTTOM = ["診療時間", "アクセス", "初めての方へ", "診療案内", "症状から探す", "病気について調べる", "よくある質問", "所長ブログ", "採用情報"];
 const MENU = ["初めての方へ", "診療案内", "症状から探す", "病気について調べる", "診療時間", "所長ブログ", "よくある質問", "アクセス", "採用情報"];
 
 function Preview() {
@@ -272,7 +274,7 @@ function Preview() {
   const [scrolled, setScrolled] = useState(false);
   useEffect(() => {
     setHint(localStorage.getItem("kibana-preview-menu-seen") !== "1");
-    // 吹き出しは最初の画面だけ。下へ読み進めたら隠す（本文にかぶらないように）
+    // 下へ読み進めたら吹き出しを薄くする（消すのは「メニューを開く」か「×」だけ。2026-12-14 Muse案）
     const onScroll = () => setScrolled(window.scrollY > 120);
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
@@ -308,22 +310,31 @@ function Preview() {
               type="button"
               onClick={toggleMenu}
               aria-expanded={menu}
-              className="flex h-12 w-14 flex-col items-center justify-center gap-0.5 rounded-xl bg-primary text-white shadow-soft"
+              className="flex h-12 w-14 flex-col items-center justify-center gap-0.5 rounded-xl border-2 border-primary/40 bg-accent text-primary-dark"
             >
               <svg viewBox="0 0 24 24" className="h-6 w-6" {...ICON}>
                 <path d={menu ? "M6 6l12 12M18 6L6 18" : "M4 7h16M4 12h16M4 17h16"} />
               </svg>
               <span className="text-[10px] font-bold leading-none">{menu ? "閉じる" : "メニュー"}</span>
             </button>
-            {hint && !menu && !scrolled && (
-              <button
-                type="button"
-                onClick={toggleMenu}
-                className="absolute right-0 top-[calc(100%+10px)] z-30 w-max rounded-xl bg-ink px-3 py-2 text-left text-xs font-bold leading-snug text-white shadow-card"
-              >
+            {hint && !menu && (
+              <div className={`absolute right-0 top-[calc(100%+10px)] z-30 flex w-max items-center rounded-xl bg-ink text-xs font-bold leading-snug text-white shadow-card transition-opacity ${scrolled ? "opacity-40" : "opacity-100"}`}>
                 <span className="absolute -top-1.5 right-5 h-3 w-3 rotate-45 bg-ink" aria-hidden />
-                診療案内・所長ブログなどは、ここから
-              </button>
+                <button type="button" onClick={toggleMenu} className="py-2 pl-3 pr-1 text-left">
+                  診療案内・所長ブログなどは、ここから
+                </button>
+                <button
+                  type="button"
+                  aria-label="閉じる"
+                  onClick={() => {
+                    setHint(false);
+                    localStorage.setItem("kibana-preview-menu-seen", "1");
+                  }}
+                  className="flex h-9 w-9 items-center justify-center text-base text-white/80"
+                >
+                  ×
+                </button>
+              </div>
             )}
           </div>
         </div>
@@ -377,6 +388,10 @@ function Preview() {
           <a className="font-bold text-primary-dark underline underline-offset-4">LINEをお持ちでない方はこちら</a>
         </p>
         <p className="mt-1 text-center text-xs text-ink/60">準備が整った方から、診察室へご案内します</p>
+        {/* メニューを知らなくても届く1行（2026-12-14 Museの案） */}
+        <p className="mt-4 text-right text-sm">
+          <a className="font-bold text-primary-dark">診療時間・アクセス・所長ブログ ›</a>
+        </p>
 
         <div className="mt-6 grid gap-6 lg:grid-cols-[1fr_1.1fr]">
           {/* 症状のタイル（絵と短い言葉だけ） */}
@@ -434,10 +449,10 @@ function Preview() {
         {/* ページの最後にもメニューと同じ入口を並べる（右上のメニューに気づかなくても、たどれるように） */}
         <section className="mt-8">
           <h2 className="text-base font-bold text-primary-dark">ほかの情報</h2>
-          <ul className="mt-3 grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-5">
-            {MENU.map((m) => (
+          <ul className="mt-3 grid gap-2 sm:grid-cols-3 lg:grid-cols-5">
+            {MENU_BOTTOM.map((m) => (
               <li key={m}>
-                <a className="flex items-center justify-between rounded-xl bg-white px-4 py-3 text-sm font-bold text-primary-dark shadow-card">
+                <a className="flex items-center justify-between rounded-xl bg-white px-5 py-4 text-base font-bold text-primary-dark shadow-card sm:px-4 sm:py-3 sm:text-sm">
                   {m} <span aria-hidden>›</span>
                 </a>
               </li>
