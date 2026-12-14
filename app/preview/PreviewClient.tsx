@@ -65,13 +65,16 @@ export default function PreviewClient() {
 /* ---------- ここから見本 ---------- */
 
 const ICON = { fill: "none", stroke: "currentColor", strokeWidth: 1.6, strokeLinecap: "round" as const, strokeLinejoin: "round" as const };
+// 来所のしかたが変わる入口（熱・せき・けが・子ども）。「熱」と「せき」は分ける（せきだけの方はぜんそく等のこともあり、発熱外来へ行くか迷わせない。2026-12-13 所長）
+const ROUTES: { label: string; sub: string; d: string; hot?: boolean }[] = [
+  { label: "熱がある", sub: "発熱外来。来所前にWeb問診を", d: "M14 14.5V5a2 2 0 10-4 0v9.5a4 4 0 104 0zM12 9v7", hot: true },
+  { label: "せき・息苦しい", sub: "熱がなくても先に問診を", d: "M12 3v8M12 11c-2 0-3-2-5-2-2 0-3 3-3 7 0 3 1 5 3 5 3 0 5-3 5-6M12 11c2 0 3-2 5-2 2 0 3 3 3 7 0 3-1 5-3 5-3 0-5-3-5-6" },
+  { label: "けが・やけど", sub: "すぐ処置が要るときは電話を", d: "M5 15l10-10 4 4-10 10H5v-4zM12 8l4 4" },
+  { label: "子どもの受診", sub: "保護者の方が問診を", d: "M12 10a3 3 0 100-6 3 3 0 000 6zM7 21v-4a5 5 0 0110 0v4M10 7h.01M14 7h.01" },
+];
+// そのほかの症状（来所のしかたは通常どおり）
 const TILES: { label: string; d: string }[] = [
-  // 「熱」と「せき」は分ける（せきだけの方はぜんそく等のこともあり、発熱外来へ行くか迷わせない。2026-12-13 所長）
-  { label: "熱がある", d: "M14 14.5V5a2 2 0 10-4 0v9.5a4 4 0 104 0zM12 9v7" },
-  { label: "せき・息苦しい", d: "M12 3v8M12 11c-2 0-3-2-5-2-2 0-3 3-3 7 0 3 1 5 3 5 3 0 5-3 5-6M12 11c2 0 3-2 5-2 2 0 3 3 3 7 0 3-1 5-3 5-3 0-5-3-5-6" },
   { label: "おなか", d: "M12 21a8 8 0 01-8-8c0-4 3-6 5-6h6c2 0 5 2 5 6a8 8 0 01-8 8zM12 12v2" },
-  { label: "けが・やけど", d: "M5 15l10-10 4 4-10 10H5v-4zM12 8l4 4" },
-  { label: "子ども", d: "M12 10a3 3 0 100-6 3 3 0 000 6zM7 21v-4a5 5 0 0110 0v4M10 7h.01M14 7h.01" },
   { label: "血圧・血糖", d: "M3 12h4l2-5 4 10 2-5h6" },
   { label: "健診の結果", d: "M7 3h10v18H7zM10 8h4M10 12h4M10 16h2" },
   { label: "何科か迷う", d: "M9 9a3 3 0 115 2c-1 1-2 1.5-2 3M12 18h.01M12 22a10 10 0 100-20 10 10 0 000 20z" },
@@ -140,6 +143,67 @@ function Calendar() {
         <span><i className="mr-1 inline-block h-2.5 w-2.5 rounded-sm bg-[#f08c2e]" />けが外来の日（土日の一部。時間は日によってちがいます）</span>
         <span><i className="mr-1 inline-block h-2.5 w-2.5 rounded-sm bg-[#ffe7dc]" />休診</span>
       </p>
+    </div>
+  );
+}
+
+/* ---------- 本日の状態（診療時間とカレンダーから自動で出す。スタッフの操作なし） ----------
+   月〜金 午前8:30〜12:30・午後15:00〜18:30（水曜は16:00〜19:30）、受付は終了の15分前まで。土日祝は休診（けが外来の日はカレンダーで）。
+   待ち目安は見本の固定値。本番は CLINICS か受付の操作から取り、更新から30分たったら自動で消す（2026-12-14 Muse案） */
+type Slot = { open: number; last: number; label: string };
+const hm = (h: number, m: number) => h * 60 + m;
+const fmt = (t: number) => `${Math.floor(t / 60)}:${String(t % 60).padStart(2, "0")}`;
+function slotsOf(dow: number): Slot[] {
+  if (dow === 0 || dow === 6) return [];
+  const pm = dow === 3 ? { open: hm(16, 0), last: hm(19, 15) } : { open: hm(15, 0), last: hm(18, 15) };
+  return [{ open: hm(8, 30), last: hm(12, 15), label: "午前" }, { ...pm, label: "午後" }];
+}
+const WD = ["日", "月", "火", "水", "木", "金", "土"];
+function TodayStatus() {
+  const [now, setNow] = useState<Date | null>(null);
+  useEffect(() => {
+    setNow(new Date());
+    const t = setInterval(() => setNow(new Date()), 60_000);
+    return () => clearInterval(t);
+  }, []);
+  if (!now) return <div className="-mt-4 relative z-10 h-[124px] rounded-2xl bg-white shadow-card" />;
+  const t = now.getHours() * 60 + now.getMinutes();
+  const slots = slotsOf(now.getDay());
+  const open = slots.find((s) => t >= s.open && t <= s.last);
+  const next = slots.find((s) => t < s.open);
+  let head: string;
+  let tone: "on" | "wait" | "off";
+  if (open) {
+    head = `${open.label} 受付中（最終受付 ${fmt(open.last)}）`;
+    tone = "on";
+  } else if (next) {
+    head = `${next.label}は ${fmt(next.open)} から（最終受付 ${fmt(next.last)}）`;
+    tone = "wait";
+  } else {
+    let d = new Date(now);
+    do d = new Date(d.getFullYear(), d.getMonth(), d.getDate() + 1);
+    while (slotsOf(d.getDay()).length === 0);
+    head = slots.length ? `本日の受付は終了しました。次は ${d.getMonth() + 1}/${d.getDate()}（${WD[d.getDay()]}）8:30 から` : `本日は休診です。次は ${d.getMonth() + 1}/${d.getDate()}（${WD[d.getDay()]}）8:30 から`;
+    tone = "off";
+  }
+  const dot = tone === "on" ? "bg-[#22b35e] shadow-[0_0_0_5px_rgba(34,179,94,0.18)]" : tone === "wait" ? "bg-[#f0b42e]" : "bg-ink/30";
+  return (
+    <div className="-mt-4 relative z-10 rounded-2xl bg-white px-4 py-3 shadow-card">
+      <p className="text-xs font-bold text-ink/50">本日 {now.getMonth() + 1}/{now.getDate()}（{WD[now.getDay()]}）の受付</p>
+      <p className="mt-1 flex items-start gap-2">
+        <span className={`mt-1.5 h-3 w-3 shrink-0 rounded-full ${dot}`} />
+        <b className="text-base leading-snug">{head}</b>
+      </p>
+      {tone === "on" && (
+        <p className="mt-1 pl-5 text-sm text-ink/70">待ち時間の目安 <b className="text-ink">30分ほど</b><span className="ml-1 text-xs text-ink/45">（見本・{fmt(Math.max(t - 7, open!.open))}更新）</span></p>
+      )}
+      {slots.length > 0 && (
+        <p className="mt-1 pl-5 text-xs text-ink/55">
+          受付時間　{slots.map((s) => `${s.label} ${fmt(s.open)}〜${fmt(s.last)}`).join("　")}
+        </p>
+      )}
+      {slots.length === 0 && <p className="mt-1 pl-5 text-xs text-ink/55">土日の一部は夕方にけが外来を開きます（けが・やけど・きずの処置のみ。日と時間はカレンダーで）</p>}
+      <p className="mt-1 pl-5 text-[11px] text-ink/45">混み合っているときも受付しています。急ぐ症状はお電話ください</p>
     </div>
   );
 }
@@ -264,8 +328,8 @@ function PreviewFeedback() {
 
 // メニューの中身。所長ブログは主画面に置かず、ここからたどる（受付・問診を主役にする。2026-12-13 Muse案）
 // ページの最後の入口は、よく使う順（診療時間・アクセス・初めての方へを上に。2026-12-14 Muse案）
-const MENU_BOTTOM = ["診療時間", "アクセス", "初めての方へ", "診療案内", "症状から探す", "病気について調べる", "よくある質問", "所長ブログ", "採用情報"];
-const MENU = ["初めての方へ", "診療案内", "症状から探す", "病気について調べる", "診療時間", "所長ブログ", "よくある質問", "アクセス", "採用情報"];
+const MENU_BOTTOM = ["診療時間", "アクセス", "初めての方へ", "診療案内", "症状から探す", "病気について調べる", "無料Wi-Fi・スマホの画面", "よくある質問", "所長ブログ", "採用情報"];
+const MENU = ["初めての方へ", "診療案内", "症状から探す", "病気について調べる", "診療時間", "所長ブログ", "よくある質問", "アクセス", "無料Wi-Fi・スマホの画面", "採用情報"];
 
 function Preview() {
   const [menu, setMenu] = useState(false);
@@ -343,7 +407,7 @@ function Preview() {
             <ul className="mx-auto grid max-w-6xl grid-cols-2 gap-2 px-4 py-4 sm:grid-cols-3 lg:grid-cols-5">
               {MENU.map((m) => (
                 <li key={m}>
-                  <a onClick={toggleMenu} className="flex items-center justify-between rounded-xl bg-[#f4f8f5] px-4 py-3 text-sm font-bold text-primary-dark">
+                  <a href={m.startsWith("無料Wi-Fi") ? "/preview/wifi" : undefined} onClick={toggleMenu} className="flex items-center justify-between rounded-xl bg-[#f4f8f5] px-4 py-3 text-sm font-bold text-primary-dark">
                     {m} <span aria-hidden>›</span>
                   </a>
                 </li>
@@ -353,67 +417,102 @@ function Preview() {
         )}
       </header>
 
-      {/* 最初の画面：写真＋一言＋受付状況＋主ボタン1つ */}
+      {/* 最初の画面は「今日の受付案内板」（2026-12-14 Muse案・所長承認）。写真は細い帯にして、受付の状態とボタンを上に */}
       <section className="relative">
-        <img src="/blog/kibana-landscape.jpg" alt="" className="h-72 w-full object-cover sm:h-[380px]" />
+        <img src="/blog/kibana-landscape.jpg" alt="" className="h-32 w-full object-cover sm:h-48" />
         <div className="absolute inset-0 bg-gradient-to-t from-black/55 via-black/10 to-transparent" />
-        <div className="absolute bottom-7 left-4 right-4 mx-auto max-w-6xl">
-          <p className="text-2xl font-bold leading-snug text-white drop-shadow sm:text-4xl">
-            何科か迷ったら、<br />まず相談を。
-          </p>
-          <div className="mt-3 flex gap-2">
-            {[["CT・", "内視鏡"], ["駐車場", "32台"], ["隣に", "調剤薬局"]].map(([a, b]) => (
-              <span key={b} className="flex h-[68px] w-[68px] flex-col items-center justify-center rounded-full border-2 border-white/80 bg-white/90 text-[11px] font-bold leading-tight text-primary-dark sm:h-20 sm:w-20 sm:text-xs">
-                {a}<br />{b}
-              </span>
-            ))}
-          </div>
-        </div>
+        <p className="absolute bottom-6 left-4 right-4 mx-auto max-w-6xl text-lg font-bold leading-snug text-white drop-shadow sm:text-2xl">
+          何科か迷ったら、まず相談を。
+        </p>
       </section>
 
       <div className="mx-auto max-w-6xl px-4">
-        <div className="-mt-4 relative z-10 flex items-center gap-2 rounded-2xl bg-white px-4 py-3 shadow-card">
-          <span className="h-3 w-3 shrink-0 rounded-full bg-[#22b35e] shadow-[0_0_0_5px_rgba(34,179,94,0.18)]" />
-          <b className="text-base">ただいま受付中</b>
-          <span className="ml-auto text-sm text-ink/60">18:15まで</span>
-        </div>
+        <TodayStatus />
 
         {/* 受付・問診はふだんはLINEから。LINEをお持ちでない方だけ、文字のリンクで受付・問診のページへ直接（2026-12-13 所長）。
+            電話を同じ大きさで並べる（急ぐ方・LINEを使わない方を止めない。2026-12-14 Muse案）。
             順番はLINEで知らせず、診療所内のサイネージ（スマホでも見られる）で確かめてもらう */}
-        <a className="mt-4 flex items-center justify-center gap-2 rounded-2xl bg-line py-4 text-center text-lg font-bold text-white shadow-soft sm:mx-auto sm:max-w-md">
-          <svg viewBox="0 0 24 24" className="h-6 w-6" fill="currentColor"><path d="M12 2C6.48 2 2 5.69 2 10.23c0 4.07 3.58 7.48 8.41 8.12.33.07.78.22.89.5.1.26.07.66.03.92l-.14.86c-.04.26-.2 1.01.89.55 1.09-.46 5.86-3.45 8-5.91 1.47-1.62 2.18-3.27 2.18-5.04C22 5.69 17.52 2 12 2Z" /></svg>
-          LINEで受付・問診をはじめる
-        </a>
+        <div className="mt-4 grid grid-cols-[1fr_auto] gap-2 sm:mx-auto sm:max-w-lg">
+          <a className="flex items-center justify-center gap-2 rounded-2xl bg-line py-4 text-center text-base font-bold text-white shadow-soft sm:text-lg">
+            <svg viewBox="0 0 24 24" className="h-6 w-6 shrink-0" fill="currentColor"><path d="M12 2C6.48 2 2 5.69 2 10.23c0 4.07 3.58 7.48 8.41 8.12.33.07.78.22.89.5.1.26.07.66.03.92l-.14.86c-.04.26-.2 1.01.89.55 1.09-.46 5.86-3.45 8-5.91 1.47-1.62 2.18-3.27 2.18-5.04C22 5.69 17.52 2 12 2Z" /></svg>
+            LINEで受付・問診
+          </a>
+          <a className="flex w-24 flex-col items-center justify-center gap-0.5 rounded-2xl border-2 border-primary/40 bg-white text-sm font-bold text-primary-dark shadow-soft">
+            <svg viewBox="0 0 24 24" className="h-6 w-6" {...ICON}><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2" /></svg>
+            電話
+          </a>
+        </div>
         <p className="mt-2 text-center text-sm">
           <a className="font-bold text-primary-dark underline underline-offset-4">LINEをお持ちでない方はこちら</a>
         </p>
         <p className="mt-1 text-center text-xs text-ink/60">準備が整った方から、診察室へご案内します</p>
-        {/* メニューを知らなくても届く1行（2026-12-14 Museの案） */}
-        <p className="mt-4 text-right text-sm">
-          <a className="font-bold text-primary-dark">診療時間・アクセス・所長ブログ ›</a>
-        </p>
+
+        {/* 来所のしかたが変わる症状だけを上に（病気の目次ではなく受診の入口。押すとその受付・問診へ。2026-12-14 Muse案） */}
+        <section className="mt-6">
+          <h2 className="text-base font-bold text-primary-dark">次の方は、受付のしかたが変わります</h2>
+          <div className="mt-3 grid grid-cols-2 gap-3 sm:grid-cols-4">
+            {ROUTES.map((r) => (
+              <a key={r.label} className={`flex items-center gap-2 rounded-2xl px-3 py-4 shadow-soft ${r.hot ? "bg-[#f08c2e] text-white" : "border-2 border-primary/25 bg-white text-primary-dark"}`}>
+                <svg viewBox="0 0 24 24" className="h-8 w-8 shrink-0" {...ICON}><path d={r.d} /></svg>
+                <span className="min-w-0 leading-tight">
+                  <b className="block text-sm">{r.label}</b>
+                  <span className={`block text-[11px] ${r.hot ? "text-white/90" : "text-ink/60"}`}>{r.sub}</span>
+                </span>
+              </a>
+            ))}
+          </div>
+        </section>
+
+        {/* 短い入口を1行ずつ */}
+        <ul className="mt-4 divide-y divide-ink/10 rounded-2xl bg-white px-4 text-sm font-bold text-primary-dark shadow-card">
+          <li><a className="flex items-center justify-between py-3">駐車場32台・住所・地図 <span aria-hidden>›</span></a></li>
+          <li><a className="flex items-center justify-between py-3">再診・予約の変更・検査結果 <span aria-hidden>›</span></a></li>
+          <li><a className="flex items-center justify-between py-3">診療時間・カレンダー・所長ブログ <span aria-hidden>›</span></a></li>
+        </ul>
+        <div className="mt-3 flex flex-wrap gap-2 text-[11px] font-bold text-primary-dark">
+          {["CT・内視鏡", "駐車場32台", "隣に調剤薬局"].map((t) => (
+            <span key={t} className="rounded-full border border-primary/30 bg-white px-3 py-1">{t}</span>
+          ))}
+        </div>
+
+        {/* 敷地内の無料Wi-Fiと、スマホで見る呼び出し状況・発熱外来の到着受付（2026-12-14 所長） */}
+        <section className="mt-6 rounded-[1.75rem] border-2 border-primary/30 bg-white p-5 shadow-card">
+          <div className="flex items-center gap-3">
+            <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-accent text-primary-dark">
+              <svg viewBox="0 0 24 24" className="h-7 w-7" {...ICON}><path d="M2 9a15 15 0 0120 0M5 12.5a10 10 0 0114 0M8.5 16a5 5 0 017 0M12 19.5h.01" /></svg>
+            </span>
+            <div>
+              <h2 className="text-base font-bold text-primary-dark">無料Wi-Fi・スマホで見る呼び出し状況</h2>
+              <p className="text-xs font-bold text-[#b34a1a]">診療所の敷地内（駐車場をふくむ）に入ると使えます</p>
+            </div>
+          </div>
+          <p className="mt-3 text-sm leading-relaxed text-ink/80">
+            Wi-Fiにつなぐと、車の中でも呼び出しの順番が分かります。熱のある方は、車の中から到着をお知らせできます。
+          </p>
+          <div className="mt-4 grid gap-2 sm:grid-cols-2">
+            <Link href="/preview/wifi" className="flex items-center justify-between rounded-xl bg-primary px-4 py-3 text-sm font-bold text-white">
+              Wi-Fiのつなぎ方 <span aria-hidden>›</span>
+            </Link>
+            <Link href="/preview/phone" className="flex items-center justify-between rounded-xl border-2 border-primary/40 bg-white px-4 py-3 text-sm font-bold text-primary-dark">
+              呼び出し状況・発熱外来の到着受付 <span aria-hidden>›</span>
+            </Link>
+          </div>
+        </section>
 
         <div className="mt-6 grid gap-6 lg:grid-cols-[1fr_1.1fr]">
-          {/* 症状のタイル（絵と短い言葉だけ） */}
+          {/* そのほかの症状（絵と短い言葉だけ）。来所のしかたは通常どおり */}
           <section>
-            <h2 className="text-base font-bold text-primary-dark">どうされましたか？</h2>
+            <h2 className="text-base font-bold text-primary-dark">そのほかの症状・ご相談</h2>
             <div className="mt-3 grid grid-cols-2 gap-3 sm:grid-cols-4">
               {TILES.map((t) => <Tile key={t.label} {...t} />)}
             </div>
-            <div className="mt-3 grid gap-3">
-              {[
-                { t: "発熱外来", s: "熱のある方は、来所前にWeb問診でお知らせください", c: "bg-[#f08c2e] text-white", sub: "text-white/85" },
-                { t: "はじめての方へ", s: "受付からお会計までの流れ", c: "border-2 border-primary/30 bg-white text-primary-dark", sub: "text-ink/60" },
-              ].map((q) => (
-                <a key={q.t} className={`flex items-center gap-3 rounded-2xl px-5 py-4 shadow-soft ${q.c}`}>
-                  <span className="min-w-0">
-                    <b className="block text-base">{q.t}</b>
-                    <span className={`block text-xs ${q.sub}`}>{q.s}</span>
-                  </span>
-                  <span className="ml-auto text-xl" aria-hidden>›</span>
-                </a>
-              ))}
-            </div>
+            <a className="mt-3 flex items-center gap-3 rounded-2xl border-2 border-primary/30 bg-white px-5 py-4 text-primary-dark shadow-soft">
+              <span className="min-w-0">
+                <b className="block text-base">はじめての方へ</b>
+                <span className="block text-xs text-ink/60">受付からお会計までの流れ</span>
+              </span>
+              <span className="ml-auto text-xl" aria-hidden>›</span>
+            </a>
           </section>
 
           {/* PCでは受付時間とカレンダーを並べる。スマホは下に */}
@@ -452,7 +551,7 @@ function Preview() {
           <ul className="mt-3 grid gap-2 sm:grid-cols-3 lg:grid-cols-5">
             {MENU_BOTTOM.map((m) => (
               <li key={m}>
-                <a className="flex items-center justify-between rounded-xl bg-white px-5 py-4 text-base font-bold text-primary-dark shadow-card sm:px-4 sm:py-3 sm:text-sm">
+                <a href={m.startsWith("無料Wi-Fi") ? "/preview/wifi" : undefined} className="flex items-center justify-between rounded-xl bg-white px-5 py-4 text-base font-bold text-primary-dark shadow-card sm:px-4 sm:py-3 sm:text-sm">
                   {m} <span aria-hidden>›</span>
                 </a>
               </li>
