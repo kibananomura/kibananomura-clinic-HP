@@ -267,6 +267,23 @@ const MENU = ["初めての方へ", "診療案内", "症状から探す", "病�
 
 function Preview() {
   const [menu, setMenu] = useState(false);
+  // メニューに気づいてもらうための吹き出し。一度メニューを開いたら、この端末では出さない（2026-12-14 所長：押すまで気づかなかった）
+  const [hint, setHint] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
+  useEffect(() => {
+    setHint(localStorage.getItem("kibana-preview-menu-seen") !== "1");
+    // 吹き出しは最初の画面だけ。下へ読み進めたら隠す（本文にかぶらないように）
+    const onScroll = () => setScrolled(window.scrollY > 120);
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
+  const toggleMenu = () => {
+    setMenu((m) => !m);
+    if (hint) {
+      setHint(false);
+      localStorage.setItem("kibana-preview-menu-seen", "1");
+    }
+  };
   return (
     <div className="min-h-screen bg-cream pb-20 text-ink sm:pb-0">
       <div className="bg-ink py-1.5 text-center text-[11px] font-bold text-white">見本（開所後のイメージ）・写真や日付は仮です</div>
@@ -286,24 +303,36 @@ function Preview() {
             <svg viewBox="0 0 24 24" className="h-5 w-5" {...ICON}><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2" /></svg>
             <span className="hidden lg:ml-2 lg:inline">0985-XX-XXXX</span>
           </a>
-          <button
-            type="button"
-            onClick={() => setMenu((m) => !m)}
-            aria-expanded={menu}
-            className="flex h-10 flex-col items-center justify-center rounded-xl px-1 text-primary-dark"
-          >
-            <svg viewBox="0 0 24 24" className="h-6 w-6" {...ICON}>
-              <path d={menu ? "M6 6l12 12M18 6L6 18" : "M4 7h16M4 12h16M4 17h16"} />
-            </svg>
-            <span className="text-[9px] font-bold leading-none">メニュー</span>
-          </button>
+          <div className="relative">
+            <button
+              type="button"
+              onClick={toggleMenu}
+              aria-expanded={menu}
+              className="flex h-12 w-14 flex-col items-center justify-center gap-0.5 rounded-xl bg-primary text-white shadow-soft"
+            >
+              <svg viewBox="0 0 24 24" className="h-6 w-6" {...ICON}>
+                <path d={menu ? "M6 6l12 12M18 6L6 18" : "M4 7h16M4 12h16M4 17h16"} />
+              </svg>
+              <span className="text-[10px] font-bold leading-none">{menu ? "閉じる" : "メニュー"}</span>
+            </button>
+            {hint && !menu && !scrolled && (
+              <button
+                type="button"
+                onClick={toggleMenu}
+                className="absolute right-0 top-[calc(100%+10px)] z-30 w-max rounded-xl bg-ink px-3 py-2 text-left text-xs font-bold leading-snug text-white shadow-card"
+              >
+                <span className="absolute -top-1.5 right-5 h-3 w-3 rotate-45 bg-ink" aria-hidden />
+                診療案内・所長ブログなどは、ここから
+              </button>
+            )}
+          </div>
         </div>
         {menu && (
           <nav className="border-t border-ink/5 bg-white">
             <ul className="mx-auto grid max-w-6xl grid-cols-2 gap-2 px-4 py-4 sm:grid-cols-3 lg:grid-cols-5">
               {MENU.map((m) => (
                 <li key={m}>
-                  <a onClick={() => setMenu(false)} className="flex items-center justify-between rounded-xl bg-[#f4f8f5] px-4 py-3 text-sm font-bold text-primary-dark">
+                  <a onClick={toggleMenu} className="flex items-center justify-between rounded-xl bg-[#f4f8f5] px-4 py-3 text-sm font-bold text-primary-dark">
                     {m} <span aria-hidden>›</span>
                   </a>
                 </li>
@@ -400,6 +429,20 @@ function Preview() {
             </div>
             <span className="ml-auto text-primary" aria-hidden>›</span>
           </a>
+        </section>
+
+        {/* ページの最後にもメニューと同じ入口を並べる（右上のメニューに気づかなくても、たどれるように） */}
+        <section className="mt-8">
+          <h2 className="text-base font-bold text-primary-dark">ほかの情報</h2>
+          <ul className="mt-3 grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-5">
+            {MENU.map((m) => (
+              <li key={m}>
+                <a className="flex items-center justify-between rounded-xl bg-white px-4 py-3 text-sm font-bold text-primary-dark shadow-card">
+                  {m} <span aria-hidden>›</span>
+                </a>
+              </li>
+            ))}
+          </ul>
         </section>
 
         <PreviewFeedback />
