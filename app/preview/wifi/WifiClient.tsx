@@ -8,6 +8,7 @@ import Gate, { SubHeader } from "../Gate";
  * 無料Wi-Fiのつなぎ方（見本）。患者さん用Wi-Fiは診療所の敷地内（玄関・駐車場）だけで届く。
  * 患者さん用Wi-Fiから開けるのは、呼び出し状況（mobile.html）と発熱外来の到着受付（fever.html）だけ（2026-11-01 所長と合意）。
  * Wi-Fiの名前・パスワードは仮。開所前に決めて、看板のQRコードと同じものにする。
+ * 看板の①はWi-Fi接続用QR（WIFI:T:WPA;S:名前;P:パスワード;; の形式。パスワードを変えたら刷り直す）、②は呼び出し状況のQR（2026-12-14 Geminiの指摘を反映）。
  */
 const SSID = "KIBANA-FREE";
 
@@ -43,9 +44,9 @@ export default function WifiClient() {
             <h2 className="mt-1 text-lg font-bold text-primary-dark">看板のQRコードをカメラで読む</h2>
             <ol className="mt-3 space-y-3">
               {[
-                "玄関や駐車場の看板にある「Wi-Fi」のQRコードに、スマホのカメラを向ける",
-                "画面に出た「ネットワークに接続」（または「接続」）を押す",
-                "つながったら、となりの「呼び出し状況」のQRコードを読む",
+                "玄関や駐車場の看板の「① Wi-Fi」のQRコードに、スマホのカメラを向ける",
+                "画面に出た「ネットワークに接続」（または「接続」）を押す。パスワードを入れなくてもつながります",
+                "つながったら、看板の「② 呼び出し状況」のQRコードを読む",
               ].map((t, i) => (
                 <li key={t} className="flex gap-3">
                   <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-primary text-sm font-bold text-white">{i + 1}</span>
@@ -59,7 +60,7 @@ export default function WifiClient() {
                   <span key={i} className={[0, 1, 3, 4, 5, 7, 9, 12, 15, 17, 19, 20, 21, 23, 24].includes(i) ? "bg-ink" : ""} />
                 ))}
               </div>
-              <p className="text-xs leading-relaxed text-ink/70">看板のイメージ（見本）<br />Wi-Fiの名前：<b className="text-ink">{SSID}</b>（仮）<br />パスワード：看板に書いてあります</p>
+              <p className="text-xs leading-relaxed text-ink/70">看板のイメージ（<b className="text-[#b34a1a]">見本のため読めません</b>）<br />Wi-Fiの名前：<b className="text-ink">{SSID}</b>（仮）<br />パスワード：QRコードで読めないときのために、看板に小さく書いてあります</p>
             </div>
           </section>
 
@@ -80,6 +81,9 @@ export default function WifiClient() {
                 </div>
               ))}
             </div>
+            <p className="mt-3 rounded-xl bg-[#f4f8f5] px-3 py-2 text-xs leading-relaxed text-ink/70">
+              Androidでカメラを向けても「接続」が出ないときは、「Wi-Fi」の画面の右上などにあるQRコードの印を押して、看板の「① Wi-Fi」を読んでください（機種によって場所がちがいます）。
+            </p>
             <p className="mt-3 text-xs text-ink/60">分からないときは、受付でお声かけください。お車の方はお電話でもご案内します。</p>
           </section>
 
@@ -96,7 +100,10 @@ export default function WifiClient() {
                 <span aria-hidden>›</span>
               </a>
             </div>
-            <p className="mt-2 text-[11px] text-ink/50">※ 見本では押せません。開所後、敷地内のWi-Fiにつないだときだけ開きます。</p>
+            <p className="mt-2 text-[11px] text-ink/50">※ 見本では押せません。開所後、敷地内のWi-Fiにつないだときだけ開きます（スマホの通常の回線では開きません）。</p>
+            <p className="mt-2 rounded-xl border border-[#f0b42e] bg-[#fffbe6] px-3 py-2 text-xs leading-relaxed text-[#8a4b00]">
+              Wi-Fiにつながらないときも、受付の順番はなくなりません。院内の方は受付で、お車の方はお電話でお知らせします。熱のある方は、着いたら車からお電話ください。
+            </p>
             <Link href="/preview/phone" className="mt-4 flex items-center justify-between rounded-xl border-2 border-primary/40 px-4 py-3 text-sm font-bold text-primary-dark">
               それぞれの画面の見方（画像つき） <span aria-hidden>›</span>
             </Link>
