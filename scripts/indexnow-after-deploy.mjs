@@ -6,6 +6,8 @@
  * 使い方: node scripts/indexnow-after-deploy.mjs content/blog/foo.md bar.md /blog/baz
  *   - .md のファイル名は /blog/<slug> に直す
  *   - 各ページが 200 を返すまで最大15分待ってから送る（公開前に送ると無駄になるため）
+ *   --recent を付けると、公開後のサイトマップから「最近3日に更新した」ページと、日付のない固定ページも足して送る
+ *   （ブログ以外の、病気・症状のページの更新や新しいページも知らせるため。2026-12-15 Bing の指摘「最近公開したページが IndexNow で送られていない」を受けて）
  */
 import { execFileSync } from "node:child_process";
 
@@ -21,8 +23,10 @@ function toPath(arg) {
   return m ? `/blog/${m[1]}` : null;
 }
 
-const paths = [...new Set(process.argv.slice(2).flatMap((a) => a.split(/\s+/)).map(toPath).filter(Boolean))];
-if (paths.length === 0) {
+const args = process.argv.slice(2);
+const recent = args.includes("--recent");
+const paths = [...new Set(args.filter((a) => a !== "--recent").flatMap((a) => a.split(/\s+/)).map(toPath).filter(Boolean))];
+if (paths.length === 0 && !recent) {
   console.log("知らせるページはありません。");
   process.exit(0);
 }
@@ -47,6 +51,25 @@ while (pending.length > 0 && Date.now() - start < MAX_WAIT_MS) {
   if (pending.length > 0) await sleep(INTERVAL_MS);
 }
 const live = paths.filter((p) => !pending.includes(p));
+if (recent) {
+  // 新しい版のサイトマップが出るまで少し待ってから読む
+  await sleep(60 * 1000);
+  try {
+    const xml = await (await fetch(`${BASE_URL}/sitemap.xml`, { signal: AbortSignal.timeout(20000) })).text();
+    const since = Date.now() - 3 * 24 * 60 * 60 * 1000;
+    for (const m of xml.matchAll(/<url>([\s\S]*?)<\/url>/g)) {
+      const loc = m[1].match(/<loc>(.*?)<\/loc>/)?.[1];
+      const mod = m[1].match(/<lastmod>(.*?)<\/lastmod>/)?.[1];
+      if (!loc) continue;
+      if (!mod || Date.parse(mod) >= since) {
+        const p = loc.replace(BASE_URL, "") || "/";
+        if (!live.includes(p)) live.push(p);
+      }
+    }
+  } catch (e) {
+    console.warn(`サイトマップを読めませんでした: ${e}`);
+  }
+}
 if (pending.length > 0) console.warn(`公開を確かめられなかったので送らないページ: ${pending.join(" ")}`);
 if (live.length === 0) process.exit(0);
 

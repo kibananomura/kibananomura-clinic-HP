@@ -23,6 +23,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/materials/kodomo-netsu",
     "/blog",
     "/blog/topics",
+    "/blog/upcoming",
     "/links",
     // /tokushoho・/privacy は noindex のためサイトマップに含めない
     "/first-visit",

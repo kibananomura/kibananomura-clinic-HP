@@ -1,4 +1,5 @@
-# 所長ブログを公開・書き直して main に push したら、公開が済んでから IndexNow（Bing など）へ知らせる。
+# HPを main に push したら、公開が済んでから IndexNow（Bing など）へ知らせる。
+# 所長ブログは変わった記事を、ほかのページはサイトマップで最近3日に更新したページと固定ページを送る（2026-12-15 Bing の指摘を受けて広げた）。
 # 予約公開（publish-scheduled.yml）のぶんは、bot の push ではこのワークフローが動かないため、向こうで同じことをする。
 name: 検索エンジンへ知らせる（IndexNow）
 
@@ -7,6 +8,12 @@ on:
     branches: [main]
     paths:
       - "content/blog/*.md"
+      - "app/**"
+      - "public/llms.txt"
+      - "!app/preview/**"
+      - "!app/admin/**"
+      - "!app/admin-docs/**"
+      - "!app/api/**"
 
 jobs:
   indexnow:
@@ -18,8 +25,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: 追加・変更された記事を送る
+      - name: 追加・変更された記事と、最近更新したページを送る
         run: |
           changed="$(git diff --name-only --diff-filter=AM "${{ github.event.before }}" "${{ github.sha }}" -- 'content/blog/*.md' || true)"
           echo "$changed"
-          node scripts/indexnow-after-deploy.mjs $changed
+          node scripts/indexnow-after-deploy.mjs --recent $changed
