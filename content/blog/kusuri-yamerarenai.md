@@ -9,6 +9,8 @@ title_ja: 「お薬は一生やめられない」は誤解です
 title_en: "'Once you start, you can never stop' is a myth"
 excerpt_ja: 「このお薬、一度始めたらもう一生やめられないんですよね……？」医師として外来に立つなかで、とてもよく聞かれてきた質問です。その答えは、実は「いいえ」です。
 excerpt_en: Once I start this medication, I can never stop, right? It's a question I've heard all the time, throughout my career. The real answer is actually no.
+seo_description_ja: "「血圧やコレステロールの薬は一度始めたら一生やめられない」は誤解です。薬は今の体を守るためのサポートであること、生活習慣を見直して減らせる方もいること、体質の影響が大きく続けたほうがよい場合があることを医師が解説します。"
+seo_description_en: "Once you start blood pressure or cholesterol medicine, you can never stop: that's a myth. A doctor explains that medicine supports your body for now, that some people can cut back by changing their habits, and that others, whose numbers are driven by genetics, do better staying on it."
 sources:
   - label: "日本高血圧学会「高血圧管理・治療ガイドライン2025」"
     url: "https://www.jpnsh.jp/guideline.html"

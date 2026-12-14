@@ -7,6 +7,8 @@ title_ja: 名前に込めた、ふたつの想い
 title_en: Two ideas behind our name
 excerpt_ja: 実は少し欲張りな名前なんです。地域の名『木花』に、所長の姓『野村』を重ねました。「木花のむら診療所」という名前に込めた、ふたつの想いをお話しします。
 excerpt_en: It's actually a bit of a greedy name — I layered my own surname, Nomura, onto Kibana, the name of this area. Here's the story behind Kibana Nomura Clinic.
+seo_description_ja: "「木花のむら診療所」という名前は、地域の名「木花」に所長の姓「野村」を重ねたものです。何科か迷う前にまず何でも相談できる場所でありたいという願いと、妻を育ててくれた木花の地に根を下ろす決意、名前に込めたふたつの想いをお伝えします。"
+seo_description_en: "The name Kibana Nomura Clinic combines the area's name, Kibana, with the director's family name, Nomura. He explains the two hopes behind it: a place to ask about anything before worrying which department to see, and a commitment to put down roots in the town where his wife grew up."
 related: [hajimemashite, kibana-kenkou-festa-2026, kinri-no-aru-sekai]
 ---
 

@@ -15,6 +15,7 @@ export const generatedPosts: BlogPost[] = [
       "category": "所長の歩み",
       "title": "はじめまして。所長の野村です。",
       "excerpt": "「こんなことで受診していいのかな」——そんな風にひとりで悩む方を、これまでたくさん見てきました。2027年10月開所に向けて、所長の野村から最初のごあいさつです。",
+      "seoDescription": "木花のむら診療所の所長、野村信介のごあいさつです。「こんなことで受診していいのかな」とひとりで悩む方が、気軽に相談できる「よろず相談所」のような診療所をめざして。2027年10月の開所に向けた思いをお伝えします。",
       "body": [
         {
           "kind": "text",
@@ -49,6 +50,7 @@ export const generatedPosts: BlogPost[] = [
       "category": "The director's journey",
       "title": "Hello — I'm Dr. Nomura, the director.",
       "excerpt": "“Is this even worth a doctor's visit?” — I've seen so many people quietly wrestle with that question alone. A first hello from director Nomura, ahead of our October 2027 opening.",
+      "seoDescription": "A first greeting from Shinsuke Nomura, director of Kibana Nomura Clinic. Our aim is a clinic that feels like a neighborhood help desk, where no question is too small to ask. Here are his thoughts ahead of the opening in October 2027.",
       "body": [
         {
           "kind": "text",
@@ -108,6 +110,7 @@ export const generatedPosts: BlogPost[] = [
       "category": "診療所づくり",
       "title": "名前に込めた、ふたつの想い",
       "excerpt": "実は少し欲張りな名前なんです。地域の名『木花』に、所長の姓『野村』を重ねました。「木花のむら診療所」という名前に込めた、ふたつの想いをお話しします。",
+      "seoDescription": "「木花のむら診療所」という名前は、地域の名「木花」に所長の姓「野村」を重ねたものです。何科か迷う前にまず何でも相談できる場所でありたいという願いと、妻を育ててくれた木花の地に根を下ろす決意、名前に込めたふたつの想いをお伝えします。",
       "body": [
         {
           "kind": "text",
@@ -147,6 +150,7 @@ export const generatedPosts: BlogPost[] = [
       "category": "Building the clinic",
       "title": "Two ideas behind our name",
       "excerpt": "It's actually a bit of a greedy name — I layered my own surname, Nomura, onto Kibana, the name of this area. Here's the story behind Kibana Nomura Clinic.",
+      "seoDescription": "The name Kibana Nomura Clinic combines the area's name, Kibana, with the director's family name, Nomura. He explains the two hopes behind it: a place to ask about anything before worrying which department to see, and a commitment to put down roots in the town where his wife grew up.",
       "body": [
         {
           "kind": "text",
@@ -228,6 +232,7 @@ export const generatedPosts: BlogPost[] = [
       "subcategory": "感染症・ワクチン",
       "title": "宮崎県内で今、増えている感染症は？ 夏に気をつけたいこと",
       "excerpt": "今、宮崎市内の医療機関では1日あたり4〜5人がコロナで受診している計算に——最新データで分かった、夏に増えている感染症と気をつけたいポイントをまとめました。",
+      "seoDescription": "宮崎県の感染症週報（2026年夏）から、いま増えている感染症をまとめました。新型コロナと感染性胃腸炎の広がり、子どもに多い病気、夏に気をつけたい食中毒や腸管出血性大腸菌感染症、少し落ち着いてきたものを医師が解説します。",
       "body": [
         {
           "kind": "text",
@@ -312,6 +317,7 @@ export const generatedPosts: BlogPost[] = [
       "subcategory": "Infections & vaccines",
       "title": "What infections are on the rise in Miyazaki right now? Things to watch for this summer",
       "excerpt": "Right now, a single clinic in Miyazaki City is seeing roughly 4-5 COVID patients a day — here's what the latest data shows about infections on the rise this summer, and what to watch for.",
+      "seoDescription": "Highlights from Miyazaki Prefecture's summer 2026 infectious disease reports: the rise of COVID-19 and stomach bugs, illnesses common in children, summer food poisoning including E. coli O157, and what has started to calm down.",
       "body": [
         {
           "kind": "text",
@@ -415,6 +421,7 @@ export const generatedPosts: BlogPost[] = [
       "category": "所長の歩み",
       "title": "外科医から開業医へ（前編）——十数年、一つの場所に留まらなかった道のり",
       "excerpt": "防衛医科大学校、災害医療の最前線、自衛隊病院、大学、そしてアメリカ留学へ——十数年、一つの場所に留まらなかった所長のキャリアを振り返る前編です。",
+      "seoDescription": "外科医から開業医へ、キャリアを振り返る前編。防衛医科大学校から災害医療の最前線、自衛隊病院、大学、そしてアメリカ留学まで、十数年ひとつの場所に留まらなかった所長の歩みと、アメリカでの一年半が教えてくれたことをつづります。",
       "body": [
         {
           "kind": "text",
@@ -478,6 +485,7 @@ export const generatedPosts: BlogPost[] = [
       "category": "The director's journey",
       "title": "From surgeon to clinic director, Part 1 — more than a decade without staying in one place",
       "excerpt": "The National Defense Medical College, the front lines of disaster medicine, a Self-Defense Forces hospital, a university, and research in the U.S. — Part 1 of a career spent never staying in one place for long.",
+      "seoDescription": "Part one of the director's career story, from surgeon toward clinic doctor: the National Defense Medical College, disaster medicine, Self-Defense Forces hospitals, university work and a research stay in the U.S., and what a year and a half in America taught him.",
       "body": [
         {
           "kind": "text",
@@ -566,6 +574,7 @@ export const generatedPosts: BlogPost[] = [
       "category": "所長の歩み",
       "title": "外科医から開業医へ（後編）——遠回りのようで、まっすぐだった道のり",
       "excerpt": "手術室に立ち続ける道も、大学に残る道もあった中で、私があえて開業を選んだ理由。進路に迷う学生の皆さんへのメッセージも添えた、キャリア振り返りの後編です。",
+      "seoDescription": "外科医から開業医へ、キャリアを振り返る後編。手術室に立ち続ける道や大学に残る道もあった中で、なぜいま木花で開業を選んだのか。「どこに相談したらいいか分からない」方をまず受け止めたい思いと、進路に迷う学生へのメッセージをつづります。",
       "body": [
         {
           "kind": "text",
@@ -621,6 +630,7 @@ export const generatedPosts: BlogPost[] = [
       "category": "The director's journey",
       "title": "From surgeon to clinic director, Part 2 — a path that looked winding, but wasn't",
       "excerpt": "I could have stayed in the operating room, or stayed at the university — here's why I chose to open a clinic instead. Part 2, with a message for students still finding their path.",
+      "seoDescription": "Part two of the director's career story. With paths open to keep operating or stay in academia, why open a clinic in Kibana now? He shares his wish to be the first stop for people who don't know where to turn, plus a message for students unsure of their own path.",
       "body": [
         {
           "kind": "text",
@@ -717,6 +727,7 @@ export const generatedPosts: BlogPost[] = [
       "subcategory": "胃腸・消化器",
       "title": "便の検査で「要精密検査」。でも「じのせいだろう」と思っていませんか？",
       "excerpt": "健診の便の検査で「陽性・要精密検査」。「じがあるから、そのせいだろう」「もう一回、便の検査をすれば分かる」——実はそれ、どちらも答えになりません。",
+      "seoDescription": "健診の便潜血検査で「要精密検査」。じのせい、もう一回便の検査をすれば分かる、症状がないから大丈夫、はどれも答えになりません。目に見えない血を探す検査の仕組みと3つの落とし穴、精密検査が大腸カメラである理由を医師が解説します。",
       "body": [
         {
           "kind": "text",
@@ -809,6 +820,7 @@ export const generatedPosts: BlogPost[] = [
       "subcategory": "Stomach & digestion",
       "title": "Your stool test came back \"further testing needed\" — but are you telling yourself it's just hemorrhoids?",
       "excerpt": "Your checkup stool test says \"positive — further testing needed.\" \"It must be my hemorrhoids.\" \"I'll just redo the stool test.\" Neither of those actually gives you an answer.",
+      "seoDescription": "A positive stool blood test at your checkup? Assuming it's hemorrhoids, retesting your stool, or feeling fine are not answers. A doctor explains how the test finds invisible blood, three common pitfalls, and why the follow-up exam is a colonoscopy.",
       "body": [
         {
           "kind": "text",
@@ -1168,6 +1180,7 @@ export const generatedPosts: BlogPost[] = [
       "subcategory": "胃腸・消化器",
       "title": "「大腸ポリープがあります」と言われたら〜取る？様子を見る？次の検査はいつ？〜",
       "excerpt": "大腸カメラのあと、「ポリープがありました」のひと言で頭が真っ白に。「それって、がんなの？」——ポリープには、取ったほうがよいものと、そうでないものがあります。",
+      "seoDescription": "大腸カメラで「ポリープがあります」と言われたら。ポリープの多くはがんではありませんが、腺腫など取っておきたいものもあります。取るか様子を見るかの目安（大きさ・種類）、次の検査の時期、ご家族にも伝えてほしいことを医師が解説します。",
       "body": [
         {
           "kind": "text",
@@ -1256,6 +1269,7 @@ export const generatedPosts: BlogPost[] = [
       "subcategory": "Stomach & digestion",
       "title": "Told you have a colon polyp? — Remove it or watch it, and when's the next exam?",
       "excerpt": "After your colonoscopy, the words \"we found a polyp\" leave your mind blank. \"Is it cancer?\" Some polyps are best removed, and some aren't.",
+      "seoDescription": "Told you have a polyp after a colonoscopy? Most polyps are not cancer, but some, like adenomas, are best removed. A doctor explains how size and type guide whether to remove or watch, when to have the next exam, and what to tell your family.",
       "body": [
         {
           "kind": "text",
@@ -2243,6 +2257,7 @@ export const generatedPosts: BlogPost[] = [
       "subcategory": "胃腸・消化器",
       "title": "胃カメラは何歳から？どのくらいの間隔で受ければいい？",
       "excerpt": "「胃カメラって、何歳になったら受けるもの？」「毎年受けないとダメ？」——実はその答え、年齢だけでなく「ピロリ菌」と「症状」で大きく変わります。",
+      "seoDescription": "胃カメラは何歳から、どのくらいの間隔で受ければいい？ 症状があれば年齢は関係ないこと、症状のない方の国の指針（50歳以上・2年に1回）、年齢より大事なピロリ菌、血液で調べる胃がんリスク検診、間隔を短くしたほうがよい方を医師が解説します。",
       "body": [
         {
           "kind": "text",
@@ -2387,6 +2402,7 @@ export const generatedPosts: BlogPost[] = [
       "subcategory": "Stomach & digestion",
       "title": "When should you start getting gastroscopies — and how often?",
       "excerpt": "“At what age should I start getting a gastroscopy?” “Do I need one every year?” The answer actually depends a lot on two things besides age — H. pylori and your symptoms.",
+      "seoDescription": "At what age should you start having a gastroscopy, and how often? A doctor explains that symptoms matter more than age, Japan's guideline for people without symptoms (age 50 and up, every two years), why H. pylori matters most, the blood-based stomach cancer risk test, and who needs shorter intervals.",
       "body": [
         {
           "kind": "text",
@@ -3842,6 +3858,7 @@ export const generatedPosts: BlogPost[] = [
       "subcategory": "血圧",
       "title": "血圧が低いけれど、お薬を減らしても大丈夫？〜減量の目安とよくある不安〜",
       "excerpt": "「最近、家で測ると100を切るんです……薬、減らしたほうがいいですか？」最近そうご質問いただくことが増えました。減薬の目安と、よくある不安についてお話しします。",
+      "seoDescription": "家で測る血圧が100を切るけれど、降圧薬を減らしても大丈夫？ 減量を考える目安（上が100未満が続く、ふらつきなどの症状）、減らしたら戻るのではという不安、自己判断で中断する危険、90台のときに気をつけたい症状を医師が解説します。",
       "body": [
         {
           "kind": "text",
@@ -3934,6 +3951,7 @@ export const generatedPosts: BlogPost[] = [
       "subcategory": "Blood pressure",
       "title": "My blood pressure is running low — is it okay to cut back on medication?",
       "excerpt": "My home readings have been dipping under 100 lately — should I cut back on my medication? Here's how I think about the signs to watch for, and the worries that come with them.",
+      "seoDescription": "Your home blood pressure dips below 100: can you cut back your medication? A doctor explains when to consider a lower dose (readings under 100 that persist, or dizziness), the worry that pressure will rebound, why stopping on your own is risky, and symptoms to watch for in the 90s.",
       "body": [
         {
           "kind": "text",
@@ -4519,6 +4537,7 @@ export const generatedPosts: BlogPost[] = [
       "category": "診療所づくり",
       "title": "発熱の方の動線を、他の患者さんと完全に分けている理由",
       "excerpt": "「熱があるとき、病院に行くこと自体が怖い」。その不安に、当診療所は建物の設計段階から向き合っています。駐車場から診療所内の動線まで、理由をお話しします。",
+      "seoDescription": "木花のむら診療所は、熱のある方の動線をほかの患者さんと分けています。駐車場の発熱専用の5台分、車の中での診察や検体の採取、専用の屋外トイレなど、建物の設計段階から感染対策を組み込んだ理由を所長が説明します。",
       "body": [
         {
           "kind": "text",
@@ -4582,6 +4601,7 @@ export const generatedPosts: BlogPost[] = [
       "category": "Building the clinic",
       "title": "Why we keep patients with a fever completely separate from everyone else",
       "excerpt": "Going to the clinic itself feels scary when you have a fever — we took that worry seriously from the very first stage of designing this building.",
+      "seoDescription": "Kibana Nomura Clinic keeps patients with fever on a separate route from everyone else: five dedicated parking spaces, exams and sample collection from your car, and a separate outdoor restroom. The director explains why infection control was built in from the design stage.",
       "body": [
         {
           "kind": "text",
@@ -4828,6 +4848,7 @@ export const generatedPosts: BlogPost[] = [
       "category": "診療で大切にしていること",
       "title": "「マイナス0.5」から整える、という考え方",
       "excerpt": "「病院に行くほどじゃないけど、なんとなく体が重い」。その違和感こそ、実は一番大事なサインかもしれません。内科・外科両方を診る所長が考える、当診療所のコンセプトです。",
+      "seoDescription": "「病院に行くほどじゃないけど、なんとなく体が重い」。そのマイナス0.5くらいの不調こそ、大切なサインかもしれません。内科と外科の両方を診る木花のむら診療所が、なんとなくの不調から整えることを大切にする理由を所長がつづります。",
       "body": [
         {
           "kind": "text",
@@ -4879,6 +4900,7 @@ export const generatedPosts: BlogPost[] = [
       "category": "What I value in care",
       "title": "Tending to the minus 0.5, before it becomes a diagnosis",
       "excerpt": "“It's not bad enough for the hospital, but I just feel kind of heavy.” That vague discomfort might be the most important signal of all — a note from our director on the idea behind this clinic.",
+      "seoDescription": "Not sick enough for a doctor, but something feels off? That minus-0.5 feeling may be the most important sign. The director explains why Kibana Nomura Clinic, which covers both internal medicine and surgery, focuses on setting things right at that early stage.",
       "body": [
         {
           "kind": "text",
@@ -4962,6 +4984,7 @@ export const generatedPosts: BlogPost[] = [
       "subcategory": "食事・運動",
       "title": "生活習慣病の方の食事指導の実際",
       "excerpt": "「あれもこれも禁止されるのでは」——健診で数値を指摘された方の多くが、そう身構えています。私が細かい制限をおすすめしない理由と、代わりに伝えているたったひとつのコツをお話しします。",
+      "seoDescription": "生活習慣病の食事指導、あれもこれも禁止されると身構えていませんか。細かく縛るほど続かない理由と、医師がすすめるたったひとつのコツ「毎日同じものを食べない」こと。料理ではなく食材や色を変えるだけでよい、続けやすい食事の工夫を紹介します。",
       "body": [
         {
           "kind": "text",
@@ -5046,6 +5069,7 @@ export const generatedPosts: BlogPost[] = [
       "subcategory": "Diet & exercise",
       "title": "What diet guidance actually looks like for lifestyle-related conditions",
       "excerpt": "“Am I about to be told everything is off-limits?” — that's the look I see on so many patients' faces after a checkup. Here's why I don't hand out strict diet rules, and the one thing I ask instead.",
+      "seoDescription": "Expecting a long list of banned foods for your lifestyle disease? A doctor explains why strict rules rarely last, and shares one simple tip: avoid eating the same things every day. Just vary your ingredients and colors, not whole recipes, for a diet you can keep up.",
       "body": [
         {
           "kind": "text",
@@ -5374,6 +5398,7 @@ export const generatedPosts: BlogPost[] = [
       "category": "診療所づくり",
       "title": "旅先での体調不良、「一見さん」でも大歓迎です",
       "excerpt": "「こんな一時的な受診で来てもいいのかな」。そのご遠慮は不要です。青島にほど近いこの地で、旅先・帰省中の急な体調不良を、どうぞ遠慮なくお任せください。",
+      "seoDescription": "青島に近い木花のむら診療所は、旅行中や帰省中の急な体調不良、初めての方の一時的な受診も歓迎します。「一見さん」や「つなぎの受診」で遠慮しなくてよい理由、初めてでも安心していただける工夫、スムーズに受診するための準備をお伝えします。",
       "body": [
         {
           "kind": "text",
@@ -5421,6 +5446,7 @@ export const generatedPosts: BlogPost[] = [
       "category": "Building the clinic",
       "title": "Feeling unwell while traveling? First-time visitors are always welcome here",
       "excerpt": "Is it okay to come in for something this temporary? You don't need to hesitate. Close to Aoshima, we're ready for sudden troubles while you're traveling or visiting family.",
+      "seoDescription": "Near Aoshima, Kibana Nomura Clinic welcomes travelers, people visiting family and first-time patients with sudden illness. Here is why there's no need to hold back, how we help first-timers feel at ease, and what to bring for a smooth visit.",
       "body": [
         {
           "kind": "text",
@@ -5494,6 +5520,7 @@ export const generatedPosts: BlogPost[] = [
       "subcategory": "健診・検査",
       "title": "健診のオプションで「腫瘍マーカー」が高かった方へ",
       "excerpt": "健康診断のオプションで腫瘍マーカーを測り、異常値に不安を感じている方へ。腫瘍マーカーがどうやって生まれた検査なのかを知ると、少し見え方が変わるかもしれません。",
+      "seoDescription": "健診のオプションで腫瘍マーカーが高かった方へ。もともとはがんの治療効果や再発を見るための検査で、基準値を超えてもがんがない方のほうがずっと多いこと、異常値が出るよくある理由、もう一度調べたほうがよい場合を医師が解説します。",
       "body": [
         {
           "kind": "text",
@@ -5566,6 +5593,7 @@ export const generatedPosts: BlogPost[] = [
       "subcategory": "Checkups & tests",
       "title": "If your optional tumor marker test came back high",
       "excerpt": "For anyone who added a tumor marker test to their checkup and got an unsettling result — understanding how this test came to exist might change how you see that number.",
+      "seoDescription": "Got a high tumor marker on an optional checkup test? A doctor explains that these tests were designed to track treatment and recurrence in known cancer, that most people with high results do not have cancer, common reasons for false alarms, and when further testing is wise.",
       "body": [
         {
           "kind": "text",
@@ -5657,6 +5685,7 @@ export const generatedPosts: BlogPost[] = [
       "category": "診療で大切にしていること",
       "title": "「何科に行けばいいかわからない」をなくしたい",
       "excerpt": "お子さんの体調不良で「小児科？耳鼻科？」、ご自身の不調で「内科？皮膚科？」と迷ったことはありませんか。開業の原点になった、ある夜の話をお伝えします。",
+      "seoDescription": "「小児科？耳鼻科？」「内科？皮膚科？」と、何科に行けばいいか迷ったことはありませんか。わが子のぜんそくと鼻の症状で受診先を決めきれなかった夜の話と、まず相談できる場所を木花につくろうと決めた、木花のむら診療所の原点を所長がつづります。",
       "body": [
         {
           "kind": "text",
@@ -5760,6 +5789,7 @@ export const generatedPosts: BlogPost[] = [
       "category": "What I value in care",
       "title": "I want to end 'which department do I even go to?'",
       "excerpt": "Have you ever been unsure whether your child needed pediatrics or an ENT, or whether you yourself needed internal medicine or dermatology? Here's the story behind why we're opening this clinic.",
+      "seoDescription": "Pediatrics or ENT? Internal medicine or dermatology? The director recalls a night when his child's asthma and nose symptoms left the family unsure where to go, and how that led to Kibana Nomura Clinic, a place in Kibana where you can always start by asking.",
       "body": [
         {
           "kind": "text",
@@ -5893,6 +5923,7 @@ export const generatedPosts: BlogPost[] = [
       "subcategory": "肺・呼吸器・アレルギー",
       "title": "「調子がいいから薬やめました」でぜんそくが怖い理由",
       "excerpt": "「症状がないのに、なぜ薬を続けなきゃいけないの？」——実は医師も昔はそう考えていました。ぜんそく治療の考え方がこの数十年でどう変わったか、お話しします。",
+      "seoDescription": "「調子がいいからぜんそくの薬をやめた」が危ない理由。症状のない日も気管では炎症がくすぶり続けていること、薬をやめると再燃しやすい2つの理由と気管が硬くなるリモデリング、FeNO検査などで薬を減らせるかを確かめる方法を医師が解説します。",
       "body": [
         {
           "kind": "text",
@@ -5977,6 +6008,7 @@ export const generatedPosts: BlogPost[] = [
       "subcategory": "Lungs, breathing & allergies",
       "title": "Why stopping asthma medicine when you feel fine can be risky",
       "excerpt": "Why keep taking medicine when you have no symptoms at all? Doctors used to think the same thing. Here's how asthma treatment has changed over the past few decades.",
+      "seoDescription": "Stopped your asthma medicine because you feel fine? A doctor explains why that's risky: inflammation keeps smoldering in the airways even on good days, two reasons asthma flares after stopping, airway remodeling, and how tests like FeNO help decide whether a lower dose is safe.",
       "body": [
         {
           "kind": "text",
@@ -6092,6 +6124,7 @@ export const generatedPosts: BlogPost[] = [
       "subcategory": "糖尿病・生活習慣病",
       "title": "「生活習慣病」のレッテルで、ご自身を責めないでください",
       "excerpt": "「不摂生のせいでこの数値になったんですよね……」そう肩を落とす方に、お伝えしたいことがあります。実は、生活習慣とは関係なく起こる高血圧・糖尿病・脂質異常症もあるのです。",
+      "seoDescription": "高血圧・糖尿病・脂質異常症と言われても、すべてが生活習慣のせいとは限りません。生活習慣病の定義から外れるもの、家族性高コレステロール血症（FH）や二次性高血圧など生活習慣と関係なく起こる例、ご自身を責めなくてよい理由を医師が解説します。",
       "body": [
         {
           "kind": "text",
@@ -6156,6 +6189,7 @@ export const generatedPosts: BlogPost[] = [
       "subcategory": "Diabetes & lifestyle diseases",
       "title": "Please don't blame yourself for the label \"lifestyle disease\"",
       "excerpt": "This number is my own fault for not taking care of myself, isn't it — I want to tell the people who say this something important. Some cases of high blood pressure, diabetes, and dyslipidemia have nothing to do with lifestyle at all.",
+      "seoDescription": "Diagnosed with high blood pressure, diabetes or high cholesterol? It is not always caused by lifestyle. A doctor explains what the label leaves out, conditions unrelated to habits such as familial hypercholesterolemia and secondary hypertension, and why you need not blame yourself.",
       "body": [
         {
           "kind": "text",
@@ -6259,6 +6293,7 @@ export const generatedPosts: BlogPost[] = [
       "subcategory": "糖尿病・生活習慣病",
       "title": "「お薬は一生やめられない」は誤解です",
       "excerpt": "「このお薬、一度始めたらもう一生やめられないんですよね……？」医師として外来に立つなかで、とてもよく聞かれてきた質問です。その答えは、実は「いいえ」です。",
+      "seoDescription": "「血圧やコレステロールの薬は一度始めたら一生やめられない」は誤解です。薬は今の体を守るためのサポートであること、生活習慣を見直して減らせる方もいること、体質の影響が大きく続けたほうがよい場合があることを医師が解説します。",
       "body": [
         {
           "kind": "text",
@@ -6331,6 +6366,7 @@ export const generatedPosts: BlogPost[] = [
       "subcategory": "Diabetes & lifestyle diseases",
       "title": "'Once you start, you can never stop' is a myth",
       "excerpt": "Once I start this medication, I can never stop, right? It's a question I've heard all the time, throughout my career. The real answer is actually no.",
+      "seoDescription": "Once you start blood pressure or cholesterol medicine, you can never stop: that's a myth. A doctor explains that medicine supports your body for now, that some people can cut back by changing their habits, and that others, whose numbers are driven by genetics, do better staying on it.",
       "body": [
         {
           "kind": "text",
@@ -6456,6 +6492,7 @@ export const generatedPosts: BlogPost[] = [
       "subcategory": "胃腸・消化器",
       "title": "胃酸を抑える薬は長期間飲み続けても大丈夫？〜胃酸の役割と正しい付き合い方〜",
       "excerpt": "「この胃薬、ずっと飲み続けて大丈夫ですか？」これまでの診療でとてもよく聞かれてきた質問です。安定して飲めているからこその、素朴な疑問だと思います。",
+      "seoDescription": "胃酸を抑える薬（PPIなど）は長く飲み続けても大丈夫？ 胃の門番としての殺菌や消化を助ける胃酸の役割、長期服用で知っておきたい感染症や栄養の吸収低下などの体の変化、それでも飲み続けたほうがよい方の理由を医師が解説します。",
       "body": [
         {
           "kind": "text",
@@ -6540,6 +6577,7 @@ export const generatedPosts: BlogPost[] = [
       "subcategory": "Stomach & digestion",
       "title": "Is it safe to keep taking acid-suppressing stomach medication long term?",
       "excerpt": "Is it really okay to keep taking this stomach medication indefinitely? It's a question I've heard often throughout my career — a natural one to have once your symptoms have settled down.",
+      "seoDescription": "Is it safe to take acid-reducing medicine such as PPIs for years? A doctor explains what stomach acid does, from killing germs to helping digestion, changes to know about with long-term use such as infections and lower nutrient absorption, and why some people still benefit from continuing.",
       "body": [
         {
           "kind": "text",
@@ -6896,6 +6934,7 @@ export const generatedPosts: BlogPost[] = [
       "subcategory": "感染症・ワクチン",
       "title": "インフルエンザワクチン、打つべきか迷っているあなたへ",
       "excerpt": "「打ってもかかる人はかかるって聞くし」「副反応も気になる」——そう迷いながら、結局決めきれずにいませんか。私が「ご自身がどうしたいかですよ」とお伝えしてきた、本当の理由をお話しします。",
+      "seoDescription": "インフルエンザワクチンを打つか迷っている方へ。「打ってもかかる」「副反応が心配」という迷いに、医師が「ご自身がどうしたいかですよ」と伝えてきた理由。まだ起きていないリスクから体をどう守るかを、納得して自分で選ぶための考え方をお話しします。",
       "body": [
         {
           "kind": "text",
@@ -6952,6 +6991,7 @@ export const generatedPosts: BlogPost[] = [
       "subcategory": "Infections & vaccines",
       "title": "Still unsure about the flu shot? Here's how to think about it",
       "excerpt": "I hear people get the flu even after the shot, and the side effects worry me too — if that loop sounds familiar, here's the real reason I've always told patients the choice is ultimately theirs.",
+      "seoDescription": "Unsure about getting a flu shot? Worried it won't stop infection or about side effects? A doctor explains why he tells patients it's your choice, and how to think through protecting yourself from a risk that hasn't happened yet so you can decide with confidence.",
       "body": [
         {
           "kind": "text",
@@ -7384,6 +7424,7 @@ export const generatedPosts: BlogPost[] = [
       "subcategory": "感染症・ワクチン",
       "title": "鼻からのインフルエンザワクチン「フルミスト」、鼻水が出ていても大丈夫？",
       "excerpt": "「注射が苦手な子にスプレーのワクチンがあるって聞いたんですが」——そうご質問いただくことが増えました。実はこのワクチン、鼻の状態によって効果が左右されることがあるのです。",
+      "seoDescription": "鼻にスプレーするインフルエンザワクチン「フルミスト」は、鼻水や鼻づまりがひどいと効果が落ちやすいワクチンです。鼻から接種する理由、生ワクチンの仕組み、接種前に確かめたい鼻の状態と延期の考え方、対象年齢（2歳以上19歳未満）を医師が解説します。",
       "body": [
         {
           "kind": "text",
@@ -7488,6 +7529,7 @@ export const generatedPosts: BlogPost[] = [
       "subcategory": "Infections & vaccines",
       "title": "FluMist, the nasal-spray flu vaccine — is it okay with a runny nose?",
       "excerpt": "“I heard there's a spray vaccine for kids who hate needles” — I've been hearing this more and more. What many people don't know is that how well it works can depend on the condition of your nose.",
+      "seoDescription": "FluMist, the nasal spray flu vaccine, may work less well when your child's nose is very runny or blocked. A doctor explains why it goes in the nose, how a live vaccine works, which nasal symptoms to check before the dose, when to postpone, and who can receive it (ages 2 to 18).",
       "body": [
         {
           "kind": "text",
@@ -7980,6 +8022,7 @@ export const generatedPosts: BlogPost[] = [
       "subcategory": "足・腰・けが",
       "title": "すり傷に消毒、実は逆効果？——「洗って、乾かさない」が早くきれいに治すコツ",
       "excerpt": "転んですりむいたとき、つい赤茶色の消毒薬を塗って「乾かさなきゃ」と思っていませんか。良かれと思ったその手当て、実は傷の治りを遅らせているかもしれません。",
+      "seoDescription": "すり傷に消毒して乾かす手当ては、実は治りを遅らせることがあります。強い消毒薬が治す細胞まで傷つける理由、流水でしっかり洗い、乾かさずに潤った状態を保つ湿潤療法（モイストヒーリング）の3つのよいところと家庭でのやり方を医師が解説します。",
       "body": [
         {
           "kind": "text",
@@ -8148,6 +8191,7 @@ export const generatedPosts: BlogPost[] = [
       "subcategory": "Feet, back & injuries",
       "title": "Is disinfecting a scrape actually counterproductive? Why “wash it, and don't let it dry out” heals faster and cleaner",
       "excerpt": "When you scrape yourself, do you reach for the reddish-brown antiseptic and try to “let it dry out”? That well-meant first aid may actually be slowing your healing.",
+      "seoDescription": "Disinfecting a scrape and letting it dry can actually slow healing. A doctor explains why strong antiseptics harm the cells that repair your skin, and the three benefits of moist wound healing, rinsing well under running water and keeping the wound covered and moist, with steps you can follow at home.",
       "body": [
         {
           "kind": "text",
@@ -9173,6 +9217,7 @@ export const generatedPosts: BlogPost[] = [
       "category": "診療所づくり",
       "title": "「金利のある世界」で、覚悟を持って診療所をつくります",
       "excerpt": "「融資が決まりました」——銀行からのその知らせに、ほっとするより先に、背筋が伸びる思いがしました。時代が大きく変わる今、所長として決めた覚悟をお伝えします。",
+      "seoDescription": "ゼロ金利の時代が終わり、「金利のある世界」へ。融資が決まったときに所長が感じたことと、本気で価値を届ける組織だけが残る時代に、医療の質・一緒に働くスタッフ・地域への貢献に投資して、覚悟を持って診療所をつくる決意をつづります。",
       "body": [
         {
           "kind": "text",
@@ -9288,6 +9333,7 @@ export const generatedPosts: BlogPost[] = [
       "category": "Building the clinic",
       "title": "In a world where interest rates are back, we are building this clinic with full commitment",
       "excerpt": "“Your loan has been approved” — when the bank told me this, before any relief, I felt myself sit up straighter. As times change in a big way, here is the commitment I have made as director.",
+      "seoDescription": "Japan's zero-interest era is over. The director shares what he felt when the clinic's loan was approved, and his commitment in an age where only organizations that truly deliver value survive: investing in quality of care, the staff who work here and the community.",
       "body": [
         {
           "kind": "text",
@@ -11352,6 +11398,7 @@ export const generatedPosts: BlogPost[] = [
       "subcategory": "食事・運動",
       "title": "ご飯を減らしても痩せないのはなぜ？〜40代からは「引き算」より「足し算」のダイエット〜",
       "excerpt": "実は、食べたカロリーの2〜3割が、消化のときに熱として使われる栄養素があります。年齢とともに痩せにくくなる本当の理由と、その栄養素の話です。",
+      "seoDescription": "ご飯を減らしても痩せないのはなぜ？ 40代から静かに減っていく筋肉（サルコペニア）が、食後の糖の受け皿であり、やせにくさの原因になります。指輪っかテストでのセルフチェック、筋肉を育てる材料（たんぱく質）と合図（運動）を医師が解説します。",
       "body": [
         {
           "kind": "text",
@@ -11500,6 +11547,7 @@ export const generatedPosts: BlogPost[] = [
       "subcategory": "Diet & exercise",
       "title": "Eating less but not losing weight? After 40, it's about adding, not subtracting",
       "excerpt": "There's one nutrient where 20–30% of its calories are burned off as heat during digestion. Here's the real reason weight gets harder to lose with age — and why that nutrient matters.",
+      "seoDescription": "Eating less but not losing weight? From your 40s, muscle quietly declines, and muscle is the main place that stores sugar after meals. A doctor explains a finger-ring self-check for muscle loss and how to build muscle with the right material, protein, and the right signal, exercise.",
       "body": [
         {
           "kind": "text",
@@ -11690,6 +11738,7 @@ export const generatedPosts: BlogPost[] = [
       "subcategory": "感染症・ワクチン",
       "title": "とげが刺さったところが、赤く腫れて自然におさまるのはなぜ？〜白血球と、もうひとつの“見えない守り役”補体の話〜",
       "excerpt": "庭仕事でとげが刺さり、抜いたあとが少し赤く腫れた。でも数日で、いつの間にかおさまっている。その裏では、よく知られた白血球と、あまり知られていない“もうひとつの守り役”が手を組んで働いています。",
+      "seoDescription": "とげが刺さったところが赤く腫れ、数日でおさまるのはなぜ？ 白血球と、もうひとつの見えない守り役「補体」が手を組んでばい菌を片づける仕組み、守りが追いつかないサイン、溶連菌のあとに尿の色に気をつける理由を医師がやさしく解説します。",
       "body": [
         {
           "kind": "text",
@@ -11818,6 +11867,7 @@ export const generatedPosts: BlogPost[] = [
       "subcategory": "Infections & vaccines",
       "title": "Why does a splinter spot swell up and then settle down on its own? — white blood cells, and another “invisible guardian” called complement",
       "excerpt": "A thorn pricks you while gardening, and after you pull it out the spot turns a little red and swollen. Yet a few days later, it has quietly settled down. Behind that, the well-known white blood cells are teaming up with a lesser-known second guardian.",
+      "seoDescription": "Why does a splinter spot swell red and then settle in a few days? A doctor explains how white blood cells team up with a lesser-known defender called complement, signs that your defenses are falling behind, and why to watch your urine color after strep throat.",
       "body": [
         {
           "kind": "text",
@@ -12262,6 +12312,7 @@ export const generatedPosts: BlogPost[] = [
       "subcategory": "感染症・ワクチン",
       "title": "【続報】宮崎でインフルエンザが例年の約15倍に。RSウイルスも倍増、マダニの感染症にも注意を",
       "excerpt": "夏にお伝えした宮崎県の感染症の続報です。秋が深まり、流行の主役が入れ替わってきました。最新のデータと、ご家庭で気をつけたいことをまとめました。",
+      "seoDescription": "宮崎県でインフルエンザが例年の約15倍に。2026年11月の感染症週報から、15歳未満に多いインフルエンザ、赤ちゃんに注意したいRSウイルスの倍増、秋も油断できないマダニの感染症（SFTS）、ご家庭で気をつけたいことを医師が解説します。",
       "body": [
         {
           "kind": "text",
@@ -12366,6 +12417,7 @@ export const generatedPosts: BlogPost[] = [
       "subcategory": "Infections & vaccines",
       "title": "[Update] Flu in Miyazaki is about 15 times the usual level — RSV has doubled, and watch out for tick-borne infections too",
       "excerpt": "A follow-up to our summer report on infections in Miyazaki. As autumn deepens, the main players have changed. Here's the latest data and what to watch for at home.",
+      "seoDescription": "Flu in Miyazaki Prefecture is running about 15 times the usual level. From the November 2026 reports, a doctor covers flu among children under 15, a doubling of RSV that puts babies at risk, tick-borne SFTS in autumn, and what families can do.",
       "body": [
         {
           "kind": "text",
@@ -12518,6 +12570,7 @@ export const generatedPosts: BlogPost[] = [
       "subcategory": "足・腰・けが",
       "title": "足のしびれは、治る？残る？〜神経の修復力と、しびれと上手に付き合うということ〜",
       "excerpt": "「腰の痛みはましになったのに、足のしびれだけが取れない」——足の神経には修復する力がある一方で、しびれは残りやすい症状でもあります。その両方を、正直にお話しします。",
+      "seoDescription": "腰の痛みは良くなったのに、足のしびれだけが残る。足の神経には修復する力がある一方、しびれは最後まで残りやすい症状です。修復を邪魔するもの・助けるもの、しびれがあっても困らずに暮らす工夫、すぐに受診してほしいサインを医師が正直に解説します。",
       "body": [
         {
           "kind": "text",
@@ -12630,6 +12683,7 @@ export const generatedPosts: BlogPost[] = [
       "subcategory": "Feet, back & injuries",
       "title": "Will the numbness in my leg go away, or will it stay? — the nerve's power to repair, and learning to live well with numbness",
       "excerpt": "“My back pain is better, but the numbness in my leg won't go away.” Leg nerves can repair themselves, yet numbness is also a symptom that tends to linger. Here's an honest look at both.",
+      "seoDescription": "Your back pain has eased, but the numbness in your leg remains. Nerves in the legs can repair themselves, yet numbness often lingers longest. A doctor explains honestly what helps and hinders recovery, how to live well even with some numbness, and warning signs that need prompt care.",
       "body": [
         {
           "kind": "text",
@@ -13815,6 +13869,7 @@ export const generatedPosts: BlogPost[] = [
       "subcategory": "糖尿病・生活習慣病",
       "title": "「糖尿病は一生治らない」は、もう昔の話？〜「寛解」を目指せる時代になりました〜",
       "excerpt": "「糖尿病になったら、もうおしまい」——そう思って、健診の結果を見ないふりをしていませんか。実はいま、糖尿病の考え方は大きく変わりつつあります。",
+      "seoDescription": "「糖尿病は一生治らない」は昔の話？ 2型糖尿病は、お薬なしで良い血糖を保てる「寛解（かんかい）」を目指せる時代になりました。寛解に近づきやすい2つの条件（早く気づくこと・体重の約10%を減らすこと）と、知っておきたい注意点を医師が解説します。",
       "body": [
         {
           "kind": "text",
@@ -13923,6 +13978,7 @@ export const generatedPosts: BlogPost[] = [
       "subcategory": "Diabetes & lifestyle diseases",
       "title": "“Diabetes never goes away” — is that an old idea now? — remission has become a realistic goal",
       "excerpt": "“Once you have diabetes, that's it” — is that why you've been avoiding your checkup results? In fact, how we think about diabetes is changing a great deal.",
+      "seoDescription": "Is diabetes really lifelong? Type 2 diabetes can now go into remission, with healthy blood sugar kept without medicine. A doctor explains the two conditions that make remission more likely, catching it early and losing about 10 percent of body weight, and what to keep in mind.",
       "body": [
         {
           "kind": "text",
@@ -15810,6 +15866,7 @@ export const generatedPosts: BlogPost[] = [
       "subcategory": "足・腰・けが",
       "title": "足が痛いのは、年齢や遺伝のせい？〜外反母趾・扁平足と「靴」の深い関係。子どもの靴選びから見直そう〜",
       "excerpt": "おしゃれな靴を履きたいのに、すぐ足が痛くなる。子どもの靴、どれを選べばいいのか分からない。その悩み、「靴」から見直すと変わるかもしれません。",
+      "seoDescription": "外反母趾や扁平足、足の痛みは年齢や遺伝だけのせい？ 毎日はく靴が足の形や痛みに影響すること、草履の国から靴の国になった日本の歩み、子どもの靴選びの4つのポイント（つま先のゆとり・かかと・甲・曲がる位置）を医師が解説します。",
       "body": [
         {
           "kind": "text",
@@ -15902,6 +15959,7 @@ export const generatedPosts: BlogPost[] = [
       "subcategory": "Feet, back & injuries",
       "title": "Is foot pain just age or genes? — the close link between bunions, flat feet and shoes, starting with how we choose children's shoes",
       "excerpt": "You want to wear stylish shoes, but your feet soon start to hurt. You're not sure which shoes to choose for your child. Rethinking “shoes” may change things.",
+      "seoDescription": "Are bunions, flat feet and foot pain only about age and genes? A doctor explains how the shoes you wear every day shape your feet, how Japan moved from sandals to shoes, and four points for choosing children's shoes: toe room, a firm heel, a secure instep and the right bend.",
       "body": [
         {
           "kind": "text",

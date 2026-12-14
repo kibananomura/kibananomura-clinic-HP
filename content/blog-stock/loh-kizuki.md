@@ -9,6 +9,8 @@ title_ja: "その疲れ、本当に「年のせい」ですか？〜40代から�
 title_en: "Is that fatigue really just your age? — a self-check for male menopause from your 40s"
 excerpt_ja: "健診は異常なし。なのに、朝から体が重く、仕事の決断も鈍い。そんな状態が続いているなら、男性ホルモンの低下が関わっているかもしれません。"
 excerpt_en: "Your checkup came back normal, yet you wake up heavy and your decisions at work feel sluggish. If that's been going on for a while, a drop in male hormones may be involved."
+seo_description_ja: "健診は異常なしなのに、疲れやすい、やる気が出ない。その不調は「年のせい」ではなく、男性ホルモンの低下（LOH症候群・男性更年期）かもしれません。40代からのセルフチェック、うつとの見分け、午前中の採血など検査のコツを医師が解説します。"
+seo_description_en: "Your checkup was normal, yet you feel drained and unmotivated. It may not be age but low testosterone, known as LOH syndrome or male menopause. A doctor explains a self-check for men in their 40s and up, how it differs from depression, and tips for testing, such as a morning blood draw."
 related: [loh-chiryo, seijou-no-jouge-fuan, mainasu-05]
 sources:
   - label: "日本泌尿器科学会・日本メンズヘルス医学会「LOH症候群（加齢男性性腺機能低下症候群）診療の手引き」（2022年）"

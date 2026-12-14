@@ -9,6 +9,8 @@ title_ja: すり傷に消毒、実は逆効果？——「洗って、乾かさ�
 title_en: Is disinfecting a scrape actually counterproductive? Why “wash it, and don't let it dry out” heals faster and cleaner
 excerpt_ja: 転んですりむいたとき、つい赤茶色の消毒薬を塗って「乾かさなきゃ」と思っていませんか。良かれと思ったその手当て、実は傷の治りを遅らせているかもしれません。
 excerpt_en: When you scrape yourself, do you reach for the reddish-brown antiseptic and try to “let it dry out”? That well-meant first aid may actually be slowing your healing.
+seo_description_ja: "すり傷に消毒して乾かす手当ては、実は治りを遅らせることがあります。強い消毒薬が治す細胞まで傷つける理由、流水でしっかり洗い、乾かさずに潤った状態を保つ湿潤療法（モイストヒーリング）の3つのよいところと家庭でのやり方を医師が解説します。"
+seo_description_en: "Disinfecting a scrape and letting it dry can actually slow healing. A doctor explains why strong antiseptics harm the cells that repair your skin, and the three benefits of moist wound healing, rinsing well under running water and keeping the wound covered and moist, with steps you can follow at home."
 sources:
   - label: "日本創傷外科学会「創傷関連ガイドライン 第Ⅰ編 急性創傷診療ガイドライン」"
     url: "https://www.jsswc.or.jp/guideline.html"

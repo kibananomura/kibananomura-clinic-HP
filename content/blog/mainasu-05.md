@@ -7,6 +7,8 @@ title_ja: 「マイナス0.5」から整える、という考え方
 title_en: "Tending to the minus 0.5, before it becomes a diagnosis"
 excerpt_ja: 「病院に行くほどじゃないけど、なんとなく体が重い」。その違和感こそ、実は一番大事なサインかもしれません。内科・外科両方を診る所長が考える、当診療所のコンセプトです。
 excerpt_en: “It's not bad enough for the hospital, but I just feel kind of heavy.” That vague discomfort might be the most important signal of all — a note from our director on the idea behind this clinic.
+seo_description_ja: "「病院に行くほどじゃないけど、なんとなく体が重い」。そのマイナス0.5くらいの不調こそ、大切なサインかもしれません。内科と外科の両方を診る木花のむら診療所が、なんとなくの不調から整えることを大切にする理由を所長がつづります。"
+seo_description_en: "Not sick enough for a doctor, but something feels off? That minus-0.5 feeling may be the most important sign. The director explains why Kibana Nomura Clinic, which covers both internal medicine and surgery, focuses on setting things right at that early stage."
 ---
 
 ## ja

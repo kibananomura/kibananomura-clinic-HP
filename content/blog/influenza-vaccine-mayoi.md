@@ -9,6 +9,8 @@ title_ja: インフルエンザワクチン、打つべきか迷っているあ�
 title_en: Still unsure about the flu shot? Here's how to think about it
 excerpt_ja: 「打ってもかかる人はかかるって聞くし」「副反応も気になる」——そう迷いながら、結局決めきれずにいませんか。私が「ご自身がどうしたいかですよ」とお伝えしてきた、本当の理由をお話しします。
 excerpt_en: I hear people get the flu even after the shot, and the side effects worry me too — if that loop sounds familiar, here's the real reason I've always told patients the choice is ultimately theirs.
+seo_description_ja: "インフルエンザワクチンを打つか迷っている方へ。「打ってもかかる」「副反応が心配」という迷いに、医師が「ご自身がどうしたいかですよ」と伝えてきた理由。まだ起きていないリスクから体をどう守るかを、納得して自分で選ぶための考え方をお話しします。"
+seo_description_en: "Unsure about getting a flu shot? Worried it won't stop infection or about side effects? A doctor explains why he tells patients it's your choice, and how to think through protecting yourself from a risk that hasn't happened yet so you can decide with confidence."
 sources:
   - label: "厚生労働省「インフルエンザ（総合ページ）」"
     url: "https://www.mhlw.go.jp/bunya/kenkou/influenza/"

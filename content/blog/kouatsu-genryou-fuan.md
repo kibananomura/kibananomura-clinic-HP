@@ -9,6 +9,8 @@ title_ja: 血圧が低いけれど、お薬を減らしても大丈夫？〜減�
 title_en: My blood pressure is running low — is it okay to cut back on medication?
 excerpt_ja: 「最近、家で測ると100を切るんです……薬、減らしたほうがいいですか？」最近そうご質問いただくことが増えました。減薬の目安と、よくある不安についてお話しします。
 excerpt_en: My home readings have been dipping under 100 lately — should I cut back on my medication? Here's how I think about the signs to watch for, and the worries that come with them.
+seo_description_ja: "家で測る血圧が100を切るけれど、降圧薬を減らしても大丈夫？ 減量を考える目安（上が100未満が続く、ふらつきなどの症状）、減らしたら戻るのではという不安、自己判断で中断する危険、90台のときに気をつけたい症状を医師が解説します。"
+seo_description_en: "Your home blood pressure dips below 100: can you cut back your medication? A doctor explains when to consider a lower dose (readings under 100 that persist, or dizziness), the worry that pressure will rebound, why stopping on your own is risky, and symptoms to watch for in the 90s."
 sources:
   - label: "日本高血圧学会「高血圧管理・治療ガイドライン2025」"
     url: "https://www.jpnsh.jp/guideline.html"

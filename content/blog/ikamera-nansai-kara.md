@@ -9,6 +9,8 @@ title_ja: 胃カメラは何歳から？どのくらいの間隔で受ければ�
 title_en: When should you start getting gastroscopies — and how often?
 excerpt_ja: 「胃カメラって、何歳になったら受けるもの？」「毎年受けないとダメ？」——実はその答え、年齢だけでなく「ピロリ菌」と「症状」で大きく変わります。
 excerpt_en: “At what age should I start getting a gastroscopy?” “Do I need one every year?” The answer actually depends a lot on two things besides age — H. pylori and your symptoms.
+seo_description_ja: "胃カメラは何歳から、どのくらいの間隔で受ければいい？ 症状があれば年齢は関係ないこと、症状のない方の国の指針（50歳以上・2年に1回）、年齢より大事なピロリ菌、血液で調べる胃がんリスク検診、間隔を短くしたほうがよい方を医師が解説します。"
+seo_description_en: "At what age should you start having a gastroscopy, and how often? A doctor explains that symptoms matter more than age, Japan's guideline for people without symptoms (age 50 and up, every two years), why H. pylori matters most, the blood-based stomach cancer risk test, and who needs shorter intervals."
 related: [ikamera-junbi, daichou-polyp, tumor-marker-checkup]
 sources:
   - label: "厚生労働省「がん検診（胃がん検診）」がん対策推進企業アクション"

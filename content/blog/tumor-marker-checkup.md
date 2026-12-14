@@ -9,6 +9,8 @@ title_ja: 健診のオプションで「腫瘍マーカー」が高かった方�
 title_en: If your optional tumor marker test came back high
 excerpt_ja: 健康診断のオプションで腫瘍マーカーを測り、異常値に不安を感じている方へ。腫瘍マーカーがどうやって生まれた検査なのかを知ると、少し見え方が変わるかもしれません。
 excerpt_en: For anyone who added a tumor marker test to their checkup and got an unsettling result — understanding how this test came to exist might change how you see that number.
+seo_description_ja: "健診のオプションで腫瘍マーカーが高かった方へ。もともとはがんの治療効果や再発を見るための検査で、基準値を超えてもがんがない方のほうがずっと多いこと、異常値が出るよくある理由、もう一度調べたほうがよい場合を医師が解説します。"
+seo_description_en: "Got a high tumor marker on an optional checkup test? A doctor explains that these tests were designed to track treatment and recurrence in known cancer, that most people with high results do not have cancer, common reasons for false alarms, and when further testing is wise."
 related: [daichou-polyp, ikamera-nansai-kara]
 ---
 

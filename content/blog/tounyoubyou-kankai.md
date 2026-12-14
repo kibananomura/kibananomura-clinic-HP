@@ -9,6 +9,8 @@ title_ja: "「糖尿病は一生治らない」は、もう昔の話？〜「寛
 title_en: "“Diabetes never goes away” — is that an old idea now? — remission has become a realistic goal"
 excerpt_ja: "「糖尿病になったら、もうおしまい」——そう思って、健診の結果を見ないふりをしていませんか。実はいま、糖尿病の考え方は大きく変わりつつあります。"
 excerpt_en: "“Once you have diabetes, that's it” — is that why you've been avoiding your checkup results? In fact, how we think about diabetes is changing a great deal."
+seo_description_ja: "「糖尿病は一生治らない」は昔の話？ 2型糖尿病は、お薬なしで良い血糖を保てる「寛解（かんかい）」を目指せる時代になりました。寛解に近づきやすい2つの条件（早く気づくこと・体重の約10%を減らすこと）と、知っておきたい注意点を医師が解説します。"
+seo_description_en: "Is diabetes really lifelong? Type 2 diabetes can now go into remission, with healthy blood sugar kept without medicine. A doctor explains the two conditions that make remission more likely, catching it early and losing about 10 percent of body weight, and what to keep in mind."
 related: [tounyoubyou-shokuji, hosuu-5000, kusuri-yamerarenai]
 sources:
   - label: "日本糖尿病学会「糖尿病診療ガイドライン2024」"

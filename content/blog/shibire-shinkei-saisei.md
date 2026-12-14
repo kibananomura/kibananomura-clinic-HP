@@ -9,6 +9,8 @@ title_ja: 足のしびれは、治る？残る？〜神経の修復力と、し�
 title_en: Will the numbness in my leg go away, or will it stay? — the nerve's power to repair, and learning to live well with numbness
 excerpt_ja: 「腰の痛みはましになったのに、足のしびれだけが取れない」——足の神経には修復する力がある一方で、しびれは残りやすい症状でもあります。その両方を、正直にお話しします。
 excerpt_en: “My back pain is better, but the numbness in my leg won't go away.” Leg nerves can repair themselves, yet numbness is also a symptom that tends to linger. Here's an honest look at both.
+seo_description_ja: "腰の痛みは良くなったのに、足のしびれだけが残る。足の神経には修復する力がある一方、しびれは最後まで残りやすい症状です。修復を邪魔するもの・助けるもの、しびれがあっても困らずに暮らす工夫、すぐに受診してほしいサインを医師が正直に解説します。"
+seo_description_en: "Your back pain has eased, but the numbness in your leg remains. Nerves in the legs can repair themselves, yet numbness often lingers longest. A doctor explains honestly what helps and hinders recovery, how to live well even with some numbness, and warning signs that need prompt care."
 sources:
   - label: "Menorca RMG, et al. Nerve physiology: mechanisms of injury and recovery. Hand Clin. 2013;29:317-330"
     url: "https://doi.org/10.1016/j.hcl.2013.04.002"

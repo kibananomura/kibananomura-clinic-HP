@@ -7,6 +7,8 @@ title_ja: はじめまして。所長の野村です。
 title_en: Hello — I'm Dr. Nomura, the director.
 excerpt_ja: 「こんなことで受診していいのかな」——そんな風にひとりで悩む方を、これまでたくさん見てきました。2027年10月開所に向けて、所長の野村から最初のごあいさつです。
 excerpt_en: “Is this even worth a doctor's visit?” — I've seen so many people quietly wrestle with that question alone. A first hello from director Nomura, ahead of our October 2027 opening.
+seo_description_ja: "木花のむら診療所の所長、野村信介のごあいさつです。「こんなことで受診していいのかな」とひとりで悩む方が、気軽に相談できる「よろず相談所」のような診療所をめざして。2027年10月の開所に向けた思いをお伝えします。"
+seo_description_en: "A first greeting from Shinsuke Nomura, director of Kibana Nomura Clinic. Our aim is a clinic that feels like a neighborhood help desk, where no question is too small to ask. Here are his thoughts ahead of the opening in October 2027."
 related: [kibana-no-namae, kara-no-michi, iryou-wo-wasurete-kuraseru]
 ---
 

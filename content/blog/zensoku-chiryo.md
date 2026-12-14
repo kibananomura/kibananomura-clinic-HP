@@ -9,6 +9,8 @@ title_ja: 「調子がいいから薬やめました」でぜんそくが怖い�
 title_en: Why stopping asthma medicine when you feel fine can be risky
 excerpt_ja: 「症状がないのに、なぜ薬を続けなきゃいけないの？」——実は医師も昔はそう考えていました。ぜんそく治療の考え方がこの数十年でどう変わったか、お話しします。
 excerpt_en: Why keep taking medicine when you have no symptoms at all? Doctors used to think the same thing. Here's how asthma treatment has changed over the past few decades.
+seo_description_ja: "「調子がいいからぜんそくの薬をやめた」が危ない理由。症状のない日も気管では炎症がくすぶり続けていること、薬をやめると再燃しやすい2つの理由と気管が硬くなるリモデリング、FeNO検査などで薬を減らせるかを確かめる方法を医師が解説します。"
+seo_description_en: "Stopped your asthma medicine because you feel fine? A doctor explains why that's risky: inflammation keeps smoldering in the airways even on good days, two reasons asthma flares after stopping, airway remodeling, and how tests like FeNO help decide whether a lower dose is safe."
 sources:
   - label: "日本アレルギー学会「喘息予防・管理ガイドライン2024」"
   - label: "日本小児アレルギー学会「小児気管支喘息治療・管理ガイドライン2023（JPGL2023）」"

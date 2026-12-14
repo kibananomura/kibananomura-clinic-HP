@@ -9,6 +9,8 @@ title_ja: "足が痛いのは、年齢や遺伝のせい？〜外反母趾・扁
 title_en: "Is foot pain just age or genes? — the close link between bunions, flat feet and shoes, starting with how we choose children's shoes"
 excerpt_ja: "おしゃれな靴を履きたいのに、すぐ足が痛くなる。子どもの靴、どれを選べばいいのか分からない。その悩み、「靴」から見直すと変わるかもしれません。"
 excerpt_en: "You want to wear stylish shoes, but your feet soon start to hurt. You're not sure which shoes to choose for your child. Rethinking “shoes” may change things."
+seo_description_ja: "外反母趾や扁平足、足の痛みは年齢や遺伝だけのせい？ 毎日はく靴が足の形や痛みに影響すること、草履の国から靴の国になった日本の歩み、子どもの靴選びの4つのポイント（つま先のゆとり・かかと・甲・曲がる位置）を医師が解説します。"
+seo_description_en: "Are bunions, flat feet and foot pain only about age and genes? A doctor explains how the shoes you wear every day shape your feet, how Japan moved from sandals to shoes, and four points for choosing children's shoes: toe room, a firm heel, a secure instep and the right bend."
 related: [ashi-nanika, ashi-tako-sign, hosuu-5000]
 sources:
   - label: "日本フットケア・足病医学会『小児靴の手引き書 第二版 2024』"

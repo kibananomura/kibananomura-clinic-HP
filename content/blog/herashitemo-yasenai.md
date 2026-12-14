@@ -9,6 +9,8 @@ title_ja: ご飯を減らしても痩せないのはなぜ？〜40代からは�
 title_en: Eating less but not losing weight? After 40, it's about adding, not subtracting
 excerpt_ja: 実は、食べたカロリーの2〜3割が、消化のときに熱として使われる栄養素があります。年齢とともに痩せにくくなる本当の理由と、その栄養素の話です。
 excerpt_en: There's one nutrient where 20–30% of its calories are burned off as heat during digestion. Here's the real reason weight gets harder to lose with age — and why that nutrient matters.
+seo_description_ja: "ご飯を減らしても痩せないのはなぜ？ 40代から静かに減っていく筋肉（サルコペニア）が、食後の糖の受け皿であり、やせにくさの原因になります。指輪っかテストでのセルフチェック、筋肉を育てる材料（たんぱく質）と合図（運動）を医師が解説します。"
+seo_description_en: "Eating less but not losing weight? From your 40s, muscle quietly declines, and muscle is the main place that stores sugar after meals. A doctor explains a finger-ring self-check for muscle loss and how to build muscle with the right material, protein, and the right signal, exercise."
 sources:
   - label: "Kortebein P, et al. Effect of 10 days of bed rest on skeletal muscle in healthy older adults. JAMA. 2007;297:1772-1774"
     url: "https://doi.org/10.1001/jama.297.16.1772-b"

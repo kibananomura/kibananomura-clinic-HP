@@ -9,6 +9,8 @@ title_ja: "男性ホルモンの治療って、何をするの？〜LOH症候群
 title_en: "What does male hormone treatment actually involve? — the course of LOH treatment, when changes tend to appear, and the tests that keep it safe"
 excerpt_ja: "「ホルモンが低いと分かった。で、治療って何をするの？」「本当に変わるの？」——受診を迷っている方が、いちばん知りたいところをまとめました。"
 excerpt_en: "“So my hormone level is low. What does treatment actually involve?” “Will anything really change?” Here are answers to what people weighing a visit most want to know."
+seo_description_ja: "男性ホルモン（テストステロン）が低いと分かったら、治療は何をするの？ LOH症候群の治療をQ&Aで解説。すぐに治療するかの判断、2〜4週間ごとの注射、変化を感じるまでの目安、多血症などの安全のための検査、続ける期間と費用まで医師がまとめました。"
+seo_description_en: "Low testosterone confirmed, so what does treatment involve? A doctor answers common questions about treating LOH syndrome: whether to start right away, injections every two to four weeks, when changes may appear, safety checks such as for thick blood, how long to continue, and costs."
 related: [loh-kizuki, hosuu-5000, herashitemo-yasenai]
 sources:
   - label: "日本泌尿器科学会・日本メンズヘルス医学会「LOH症候群（加齢男性性腺機能低下症候群）診療の手引き」（2022年）"

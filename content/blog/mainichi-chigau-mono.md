@@ -9,6 +9,8 @@ title_ja: 生活習慣病の方の食事指導の実際
 title_en: "What diet guidance actually looks like for lifestyle-related conditions"
 excerpt_ja: 「あれもこれも禁止されるのでは」——健診で数値を指摘された方の多くが、そう身構えています。私が細かい制限をおすすめしない理由と、代わりに伝えているたったひとつのコツをお話しします。
 excerpt_en: “Am I about to be told everything is off-limits?” — that's the look I see on so many patients' faces after a checkup. Here's why I don't hand out strict diet rules, and the one thing I ask instead.
+seo_description_ja: "生活習慣病の食事指導、あれもこれも禁止されると身構えていませんか。細かく縛るほど続かない理由と、医師がすすめるたったひとつのコツ「毎日同じものを食べない」こと。料理ではなく食材や色を変えるだけでよい、続けやすい食事の工夫を紹介します。"
+seo_description_en: "Expecting a long list of banned foods for your lifestyle disease? A doctor explains why strict rules rarely last, and shares one simple tip: avoid eating the same things every day. Just vary your ingredients and colors, not whole recipes, for a diet you can keep up."
 sources:
   - label: "厚生労働省「日本人の食事摂取基準（2025年版）」"
     url: "https://www.mhlw.go.jp/stf/newpage_44138.html"

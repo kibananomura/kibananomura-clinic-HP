@@ -9,6 +9,8 @@ title_ja: 「大腸ポリープがあります」と言われたら〜取る？�
 title_en: Told you have a colon polyp? — Remove it or watch it, and when's the next exam?
 excerpt_ja: 大腸カメラのあと、「ポリープがありました」のひと言で頭が真っ白に。「それって、がんなの？」——ポリープには、取ったほうがよいものと、そうでないものがあります。
 excerpt_en: After your colonoscopy, the words "we found a polyp" leave your mind blank. "Is it cancer?" Some polyps are best removed, and some aren't.
+seo_description_ja: "大腸カメラで「ポリープがあります」と言われたら。ポリープの多くはがんではありませんが、腺腫など取っておきたいものもあります。取るか様子を見るかの目安（大きさ・種類）、次の検査の時期、ご家族にも伝えてほしいことを医師が解説します。"
+seo_description_en: "Told you have a polyp after a colonoscopy? Most polyps are not cancer, but some, like adenomas, are best removed. A doctor explains how size and type guide whether to remove or watch, when to have the next exam, and what to tell your family."
 related: [tumor-marker-checkup, ikamera-nansai-kara]
 sources:
   - label: "日本消化器病学会「患者さんとご家族のための大腸ポリープガイド2023」"

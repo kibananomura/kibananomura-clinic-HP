@@ -9,6 +9,8 @@ title_ja: 胃酸を抑える薬は長期間飲み続けても大丈夫？〜胃�
 title_en: Is it safe to keep taking acid-suppressing stomach medication long term?
 excerpt_ja: 「この胃薬、ずっと飲み続けて大丈夫ですか？」これまでの診療でとてもよく聞かれてきた質問です。安定して飲めているからこその、素朴な疑問だと思います。
 excerpt_en: Is it really okay to keep taking this stomach medication indefinitely? It's a question I've heard often throughout my career — a natural one to have once your symptoms have settled down.
+seo_description_ja: "胃酸を抑える薬（PPIなど）は長く飲み続けても大丈夫？ 胃の門番としての殺菌や消化を助ける胃酸の役割、長期服用で知っておきたい感染症や栄養の吸収低下などの体の変化、それでも飲み続けたほうがよい方の理由を医師が解説します。"
+seo_description_en: "Is it safe to take acid-reducing medicine such as PPIs for years? A doctor explains what stomach acid does, from killing germs to helping digestion, changes to know about with long-term use such as infections and lower nutrient absorption, and why some people still benefit from continuing."
 sources:
   - label: "日本消化器病学会「胃食道逆流症（GERD）診療ガイドライン」"
     url: "https://minds.jcqhc.or.jp/summary/c00644/"

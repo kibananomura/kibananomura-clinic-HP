@@ -9,6 +9,8 @@ title_ja: とげが刺さったところが、赤く腫れて自然におさま�
 title_en: Why does a splinter spot swell up and then settle down on its own? — white blood cells, and another “invisible guardian” called complement
 excerpt_ja: 庭仕事でとげが刺さり、抜いたあとが少し赤く腫れた。でも数日で、いつの間にかおさまっている。その裏では、よく知られた白血球と、あまり知られていない“もうひとつの守り役”が手を組んで働いています。
 excerpt_en: A thorn pricks you while gardening, and after you pull it out the spot turns a little red and swollen. Yet a few days later, it has quietly settled down. Behind that, the well-known white blood cells are teaming up with a lesser-known second guardian.
+seo_description_ja: "とげが刺さったところが赤く腫れ、数日でおさまるのはなぜ？ 白血球と、もうひとつの見えない守り役「補体」が手を組んでばい菌を片づける仕組み、守りが追いつかないサイン、溶連菌のあとに尿の色に気をつける理由を医師がやさしく解説します。"
+seo_description_en: "Why does a splinter spot swell red and then settle in a few days? A doctor explains how white blood cells team up with a lesser-known defender called complement, signs that your defenses are falling behind, and why to watch your urine color after strep throat."
 sources:
   - label: "Walport MJ. Complement. N Engl J Med. 2001;344:1058-1066"
     url: "https://doi.org/10.1056/NEJM200104053441406"

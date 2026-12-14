@@ -9,6 +9,8 @@ title_ja: 鼻からのインフルエンザワクチン「フルミスト」、�
 title_en: FluMist, the nasal-spray flu vaccine — is it okay with a runny nose?
 excerpt_ja: 「注射が苦手な子にスプレーのワクチンがあるって聞いたんですが」——そうご質問いただくことが増えました。実はこのワクチン、鼻の状態によって効果が左右されることがあるのです。
 excerpt_en: “I heard there's a spray vaccine for kids who hate needles” — I've been hearing this more and more. What many people don't know is that how well it works can depend on the condition of your nose.
+seo_description_ja: "鼻にスプレーするインフルエンザワクチン「フルミスト」は、鼻水や鼻づまりがひどいと効果が落ちやすいワクチンです。鼻から接種する理由、生ワクチンの仕組み、接種前に確かめたい鼻の状態と延期の考え方、対象年齢（2歳以上19歳未満）を医師が解説します。"
+seo_description_en: "FluMist, the nasal spray flu vaccine, may work less well when your child's nose is very runny or blocked. A doctor explains why it goes in the nose, how a live vaccine works, which nasal symptoms to check before the dose, when to postpone, and who can receive it (ages 2 to 18)."
 sources:
   - label: "PMDA「フルミスト点鼻液」添付文書"
     url: "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/430574_631370AR1026_1_06"

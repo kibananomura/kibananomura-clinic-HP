@@ -7,6 +7,8 @@ title_ja: 旅先での体調不良、「一見さん」でも大歓迎です
 title_en: Feeling unwell while traveling? First-time visitors are always welcome here
 excerpt_ja: 「こんな一時的な受診で来てもいいのかな」。そのご遠慮は不要です。青島にほど近いこの地で、旅先・帰省中の急な体調不良を、どうぞ遠慮なくお任せください。
 excerpt_en: Is it okay to come in for something this temporary? You don't need to hesitate. Close to Aoshima, we're ready for sudden troubles while you're traveling or visiting family.
+seo_description_ja: "青島に近い木花のむら診療所は、旅行中や帰省中の急な体調不良、初めての方の一時的な受診も歓迎します。「一見さん」や「つなぎの受診」で遠慮しなくてよい理由、初めてでも安心していただける工夫、スムーズに受診するための準備をお伝えします。"
+seo_description_en: "Near Aoshima, Kibana Nomura Clinic welcomes travelers, people visiting family and first-time patients with sudden illness. Here is why there's no need to hold back, how we help first-timers feel at ease, and what to bring for a smooth visit."
 ---
 
 ## ja

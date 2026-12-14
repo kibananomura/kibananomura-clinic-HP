@@ -9,6 +9,8 @@ title_ja: 便の検査で「要精密検査」。でも「じのせいだろう�
 title_en: Your stool test came back "further testing needed" — but are you telling yourself it's just hemorrhoids?
 excerpt_ja: 健診の便の検査で「陽性・要精密検査」。「じがあるから、そのせいだろう」「もう一回、便の検査をすれば分かる」——実はそれ、どちらも答えになりません。
 excerpt_en: Your checkup stool test says "positive — further testing needed." "It must be my hemorrhoids." "I'll just redo the stool test." Neither of those actually gives you an answer.
+seo_description_ja: "健診の便潜血検査で「要精密検査」。じのせい、もう一回便の検査をすれば分かる、症状がないから大丈夫、はどれも答えになりません。目に見えない血を探す検査の仕組みと3つの落とし穴、精密検査が大腸カメラである理由を医師が解説します。"
+seo_description_en: "A positive stool blood test at your checkup? Assuming it's hemorrhoids, retesting your stool, or feeling fine are not answers. A doctor explains how the test finds invisible blood, three common pitfalls, and why the follow-up exam is a colonoscopy."
 sources:
   - label: "国立がん研究センター がん情報サービス「大腸がん検診について」"
     url: "https://ganjoho.jp/public/pre_scr/screening/colon.html"
