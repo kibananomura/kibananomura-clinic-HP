@@ -7,24 +7,16 @@ import Gate, { SubHeader } from "../Gate";
 /**
  * 無料Wi-Fiのつなぎ方（見本）。患者さん用Wi-Fiは診療所の敷地内（玄関・駐車場）だけで届く。
  * 患者さん用Wi-Fiから開けるのは、呼び出し状況（mobile.html）と発熱外来の到着受付（fever.html）だけ（2026-11-01 所長と合意）。
- * Wi-Fiの名前・パスワードは仮。開所前に決めて、看板のQRコードと同じものにする。
- * 看板の①はWi-Fi接続用QR（WIFI:T:WPA;S:名前;P:パスワード;; の形式。パスワードを変えたら刷り直す）、②は呼び出し状況のQR（2026-12-14 Geminiの指摘を反映）。
+ * パスワードのない無料Wi-Fi（2026-12-14 所長）。つなぎ方は「設定のWi-Fiで名前を押すだけ」を基本にし、看板のQRコードは呼び出し状況の1つだけにする（QRが2つあると迷うため）。
+ * ルーターが対応していれば、パスワードなしでも通信を暗号化できる方式（Enhanced Open／OWE）にする（2027年9月のルーター選定で確認）。Wi-Fiの名前は仮。
  */
 const SSID = "KIBANA-FREE";
 
 const STEPS: { os: string; steps: string[] }[] = [
-  {
-    os: "iPhone",
-    steps: ["「設定」を開く", "「Wi-Fi」を押す", `一覧から「${SSID}」を選ぶ`, "パスワードを入れて「接続」（パスワードは看板に書いてあります）"],
-  },
+  { os: "iPhone", steps: ["「設定」を開く", "「Wi-Fi」を押す", `一覧の「${SSID}」を押す`] },
   {
     os: "Android",
-    steps: [
-      "「設定」を開く",
-      "「ネットワークとインターネット」または「接続」を押す（機種で名前がちがいます）",
-      `「Wi-Fi」をオンにして「${SSID}」を選ぶ`,
-      "パスワードを入れて「接続」",
-    ],
+    steps: ["「設定」を開く", "「ネットワークとインターネット」または「接続」を押す（機種で名前がちがいます）", `「Wi-Fi」をオンにして、「${SSID}」を押す`],
   },
 ];
 
@@ -40,13 +32,12 @@ export default function WifiClient() {
           </div>
 
           <section className="mt-6 rounded-[1.75rem] bg-white p-5 shadow-card">
-            <p className="text-xs font-bold text-primary">いちばんかんたん</p>
-            <h2 className="mt-1 text-lg font-bold text-primary-dark">看板のQRコードをカメラで読む</h2>
+            <p className="text-xs font-bold text-primary">パスワードはいりません</p>
+            <h2 className="mt-1 text-lg font-bold text-primary-dark">2つの手順で、呼び出し状況が見られます</h2>
             <ol className="mt-3 space-y-3">
               {[
-                "玄関や駐車場の看板の「① Wi-Fi」のQRコードに、スマホのカメラを向ける",
-                "画面に出た「ネットワークに接続」（または「接続」）を押す。パスワードを入れなくてもつながります",
-                "つながったら、看板の「② 呼び出し状況」のQRコードを読む",
+                `スマホの「設定」→「Wi-Fi」で、「${SSID}」を押す（パスワードを聞かれることはありません）`,
+                "玄関や駐車場の看板の「呼び出し状況」のQRコードを、スマホのカメラで読む",
               ].map((t, i) => (
                 <li key={t} className="flex gap-3">
                   <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-primary text-sm font-bold text-white">{i + 1}</span>
@@ -60,12 +51,12 @@ export default function WifiClient() {
                   <span key={i} className={[0, 1, 3, 4, 5, 7, 9, 12, 15, 17, 19, 20, 21, 23, 24].includes(i) ? "bg-ink" : ""} />
                 ))}
               </div>
-              <p className="text-xs leading-relaxed text-ink/70">看板のイメージ（<b className="text-[#b34a1a]">見本のため読めません</b>）<br />Wi-Fiの名前：<b className="text-ink">{SSID}</b>（仮）<br />パスワード：QRコードで読めないときのために、看板に小さく書いてあります</p>
+              <p className="text-xs leading-relaxed text-ink/70">看板のイメージ（<b className="text-[#b34a1a]">見本のため読めません</b>）<br />① Wi-Fiの名前：<b className="text-ink">{SSID}</b>（仮）<br />② 呼び出し状況のQRコード</p>
             </div>
           </section>
 
           <section className="mt-6 rounded-[1.75rem] bg-white p-5 shadow-card">
-            <h2 className="text-lg font-bold text-primary-dark">QRコードが読めないとき</h2>
+            <h2 className="text-lg font-bold text-primary-dark">Wi-Fiの名前の押し方（くわしく）</h2>
             <div className="mt-3 grid gap-4 sm:grid-cols-2">
               {STEPS.map((s) => (
                 <div key={s.os} className="rounded-2xl bg-[#f4f8f5] p-4">
@@ -81,9 +72,6 @@ export default function WifiClient() {
                 </div>
               ))}
             </div>
-            <p className="mt-3 rounded-xl bg-[#f4f8f5] px-3 py-2 text-xs leading-relaxed text-ink/70">
-              Androidでカメラを向けても「接続」が出ないときは、「Wi-Fi」の画面の右上などにあるQRコードの印を押して、看板の「① Wi-Fi」を読んでください（機種によって場所がちがいます）。
-            </p>
             <p className="mt-3 text-xs text-ink/60">分からないときは、受付でお声かけください。お車の方はお電話でもご案内します。</p>
           </section>
 
@@ -112,7 +100,7 @@ export default function WifiClient() {
           <section className="mt-6 px-1 text-xs leading-relaxed text-ink/60">
             <h2 className="text-sm font-bold text-ink/70">ご利用にあたって</h2>
             <ul className="mt-2 list-disc space-y-1 pl-5">
-              <li>どなたでも使えるWi-Fiです。ネットバンキングやパスワードの入力など、大切な情報のやりとりは控えてください。</li>
+              <li>パスワードのない、どなたでも使えるWi-Fiです。ネットバンキングやパスワードの入力など、大切な情報のやりとりは控えてください。</li>
               <li>呼び出し状況の画面には、お名前は出ません（受付でお渡しする番号だけです）。</li>
               <li>動画などの大きな通信は、ほかの方のためにお控えください。</li>
             </ul>
