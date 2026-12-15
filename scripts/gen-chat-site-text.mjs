@@ -70,12 +70,30 @@ const visibleJaSource = jaSource
   )
   .replace(/\n\s*\{ label: "[^"]*", slug: "([^"]*)" \},/g, (block, slug) => (hiddenSelfPaySlugs.has(slug) ? "" : block));
 
+// 料金の行（name・price・overview・risks・approval）は1行にまとめ、チャンクの境目で費用とリスクが分かれないようにする
+const FIELD_LABELS = { price: "費用", overview: "内容", risks: "主なリスク・副作用", approval: "承認について" };
+function joinRow(fields) {
+  const name = fields.name ?? "";
+  const rest = Object.entries(FIELD_LABELS)
+    .filter(([k]) => fields[k])
+    .map(([k, label]) => `${label}：${fields[k]}`)
+    .join("／");
+  return JSON.stringify(rest ? `${name}（${rest}）` : name);
+}
+const rowSource = visibleJaSource
+  .replace(/\n {10}\{\n( {12}\w+: "(?:[^"\\]|\\.)*",\n)+ {10}\},/g, (block) => {
+    const fields = {};
+    for (const m of block.matchAll(/(\w+): "((?:[^"\\]|\\.)*)"/g)) fields[m[1]] = m[2];
+    return fields.name && fields.price ? `\n${joinRow(fields)},` : block;
+  })
+  .replace(/\{ name: "((?:[^"\\]|\\.)*)", price: "((?:[^"\\]|\\.)*)" \}/g, (_, name, price) => joinRow({ name, price }));
+
 /** 辞書直下（インデント2）のセクションごとに本文を切り出す */
 function sectionBody(name) {
-  const start = visibleJaSource.search(new RegExp(`\\n  ${name}: \\{`));
+  const start = rowSource.search(new RegExp(`\\n  ${name}: \\{`));
   if (start < 0) return "";
-  const next = visibleJaSource.slice(start + 1).search(/\n {2}[a-zA-Z]+: [{[]/);
-  return next < 0 ? visibleJaSource.slice(start) : visibleJaSource.slice(start, start + 1 + next);
+  const next = rowSource.slice(start + 1).search(/\n {2}[a-zA-Z]+: [{[]/);
+  return next < 0 ? rowSource.slice(start) : rowSource.slice(start, start + 1 + next);
 }
 
 /** 文字列リテラルを抜き出し、簡易Markdown（**・__）を取り除く */

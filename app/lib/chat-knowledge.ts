@@ -91,6 +91,9 @@ const PARKING_QA: KnowledgeChunk = {
   ].join("\n"),
 };
 
+/** 自費診療ページごとの「費用・主なリスク・承認について」のまとまり（URL → チャンク） */
+const SELFPAY_CORE = new Map<string, KnowledgeChunk>();
+
 function buildChunks(): KnowledgeChunk[] {
   const chunks: KnowledgeChunk[] = [BASIC_INFO, PARKING_QA, ...SITE_TEXT_CHUNKS];
 
@@ -114,17 +117,32 @@ function buildChunks(): KnowledgeChunk[] {
     chunks.push(...split(`症状の解説：${s.title}`, `/symptoms/${s.slug}`, body));
   }
 
+  // 自費診療は「費用・主なリスク・承認について」を1つのまとまり（分割しない）にして、
+  // 同じページのほかの断片が選ばれたときも必ず一緒に渡す（searchKnowledge の SELFPAY_CORE。費用だけ・リスクだけの回答を防ぐ）
   for (const item of SELFPAY_ITEMS) {
+    const url = `/self-pay/${item.slug}`;
+    const core: KnowledgeChunk = {
+      title: `自費診療：${item.title}（費用・主なリスク・承認について）`,
+      url,
+      text: plain(
+        [
+          `${item.title}は自費診療（公的医療保険の適用外・全額自己負担）です。`,
+          `費用：${item.priceNote}`,
+          `主なリスク・副作用：${item.cautions}`,
+          `承認について：${item.approvalStatus}`,
+          "効果には個人差があり、効果を保証するものではありません。治療の可否は診察のうえ医師が判断します。",
+        ].join("\n"),
+      ),
+    };
+    chunks.push(core);
+    SELFPAY_CORE.set(url, core);
     const body = [
       item.summary,
       `特長：${item.highlights.join("、")}`,
       `こんな方に：${item.suitableFor.join("、")}`,
-      `費用：${item.priceNote}`,
-      `主なリスク・副作用：${item.cautions}`,
-      `承認について：${item.approvalStatus}`,
       ...item.faq.map((f) => `Q. ${f.q}\nA. ${f.a}`),
     ].join("\n");
-    chunks.push(...split(`自費診療：${item.title}`, `/self-pay/${item.slug}`, body));
+    chunks.push(...split(`自費診療：${item.title}`, url, body));
   }
 
   // 保険診療の自己負担（/insurance）。子ども医療費は市町村ごとに1チャンクにして、聞かれた市町村を拾いやすくする
@@ -302,6 +320,12 @@ export function searchKnowledge(query: string, limit = 5, maxChars = 5000): Know
     if (total + chunk.text.length > maxChars) continue;
     picked.push(chunk);
     total += chunk.text.length;
+  }
+  // 自費診療のページの断片を渡すときは、そのページの「費用・主なリスク・承認について」も必ず渡す
+  // （文字数の上限を超えても入れる。医療広告のルールで、内容・費用・リスクはセットで示すため）
+  for (const chunk of [...picked]) {
+    const core = SELFPAY_CORE.get(chunk.url);
+    if (core && !picked.includes(core)) picked.push(core);
   }
   return picked;
 }
