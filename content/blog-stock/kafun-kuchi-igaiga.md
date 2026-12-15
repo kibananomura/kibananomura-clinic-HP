@@ -44,6 +44,7 @@ sources:
 - **ハンノキ・シラカンバ（カバノキの仲間）の花粉** → リンゴ、モモ、サクランボ、ナシなどのバラ科の果物、キウイ、大豆（豆乳）
 - **イネ科の花粉** → メロン、スイカ、トマトなど
 - **ブタクサの花粉** → メロン、スイカ、バナナなど
+- **ヨモギの花粉** → セロリ、ニンジンなど
 
 ### 「生」だと出て、「加熱」だと出にくい
 
@@ -54,9 +55,11 @@ PFASを起こす成分の多くは、熱や消化に弱い性質があります�
 
 という特徴があります。
 
+ただし、モモなどでは、熱に強い別の成分が原因になることもあり、まぶたや顔がはれる、運動のあとに全身の症状が出る、といったことが起こります。**口以外の症状が一度でも出たら、加熱した物も含めて、医師に相談してください。**
+
 ### 豆乳だけは、特に注意を
 
-ただし、**豆乳は例外的に注意が必要**です。豆乳は加熱が少なく、一度にたくさん飲めるため、口の中だけでなく、じんましん、息苦しさなど、**全身の強い症状**が出ることがあります。
+ただし、**豆乳は例外的に注意が必要**です。豆乳は、加工のあとも原因の成分が残りやすく、一度にたくさん飲めるため、口の中だけでなく、じんましん、息苦しさなど、**全身の強い症状**が出ることがあります。
 
 カバノキの仲間の花粉症があって、豆乳で口がイガイガしたことがある場合は、それ以上飲まず、医師に相談してください。豆腐や納豆など、加工された大豆製品は食べられることが多いですが、自己判断はせずに確かめましょう。
 
@@ -104,6 +107,7 @@ Examples:
 - **Alder and birch pollen** → apples, peaches, cherries, pears and other rose-family fruits, kiwi, soy (soy milk)
 - **Grass pollen** → melon, watermelon, tomato
 - **Ragweed pollen** → melon, watermelon, banana
+- **Mugwort pollen** → celery, carrot
 
 ### Raw causes it, cooked often doesn't
 
@@ -112,9 +116,11 @@ Most proteins behind PFAS break down easily with heat or digestion, so:
 - A child whose mouth itches with raw apple is **often fine with baked apple, jam or canned fruit**
 - Symptoms are mostly **itching or tingling of the lips, mouth and throat**, start right after eating, and usually settle quickly
 
+With peaches and some other foods, a different heat-stable protein can be the cause, leading to swollen eyelids or face, or whole-body symptoms after exercise. **If symptoms beyond the mouth ever appear, ask a doctor before eating the food, even cooked.**
+
 ### Soy milk needs special caution
 
-**Soy milk is an exception.** It is lightly processed and easy to drink in large amounts, so it can cause **strong whole-body reactions** such as hives and breathing difficulty, not just mouth symptoms.
+**Soy milk is an exception.** The trigger proteins tend to survive processing, and it is easy to drink in large amounts, so it can cause **strong whole-body reactions** such as hives and breathing difficulty, not just mouth symptoms.
 
 If your child has birch-family pollen allergy and has had an itchy mouth from soy milk, stop and talk to a doctor. Tofu, natto and other processed soy foods are often tolerated, but confirm with a doctor first.
 

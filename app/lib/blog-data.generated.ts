@@ -24261,12 +24261,12 @@ export const generatedUpcoming: UpcomingPost[] = [
     "date": "2026.12.17",
     "ja": {
       "title": "食物アレルギーの入り口は「口」より「肌」だった？——離乳食の前に、まず肌をつるつるに",
-      "excerpt": "食べてもいない食べ物に、なぜアレルギーが出るのでしょう。答えは、赤ちゃんの肌にありました。",
+      "excerpt": "食べてもいない食べ物に、なぜ検査で反応が出るのでしょう。答えは、赤ちゃんの肌にありました。",
       "subcategory": "子どもの健康"
     },
     "en": {
       "title": "Does food allergy start in the skin, not the mouth? — Before baby food, get the skin smooth",
-      "excerpt": "How can a baby be allergic to a food they've never eaten? The answer lies in their skin.",
+      "excerpt": "How can a baby test positive to a food they've never eaten? The answer lies in their skin.",
       "subcategory": "Children's health"
     }
   },

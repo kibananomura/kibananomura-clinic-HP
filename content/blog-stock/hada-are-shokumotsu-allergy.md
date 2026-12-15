@@ -7,8 +7,8 @@ subcategory_ja: 子どもの健康
 subcategory_en: Children's health
 title_ja: "食物アレルギーの入り口は「口」より「肌」だった？——離乳食の前に、まず肌をつるつるに"
 title_en: "Does food allergy start in the skin, not the mouth? — Before baby food, get the skin smooth"
-excerpt_ja: "食べてもいない食べ物に、なぜアレルギーが出るのでしょう。答えは、赤ちゃんの肌にありました。"
-excerpt_en: "How can a baby be allergic to a food they've never eaten? The answer lies in their skin."
+excerpt_ja: "食べてもいない食べ物に、なぜ検査で反応が出るのでしょう。答えは、赤ちゃんの肌にありました。"
+excerpt_en: "How can a baby test positive to a food they've never eaten? The answer lies in their skin."
 seo_title_ja: "食物アレルギーは肌荒れから？ 経皮感作の仕組みと、離乳食の前にできる赤ちゃんのスキンケア"
 seo_description_ja: "食物アレルギーは、湿しんで荒れた肌から食べ物の成分が入ることで起こりやすくなります（経皮感作）。昔と今の考え方の違い、口から入ると味方・肌から入ると敵になる仕組み、離乳食の前に肌を整えるスキンケアを医師が解説します。"
 seo_title_en: "Can food allergy start from irritated skin? How skin sensitization works, and baby skin care before solids"
@@ -17,6 +17,8 @@ related: [rinyushoku-allergy-yobou, nyuji-shisshin-souki, steroid-nurikata]
 sources:
   - label: "Lack G. Epidemiologic risks for food allergy. J Allergy Clin Immunol. 2008;121:1331-1336."
     url: "https://doi.org/10.1016/j.jaci.2008.04.032"
+  - label: "Lack G, et al. Factors associated with the development of peanut allergy in childhood. N Engl J Med. 2003;348:977-985."
+    url: "https://doi.org/10.1056/NEJMoa013536"
   - label: "食物アレルギー研究会「食物アレルギーの診療の手引き2023」"
     url: "https://www.foodallergy.jp/care-guide2023/"
   - label: "日本皮膚科学会・日本アレルギー学会「アトピー性皮膚炎診療ガイドライン2024」"
@@ -25,7 +27,7 @@ sources:
 
 ## ja
 
-「まだ一度も卵を食べさせていないのに、検査で卵アレルギーと言われました。どうしてですか？」
+「まだ一度も卵を食べさせていないのに、検査で卵が陽性と出ました。どうしてですか？」
 
 こうした驚きの声を、医師としてたびたび聞いてきました。食べていないものに、なぜアレルギーが出るのか。不思議に思いますよね。
 
@@ -42,7 +44,7 @@ sources:
 - **口から（腸から）入る** →「毎日やってくる栄養だ」と、味方として覚えやすい
 - **荒れた肌から入る** →「ふだん入ってこない所から来た侵入者だ」と、敵として覚えやすい
 
-健康な肌は、レンガの壁のように外からの物をはね返します。ところが湿しんがあると、そのレンガにすき間ができます。台所の空気、テーブル、家族の手、寝具などには、卵や小麦、牛乳などのごく小さなかけらが、目に見えないほど付いています。それが、すき間から少しずつ入り込んでしまうのです。
+健康な肌は、レンガの壁のように外からの物をはね返します。ところが湿しんがあると、そのレンガにすき間ができます。家のほこり、テーブル、家族の手、寝具などには、卵や小麦、牛乳などのごく小さなかけらが、目に見えないほど付いています。それが、すき間から少しずつ入り込んでしまうのです。
 
 実際に、湿しんが早く始まった子、重い子ほど、食物アレルギーになりやすいことが分かっています。イギリスでは、ピーナッツ油を含む保湿剤を赤ちゃんの荒れた肌に使っていた子に、ピーナッツアレルギーが多かったという報告もあります。
 
@@ -50,7 +52,7 @@ sources:
 
 ### 今日からできること
 
-離乳食を始める前に、まず肌をつるつるに整えることが、いちばんの予防になります。
+湿しんがあれば、早めに治すことが大切です。肌の治療と離乳食は並行して進め、離乳食を遅らせる必要はありません。なお、湿しんのない赤ちゃんに保湿をするだけで食物アレルギーを防げるかどうかは、まだはっきり分かっていません。
 
 - **毎日のお風呂**：よく泡立てたせっけんで、こすらずに手でやさしく洗い、しっかり流します
 - **お風呂のあと、すぐ保湿**：肌が少ししっとりしているうちに、保湿剤を全身に。量は、塗ったあとに肌が少しテカるくらいが目安です
@@ -75,7 +77,7 @@ sources:
 
 ## en
 
-"My baby has never eaten egg, but the test says egg allergy. How is that possible?"
+"My baby has never eaten egg, but the test came back positive for egg. How is that possible?"
 
 Doctors hear this kind of surprise often. How can a child be allergic to something they've never eaten? It's a fair question.
 
@@ -92,7 +94,7 @@ The immune system pays attention to where something comes in.
 - **Through the mouth and gut**: "This is daily nutrition." It tends to be accepted as a friend
 - **Through irritated skin**: "This is an intruder coming in where nothing should." It tends to be marked as an enemy
 
-Healthy skin works like a brick wall. Eczema opens gaps between the bricks. Tiny, invisible traces of egg, wheat and milk are in kitchen air, on tables, on family members' hands and on bedding, and they can slip in through those gaps.
+Healthy skin works like a brick wall. Eczema opens gaps between the bricks. Tiny, invisible traces of egg, wheat and milk are in house dust, on tables, on family members' hands and on bedding, and they can slip in through those gaps.
 
 Children whose eczema starts earlier or is more severe are indeed more likely to develop food allergy. In the UK, babies whose irritated skin was treated with creams containing peanut oil were found to have more peanut allergy.
 
@@ -100,7 +102,7 @@ Learning a food through the skin before eating it is one reason children react t
 
 ### What you can do starting today
 
-Before starting solids, getting the skin smooth is the best prevention.
+If there is eczema, treat it early. Skin treatment and baby food can go forward together; there's no need to delay solids. Whether moisturizing alone prevents food allergy in babies without eczema is not yet clear.
 
 - **Bathe every day**: Wash gently by hand with well-lathered soap, no scrubbing, and rinse well
 - **Moisturize right after the bath**: While the skin is still a little damp, apply moisturizer all over, enough to leave a slight shine

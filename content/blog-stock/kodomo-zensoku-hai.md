@@ -65,13 +65,13 @@ sources:
 - **自己判断で吸入をやめない**：やめたいと思ったら、次の受診で相談してください
 - **夜や朝方のせき、運動したときのせき・息切れ**がないかを見てあげてください。これは、炎症が残っているサインのことがあります
 - **たばこの煙を避ける**：家族の喫煙は、子どもの肺の成長に影響します
-- **すぐ受診したい症状**：ゼーゼーして横になれない、話すのが苦しい、唇の色が悪い、吸入しても楽にならない。こうしたときは、すぐに医療機関へ。救急車を呼ぶことも迷わないでください
+- **すぐ受診したい症状**：ゼーゼーして横になれない、話すのが苦しい、息をするたびにのどやろっ骨の間がへこむ、唇の色が悪い、ぼんやりしている、吸入しても楽にならない。こうしたときは、すぐに医療機関へ。救急車を呼ぶことも迷わないでください
 
 ### よくある質問：吸入ステロイドを長く使っても、背が伸びなくならない？
 
-吸入ステロイドは、肺に直接届くため、飲み薬にくらべて使う量がずっと少なくてすみます。使い始めの時期に、身長の伸びがわずかにゆるやかになることが報告されていますが、その差はごく小さなものです。
+吸入ステロイドは、肺に直接届くため、飲み薬にくらべて使う量がずっと少なくてすみます。ただ、子どものころに使った人で、大人になったときの身長が平均1cmほど低かったという報告もあります。一方で、ぜんそくが悪い状態が続くことのほうが、成長への影響は大きいと考えられています。
 
-一方で、ぜんそくのコントロールが悪いこと自体が、体の成長や毎日の活動に影響します。お薬の量は、症状と肺の働きを見ながら、必要最小限に調整していきます。心配なことがあれば、受診のたびに遠慮なく聞いてください。
+お薬の量は、症状と肺の働きを見ながら、必要最小限に調整していきます。心配なことがあれば、受診のたびに遠慮なく聞いてください。
 
 ### 所長からひと言
 
@@ -123,13 +123,13 @@ After reducing, we keep watching through risky times such as changes of season o
 - **Don't stop the inhaler on your own**: if you want to stop, discuss it at the next visit
 - **Watch for coughing at night or early morning, or coughing and breathlessness with exercise**: these may be signs of remaining inflammation
 - **Avoid tobacco smoke**: smoking at home affects children's lung growth
-- **Seek care right away** if your child wheezes too much to lie down, struggles to speak, has bluish lips, or doesn't improve with the inhaler. Don't hesitate to call an ambulance
+- **Seek care right away** if your child wheezes too much to lie down, struggles to speak, the skin at the throat or between the ribs sinks in with each breath, has bluish lips, seems dazed, or doesn't improve with the inhaler. Don't hesitate to call an ambulance
 
 ### FAQ: Will long-term inhaled steroids stunt my child's growth?
 
-Inhaled steroids go straight to the lungs, so the dose is far smaller than with pills. A slight slowing of growth has been reported early in treatment, but the difference is very small.
+Inhaled steroids go straight to the lungs, so the dose is far smaller than with pills. Still, one study found that people who used them as children were on average about 1 cm shorter as adults. Poorly controlled asthma, however, is thought to affect growth more.
 
-Poorly controlled asthma itself also affects growth and daily activity. We adjust the dose to the minimum needed while watching symptoms and lung function. Please ask about any concerns at each visit.
+We adjust the dose to the minimum needed while watching symptoms and lung function. Please ask about any concerns at each visit.
 
 ### A word from the director
 

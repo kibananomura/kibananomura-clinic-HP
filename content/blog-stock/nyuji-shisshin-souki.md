@@ -41,7 +41,7 @@ sources:
 
 こうして、**湿しん → 食物アレルギー → ぜんそく → アレルギー性鼻炎**と、年齢とともにアレルギーの病気が次々に現れることがあります。これを「**アレルギーマーチ**」と呼びます。行進（マーチ）のように、続いて出てくるからです。
 
-もちろん、湿しんのある子が必ずこうなるわけではありません。ただ、その入り口になりやすいのが、赤ちゃんの時期の荒れた肌なのです。
+もちろん、湿しんのある子が必ずこうなるわけではなく、多くの子は途中で止まります。ただ、その入り口になりやすいのが、赤ちゃんの時期の荒れた肌なのです。
 
 日本で行われた研究では、湿しんのある赤ちゃんに、早い時期から肌の炎症をしっかり抑える治療をしたところ、**卵アレルギーになる子が減った**という結果が報告されています。肌を早く治すことが、アレルギーの連鎖を食い止める第一歩になる可能性があるのです。
 
@@ -56,6 +56,8 @@ sources:
 - **ジュクジュクしている、皮がむける、黄色いかさぶたがある**
 - **眠りが浅い、きげんが悪い**
 - **顔だけでなく、首、ひじ、ひざの裏などにも広がってきた**
+- **体重の増え方がよくない**
+- **熱が出て、水ぶくれやジュクジュクが急に広がる**（ヘルペスの感染のことがあり、その日のうちに受診を）
 
 ### ご家庭でできること
 
@@ -98,7 +100,7 @@ As we explained earlier, eczema-damaged skin is like a brick wall with gaps. Foo
 
 This can lead to a sequence over the years: **eczema, then food allergy, then asthma, then allergic rhinitis.** This is called the **allergic march**, because the conditions follow one after another like a parade.
 
-Not every child with eczema goes down this path. But irritated skin in infancy is a common starting point.
+Not every child with eczema goes down this path, and most stop partway. But irritated skin in infancy is a common starting point.
 
 A study in Japan found that when babies with eczema received early, thorough treatment to calm skin inflammation, **fewer developed egg allergy**. Healing the skin early may be the first step in stopping the chain.
 
@@ -113,6 +115,8 @@ Please don't keep waiting if:
 - **The skin oozes, peels, or has yellow crusts**
 - **Your baby sleeps poorly or is fussy**
 - **The rash spreads beyond the face** to the neck, elbows or backs of the knees
+- **Your baby isn't gaining weight well**
+- **A fever appears and blisters or oozing spread quickly** (possible herpes infection; see a doctor the same day)
 
 ### What you can do at home
 

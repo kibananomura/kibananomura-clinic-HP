@@ -31,7 +31,7 @@ sources:
 
 ### 結論：「陽性」と「食べてはいけない」は別のこと
 
-先にお答えします。**血液検査が陽性でも、いま食べて何も起きていないなら、多くの場合は食べ続けてかまいません**。むしろ、検査の結果だけで除いてしまうと、かえってアレルギーを長引かせることがあります。
+先にお答えします。**血液検査が陽性でも、ふだんから食べていて何も起きていないなら、多くの場合は食べ続けてかまいません**。むしろ、検査の結果だけで除いてしまうと、かえってアレルギーを長引かせることがあります。
 
 以前は「陽性なら、症状がなくても念のため除去」という考え方もありました。いまの診療の手引きでは、**診断でいちばん大切なのは「実際に食べて症状が出るかどうか」**とされています。
 
@@ -51,13 +51,13 @@ sources:
 
 前の記事でお伝えしたとおり、口から食べ続けることで、体は「これは味方だ」と覚え続けます（免疫寛容）。
 
-ところが、食べられていた物をやめてしまうと、この「味方の記憶」が保たれにくくなります。その間に、荒れた肌などから成分が入ると、体が「敵」として覚え直してしまうこともあります。実際、ピーナッツの研究では、食べるのを避けた子のほうがアレルギーになりやすいことが示されました。
+ところが、食べられていた物をやめてしまうと、この「味方の記憶」が保たれにくくなります。その間に、荒れた肌などから成分が入ると、体が「敵」として覚え直してしまうこともあります。実際、食べられていた物をやめたあとに、強い症状が出るようになった例も報告されています。
 
 さらに、除去する物が増えると、食事の楽しみや栄養のかたより、保育園や学校での負担も大きくなります。
 
 ### 検査の結果を見たら、こうしてみましょう
 
-- **自己判断で除去を始めない**：いま食べている物は、医師と相談するまで、いつもどおり食べさせてかまいません（もちろん、症状が出ている物は別です）
+- **自己判断で除去を始めない**：ふだんから食べていて症状が出ない物は、医師と相談するまで、いつもどおり食べさせてかまいません。久しぶりに食べる物や、たまにしか食べない物は、医師に相談してからにしましょう
 - **「食べたときの様子」をメモする**：何を、どのくらい食べて、どれくらいの時間で、どんな症状が出たか（出なかったか）。これが診断のいちばんの手がかりです
 - **「念のための検査」は慎重に**：症状がないのに、たくさんの項目を調べると、陽性の項目が見つかって不安だけが増えることがあります。調べる項目は、医師と相談して決めましょう
 - **すぐ受診したい症状**：食べたあとに、じんましんが広がる、せき込む、ゼーゼーする、くり返し吐く、ぐったりする、といった症状が出たら、すぐに医療機関へ。息苦しさや意識の変化があれば救急車を呼んでください
@@ -84,7 +84,7 @@ Seeing "positive" on a test report can suddenly make you afraid to serve those f
 
 ### Bottom line: "positive" and "must not eat" are different things
 
-**If your child is eating the food now without any problems, they can usually keep eating it, even with a positive blood test.** Removing foods based only on test results can actually make allergy last longer.
+**If your child eats the food regularly without any problems, they can usually keep eating it, even with a positive blood test.** Removing foods based only on test results can actually make allergy last longer.
 
 In the past, some advised removing any positive food "just in case." Current Japanese guidance says **the most important thing in diagnosis is whether eating the food actually causes symptoms**.
 
@@ -104,13 +104,13 @@ In other words, the test shows a possibility, not a diagnosis.
 
 As we explained before, eating a food regularly keeps teaching the body that it is a friend (oral tolerance).
 
-Stopping a food that was fine makes that memory harder to maintain. If proteins then enter through irritated skin, the body may relearn the food as an enemy. In the peanut study, children who avoided peanut were more likely to become allergic.
+Stopping a food that was fine makes that memory harder to maintain. If proteins then enter through irritated skin, the body may relearn the food as an enemy. Cases have also been reported where strong reactions appeared after a previously tolerated food was stopped.
 
 More restrictions also mean less enjoyment at meals, a risk of unbalanced nutrition, and more burden at daycare and school.
 
 ### When you get test results
 
-- **Don't start removing foods on your own**: Foods your child eats now can stay on the menu until you talk with a doctor (foods that cause symptoms are a different matter)
+- **Don't start removing foods on your own**: Foods your child eats regularly without symptoms can stay on the menu until you talk with a doctor. For foods eaten rarely or not for a while, ask a doctor first
 - **Note what happens when your child eats**: What, how much, how soon, and what symptoms appeared or didn't. This is the most useful clue
 - **Be careful with "just in case" testing**: Testing many items without symptoms can turn up positives that only add worry. Decide what to test with a doctor
 - **Seek care right away if** hives spread, your child coughs hard, wheezes, vomits repeatedly or becomes limp after eating. Call an ambulance for breathing trouble or changes in consciousness

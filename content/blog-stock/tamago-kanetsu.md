@@ -62,21 +62,21 @@ sources:
 負荷試験で食べられる量が分かると、たとえば次のように、少しずつ範囲を広げていくことができます。
 
 1. 卵が少し入った**焼き菓子**（クッキーなど、高温で長く焼いた物）
-2. **よく加熱した卵**（20分ほどゆでた固ゆで卵など）を少量から
+2. **よく加熱した卵**（沸とうしてから20分ゆでた固ゆで卵など）を少量から
 3. いり卵、卵焼きなど、加熱の程度がちがう物へ
 
 どこまで進めるか、どのくらいの量にするかは、お子さん一人ひとりでちがいます。
 
 ### 気をつけてほしいこと
 
-- **自己判断で試さない**：「加熱すれば大丈夫」とは限りません。必ず医師と相談してから
+- **自己判断で試さない**：「加熱すれば大丈夫」とは限りません。必ず医師と相談してから。特に、以前に強い症状（アナフィラキシー）が出た子は、必ず専門の医療機関で
 - **同じ「クッキー」でも、卵の量や焼き方はさまざま**：決めた商品・決めた量を守りましょう
 - **体調の悪い日や運動の前後は避ける**：決めた量でも症状が出やすくなります
 - **すぐ受診したい症状**：じんましんが広がる、せき込む、ゼーゼーする、くり返し吐く、ぐったりする。息苦しさがあれば、救急車を呼んでください
 
 ### よくある質問：卵黄なら大丈夫？ 鶏肉は？
 
-卵のアレルギーの原因は、主に白身（卵白）にあります。そのため、よく加熱した卵黄なら食べられる子が多いのですが、生や半熟の卵黄には白身の成分が混ざりやすいので注意が必要です。
+卵のアレルギーの原因は、主に白身（卵白）にあります。そのため、よく加熱した卵黄なら食べられる子が多いのですが、生や半熟の卵黄には白身の成分が混ざりやすいので注意が必要です。固ゆでにしても、白身と一緒に置いておくと白身の成分が卵黄に移るので、ゆで上がったらすぐに分けましょう。
 
 また、鶏肉や魚卵（イクラ、タラコなど）は、鶏卵とは別の食べ物です。卵アレルギーがあっても、多くの場合は除去する必要はありません。「念のため」と、食べられる物まで除かないようにしましょう。
 
@@ -125,21 +125,21 @@ But as we said earlier, **don't decide by testing alone**. Testing helps predict
 Once a safe amount is known, the range can widen step by step, for example:
 
 1. **Baked goods** with a little egg (cookies baked at high heat for a long time)
-2. **Well-cooked egg** (such as an egg boiled about 20 minutes) in small amounts
+2. **Well-cooked egg** (such as an egg boiled for 20 minutes after the water boils) in small amounts
 3. Scrambled egg, rolled omelet and other less-cooked forms
 
 How far to go, and how much, differs for each child.
 
 ### Please be careful
 
-- **Don't try it on your own**: cooking doesn't make egg safe for everyone. Always consult a doctor first
+- **Don't try it on your own**: cooking doesn't make egg safe for everyone. Always consult a doctor first. Children who have had a severe reaction (anaphylaxis) should always be tested at a specialist facility
 - **Not all cookies are the same**: egg content and baking vary. Stick to the agreed product and amount
 - **Avoid days when your child is unwell and times around exercise**: reactions are more likely even with the usual amount
 - **Seek care right away** if hives spread, your child coughs hard, wheezes, vomits repeatedly or becomes limp. Call an ambulance for breathing trouble
 
 ### FAQ: What about egg yolk, or chicken?
 
-Egg allergy is mainly caused by the white. Many children can eat well-cooked yolk, but raw or soft yolk can carry traces of white, so take care.
+Egg allergy is mainly caused by the white. Many children can eat well-cooked yolk, but raw or soft yolk can carry traces of white, so take care. Even when hard-boiled, white proteins move into the yolk if left together, so separate them right after boiling.
 
 Chicken and fish roe (salmon roe, cod roe) are different foods from hen's egg. Children with egg allergy usually don't need to avoid them. Don't remove foods your child can eat "just in case."
 

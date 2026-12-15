@@ -50,15 +50,17 @@ sources:
 
 ### ② 飲み薬（JAK阻害薬）
 
-**JAK（ジャック）阻害薬**は、炎症の合図を細胞の中で伝える通り道を止める飲み薬です。かゆみを早くおさえる力が強く、重いアトピー性皮膚炎で、主に12歳以上の方に使われています。使う前と使っている間に、血液検査などで安全を確かめながら使うお薬です。
+**JAK（ジャック）阻害薬**は、炎症の合図を細胞の中で伝える通り道を止めるお薬です。ここでお話しするのは飲み薬で、乳幼児から使える塗り薬のJAK阻害薬（デルゴシチニブ）とは別のものです。かゆみを早くおさえる力が強く、重いアトピー性皮膚炎で、主に12歳以上の方に使われています。使う前と使っている間に、血液検査などで安全を確かめながら使うお薬です。
 
 ### ③ 体質に働きかける治療（舌下免疫療法）
 
-**舌下免疫療法（ぜっかめんえきりょうほう）**は、アレルギーの原因（スギ花粉やダニ）を、ごく少量から毎日、舌の下に置いて体を慣らしていく治療です。
+**舌下免疫療法（ぜっかめんえきりょうほう）**は、アレルギーの原因（スギ花粉やダニ）を、ごく少量から毎日、舌の下に置いて体を慣らしていく治療です。日本では、アレルギー性鼻炎（花粉症など）の治療として使われています。
 
 - 子どもでは、**5歳ごろから**始められることが多い
 - 3〜5年ほど続けることで、鼻炎の症状が軽くなったり、お薬が減らせたりすることが期待できます
 - 毎日続けることが大切で、お子さんとご家族の協力が欠かせません
+- 口の中のかゆみやはれがよく出ます。まれに強いアレルギー反応が起こるため、初回は医療機関で行い、30分ほど様子を見ます
+- 重いぜんそくや、ぜんそくのコントロールが悪い子には使えません
 
 ただし、どの治療も、すべてのお子さんに合うわけではありません。病気の重さ、年齢、ほかの治療の効き方などを見て、専門の医師と相談しながら選びます。
 
@@ -111,15 +113,17 @@ Each medicine has an approved age range depending on the condition, and some can
 
 ### 2. Oral medicines (JAK inhibitors)
 
-**JAK inhibitors** are pills that block the pathway carrying inflammation signals inside cells. They relieve itching quickly and are used mainly for severe atopic dermatitis in people aged 12 and over, with blood tests and other safety checks before and during treatment.
+**JAK inhibitors** block the pathway carrying inflammation signals inside cells. Here we mean the oral form, which is different from the JAK inhibitor ointment (delgocitinib) that can be used from infancy. They relieve itching quickly and are used mainly for severe atopic dermatitis in people aged 12 and over, with blood tests and other safety checks before and during treatment.
 
 ### 3. Treating the allergic tendency (sublingual immunotherapy)
 
-**Sublingual immunotherapy** places a tiny daily dose of an allergen (cedar pollen or dust mite) under the tongue so the body gradually gets used to it.
+**Sublingual immunotherapy** places a tiny daily dose of an allergen (cedar pollen or dust mite) under the tongue so the body gradually gets used to it. In Japan, it is a treatment for allergic rhinitis (such as hay fever).
 
 - Children can often **start around age 5**
 - Continued for about 3 to 5 years, it can be expected to ease rhinitis symptoms and reduce the need for medicine
 - Daily consistency is key, so teamwork between child and family is essential
+- Itching or swelling in the mouth is common. Because severe allergic reactions can rarely occur, the first dose is given at a clinic with about 30 minutes of observation
+- It can't be used in children with severe or poorly controlled asthma
 
 No treatment suits every child. The choice depends on severity, age and how other treatments have worked, and is made with a specialist.
 

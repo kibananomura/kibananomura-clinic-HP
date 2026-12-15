@@ -10,9 +10,9 @@ title_en: "Should you wait until age 1 to give eggs? — Child allergies: from p
 excerpt_ja: "「卵は、アレルギーが怖いから遅めに」。上の子のときに、そう教わった方も多いと思います。"
 excerpt_en: "\"Hold off on eggs, just in case.\" Many parents heard that with their first child."
 seo_title_ja: "離乳食の卵はいつから？ 食物アレルギーは「遅らせる」より「少しずつ早めに」｜免疫寛容と始め方の注意"
-seo_description_ja: "離乳食の卵やピーナッツは遅らせたほうがアレルギーを防げる、という考え方は変わりました。少しずつ早めに食べると体が「安全な食べ物」と覚える仕組み（免疫寛容）、卵の始め方、先に医師に相談したい赤ちゃんを医師が解説します。"
+seo_description_ja: "離乳食の卵などは遅らせたほうがアレルギーを防げる、という考え方は変わりました。少しずつ早めに食べると体が「安全な食べ物」と覚える仕組み（免疫寛容）、卵の始め方、先に医師に相談したい赤ちゃんを医師が解説します。"
 seo_title_en: "When can babies start eggs? Food allergy prevention has shifted from delaying to starting small and early"
-seo_description_en: "Delaying eggs or peanuts was once thought to prevent food allergy. That advice has changed. A doctor explains oral tolerance, how to start egg in small amounts, and which babies should see a doctor first."
+seo_description_en: "Delaying foods like egg was once thought to prevent food allergy. That advice has changed. A doctor explains oral tolerance, how to start egg in small amounts, and which babies should see a doctor first."
 related: [hada-are-shokumotsu-allergy, tamago-kanetsu, ige-yousei-taberu]
 sources:
   - label: "日本小児アレルギー学会「鶏卵アレルギー発症予防に関する提言」（2017年）"
@@ -37,11 +37,11 @@ sources:
 
 先にお伝えすると、いまは**卵などを、生後早い時期から少しずつ食べ始めたほうが、食物アレルギーになりにくい**と考えられています。
 
-日本小児アレルギー学会は2017年に、「湿しんのある赤ちゃんでも、まず肌をきちんと治したうえで、**生後6か月ごろから、ごく少量のしっかり加熱した卵**を食べ始めること」をすすめる提言を出しました。「アレルギーが怖いから遅らせる」は、いまはすすめられていません。
+日本小児アレルギー学会は2017年に、医療関係者に向けて、「湿しんのある赤ちゃんは、**医師のもとで肌の治療を受けてきれいにしたうえで、医師と相談しながら、生後6か月ごろからごく少量のしっかり加熱した卵**を食べ始める」ことをすすめる提言を出しました（すでに卵アレルギーが疑われる赤ちゃんは対象外です）。「アレルギーが怖いから遅らせる」は、いまはすすめられていません。
 
 ### なぜ考え方が変わったのか
 
-きっかけになったのは、海外と日本で行われた大きな研究です。
+きっかけになったのは、海外と日本で行われた大切な研究です。
 
 - **イギリスのピーナッツの研究（2015年）**：アレルギーになりやすい赤ちゃんを2つに分け、片方は生後4〜11か月から少しずつピーナッツを食べ、もう片方は避けました。5歳の時点で、食べていた子のほうが**ピーナッツアレルギーがずっと少なかった**のです
 - **日本の卵の研究（2017年）**：湿しんのある赤ちゃんで、生後6か月からごく少量の加熱卵を食べた子は、1歳の時点の**卵アレルギーが大きく減りました**
@@ -52,10 +52,11 @@ sources:
 
 ### 今日からできること
 
-- **卵は、固ゆでの卵黄から**：まずはしっかり加熱した卵黄を、耳かき1杯ほどから。慣れてきたら、少しずつ量を増やし、卵白へ進みます
+- **卵は、固ゆでの卵黄から**：まずはしっかり加熱した卵黄を、耳かき1杯ほどから。ゆで上がったら、すぐに白身と分けます（白身の成分が卵黄に移るため）。慣れてきたら、少しずつ量を増やし、卵白へ進みます
+- **少しずつでも、間をあけずに続ける**：一度食べて終わりではなく、続けて食べることで、体が「味方」として覚えていきます
 - **新しい食べ物は、平日の午前中に**：もし具合が悪くなっても、すぐ医療機関に相談できる時間に試しましょう
 - **1種類ずつ**：新しい食べ物は、一度に1つだけにすると、何に反応したのかが分かりやすくなります
-- **ピーナッツなど豆やナッツは、粒のまま与えない**：のどに詰まる（誤えん・窒息）危険があるため、5歳ごろまでは粒のまま与えないのが基本です
+- **ピーナッツなど豆やナッツは、粒のまま与えない**：のどに詰まる（誤えん・窒息）危険があるため、5歳以下の子には粒のまま与えません。なお、ピーナッツを早めに始めることは、日本では一律にはすすめられていません
 
 ### 先に医師に相談してほしい赤ちゃん
 
@@ -66,6 +67,13 @@ sources:
 - 食べたあとに、じんましん、せき込み、おう吐などが出た
 
 肌の状態によっては、先に湿しんの治療をしてから始めたほうが安全です。
+
+### すぐ受診したい症状
+
+- 食べたあとに、じんましんが広がる、せき込む、ゼーゼーする、ぐったりする
+- **食べてから1〜4時間ほどたって、くり返し吐く、顔色が悪い、ぐったりする**（卵黄で起こることがある、おなかに出るタイプの反応です）
+
+息苦しさや、ぐったりして反応が弱いときは、救急車を呼んでください。
 
 ### よくある質問：小麦や牛乳も、早めがいいの？
 
@@ -93,11 +101,11 @@ Over the past ten years or so, though, medical thinking has changed a great deal
 
 In short, we now believe that **starting foods like egg early, in small amounts, makes food allergy less likely**.
 
-In 2017, the Japanese Society of Pediatric Allergy and Clinical Immunology recommended that even babies with eczema, once their skin has been properly treated, start **a tiny amount of well-cooked egg from around 6 months of age**. Delaying eggs "just to be safe" is no longer advised.
+In 2017, the Japanese Society of Pediatric Allergy and Clinical Immunology advised health professionals that babies with eczema should **have their skin treated by a doctor until it is clear, then, with a doctor's guidance, start a tiny amount of well-cooked egg from around 6 months of age** (babies already suspected of egg allergy are excluded). Delaying eggs "just to be safe" is no longer advised.
 
 ### Why the thinking changed
 
-Two large studies, one abroad and one in Japan, led the way.
+Two important studies, one abroad and one in Japan, led the way.
 
 - **A peanut study in the UK (2015)**: Babies at high risk of allergy were split into two groups. One group ate small amounts of peanut from 4 to 11 months of age; the other avoided it. At age 5, **far fewer children who had eaten peanut had a peanut allergy**
 - **An egg study in Japan (2017)**: Babies with eczema who ate a tiny amount of cooked egg from 6 months had **much less egg allergy** at age 1
@@ -108,10 +116,11 @@ On the other hand, while a food is being delayed, its proteins can enter first t
 
 ### What you can do starting today
 
-- **Start with hard-boiled egg yolk**: Begin with about the amount on the tip of an ear pick. Increase slowly, then move on to egg white
+- **Start with hard-boiled egg yolk**: Begin with about the amount on the tip of an ear pick. Separate the yolk from the white right after boiling (white proteins move into the yolk). Increase slowly, then move on to egg white
+- **Keep going, even in small amounts**: Eating it regularly, not just once, helps the body learn it as a friend
 - **Try new foods on weekday mornings**: If your baby reacts, you can contact a clinic right away
 - **One new food at a time**: It makes it easier to tell what caused a reaction
-- **Never give whole peanuts or nuts**: They are a choking hazard. As a rule, don't give them whole until around age 5
+- **Never give whole peanuts or nuts**: They are a choking hazard, so don't give them whole to children aged 5 and under. Starting peanut early is not uniformly recommended in Japan
 
 ### Please talk to a doctor first if
 
@@ -120,6 +129,13 @@ On the other hand, while a food is being delayed, its proteins can enter first t
 - Your baby had hives, coughing or vomiting after eating
 
 Depending on the skin, it may be safer to treat the eczema first.
+
+### Seek care right away if
+
+- Hives spread, or your baby coughs, wheezes or becomes limp after eating
+- **One to four hours after eating, your baby vomits repeatedly, looks pale or becomes limp** (a gut-type reaction that can occur with egg yolk)
+
+Call an ambulance for breathing trouble or if your baby is limp and hard to rouse.
 
 ### FAQ: Should wheat and milk also start early?
 

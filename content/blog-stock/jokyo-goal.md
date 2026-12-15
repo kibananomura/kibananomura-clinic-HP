@@ -34,7 +34,7 @@ sources:
 食物アレルギーの診療の手引きでも、除去は「**必要最小限**」にすることがすすめられています。たとえば卵アレルギーでも、
 
 - 生卵や半熟卵はだめでも、**よく加熱した卵や、卵が少し入った焼き菓子なら食べられる**
-- **1/8個までなら、症状が出ない**
+- 負荷試験で、**加熱した卵1/8個までなら症状が出ない**と分かる
 
 といったように、食べられる形や量がある子はたくさんいます。
 
@@ -60,14 +60,14 @@ sources:
 ### 気をつけてほしいこと
 
 - **自己判断で量を増やしたり、食べさせたりしない**：食べる量は、必ず医師と決めてください。思わぬ強い症状が出ることがあります
-- **体調の悪い日、運動の直前・直後、お風呂の前後は避ける**：決めた量でも、これらの条件で症状が出やすくなることがあります
-- **症状が出たときの対応を決めておく**：処方された薬の使い方、どんな症状なら救急車を呼ぶか、を家族で共有しておきましょう
+- **体調の悪い日や、解熱鎮痛薬を飲んでいるときは避ける。食べたあと2時間ほどは、激しい運動や長いお風呂を避ける**：決めた量でも、これらの条件で症状が出やすくなることがあります
+- **症状が出たときの対応を決めておく**：処方された薬の使い方、どんな症状なら救急車を呼ぶか（ゼーゼーする、くり返し吐く、ぐったりする、など）を家族で共有しておきましょう。エピペン（自己注射薬）を処方されていれば、迷わず使います
 
 ### よくある質問：保育園や学校には、どう伝えればいい？
 
 保育園や学校で除去を続けるときは、医師が書く「**生活管理指導表**」という書類を使うのが基本です。何を、どの程度除去するか、症状が出たときにどうするかを、園や学校と共有するためのものです。
 
-食べられる量が増えたら、この書類も書き直します。「家では少し食べられるようになったのに、園では完全除去のまま」ということがないよう、見直しのたびに園や学校と情報をそろえておきましょう。
+園や学校の給食は、安全のため「完全除去か、解除か」のどちらかで対応するのが原則です。家で少し食べられるようになっても、園や学校では除去が続くことがあります。解除できる段階になったら、医師が生活管理指導表を書き直します。
 
 ### 所長からひと言
 
@@ -90,7 +90,7 @@ Today, the goal of food allergy treatment is not "never eat it" but **gradually 
 Japanese guidance recommends keeping avoidance to **the minimum necessary**. Many children with egg allergy, for example:
 
 - Can't eat raw or soft-boiled egg, but **can eat well-cooked egg or baked goods with a little egg**
-- **Have no symptoms with up to one-eighth of an egg**
+- Are found, through a food challenge, **to have no symptoms with up to one-eighth of a cooked egg**
 
 ### Why eating a safe amount helps
 
@@ -114,14 +114,14 @@ Childhood food allergies often fade with growth. That's why **checking the curre
 ### Please be careful
 
 - **Never increase amounts or try foods on your own**: Always set the amount with a doctor. Unexpectedly strong reactions can happen
-- **Avoid days when your child is unwell, right before or after exercise, and around bath time**: Reactions are more likely under these conditions, even with the usual amount
-- **Have a plan for reactions**: Know how to use prescribed medicine and when to call an ambulance, and share it with the family
+- **Avoid days when your child is unwell or taking fever or pain medicine, and avoid hard exercise or long baths for about 2 hours after eating**: Reactions are more likely under these conditions, even with the usual amount
+- **Have a plan for reactions**: Know how to use prescribed medicine and when to call an ambulance (wheezing, repeated vomiting, limpness), and share it with the family. If an EpiPen (auto-injector) has been prescribed, use it without hesitation
 
 ### FAQ: How should we tell daycare or school?
 
 When avoidance continues at daycare or school, the standard is a form written by a doctor, the **allergy care guidance form** (seikatsu kanri shidōhyō). It tells staff what to avoid, how strictly, and what to do if a reaction occurs.
 
-When the safe amount increases, the form is rewritten too. Update daycare and school each time, so your child isn't kept on full avoidance there while eating some at home.
+As a rule, daycare and school meals handle allergy as either full avoidance or no restriction, for safety. Even if your child can eat a little at home, avoidance may continue there. When your child is ready for the restriction to be lifted, the doctor rewrites the form.
 
 ### A word from the director
 

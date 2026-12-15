@@ -51,7 +51,7 @@ sources:
 
 塗る量には、分かりやすい目安があります。
 
-- チューブから、**大人の人差し指の先から第一関節まで**出した量（約0.5g）で、**大人の手のひら2枚分の広さ**を塗れます
+- チューブから、**大人の人差し指の先から第一関節まで**出した量（口の直径が5mmほどのチューブで約0.5g）で、**大人の手のひら2枚分の広さ**を塗れます。口の細い小さなチューブでは少し多めに、ローションなら1円玉くらいが目安です
 - 塗ったあと、**ティッシュを当てると、くっついて落ちないくらい**、肌がテカテカ光るくらいが適量です
 - すりこまず、のせるように広げます
 
@@ -65,9 +65,15 @@ sources:
 2. 再発しやすい所（ひじの内側、ひざの裏、首など）に、良い状態でも週に2回ほど塗る
 3. 保湿は毎日続ける
 
-という形で、火種を残さないようにします。これを「**プロアクティブ療法**」といいます。こうすることで、全体として使うお薬の量を減らせることも分かっています。
+という形で、火種を残さないようにします。これを「**プロアクティブ療法**」といいます。こうすることで、全体として使うお薬の量を減らせることも分かっています。ステロイド以外の塗り薬（タクロリムスやデルゴシチニブなど）で行うこともできます。
 
 なお、塗る量や間隔、お薬の強さは、肌の状態や塗る場所、年齢によって変わります。必ず医師の指示に合わせてください。
+
+### こんなときは、早めに受診を
+
+- 1〜2週間しっかり塗っても良くならない
+- ジュクジュクする、黄色いかさぶたができる（とびひのことがあります）
+- 小さな水ぶくれが急に広がる、熱が出る（ヘルペスの感染のことがあり、その日のうちに受診を）
 
 ### よくある質問：ステロイドを塗り続けて、副作用は大丈夫？
 
@@ -113,7 +119,7 @@ This cycle tends to make parents even more anxious about the medicine.
 
 There's a handy guide for the amount.
 
-- Squeeze out a line from **the tip of an adult's index finger to the first joint** (about 0.5 g). That covers **an area the size of two adult palms**
+- Squeeze out a line from **the tip of an adult's index finger to the first joint** (about 0.5 g from a tube with a 5 mm opening). That covers **an area the size of two adult palms**. Use a little more from small, narrow tubes; for lotion, about the size of a one-yen coin
 - After applying, **a tissue pressed on the skin should stick**, and the skin should look slightly shiny
 - Spread it gently rather than rubbing it in
 
@@ -127,9 +133,15 @@ When the skin is smooth, don't drop straight to zero:
 2. On spots that tend to flare (inner elbows, backs of knees, neck), keep applying about twice a week even when they look good
 3. Keep moisturizing every day
 
-This is called **proactive therapy**. It has also been shown to reduce the total amount of medicine used.
+This is called **proactive therapy**. It has also been shown to reduce the total amount of medicine used. It can also be done with non-steroid creams such as tacrolimus or delgocitinib.
 
 The amount, schedule and strength depend on the skin condition, the body area and your child's age. Always follow your doctor's instructions.
+
+### See a doctor early if
+
+- It hasn't improved after 1 to 2 weeks of proper use
+- The skin oozes or has yellow crusts (possible impetigo)
+- Small blisters spread quickly or a fever appears (possible herpes infection; see a doctor the same day)
 
 ### FAQ: Is it safe to keep using steroid cream?
 
