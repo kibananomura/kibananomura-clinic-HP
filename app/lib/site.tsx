@@ -1170,7 +1170,7 @@ const ja: SiteDict = {
       },
     ],
     disclaimer:
-      "※ 自費診療の料金は2026年時点の参考価格であり、開所前に正式決定いたします。表示はすべて税込予定です。各治療の主なリスク・副作用は治療内容ごとに異なるため、診察時に医師より個別にご説明します。詳しくは開所後の窓口・お電話・LINEでお問い合わせください。",
+      "※ 自費診療の料金は2026年時点の参考価格であり、開所前に正式決定いたします。表示はすべて税込予定です。各治療の主なリスク・副作用は治療内容ごとに異なるため、診察時に医師より個別にご説明します。お問い合わせは、メール（contact@kibananomura.jp）で受け付けています。電話・LINEの窓口は、開所前に決まり次第ご案内します。",
     servicesLinkLabel: "各治療内容・主なリスクの詳細は診療案内ページをご覧ください →",
   },
   servicesPage: {
@@ -2123,7 +2123,7 @@ const en: SiteDict = {
       },
     ],
     disclaimer:
-      "* All prices will be tax-included and are subject to change. The main risks and side effects vary by treatment and will be explained individually by the physician at your consultation. For details, please contact us after opening by phone, LINE or at the reception.",
+      "* All prices will be tax-included and are subject to change. The main risks and side effects vary by treatment and will be explained individually by the physician at your consultation. For inquiries, please email contact@kibananomura.jp. Phone and LINE contact details will be announced before opening.",
     servicesLinkLabel: "See our Services page for treatment details and main risks →",
   },
   servicesPage: {
