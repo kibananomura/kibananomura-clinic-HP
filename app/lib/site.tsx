@@ -1049,7 +1049,7 @@ const ja: SiteDict = {
             price: "準備中",
             overview: "花粉症（アレルギー性鼻炎）の症状を一時的に抑えるステロイドの筋肉注射です。内服薬・点鼻薬での治療を基本とし、ご希望の方に選択肢としてご案内します。",
             risks: "月経異常、糖尿病の悪化、感染症への抵抗力低下、続発性副腎皮質機能不全（体の中でステロイドホルモンが作られにくくなる状態）、消化性潰瘍、精神症状等が報告されています。繰り返しの使用は特に注意が必要です。",
-            approval: "使用する注射薬は、花粉症（アレルギー性鼻炎）への使用が添付文書上の適応として明記されていない場合があり、医師の裁量による投与（適応外使用）となることがあります。",
+            approval: "使用する注射薬（トリアムシノロンアセトニド）は国内で承認された医薬品で、添付文書（お薬に付いている公式の説明書）の筋肉内注射の効能・効果に「アレルギー性鼻炎」「花粉症」が含まれています（未承認医薬品・適応外使用ではありません）。",
           },
           {
             name: "月経移動（生理日の調整）",
@@ -2009,7 +2009,7 @@ const en: SiteDict = {
             price: "Coming soon",
             overview: "An intramuscular steroid injection to temporarily relieve hay fever symptoms, offered as an option alongside standard oral and nasal treatments.",
             risks: "Reported risks include menstrual irregularity, worsening of diabetes, reduced resistance to infection, adrenal insufficiency, peptic ulcers and psychiatric symptoms. Repeated use requires particular caution.",
-            approval: "The injection used may not be explicitly indicated for hay fever (allergic rhinitis) in its approved labeling, meaning this can involve off-label use at the physician's discretion.",
+            approval: "The injection used (triamcinolone acetonide) is approved in Japan, and its package insert lists allergic rhinitis and hay fever among the indications for intramuscular injection (it is not an unapproved drug or off-label use).",
           },
           {
             name: "Period shifting",
