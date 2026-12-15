@@ -6104,6 +6104,13 @@ export const generatedPosts: BlogPost[] = [
         "ja": "せきが長引く・健診で「影」——結核菌の仲間による肺の病気「肺NTM症」とは？原因・症状と「人にうつるの？」にお答えします",
         "en": "A lingering cough or a “shadow” on your checkup — what is pulmonary NTM (MAC) disease? Causes, symptoms, and “Is it contagious?”"
       }
+    ],
+    "upcoming": [
+      {
+        "slug": "kodomo-zensoku-hai",
+        "ja": "子どものぜんそく、発作がなくなったら「卒業」？——本当のゴールは、肺がしっかり育つこと",
+        "en": "Is your child's asthma \"done\" once the attacks stop? — The real goal is healthy lung growth"
+      }
     ]
   },
   {
@@ -10617,6 +10624,11 @@ export const generatedPosts: BlogPost[] = [
         "slug": "hanamizu-tankiri",
         "ja": "鼻水なのに「たんを切る薬」？——止めるより、治して出し切るための薬です",
         "en": "A \"phlegm medicine\" for a runny nose? — It's for healing and clearing, not just stopping"
+      },
+      {
+        "slug": "kafun-kuchi-igaiga",
+        "ja": "リンゴやモモ、豆乳で口がイガイガ。花粉症の子に増えている、食べ物と花粉の「そっくりさん」問題",
+        "en": "Itchy mouth from apples, peaches or soy milk? Why children with hay fever react to pollen look-alikes in food"
       }
     ]
   },
@@ -24302,6 +24314,146 @@ export const generatedUpcoming: UpcomingPost[] = [
       "title": "\"Going to the doctor over hair loss?\" — What you can do to ease the emotional burden",
       "excerpt": "\"It's only hair,\" they say. But you're not the only one who dreads the mirror each morning.",
       "subcategory": "Hair & skin"
+    }
+  },
+  {
+    "slug": "rinyushoku-allergy-yobou",
+    "date": "2027.01.05",
+    "ja": {
+      "title": "卵は1歳まで待ったほうがいい？——子どものアレルギー、「遅らせて守る」から「食べて守る」へ",
+      "excerpt": "「卵は、アレルギーが怖いから遅めに」。上の子のときに、そう教わった方も多いと思います。",
+      "subcategory": "子どもの健康"
+    },
+    "en": {
+      "title": "Should you wait until age 1 to give eggs? — Child allergies: from protecting by delaying to protecting by eating",
+      "excerpt": "\"Hold off on eggs, just in case.\" Many parents heard that with their first child.",
+      "subcategory": "Children's health"
+    }
+  },
+  {
+    "slug": "hada-are-shokumotsu-allergy",
+    "date": "2027.01.06",
+    "ja": {
+      "title": "食物アレルギーの入り口は「口」より「肌」だった？——離乳食の前に、まず肌をつるつるに",
+      "excerpt": "食べてもいない食べ物に、なぜアレルギーが出るのでしょう。答えは、赤ちゃんの肌にありました。",
+      "subcategory": "子どもの健康"
+    },
+    "en": {
+      "title": "Does food allergy start in the skin, not the mouth? — Before baby food, get the skin smooth",
+      "excerpt": "How can a baby be allergic to a food they've never eaten? The answer lies in their skin.",
+      "subcategory": "Children's health"
+    }
+  },
+  {
+    "slug": "ige-yousei-taberu",
+    "date": "2027.01.07",
+    "ja": {
+      "title": "アレルギーの血液検査で「陽性」、もう食べさせてはいけない？——検査の数字より大切なこと",
+      "excerpt": "毎日おいしく食べていた小麦。検査の結果を見たとたん、食べさせるのが怖くなっていませんか。",
+      "subcategory": "子どもの健康"
+    },
+    "en": {
+      "title": "A \"positive\" allergy blood test: should my child stop eating that food? — What matters more than the number",
+      "excerpt": "Your child has eaten bread happily every day. Then a test result made you afraid to serve it.",
+      "subcategory": "Children's health"
+    }
+  },
+  {
+    "slug": "steroid-nurikata",
+    "date": "2027.01.08",
+    "ja": {
+      "title": "ステロイドの塗り薬、「薄く・少しだけ・すぐやめる」になっていませんか？——きれいに見える肌の「隠れ炎症」",
+      "excerpt": "赤みが引いたから、塗るのをやめた。数日後、また同じ所が赤くなる。そのくり返しには理由があります。",
+      "subcategory": "子どもの健康"
+    },
+    "en": {
+      "title": "Using steroid cream \"thinly, sparingly, and stopping fast\"? — The hidden inflammation under skin that looks clear",
+      "excerpt": "The redness faded, so you stopped the cream. A few days later, the same spot flares again. There's a reason.",
+      "subcategory": "Children's health"
+    }
+  },
+  {
+    "slug": "nyuji-shisshin-souki",
+    "date": "2027.01.09",
+    "ja": {
+      "title": "「ただの乳児湿しんだから、様子を見よう」の落とし穴——かゆい湿しんは、早めの治療が近道です",
+      "excerpt": "赤ちゃんの顔のぶつぶつ。「そのうち治るよ」と言われて、もう2か月。本当に待っていて大丈夫でしょうか。",
+      "subcategory": "子どもの健康"
+    },
+    "en": {
+      "title": "\"It's just baby eczema, let's wait and see\" — why itchy rashes are best treated early",
+      "excerpt": "Bumps on your baby's face. \"It'll clear up,\" they said. That was two months ago.",
+      "subcategory": "Children's health"
+    }
+  },
+  {
+    "slug": "jokyo-goal",
+    "date": "2027.01.10",
+    "ja": {
+      "title": "食物アレルギーのゴールは「完全に食べない」ではありません——「食べられる量」を見つけて、少しずつ",
+      "excerpt": "「小学校に上がるまでは、卵は一切だめ」。そう決めて、何年もがんばってきたご家族へ。",
+      "subcategory": "子どもの健康"
+    },
+    "en": {
+      "title": "The goal for food allergy isn't \"never eat it\" — find a safe amount and build up little by little",
+      "excerpt": "\"No egg at all until elementary school.\" For families who have held to that for years.",
+      "subcategory": "Children's health"
+    }
+  },
+  {
+    "slug": "kafun-kuchi-igaiga",
+    "date": "2027.01.11",
+    "ja": {
+      "title": "リンゴやモモ、豆乳で口がイガイガ。花粉症の子に増えている、食べ物と花粉の「そっくりさん」問題",
+      "excerpt": "ずっと好きだったリンゴを食べたら、「口の中がかゆい」。急に重いアレルギーになったのでしょうか。",
+      "subcategory": "子どもの健康"
+    },
+    "en": {
+      "title": "Itchy mouth from apples, peaches or soy milk? Why children with hay fever react to pollen look-alikes in food",
+      "excerpt": "Your child bit into a favorite apple and said, \"My mouth itches.\" Is this a sudden serious allergy?",
+      "subcategory": "Children's health"
+    }
+  },
+  {
+    "slug": "kodomo-zensoku-hai",
+    "date": "2027.01.12",
+    "ja": {
+      "title": "子どものぜんそく、発作がなくなったら「卒業」？——本当のゴールは、肺がしっかり育つこと",
+      "excerpt": "もう1年、発作は出ていません。吸入をやめて、通院も卒業していいですよね？",
+      "subcategory": "子どもの健康"
+    },
+    "en": {
+      "title": "Is your child's asthma \"done\" once the attacks stop? — The real goal is healthy lung growth",
+      "excerpt": "No attacks for a whole year. Surely we can stop the inhaler and stop coming in?",
+      "subcategory": "Children's health"
+    }
+  },
+  {
+    "slug": "tamago-kanetsu",
+    "date": "2027.01.13",
+    "ja": {
+      "title": "卵アレルギーでも、固ゆで卵やクッキーなら食べられることがある？——生と加熱で変わる「原因のたんぱく質」",
+      "excerpt": "卵アレルギーと言われた日から、卵の入った物は全部だめ。でも、本当に「全部」でしょうか。",
+      "subcategory": "子どもの健康"
+    },
+    "en": {
+      "title": "Egg allergy, yet hard-boiled egg or cookies may be okay? — How cooking changes the proteins behind the allergy",
+      "excerpt": "Since the egg allergy diagnosis, anything with egg has been off-limits. But does it really have to be everything?",
+      "subcategory": "Children's health"
+    }
+  },
+  {
+    "slug": "allergy-chiryo-shinka",
+    "date": "2027.01.14",
+    "ja": {
+      "title": "重いぜんそくやアトピーも「体質だから」とあきらめないで——子どものアレルギー治療は、ここまで変わりました",
+      "excerpt": "「この子の体質だから、一生付き合うしかない」。そう思ってきたご家族に、知ってほしい変化があります。",
+      "subcategory": "子どもの健康"
+    },
+    "en": {
+      "title": "Severe asthma or eczema? Don't give up because \"it's just their constitution\" — how far children's allergy care has come",
+      "excerpt": "\"It's just how my child is. We'll live with it forever.\" If you've thought that, here's what has changed.",
+      "subcategory": "Children's health"
     }
   }
 ];

@@ -57,6 +57,17 @@ export const BLOG_TAGS: Record<string, BlogTags> = {
   "kodomo-outo-geri-suibun": { ja: ["子どものおう吐", "下痢", "水分補給"], en: ["Vomiting in children", "Diarrhea", "Rehydration"] },
   "touen-toukou-itsukara": { ja: ["出席停止", "登園・登校", "インフルエンザ"], en: ["School exclusion", "Returning to school", "Influenza"] },
 
+  // 子どものアレルギー（2027年1月のシリーズ）
+  "rinyushoku-allergy-yobou": { ja: ["食物アレルギー", "離乳食", "卵アレルギー"], en: ["Food allergy", "Baby food", "Egg allergy"] },
+  "hada-are-shokumotsu-allergy": { ja: ["食物アレルギー", "乳児湿しん", "スキンケア"], en: ["Food allergy", "Baby eczema", "Skin care"] },
+  "ige-yousei-taberu": { ja: ["食物アレルギー", "アレルギー検査"], en: ["Food allergy", "Allergy testing"] },
+  "steroid-nurikata": { ja: ["アトピー性皮膚炎", "ステロイドの塗り薬", "湿しん"], en: ["Atopic dermatitis", "Steroid cream", "Eczema"] },
+  "nyuji-shisshin-souki": { ja: ["乳児湿しん", "アトピー性皮膚炎", "アレルギーマーチ"], en: ["Baby eczema", "Atopic dermatitis", "Allergic march"] },
+  "jokyo-goal": { ja: ["食物アレルギー", "食物経口負荷試験", "除去食"], en: ["Food allergy", "Oral food challenge", "Elimination diet"] },
+  "kafun-kuchi-igaiga": { ja: ["花粉症", "口のかゆみ", "食物アレルギー"], en: ["Hay fever", "Itchy mouth", "Food allergy"] },
+  "kodomo-zensoku-hai": { ja: ["ぜんそく", "子どものせき", "吸入薬"], en: ["Asthma", "Cough in children", "Inhalers"] },
+  "tamago-kanetsu": { ja: ["卵アレルギー", "食物アレルギー", "アレルギー検査"], en: ["Egg allergy", "Food allergy", "Allergy testing"] },
+  "allergy-chiryo-shinka": { ja: ["ぜんそく", "アトピー性皮膚炎", "舌下免疫療法"], en: ["Asthma", "Atopic dermatitis", "Sublingual immunotherapy"] },
   // 肺・呼吸器・アレルギー
   "hai-kousankin": { ja: ["抗酸菌", "肺NTM症"], en: ["Mycobacteria", "NTM lung disease"] },
   "hai-ntm-sho": { ja: ["肺NTM症", "長引くせき", "健診の影"], en: ["NTM lung disease", "Lingering cough", "Shadow on a chest X-ray"] },
