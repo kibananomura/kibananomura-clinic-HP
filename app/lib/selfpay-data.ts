@@ -55,7 +55,7 @@ export const SELFPAY_DISCLAIMER_INTRO =
 export const SELFPAY_DISCLAIMER_OUTRO =
   "※ 本ページの内容は一般的な情報提供を目的としており、効果には個人差があります。料金は現在準備中で、開所までに決定し掲載いたします。主なリスク・副作用は診察時に医師より個別にご説明します。";
 
-export const SELFPAY_ITEMS: SelfPayEntry[] = [
+const ALL_SELFPAY_ITEMS: SelfPayEntry[] = [
   {
     slug: "aga",
     label: "AGA（男性型脱毛症）",
@@ -365,6 +365,19 @@ export const SELFPAY_ITEMS: SelfPayEntry[] = [
     lastReviewed: "2026-10-31",
   },
 ];
+
+/**
+ * 料金が決まっていない（priceNote が「準備中」）自費ページは、料金が決まるまで非公開にする（2026-12-16 所長指示）。
+ * 医療広告ガイドラインの限定解除は「内容・費用・リスク」がそろって初めて成り立つため。
+ * priceNote に料金を書けば、ページ・サイトマップ・診療案内のカード・チャットボットに自動で出る。
+ */
+export function isSelfPayPublished(item: SelfPayEntry): boolean {
+  return !item.priceNote.startsWith("準備中");
+}
+
+export const SELFPAY_ITEMS: SelfPayEntry[] = ALL_SELFPAY_ITEMS.filter(isSelfPayPublished);
+
+export const SELFPAY_PUBLISHED_SLUGS: ReadonlySet<string> = new Set(SELFPAY_ITEMS.map((i) => i.slug));
 
 export function getSelfPayEntry(slug: string): SelfPayEntry | undefined {
   return SELFPAY_ITEMS.find((item) => item.slug === slug);

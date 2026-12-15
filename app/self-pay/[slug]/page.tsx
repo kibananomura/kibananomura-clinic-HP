@@ -5,6 +5,9 @@ import { getSelfPayEntry, SELFPAY_ITEMS } from "../../lib/selfpay-data";
 import SelfPayPageClient from "./SelfPayPageClient";
 import BreadcrumbJsonLd from "../../components/BreadcrumbJsonLd";
 
+// 非公開のページ（料金が準備中の自費診療）は404にする
+export const dynamicParams = false;
+
 export function generateStaticParams() {
   return SELFPAY_ITEMS.map((item) => ({ slug: item.slug }));
 }

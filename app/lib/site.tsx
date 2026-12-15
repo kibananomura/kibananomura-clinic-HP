@@ -406,7 +406,7 @@ const ja: SiteDict = {
       },
       {
         title: "自費診療",
-        body: "AGA・FAGA、ED治療、TRT など。",
+        body: "AGA治療 など（ほかのメニューは、料金が決まり次第ご案内します）。",
       },
       {
         title: "診療時間",
@@ -1311,7 +1311,7 @@ const ja: SiteDict = {
       { label: "電話番号", value: "開所後に公開予定" },
       { label: "メールアドレス", value: "contact@kibananomura.jp" },
       { label: "診療時間", value: "月〜金：午前・午後  土・日・祝：休診" },
-      { label: "提供サービス", value: "自費診療（AGA/FAGA治療、LOH症候群・TRT、ED治療薬、花粉症ステロイド注射 ほか）" },
+      { label: "提供サービス", value: "自費診療（AGA治療 ほか。ほかのメニューは料金が決まり次第掲載します）" },
       { label: "料金", value: "開所後に確定次第掲載します。初回診察時に医師より詳細をご説明します。表示価格はすべて税込予定。" },
       { label: "支払方法", value: "現金・クレジットカード（開所後に対応予定）" },
       { label: "支払時期", value: "診察・処置終了後、当日お支払い" },
@@ -1377,7 +1377,7 @@ const en: SiteDict = {
       },
       {
         title: "Self-pay care",
-        body: "AGA / FAGA, ED treatment, TRT and more.",
+        body: "AGA treatment and more (other options will be listed once prices are set).",
       },
       {
         title: "Clinic hours",
@@ -2264,7 +2264,7 @@ const en: SiteDict = {
       { label: "Phone", value: "To be published after opening" },
       { label: "Email", value: "contact@kibananomura.jp" },
       { label: "Clinic hours", value: "Mon–Fri: morning and afternoon  Sat, Sun & holidays: closed" },
-      { label: "Services", value: "Self-pay treatments: AGA, FAGA, LOH/TRT, ED medication, steroid injection for hay fever, and others" },
+      { label: "Services", value: "Self-pay treatments: AGA treatment and others (other options will be listed once prices are set)" },
       { label: "Pricing", value: "Full pricing will be published after opening. The physician will provide detailed costs at your first consultation. All prices will be tax-inclusive." },
       { label: "Payment", value: "Cash and credit card (card payment planned after opening)" },
       { label: "Payment timing", value: "Payment is due on the day of consultation/treatment." },

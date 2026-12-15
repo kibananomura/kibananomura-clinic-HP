@@ -16,6 +16,9 @@ const SORTED_DISEASE_LINK_LABELS_EN = [...DISEASE_LINK_LABELS_EN].sort(
   (a, b) => b.label.length - a.label.length,
 );
 
+// 非公開のページ（料金が準備中の自費診療）は404にする
+export const dynamicParams = false;
+
 export function generateStaticParams() {
   return SYMPTOMS.map((s) => ({ slug: s.slug }));
 }

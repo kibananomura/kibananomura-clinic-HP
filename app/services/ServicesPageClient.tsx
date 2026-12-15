@@ -5,6 +5,7 @@ import FadeIn from "../components/FadeIn";
 import SectionHeading from "../components/SectionHeading";
 import { SoftBlob, Blossom } from "../components/Decor";
 import { useSite } from "../lib/site";
+import { SELFPAY_PUBLISHED_SLUGS } from "../lib/selfpay-data";
 import { CONSULT_SCHEDULE, WED_PM_INDEX } from "../lib/schedule";
 import { useTodayIndex } from "../lib/use-today-index";
 import { PATIENT_LINK_PAGE } from "../lib/patient-links";
@@ -236,7 +237,7 @@ export default function ServicesPageClient() {
             </p>
 
             <div className="mt-6 grid gap-4 sm:grid-cols-2">
-              {t.servicesPage.selfpayItems.map((item, i) => (
+              {t.servicesPage.selfpayItems.map((item, i) => !SELFPAY_PUBLISHED_SLUGS.has(item.slug) ? null : (
                 <Link
                   key={item.name}
                   href={`/self-pay/${item.slug}`}

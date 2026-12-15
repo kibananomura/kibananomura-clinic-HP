@@ -46,7 +46,7 @@ export const AVAILABLE_TESTS = {
 const COMMON_TREATMENT_NOTE =
   "これらの中から症状に応じて医師が判断し、必要な検査・治療方針をご説明します。";
 
-export const SYMPTOMS: SymptomEntry[] = [
+const ALL_SYMPTOMS: SymptomEntry[] = [
   // ==================== 内科系 ====================
   {
     slug: "fever-cold",
@@ -1541,6 +1541,11 @@ export const SYMPTOMS: SymptomEntry[] = [
 export function getSymptom(slug: string): SymptomEntry | undefined {
   return SYMPTOMS.find((s) => s.slug === slug);
 }
+
+/** 自費診療の症状ページで、料金がすべて「準備中」のものは、料金が決まるまで非公開（2026-12-16 所長指示。selfpay-data.ts と同じ考え方） */
+export const SYMPTOMS: SymptomEntry[] = ALL_SYMPTOMS.filter(
+  (s) => !(s.selfPay && s.selfPay.priceItems.every((p) => p.price.startsWith("準備中"))),
+);
 
 export function getSymptomsByCategory(category: SymptomCategory): SymptomEntry[] {
   return SYMPTOMS.filter((s) => s.category === category);
