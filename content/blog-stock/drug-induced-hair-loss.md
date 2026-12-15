@@ -1,5 +1,5 @@
 ---
-date: 2027.01.03
+date: 2027.01.13
 cover: /blog/drug-induced-hair-loss.jpg
 category_ja: 健康・予防の話
 category_en: Health and prevention

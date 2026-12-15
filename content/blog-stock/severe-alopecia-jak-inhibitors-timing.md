@@ -1,5 +1,5 @@
 ---
-date: 2027.01.01
+date: 2027.01.11
 cover: /blog/severe-alopecia-jak-inhibitors-timing.jpg
 category_ja: 健康・予防の話
 category_en: Health and prevention

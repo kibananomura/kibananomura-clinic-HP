@@ -1,5 +1,5 @@
 ---
-date: 2027.01.02
+date: 2027.01.12
 cover: /blog/pediatric-alopecia-parents-guide.jpg
 category_ja: 健康・予防の話
 category_en: Health and prevention

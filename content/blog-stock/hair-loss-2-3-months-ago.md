@@ -1,5 +1,5 @@
 ---
-date: 2026.12.27
+date: 2027.01.06
 cover: /blog/hair-loss-2-3-months-ago.jpg
 category_ja: 健康・予防の話
 category_en: Health and prevention

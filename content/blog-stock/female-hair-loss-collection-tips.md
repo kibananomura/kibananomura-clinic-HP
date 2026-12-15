@@ -1,5 +1,5 @@
 ---
-date: 2026.12.29
+date: 2027.01.08
 cover: /blog/female-hair-loss-collection-tips.jpg
 category_ja: 健康・予防の話
 category_en: Health and prevention

@@ -1,5 +1,5 @@
 ---
-date: 2026.12.26
+date: 2027.01.05
 cover: /blog/alopecia-areata-stress-myth.jpg
 category_ja: 健康・予防の話
 category_en: Health and prevention

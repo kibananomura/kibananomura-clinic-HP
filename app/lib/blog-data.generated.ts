@@ -24177,148 +24177,8 @@ export const generatedUpcoming: UpcomingPost[] = [
     }
   },
   {
-    "slug": "alopecia-areata-stress-myth",
-    "date": "2026.12.26",
-    "ja": {
-      "title": "円形脱毛症は「ストレスのせい」？——自分を責めなくていい理由",
-      "excerpt": "「ストレスをためこんだ自分のせいだ」。そう思いこんでいませんか。",
-      "subcategory": "髪・皮膚"
-    },
-    "en": {
-      "title": "Is alopecia areata caused by stress? — Why you don't need to blame yourself",
-      "excerpt": "\"It's my fault for letting stress build up.\" Is that what you've been telling yourself?",
-      "subcategory": "Hair & skin"
-    }
-  },
-  {
-    "slug": "hair-loss-2-3-months-ago",
-    "date": "2026.12.27",
-    "ja": {
-      "title": "急に抜け毛が増えたら、思い出してほしいのは「2〜3か月前」のこと",
-      "excerpt": "排水口の髪の量にどきっとしたら、カレンダーを2〜3か月さかのぼってみてください。",
-      "subcategory": "髪・皮膚"
-    },
-    "en": {
-      "title": "If your hair suddenly starts falling out, think back two to three months",
-      "excerpt": "If the hair in the drain gives you a jolt, flip your calendar back two or three months.",
-      "subcategory": "Hair & skin"
-    }
-  },
-  {
-    "slug": "circular-hair-loss-differential",
-    "date": "2026.12.28",
-    "ja": {
-      "title": "丸く髪が抜けたら、円形脱毛症？——ほかの病気がかくれていることもあります",
-      "excerpt": "「10円ハゲ」と決めつけて、家にある塗り薬を使う前に。",
-      "subcategory": "髪・皮膚"
-    },
-    "en": {
-      "title": "A round bald patch means alopecia areata? — Sometimes another condition is hiding",
-      "excerpt": "Before you decide it's \"just a bald spot\" and reach for a cream at home.",
-      "subcategory": "Hair & skin"
-    }
-  },
-  {
-    "slug": "female-hair-loss-collection-tips",
-    "date": "2026.12.29",
-    "ja": {
-      "title": "「最近、髪が減った気がする」——その直感は、たいてい正しい",
-      "excerpt": "「気のせいですよ」と言われても、自分の髪のことは自分がいちばん知っています。",
-      "subcategory": "髪・皮膚"
-    },
-    "en": {
-      "title": "\"I feel like my hair is thinning\" — that instinct is usually right",
-      "excerpt": "Even if someone says \"it's your imagination,\" no one knows your hair better than you.",
-      "subcategory": "Hair & skin"
-    }
-  },
-  {
-    "slug": "female-hair-loss-systemic-signs",
-    "date": "2026.12.30",
-    "ja": {
-      "title": "女性の薄毛は「髪だけの問題」じゃない？——生理や貧血との、意外な関係",
-      "excerpt": "育毛剤を変えても変わらない。そんなときは、髪ではなく体の声を聞いてみませんか。",
-      "subcategory": "髪・皮膚"
-    },
-    "en": {
-      "title": "Is women's hair thinning just about hair? — The surprising links to periods and anemia",
-      "excerpt": "Switching hair tonics isn't helping? Maybe it's time to listen to your body instead of your hair.",
-      "subcategory": "Hair & skin"
-    }
-  },
-  {
-    "slug": "hair-transplant-medical-rules",
-    "date": "2026.12.31",
-    "ja": {
-      "title": "植毛や美容医療を考える前に——知っておきたい「医学のルール」",
-      "excerpt": "植毛の広告に、つい目がとまる。その気持ち、よく分かります。",
-      "subcategory": "髪・皮膚"
-    },
-    "en": {
-      "title": "Before you consider a hair transplant — the \"medical rules\" worth knowing",
-      "excerpt": "Hair transplant ads catch your eye. I understand that feeling well.",
-      "subcategory": "Hair & skin"
-    }
-  },
-  {
-    "slug": "severe-alopecia-jak-inhibitors-timing",
-    "date": "2027.01.01",
-    "ja": {
-      "title": "円形脱毛症の治療は、大きく進んでいます——新しい飲み薬と「相談のタイミング」",
-      "excerpt": "「どうせ治らない」とあきらめる前に、知ってほしい新しい選択肢があります。",
-      "subcategory": "髪・皮膚"
-    },
-    "en": {
-      "title": "Treatment for alopecia areata has come a long way — new oral medicines and when to seek help",
-      "excerpt": "Before you give up thinking \"it'll never get better,\" there's a new option you should know about.",
-      "subcategory": "Hair & skin"
-    }
-  },
-  {
-    "slug": "pediatric-alopecia-parents-guide",
-    "date": "2027.01.02",
-    "ja": {
-      "title": "子どもが円形脱毛症になったら——親御さんに知っておいてほしい「言葉かけ」と治療のこと",
-      "excerpt": "わが子の髪が抜けているのに気づいた夜。いちばん眠れないのは、親御さんかもしれません。",
-      "subcategory": "子どもの健康"
-    },
-    "en": {
-      "title": "When your child has alopecia areata — what parents should know about words, support and treatment",
-      "excerpt": "The night you notice your child's hair falling out, the one who can't sleep may be you.",
-      "subcategory": "Children's health"
-    }
-  },
-  {
-    "slug": "drug-induced-hair-loss",
-    "date": "2027.01.03",
-    "ja": {
-      "title": "その抜け毛、飲みはじめたお薬の影響かも？——自分でやめてはいけない理由",
-      "excerpt": "抜け毛が増えた時期と、新しいお薬を始めた時期。3か月ずらして見比べてみてください。",
-      "subcategory": "髪・皮膚"
-    },
-    "en": {
-      "title": "Could your hair loss be from a medicine you started? — Why you shouldn't stop it on your own",
-      "excerpt": "Compare when your hair loss increased with when you started a new medicine — but shift the timeline by three months.",
-      "subcategory": "Hair & skin"
-    }
-  },
-  {
-    "slug": "hair-loss-mental-health-support",
-    "date": "2027.01.04",
-    "ja": {
-      "title": "「抜け毛くらいで病院なんて」と思っていませんか——心の負担を軽くするためにできること",
-      "excerpt": "たかが髪、と言われても。毎朝の鏡がつらいのは、あなただけではありません。",
-      "subcategory": "髪・皮膚"
-    },
-    "en": {
-      "title": "\"Going to the doctor over hair loss?\" — What you can do to ease the emotional burden",
-      "excerpt": "\"It's only hair,\" they say. But you're not the only one who dreads the mirror each morning.",
-      "subcategory": "Hair & skin"
-    }
-  },
-  {
     "slug": "rinyushoku-allergy-yobou",
-    "date": "2027.01.05",
+    "date": "2026.12.26",
     "ja": {
       "title": "卵は1歳まで待ったほうがいい？——子どものアレルギー、「遅らせて守る」から「食べて守る」へ",
       "excerpt": "「卵は、アレルギーが怖いから遅めに」。上の子のときに、そう教わった方も多いと思います。",
@@ -24332,7 +24192,7 @@ export const generatedUpcoming: UpcomingPost[] = [
   },
   {
     "slug": "hada-are-shokumotsu-allergy",
-    "date": "2027.01.06",
+    "date": "2026.12.27",
     "ja": {
       "title": "食物アレルギーの入り口は「口」より「肌」だった？——離乳食の前に、まず肌をつるつるに",
       "excerpt": "食べてもいない食べ物に、なぜアレルギーが出るのでしょう。答えは、赤ちゃんの肌にありました。",
@@ -24346,7 +24206,7 @@ export const generatedUpcoming: UpcomingPost[] = [
   },
   {
     "slug": "ige-yousei-taberu",
-    "date": "2027.01.07",
+    "date": "2026.12.28",
     "ja": {
       "title": "アレルギーの血液検査で「陽性」、もう食べさせてはいけない？——検査の数字より大切なこと",
       "excerpt": "毎日おいしく食べていた小麦。検査の結果を見たとたん、食べさせるのが怖くなっていませんか。",
@@ -24360,7 +24220,7 @@ export const generatedUpcoming: UpcomingPost[] = [
   },
   {
     "slug": "steroid-nurikata",
-    "date": "2027.01.08",
+    "date": "2026.12.29",
     "ja": {
       "title": "ステロイドの塗り薬、「薄く・少しだけ・すぐやめる」になっていませんか？——きれいに見える肌の「隠れ炎症」",
       "excerpt": "赤みが引いたから、塗るのをやめた。数日後、また同じ所が赤くなる。そのくり返しには理由があります。",
@@ -24374,7 +24234,7 @@ export const generatedUpcoming: UpcomingPost[] = [
   },
   {
     "slug": "nyuji-shisshin-souki",
-    "date": "2027.01.09",
+    "date": "2026.12.30",
     "ja": {
       "title": "「ただの乳児湿しんだから、様子を見よう」の落とし穴——かゆい湿しんは、早めの治療が近道です",
       "excerpt": "赤ちゃんの顔のぶつぶつ。「そのうち治るよ」と言われて、もう2か月。本当に待っていて大丈夫でしょうか。",
@@ -24388,7 +24248,7 @@ export const generatedUpcoming: UpcomingPost[] = [
   },
   {
     "slug": "jokyo-goal",
-    "date": "2027.01.10",
+    "date": "2026.12.31",
     "ja": {
       "title": "食物アレルギーのゴールは「完全に食べない」ではありません——「食べられる量」を見つけて、少しずつ",
       "excerpt": "「小学校に上がるまでは、卵は一切だめ」。そう決めて、何年もがんばってきたご家族へ。",
@@ -24402,7 +24262,7 @@ export const generatedUpcoming: UpcomingPost[] = [
   },
   {
     "slug": "kafun-kuchi-igaiga",
-    "date": "2027.01.11",
+    "date": "2027.01.01",
     "ja": {
       "title": "リンゴやモモ、豆乳で口がイガイガ。花粉症の子に増えている、食べ物と花粉の「そっくりさん」問題",
       "excerpt": "ずっと好きだったリンゴを食べたら、「口の中がかゆい」。急に重いアレルギーになったのでしょうか。",
@@ -24416,7 +24276,7 @@ export const generatedUpcoming: UpcomingPost[] = [
   },
   {
     "slug": "kodomo-zensoku-hai",
-    "date": "2027.01.12",
+    "date": "2027.01.02",
     "ja": {
       "title": "子どものぜんそく、発作がなくなったら「卒業」？——本当のゴールは、肺がしっかり育つこと",
       "excerpt": "もう1年、発作は出ていません。吸入をやめて、通院も卒業していいですよね？",
@@ -24430,7 +24290,7 @@ export const generatedUpcoming: UpcomingPost[] = [
   },
   {
     "slug": "tamago-kanetsu",
-    "date": "2027.01.13",
+    "date": "2027.01.03",
     "ja": {
       "title": "卵アレルギーでも、固ゆで卵やクッキーなら食べられることがある？——生と加熱で変わる「原因のたんぱく質」",
       "excerpt": "卵アレルギーと言われた日から、卵の入った物は全部だめ。でも、本当に「全部」でしょうか。",
@@ -24444,7 +24304,7 @@ export const generatedUpcoming: UpcomingPost[] = [
   },
   {
     "slug": "allergy-chiryo-shinka",
-    "date": "2027.01.14",
+    "date": "2027.01.04",
     "ja": {
       "title": "重いぜんそくやアトピーも「体質だから」とあきらめないで——子どものアレルギー治療は、ここまで変わりました",
       "excerpt": "「この子の体質だから、一生付き合うしかない」。そう思ってきたご家族に、知ってほしい変化があります。",
@@ -24454,6 +24314,146 @@ export const generatedUpcoming: UpcomingPost[] = [
       "title": "Severe asthma or eczema? Don't give up because \"it's just their constitution\" — how far children's allergy care has come",
       "excerpt": "\"It's just how my child is. We'll live with it forever.\" If you've thought that, here's what has changed.",
       "subcategory": "Children's health"
+    }
+  },
+  {
+    "slug": "alopecia-areata-stress-myth",
+    "date": "2027.01.05",
+    "ja": {
+      "title": "円形脱毛症は「ストレスのせい」？——自分を責めなくていい理由",
+      "excerpt": "「ストレスをためこんだ自分のせいだ」。そう思いこんでいませんか。",
+      "subcategory": "髪・皮膚"
+    },
+    "en": {
+      "title": "Is alopecia areata caused by stress? — Why you don't need to blame yourself",
+      "excerpt": "\"It's my fault for letting stress build up.\" Is that what you've been telling yourself?",
+      "subcategory": "Hair & skin"
+    }
+  },
+  {
+    "slug": "hair-loss-2-3-months-ago",
+    "date": "2027.01.06",
+    "ja": {
+      "title": "急に抜け毛が増えたら、思い出してほしいのは「2〜3か月前」のこと",
+      "excerpt": "排水口の髪の量にどきっとしたら、カレンダーを2〜3か月さかのぼってみてください。",
+      "subcategory": "髪・皮膚"
+    },
+    "en": {
+      "title": "If your hair suddenly starts falling out, think back two to three months",
+      "excerpt": "If the hair in the drain gives you a jolt, flip your calendar back two or three months.",
+      "subcategory": "Hair & skin"
+    }
+  },
+  {
+    "slug": "circular-hair-loss-differential",
+    "date": "2027.01.07",
+    "ja": {
+      "title": "丸く髪が抜けたら、円形脱毛症？——ほかの病気がかくれていることもあります",
+      "excerpt": "「10円ハゲ」と決めつけて、家にある塗り薬を使う前に。",
+      "subcategory": "髪・皮膚"
+    },
+    "en": {
+      "title": "A round bald patch means alopecia areata? — Sometimes another condition is hiding",
+      "excerpt": "Before you decide it's \"just a bald spot\" and reach for a cream at home.",
+      "subcategory": "Hair & skin"
+    }
+  },
+  {
+    "slug": "female-hair-loss-collection-tips",
+    "date": "2027.01.08",
+    "ja": {
+      "title": "「最近、髪が減った気がする」——その直感は、たいてい正しい",
+      "excerpt": "「気のせいですよ」と言われても、自分の髪のことは自分がいちばん知っています。",
+      "subcategory": "髪・皮膚"
+    },
+    "en": {
+      "title": "\"I feel like my hair is thinning\" — that instinct is usually right",
+      "excerpt": "Even if someone says \"it's your imagination,\" no one knows your hair better than you.",
+      "subcategory": "Hair & skin"
+    }
+  },
+  {
+    "slug": "female-hair-loss-systemic-signs",
+    "date": "2027.01.09",
+    "ja": {
+      "title": "女性の薄毛は「髪だけの問題」じゃない？——生理や貧血との、意外な関係",
+      "excerpt": "育毛剤を変えても変わらない。そんなときは、髪ではなく体の声を聞いてみませんか。",
+      "subcategory": "髪・皮膚"
+    },
+    "en": {
+      "title": "Is women's hair thinning just about hair? — The surprising links to periods and anemia",
+      "excerpt": "Switching hair tonics isn't helping? Maybe it's time to listen to your body instead of your hair.",
+      "subcategory": "Hair & skin"
+    }
+  },
+  {
+    "slug": "hair-transplant-medical-rules",
+    "date": "2027.01.10",
+    "ja": {
+      "title": "植毛や美容医療を考える前に——知っておきたい「医学のルール」",
+      "excerpt": "植毛の広告に、つい目がとまる。その気持ち、よく分かります。",
+      "subcategory": "髪・皮膚"
+    },
+    "en": {
+      "title": "Before you consider a hair transplant — the \"medical rules\" worth knowing",
+      "excerpt": "Hair transplant ads catch your eye. I understand that feeling well.",
+      "subcategory": "Hair & skin"
+    }
+  },
+  {
+    "slug": "severe-alopecia-jak-inhibitors-timing",
+    "date": "2027.01.11",
+    "ja": {
+      "title": "円形脱毛症の治療は、大きく進んでいます——新しい飲み薬と「相談のタイミング」",
+      "excerpt": "「どうせ治らない」とあきらめる前に、知ってほしい新しい選択肢があります。",
+      "subcategory": "髪・皮膚"
+    },
+    "en": {
+      "title": "Treatment for alopecia areata has come a long way — new oral medicines and when to seek help",
+      "excerpt": "Before you give up thinking \"it'll never get better,\" there's a new option you should know about.",
+      "subcategory": "Hair & skin"
+    }
+  },
+  {
+    "slug": "pediatric-alopecia-parents-guide",
+    "date": "2027.01.12",
+    "ja": {
+      "title": "子どもが円形脱毛症になったら——親御さんに知っておいてほしい「言葉かけ」と治療のこと",
+      "excerpt": "わが子の髪が抜けているのに気づいた夜。いちばん眠れないのは、親御さんかもしれません。",
+      "subcategory": "子どもの健康"
+    },
+    "en": {
+      "title": "When your child has alopecia areata — what parents should know about words, support and treatment",
+      "excerpt": "The night you notice your child's hair falling out, the one who can't sleep may be you.",
+      "subcategory": "Children's health"
+    }
+  },
+  {
+    "slug": "drug-induced-hair-loss",
+    "date": "2027.01.13",
+    "ja": {
+      "title": "その抜け毛、飲みはじめたお薬の影響かも？——自分でやめてはいけない理由",
+      "excerpt": "抜け毛が増えた時期と、新しいお薬を始めた時期。3か月ずらして見比べてみてください。",
+      "subcategory": "髪・皮膚"
+    },
+    "en": {
+      "title": "Could your hair loss be from a medicine you started? — Why you shouldn't stop it on your own",
+      "excerpt": "Compare when your hair loss increased with when you started a new medicine — but shift the timeline by three months.",
+      "subcategory": "Hair & skin"
+    }
+  },
+  {
+    "slug": "hair-loss-mental-health-support",
+    "date": "2027.01.14",
+    "ja": {
+      "title": "「抜け毛くらいで病院なんて」と思っていませんか——心の負担を軽くするためにできること",
+      "excerpt": "たかが髪、と言われても。毎朝の鏡がつらいのは、あなただけではありません。",
+      "subcategory": "髪・皮膚"
+    },
+    "en": {
+      "title": "\"Going to the doctor over hair loss?\" — What you can do to ease the emotional burden",
+      "excerpt": "\"It's only hair,\" they say. But you're not the only one who dreads the mirror each morning.",
+      "subcategory": "Hair & skin"
     }
   }
 ];

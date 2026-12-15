@@ -1,5 +1,5 @@
 ---
-date: 2026.12.30
+date: 2027.01.09
 cover: /blog/female-hair-loss-systemic-signs.jpg
 category_ja: 健康・予防の話
 category_en: Health and prevention
