@@ -50,12 +50,32 @@ const jaSource = source
   .replace(/parkingLabel:\s*"([^"]*)",\s*\n\s*parkingValue:\s*"([^"]*)"/g, (_, l, v) => `parkingValue: "${l}：${v}"`)
   .replace(/\{\s*label:\s*"([^"]*)",\s*value:\s*"((?:[^"\\]|\\.)*)"\s*\}/g, (_, l, v) => `"${l}：${v}"`);
 
+// 料金が決まっていない自費診療は、チャットボットの参照からも外す（2026-12-16 所長指示。/pricing・/services の表示と同じ）
+// ・料金ページの自費の行：price が「準備中」で approval（承認の説明）がある行。予防接種は残す
+// ・診療案内のカード：selfpay-data.ts で priceNote が「準備中」の slug
+const selfpaySource = fs.readFileSync(path.join(root, "app/lib/selfpay-data.ts"), "utf8");
+const hiddenSelfPaySlugs = new Set(
+  selfpaySource
+    .split(/\n  \{\n    slug: "/)
+    .slice(1)
+    .filter((block) => /\n    priceNote: "準備中/.test(block))
+    .map((block) => block.slice(0, block.indexOf('"'))),
+);
+const visibleJaSource = jaSource
+  .replace(/\n {10}\{\n {12}name: "([^"]*)",\n {12}price: "準備中[^"]*",[\s\S]*?\n {10}\},/g, (block, name) =>
+    /approval:/.test(block) && !/ワクチン|予防接種/.test(name) ? "" : block,
+  )
+  .replace(/\n {6}\{\n {8}name: "[^"]*",\n {8}desc: "[^"]*",\n {8}slug: "([^"]*)",\n {6}\},/g, (block, slug) =>
+    hiddenSelfPaySlugs.has(slug) ? "" : block,
+  )
+  .replace(/\n\s*\{ label: "[^"]*", slug: "([^"]*)" \},/g, (block, slug) => (hiddenSelfPaySlugs.has(slug) ? "" : block));
+
 /** 辞書直下（インデント2）のセクションごとに本文を切り出す */
 function sectionBody(name) {
-  const start = jaSource.search(new RegExp(`\\n  ${name}: \\{`));
+  const start = visibleJaSource.search(new RegExp(`\\n  ${name}: \\{`));
   if (start < 0) return "";
-  const next = jaSource.slice(start + 1).search(/\n {2}[a-zA-Z]+: [{[]/);
-  return next < 0 ? jaSource.slice(start) : jaSource.slice(start, start + 1 + next);
+  const next = visibleJaSource.slice(start + 1).search(/\n {2}[a-zA-Z]+: [{[]/);
+  return next < 0 ? visibleJaSource.slice(start) : visibleJaSource.slice(start, start + 1 + next);
 }
 
 /** 文字列リテラルを抜き出し、簡易Markdown（**・__）を取り除く */

@@ -12,6 +12,19 @@ const LABELS = {
   en: { overview: "Treatment overview", price: "Standard cost", risks: "Main risks & side effects", approval: "Unapproved drugs / off-label use" },
 } as const;
 
+
+/**
+ * 料金が決まるまで、自費診療の「準備中」の行は出さない（2026-12-16 所長指示）。
+ * 医療広告の限定解除は「内容・費用・リスク」がそろって成り立つため。予防接種（広告できる事項）は出す。
+ * scripts/gen-chat-site-text.mjs でもチャットボットの参照から同じ行を外している。
+ */
+function isHiddenSelfPayRow(groupTitle: string, item: { name: string; price: string }) {
+  const selfPay = groupTitle === "自費診療" || groupTitle === "Self-pay care";
+  const pending = item.price.startsWith("準備中") || item.price.startsWith("Coming soon");
+  const vaccine = /ワクチン|予防接種|vaccin/i.test(item.name);
+  return selfPay && pending && !vaccine;
+}
+
 export default function PricingPageClient() {
   const { t, lang } = useSite();
   const labels = LABELS[lang];
@@ -52,7 +65,7 @@ export default function PricingPageClient() {
                   {group.title}
                 </h2>
                 <ul className="divide-y divide-accent">
-                  {group.items.map((item) =>
+                  {group.items.filter((item) => !isHiddenSelfPayRow(group.title, item)).map((item) =>
                     item.overview || item.risks || item.approval ? (
                       <li key={item.name}>
                         <details className="group px-6 py-4">
