@@ -1,6 +1,7 @@
 import { BRAND } from "../lib/brand";
 import { BASE_URL, SITE_SEO } from "../lib/seo";
 import { CONSULT_SCHEDULE } from "../lib/schedule";
+import { OPENING_DATE } from "../lib/clinic-hours";
 import { FACEBOOK_URL, INSTAGRAM_URL, LINE_URL, YOUTUBE_URL } from "../lib/site-config";
 
 const DAY_OF_WEEK = [
@@ -17,7 +18,7 @@ const DAY_OF_WEEK = [
  * 午前・午後の間（昼休み）は一旦closedとして分割表現する。
  */
 function buildOpeningHoursSpecification() {
-  // 診療時間（受付終了の15分後まで）を出す。受付時間は本文の注記で案内（2026-12-13）
+  // 診療時間（受付終了の15分後まで）を出す。開所前なので validFrom に開所日を付ける（2026-12-16）。受付時間は本文の注記で案内（2026-12-13）
   return CONSULT_SCHEDULE.flatMap((day, index) => {
     const dayOfWeek = DAY_OF_WEEK[index];
     const specs: Array<{
@@ -25,6 +26,7 @@ function buildOpeningHoursSpecification() {
       dayOfWeek: string;
       opens: string;
       closes: string;
+      validFrom: string;
     }> = [];
     if (day.am.open && day.am.start && day.am.end) {
       specs.push({
@@ -32,6 +34,7 @@ function buildOpeningHoursSpecification() {
         dayOfWeek,
         opens: day.am.start,
         closes: day.am.end,
+        validFrom: OPENING_DATE,
       });
     }
     if (day.pm.open && day.pm.start && day.pm.end) {
@@ -40,6 +43,7 @@ function buildOpeningHoursSpecification() {
         dayOfWeek,
         opens: day.pm.start,
         closes: day.pm.end,
+        validFrom: OPENING_DATE,
       });
     }
     return specs;

@@ -11,6 +11,9 @@ excerpt_ja: 便に血が混じっていた、吐いたものに血が混じっ�
 excerpt_en: Blood in your stool, blood in what you threw up — there's one easy thing people almost always forget to do, and it genuinely helps us a lot.
 seo_description_ja: "便や吐いたものに血が混じっていたら、まずスマホで一枚撮ってください。「赤かった」という記憶だけでは分からないこと、スイカや赤い食材、鉄剤による見まちがい、せきと一緒の血の注意点、すぐ119番が必要なときを医師が解説します。"
 seo_description_en: "If you see blood in your stool or vomit, take a photo on your phone first. A doctor explains why a memory of red is not enough, look-alikes such as watermelon, red foods and iron pills, why coughing up blood needs extra care, and when to call an ambulance right away."
+sources:
+  - label: "MSDマニュアル家庭版「消化管出血」"
+    url: "https://www.msdmanuals.com/ja-jp/ホーム/03-消化器の病気/消化器の病気の症状/消化管出血"
 ---
 
 ## ja

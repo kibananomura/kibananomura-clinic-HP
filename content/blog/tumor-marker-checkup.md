@@ -12,6 +12,13 @@ excerpt_en: For anyone who added a tumor marker test to their checkup and got an
 seo_description_ja: "健診のオプションで腫瘍マーカーが高かった方へ。もともとはがんの治療効果や再発を見るための検査で、基準値を超えてもがんがない方のほうがずっと多いこと、異常値が出るよくある理由、もう一度調べたほうがよい場合を医師が解説します。"
 seo_description_en: "Got a high tumor marker on an optional checkup test? A doctor explains that these tests were designed to track treatment and recurrence in known cancer, that most people with high results do not have cancer, common reasons for false alarms, and when further testing is wise."
 related: [daichou-polyp, ikamera-nansai-kara]
+sources:
+  - label: "国立がん研究センター がん情報サービス「腫瘍マーカー検査とは」"
+    url: "https://ganjoho.jp/public/dia_tre/inspection/marker.html"
+  - label: "厚生労働省「がん検診」"
+    url: "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000059490.html"
+  - label: "MSDマニュアル家庭版「がんの診断」"
+    url: "https://www.msdmanuals.com/ja-jp/home/14-がん/がんの概要/がんの診断"
 ---
 
 ## ja

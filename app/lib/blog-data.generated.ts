@@ -1891,6 +1891,12 @@ export const generatedPosts: BlogPost[] = [
     "coverVersion": "c822cdf6",
     "coverWidth": 1600,
     "coverHeight": 900,
+    "sources": [
+      {
+        "label": "日本消化器内視鏡学会「上部消化管内視鏡検査（食道・胃・十二指腸内視鏡）と治療」",
+        "url": "https://www.jges.net/citizen/check-cure/no3-1"
+      }
+    ],
     "ja": {
       "category": "健康・予防の話",
       "subcategory": "胃腸・消化器",
@@ -5515,6 +5521,20 @@ export const generatedPosts: BlogPost[] = [
     "coverVersion": "668c269c",
     "coverWidth": 1600,
     "coverHeight": 900,
+    "sources": [
+      {
+        "label": "国立がん研究センター がん情報サービス「腫瘍マーカー検査とは」",
+        "url": "https://ganjoho.jp/public/dia_tre/inspection/marker.html"
+      },
+      {
+        "label": "厚生労働省「がん検診」",
+        "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000059490.html"
+      },
+      {
+        "label": "MSDマニュアル家庭版「がんの診断」",
+        "url": "https://www.msdmanuals.com/ja-jp/home/14-がん/がんの概要/がんの診断"
+      }
+    ],
     "ja": {
       "category": "健康・予防の話",
       "subcategory": "健診・検査",
@@ -7238,6 +7258,12 @@ export const generatedPosts: BlogPost[] = [
     "coverVersion": "c648b038",
     "coverWidth": 1600,
     "coverHeight": 900,
+    "sources": [
+      {
+        "label": "MSDマニュアル家庭版「消化管出血」",
+        "url": "https://www.msdmanuals.com/ja-jp/ホーム/03-消化器の病気/消化器の病気の症状/消化管出血"
+      }
+    ],
     "ja": {
       "category": "健康・予防の話",
       "subcategory": "足・腰・けが",

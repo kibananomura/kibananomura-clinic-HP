@@ -11,6 +11,9 @@ excerpt_ja: 「前日の夜ごはん、何時まで食べていいの？」「�
 excerpt_en: “How late can I eat dinner the night before?” “Can I eat right after?” These are the questions I hear most from people who've just booked a gastroscopy.
 seo_description_ja: "胃カメラの前日の夕食は何時まで？ 当日の朝は水やお茶は飲める？ 普段の薬（血圧・糖尿病・血液をさらさらにする薬）の注意、のどの麻酔が切れるまでの飲食、組織を取った日の過ごし方まで、前日・当日・検査後の流れを医師が解説します。"
 seo_description_en: "How late can you eat the night before a gastroscopy, and can you drink water that morning? A doctor explains what to do with blood pressure, diabetes and blood-thinning medicines, eating after the throat anesthetic wears off, and how to spend the day if a biopsy was taken."
+sources:
+  - label: "日本消化器内視鏡学会「上部消化管内視鏡検査（食道・胃・十二指腸内視鏡）と治療」"
+    url: "https://www.jges.net/citizen/check-cure/no3-1"
 ---
 
 ## ja
