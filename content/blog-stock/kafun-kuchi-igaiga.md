@@ -1,6 +1,6 @@
 ---
 date: 2026.12.22
-cover: /blog/kibana-landscape.jpg
+cover: /blog/kafun-kuchi-igaiga.jpg
 category_ja: 健康・予防の話
 category_en: Health and prevention
 subcategory_ja: 子どもの健康
