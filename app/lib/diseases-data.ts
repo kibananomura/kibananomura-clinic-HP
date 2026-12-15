@@ -2042,7 +2042,7 @@ export const DISEASES: DiseaseEntry[] = [
     tests:
       "血液検査（抗体）、経鼻内視鏡（胃カメラ）での観察・組織採取のほか、**尿素呼気試験**（検査用の薬を飲んで吐く息を調べる）や**便中抗原検査**（便を採取して調べる）等、複数の検査方法があります。__検査の種類によって、除菌治療の前後で使えるもの・使えないものが異なる__ため、状況に応じて適した検査を選びます。",
     treatment:
-      "感染が確認された場合、**除菌治療**（胃酸を抑える薬＋抗菌薬2種類を1週間内服）を検討することが多いです。__1回目（一次除菌）・2回目（二次除菌）までは保険診療で受けていただけます__が、一次・二次とも不成功だった場合に行う**3回目（三次除菌）は自費診療**となります。除菌成功率には個人差があり、__服薬を自己判断で中断すると不成功につながりやすい__ため、決められた期間しっかり飲み切ることが大切です。除菌が成功したかどうかは、__服薬終了から一定期間を空けたうえで、尿素呼気試験や便中抗原検査で確認__します（抗体検査は除菌後も陽性が続くことがあるため確認には使えません）。",
+      "感染が確認された場合、**除菌治療**（胃酸を抑える薬＋抗菌薬2種類を1週間内服）を検討することが多いです。__1回目（一次除菌）・2回目（二次除菌）までは保険診療で受けていただけます__が、一次・二次とも不成功だった場合に行う**3回目（三次除菌）は自費診療**となります。除菌成功率には個人差があり、__服薬を自己判断で中断すると不成功につながりやすい__ため、決められた期間しっかり飲み切ることが大切です。除菌が成功したかどうかは、__服薬終了から一定期間を空けたうえで、尿素呼気試験や便中抗原検査で確認__します（抗体検査は除菌後も陽性が続くことがあるため確認には使えません）。判定の前には、胃酸を抑える薬を一定期間お休みいただきます。",
     tip: "__除菌治療が成功しても胃がんのリスクがゼロになるわけではない__ため、除菌後も定期的な胃カメラ検査が勧められることがあります。また、__ご家族内で感染が広がっているケース__もあるため、ご本人の感染が分かった際には、同居されているご家族の検査についてもあわせてご相談いただけます。",
     pricingLinkNote: "3次除菌は自費診療です。料金の詳細は料金ページをご覧ください。",
     sources: [
@@ -2051,7 +2051,7 @@ export const DISEASES: DiseaseEntry[] = [
         url: "https://minds.jcqhc.or.jp/guidelines_kind/h-pylori%E6%84%9F%E6%9F%93/",
       },
     ],
-    lastReviewed: "2026-10-09",
+    lastReviewed: "2026-12-16",
     en: {
       title: "H. pylori infection (and its link to gastritis & stomach ulcers)",
       summary: "Infection of the stomach with a bacterium called Helicobacter pylori, known as a risk factor for chronic gastritis, stomach ulcers, and more.",
@@ -2060,7 +2060,7 @@ export const DISEASES: DiseaseEntry[] = [
       tests:
         "Testing options include a blood test (antibodies), observation and tissue sampling via transnasal endoscopy (gastroscopy), a **urea breath test** (drinking a test substance and analyzing your breath), and a **stool antigen test**. __Which test is appropriate can depend on whether you're being tested before or after eradication treatment__, so we choose the right one for your situation.",
       treatment:
-        "If infection is confirmed, we often consider **eradication treatment** (a stomach-acid suppressant plus two antibiotics, taken for about a week). __The first attempt (primary eradication) and second attempt (secondary eradication) are covered by insurance__, but a **third attempt (tertiary eradication), needed if both the first and second attempts fail, is self-pay**. Success rates vary from person to person, and __stopping medication early on your own judgment makes failure more likely__, so completing the full course as prescribed matters. Whether eradication succeeded is __confirmed with a urea breath test or stool antigen test after waiting a set interval from the end of treatment__ (an antibody test isn't used for this, since antibodies can stay positive even after successful eradication).",
+        "If infection is confirmed, we often consider **eradication treatment** (a stomach-acid suppressant plus two antibiotics, taken for about a week). __The first attempt (primary eradication) and second attempt (secondary eradication) are covered by insurance__, but a **third attempt (tertiary eradication), needed if both the first and second attempts fail, is self-pay**. Success rates vary from person to person, and __stopping medication early on your own judgment makes failure more likely__, so completing the full course as prescribed matters. Whether eradication succeeded is __confirmed with a urea breath test or stool antigen test after waiting a set interval from the end of treatment__ (an antibody test isn't used for this, since antibodies can stay positive even after successful eradication). Before the test, you will need to pause acid-suppressing medicine for a set period.",
       tip: "__Even successful eradication doesn't bring your stomach cancer risk down to zero__, so regular follow-up endoscopy is sometimes recommended even after eradication. Infection can also spread within a household, so __if you test positive, it's worth discussing testing for family members you live with__ as well.",
     },
   },
