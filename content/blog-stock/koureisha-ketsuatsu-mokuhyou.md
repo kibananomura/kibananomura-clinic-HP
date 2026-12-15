@@ -1,5 +1,5 @@
 ---
-date: 2026.12.18
+date: 2026.12.28
 cover: /blog/koureisha-ketsuatsu-mokuhyou.jpg
 category_ja: 健康・予防の話
 category_en: Health and prevention

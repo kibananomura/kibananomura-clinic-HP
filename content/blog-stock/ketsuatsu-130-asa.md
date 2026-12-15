@@ -1,5 +1,5 @@
 ---
-date: 2026.12.19
+date: 2026.12.29
 cover: /blog/ketsuatsu-130-asa.jpg
 category_ja: 健康・予防の話
 category_en: Health and prevention

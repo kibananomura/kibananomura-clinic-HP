@@ -1,5 +1,5 @@
 ---
-date: 2026.12.24
+date: 2027.01.03
 cover: /blog/ketsuatsu-kosodate-sedai.jpg
 category_ja: 健康・予防の話
 category_en: Health and prevention

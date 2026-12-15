@@ -1,5 +1,5 @@
 ---
-date: 2026.12.27
+date: 2026.12.17
 cover: /blog/kibana-landscape.jpg
 category_ja: 健康・予防の話
 category_en: Health and prevention

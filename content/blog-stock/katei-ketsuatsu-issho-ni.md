@@ -1,5 +1,5 @@
 ---
-date: 2026.12.23
+date: 2027.01.02
 cover: /blog/katei-ketsuatsu-issho-ni.jpg
 category_ja: 健康・予防の話
 category_en: Health and prevention

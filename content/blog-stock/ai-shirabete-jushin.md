@@ -1,5 +1,5 @@
 ---
-date: 2026.12.20
+date: 2026.12.30
 cover: /blog/ai-shirabete-jushin.jpg
 category_ja: 健康・予防の話
 category_en: Health and prevention

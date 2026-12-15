@@ -10621,14 +10621,14 @@ export const generatedPosts: BlogPost[] = [
     ],
     "upcoming": [
       {
-        "slug": "hanamizu-tankiri",
-        "ja": "鼻水なのに「たんを切る薬」？——止めるより、治して出し切るための薬です",
-        "en": "A \"phlegm medicine\" for a runny nose? — It's for healing and clearing, not just stopping"
-      },
-      {
         "slug": "kafun-kuchi-igaiga",
         "ja": "リンゴやモモ、豆乳で口がイガイガ。花粉症の子に増えている、食べ物と花粉の「そっくりさん」問題",
         "en": "Itchy mouth from apples, peaches or soy milk? Why children with hay fever react to pollen look-alikes in food"
+      },
+      {
+        "slug": "hanamizu-tankiri",
+        "ja": "鼻水なのに「たんを切る薬」？——止めるより、治して出し切るための薬です",
+        "en": "A \"phlegm medicine\" for a runny nose? — It's for healing and clearing, not just stopping"
       }
     ]
   },
@@ -19556,6 +19556,11 @@ export const generatedPosts: BlogPost[] = [
         "en": "Eyes, neck and shoulders heavy from screens? A 5-minute daily reset — no need to be perfect"
       },
       {
+        "slug": "obaachan-chie-yojo",
+        "ja": "朝の白湯、あずきカイロ、鼻血の止め方——毎日の養生の「おばあちゃんの知恵」を医師が確かめました",
+        "en": "Morning hot water, azuki bean warmers, stopping nosebleeds — a doctor checks grandma's everyday wisdom"
+      },
+      {
         "slug": "suimin-checklist-7",
         "ja": "眠りが浅い・途中で目が覚める方へ——国の睡眠ガイドから選んだ「今夜からの7つのチェックリスト」",
         "en": "Light sleep or waking at night? A 7-point checklist for tonight, based on Japan's national sleep guide"
@@ -19564,18 +19569,6 @@ export const generatedPosts: BlogPost[] = [
         "slug": "sougou-kanyaku-nemuke",
         "ja": "残っていた風邪薬を飲んだら、猛烈に眠くなった？〜「総合感冒薬」の中身と、眠気の本当の理由〜",
         "en": "Took some leftover cold medicine and got overwhelmingly sleepy? — what's inside a combination cold medicine, and the real reason for the drowsiness"
-      },
-      {
-        "slug": "supplement-mae-kihon",
-        "ja": "サプリを飲む前に、見直したい3つの土台——「睡眠・食事・軽い動き」",
-        "en": "Before you reach for supplements: three foundations to check first — sleep, meals and light movement"
-      }
-    ],
-    "upcoming": [
-      {
-        "slug": "obaachan-chie-yojo",
-        "ja": "朝の白湯、あずきカイロ、鼻血の止め方——毎日の養生の「おばあちゃんの知恵」を医師が確かめました",
-        "en": "Morning hot water, azuki bean warmers, stopping nosebleeds — a doctor checks grandma's everyday wisdom"
       }
     ]
   },
@@ -22611,9 +22604,7 @@ export const generatedPosts: BlogPost[] = [
         "slug": "samui-hanamizu",
         "ja": "寒いと血管は縮むはずなのに、なぜ鼻水が出るの？〜鼻の中の「エアコン」と「結露」のお話〜",
         "en": "If cold makes blood vessels narrow, why does your nose run in the cold? — The “air conditioner” and the “condensation” inside your nose"
-      }
-    ],
-    "upcoming": [
+      },
       {
         "slug": "obaachan-chie-yojo",
         "ja": "朝の白湯、あずきカイロ、鼻血の止め方——毎日の養生の「おばあちゃんの知恵」を医師が確かめました",
@@ -24009,13 +24000,242 @@ export const generatedPosts: BlogPost[] = [
         "slug": "obaachan-chie-itami",
         "ja": "里芋湿布、キャベツの葉、しゃっくり止め——体の痛みの「おばあちゃんの知恵」を医師が確かめました",
         "en": "Taro compresses, cabbage leaves, hiccup tricks — a doctor checks grandma's remedies for aches and pains"
-      }
-    ],
-    "upcoming": [
+      },
       {
         "slug": "obaachan-chie-yojo",
         "ja": "朝の白湯、あずきカイロ、鼻血の止め方——毎日の養生の「おばあちゃんの知恵」を医師が確かめました",
         "en": "Morning hot water, azuki bean warmers, stopping nosebleeds — a doctor checks grandma's everyday wisdom"
+      }
+    ]
+  },
+  {
+    "slug": "obaachan-chie-yojo",
+    "date": "2026.12.15",
+    "cover": "/blog/obaachan-chie-yojo.jpg",
+    "coverVersion": "5da5ee4a",
+    "coverWidth": 1600,
+    "coverHeight": 900,
+    "sources": [
+      {
+        "label": "MSDマニュアル プロフェッショナル版「鼻出血」",
+        "url": "https://www.msdmanuals.com/ja-jp/professional/16-耳鼻咽喉疾患/鼻および咽頭症状を有する患者へのアプローチ/鼻出血"
+      },
+      {
+        "label": "厚生労働省「睡眠対策」（健康づくりのための睡眠ガイド2023）",
+        "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/suimin/index.html"
+      }
+    ],
+    "ja": {
+      "category": "健康・予防の話",
+      "subcategory": "睡眠・休養",
+      "title": "朝の白湯、あずきカイロ、鼻血の止め方——毎日の養生の「おばあちゃんの知恵」を医師が確かめました",
+      "excerpt": "「鼻血が出たら上を向かない」。このおばあちゃんの知恵は、今の医学から見ても満点です。",
+      "seoTitle": "毎日の養生の民間療法を医師が検証｜白湯・玉ねぎの皮茶・枕元に玉ねぎ・あずきカイロ・鼻血の止め方",
+      "seoDescription": "朝の白湯、玉ねぎの皮茶・柿の葉茶・黒豆茶、枕元に玉ねぎやローズマリー、あずきカイロ、鼻血は上を向かず小鼻をつまむ。毎日の養生のおばあちゃんの知恵の理にかなった点と、お茶と血圧の薬、温めすぎ、鼻血で受診する目安など気をつけたい点を医師が解説します。",
+      "body": [
+        {
+          "kind": "text",
+          "text": "一年の終わりが近づき、慌ただしい日が続きます。こんな時期こそ、おばあちゃんが毎日続けていた小さな養生を思い出したいものです。"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/obaachan-chie-yojo-1.jpg",
+          "caption": "毎日の養生の知恵として知られる、朝の白湯・あずきカイロ・鼻血の止め方。",
+          "alt": "朝の白湯・あずきカイロ・鼻血の止め方という毎日の養生の知恵の図",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "kind": "text",
+          "text": "特別なことをしなくても、毎日の暮らしの中で体をいたわる。その積み重ねを大切にする姿勢は、今の予防医学そのものです。★理にかなった点と▲気をつけたい点を見ていきましょう。"
+        },
+        {
+          "kind": "text",
+          "text": "### 朝の白湯（さゆ）"
+        },
+        {
+          "kind": "text",
+          "text": "★寝ている間にも、人は汗や呼吸で水分を失っています。起きてすぐに水分をとるのは、とても理にかなった習慣です。温かい白湯は、冷たい水より胃にやさしく、ゆっくり飲めます。"
+        },
+        {
+          "kind": "text",
+          "text": "▲「白湯で代謝が上がってやせる」という点は、はっきり確かめられていません。熱すぎる白湯は、のどや食道を傷めることがあるので、少し冷ましてから飲みましょう。心臓や腎臓の病気で水分を控えるよう言われている方は、その指示を優先してください。"
+        },
+        {
+          "kind": "text",
+          "text": "### 玉ねぎの皮茶・柿の葉茶・黒豆茶"
+        },
+        {
+          "kind": "text",
+          "text": "★玉ねぎの皮にはケルセチン、黒豆の皮にはアントシアニンという、ポリフェノール（植物が自分を守るために作る成分）が含まれます。柿の葉にはビタミンCが多く、どれもカフェインが少ないので、毎日のお茶として続けやすいのがよいところです。"
+        },
+        {
+          "kind": "text",
+          "text": "▲ただ、お茶で血圧が下がるといっても、お薬の代わりになるほどではありません。**血圧のお薬を、自己判断でお茶に置きかえるのはやめましょう。**"
+        },
+        {
+          "kind": "text",
+          "text": "### 枕元に玉ねぎ・ローズマリー"
+        },
+        {
+          "kind": "text",
+          "text": "★好きな香りに包まれると、気持ちが落ち着き、眠りに入りやすくなります。香りで「寝る合図」を作る工夫として、理にかなっています。"
+        },
+        {
+          "kind": "text",
+          "text": "▲刻んだ玉ねぎで鼻づまりやせきが治るという根拠は、ありません。ローズマリーなどの香りの油（精油）は、肌に直接つけたり、子どもやペット（特にねこ）のそばで使ったりしないよう注意しましょう。眠れない日が続くときは、昼間の過ごし方や睡眠の時間を見直すことも大切です。"
+        },
+        {
+          "kind": "text",
+          "text": "### あずきカイロ"
+        },
+        {
+          "kind": "text",
+          "text": "★小豆に含まれる水分が蒸気になって、じんわり温めてくれます。目元や肩のこわばりをほぐし、何度でも使える、エコな知恵です。"
+        },
+        {
+          "kind": "text",
+          "text": "▲電子レンジで温めすぎると、焦げたり、熱くなりすぎてやけどをしたりすることがあります。表示の時間を守り、肌に当てる前に手で温度を確かめましょう。"
+        },
+        {
+          "kind": "text",
+          "text": "### 鼻血が出たら、上を向かず小鼻をつまむ"
+        },
+        {
+          "kind": "text",
+          "text": "★**この知恵は、今の医学から見ても満点です。**鼻血の多くは、鼻の入り口近くの血管から出ています。少し前かがみになって、小鼻（鼻のやわらかい部分）を親指と人差し指でしっかりつまむのが、正しい止め方です。上を向くと、血がのどに流れて飲みこんでしまい、気分が悪くなることがあります。"
+        },
+        {
+          "kind": "text",
+          "text": "▲つまむ時間は、時計を見て10分以上。途中で何度も離すと、止まりにくくなります。うなじを冷やす方法は、止める効果ははっきりしませんが、害はありません。20分以上止まらない、くり返す、血をさらさらにするお薬を飲んでいるときは、受診してください。"
+        },
+        {
+          "kind": "text",
+          "text": "### 上手に付き合うために"
+        },
+        {
+          "kind": "text",
+          "text": "毎日の養生の知恵は「水分をとる・温める・ゆっくり休む」という、健康の土台を支えています。次のようなときは、かかりつけ医などにご相談ください（開所後は当診療所へ）。"
+        },
+        {
+          "kind": "text",
+          "text": "- 眠れない日が続き、昼間の生活に困っている\n- 鼻血がなかなか止まらない、何度もくり返す\n- 健診で血圧の高さを指摘されている"
+        }
+      ]
+    },
+    "en": {
+      "category": "Health and prevention",
+      "subcategory": "Sleep & rest",
+      "title": "Morning hot water, azuki bean warmers, stopping nosebleeds — a doctor checks grandma's everyday wisdom",
+      "excerpt": "\"Don't tilt your head back for a nosebleed.\" This piece of grandma's wisdom gets full marks from modern medicine.",
+      "seoTitle": "Japanese everyday health wisdom, checked by a doctor: hot water, herbal teas, azuki warmers, nosebleeds",
+      "seoDescription": "Morning hot water, onion-skin, persimmon-leaf and black soybean teas, onions or rosemary by the pillow, azuki bean warmers, and pinching the nose for nosebleeds: what makes sense and what to watch, including teas and blood pressure medicine.",
+      "body": [
+        {
+          "kind": "text",
+          "text": "As the year comes to an end, the days get hectic. It's exactly at times like this that I'd like to remember the small daily habits grandma kept up."
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/obaachan-chie-yojo-1.jpg",
+          "caption": "Everyday folk wisdom: warm water in the morning, an azuki bean warmer and how to stop a nosebleed.",
+          "alt": "Illustration of everyday wellness folk wisdom: warm water in the morning, an azuki bean warmer and how to stop a nosebleed",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "kind": "text",
+          "text": "Caring for the body in everyday life, without doing anything special, and valuing that accumulation — that attitude is preventive medicine itself. Let's look at ★what makes sense and ▲what to watch out for."
+        },
+        {
+          "kind": "text",
+          "text": "### Morning hot water (sayu)"
+        },
+        {
+          "kind": "text",
+          "text": "★Even while sleeping, we lose water through sweat and breathing. Drinking fluid soon after waking is a very sensible habit. Warm water is gentler on the stomach than cold water and easy to sip slowly."
+        },
+        {
+          "kind": "text",
+          "text": "▲The claim that hot water \"boosts metabolism and helps you lose weight\" has not been clearly confirmed. Water that is too hot can damage the throat and esophagus, so let it cool a little first. If you've been told to limit fluids because of heart or kidney disease, follow that advice first."
+        },
+        {
+          "kind": "text",
+          "text": "### Onion-skin tea, persimmon-leaf tea, black soybean tea"
+        },
+        {
+          "kind": "text",
+          "text": "★Onion skins contain quercetin and black soybean skins contain anthocyanins — polyphenols (compounds plants make to protect themselves). Persimmon leaves are rich in vitamin C, and all of these are low in caffeine, which makes them easy to drink daily."
+        },
+        {
+          "kind": "text",
+          "text": "▲But even if these teas lower blood pressure a little, they are no substitute for medicine. **Please don't replace your blood pressure medicine with tea on your own.**"
+        },
+        {
+          "kind": "text",
+          "text": "### Onions or rosemary by the pillow"
+        },
+        {
+          "kind": "text",
+          "text": "★Being surrounded by a scent you like calms you and makes it easier to fall asleep. Using scent as a \"time for bed\" signal makes sense."
+        },
+        {
+          "kind": "text",
+          "text": "▲There is no evidence that chopped onions cure a stuffy nose or a cough. Be careful not to apply aromatic oils (essential oils) such as rosemary directly to the skin, or use them near children or pets (especially cats). If sleepless nights continue, it's also important to review how you spend your days and your sleep schedule."
+        },
+        {
+          "kind": "text",
+          "text": "### Azuki bean warmers"
+        },
+        {
+          "kind": "text",
+          "text": "★The moisture in azuki beans turns to steam and warms gently. They loosen tension around the eyes and shoulders and can be reused again and again — an eco-friendly idea."
+        },
+        {
+          "kind": "text",
+          "text": "▲Overheating in the microwave can scorch the beans or make the warmer hot enough to burn. Follow the stated time and check the temperature with your hand before placing it on your skin."
+        },
+        {
+          "kind": "text",
+          "text": "### For a nosebleed, don't look up — pinch the soft part of the nose"
+        },
+        {
+          "kind": "text",
+          "text": "★**This piece of wisdom gets full marks from today's medicine.** Most nosebleeds come from blood vessels near the entrance of the nose. The correct way to stop them is to lean slightly forward and firmly pinch the soft part of the nose between your thumb and index finger. Tilting your head back lets blood run down your throat, and swallowing it can make you feel sick."
+        },
+        {
+          "kind": "text",
+          "text": "▲Pinch for at least 10 minutes by the clock; letting go repeatedly makes it harder to stop. Cooling the back of the neck has no clear effect, but it does no harm. See a doctor if bleeding doesn't stop after 20 minutes, keeps recurring, or you take blood-thinning medicine."
+        },
+        {
+          "kind": "text",
+          "text": "### Getting along well with grandma's wisdom"
+        },
+        {
+          "kind": "text",
+          "text": "These everyday habits support the foundations of health: take in fluids, keep warm, and rest well. Talk to your family doctor (or to us, once we open) if:"
+        },
+        {
+          "kind": "text",
+          "text": "- Sleepless nights continue and are affecting your daytime life\n- Nosebleeds are hard to stop or keep coming back\n- You've been told at a health check that your blood pressure is high"
+        }
+      ]
+    },
+    "related": [
+      {
+        "slug": "obaachan-chie-hifu",
+        "ja": "アロエ、卵の薄皮、きゅうりパック——肌とけがの「おばあちゃんの知恵」を医師が確かめました",
+        "en": "Aloe, eggshell membrane, cucumber packs — a doctor checks grandma's remedies for skin and minor injuries"
+      },
+      {
+        "slug": "obaachan-chie-kaze",
+        "ja": "はちみつ大根、焼きネギ、卵酒——風邪のときの「おばあちゃんの知恵」を医師が確かめました",
+        "en": "Honey-soaked radish, roasted leeks, egg sake — a doctor checks grandma's cold remedies"
+      },
+      {
+        "slug": "suimin-kaifukukan",
+        "ja": "たくさん寝たのに疲れが取れない？——大切なのは、睡眠の「長さ」より「翌朝の回復感」",
+        "en": "Slept plenty but still tired? What matters more than hours is how rested you feel the next morning"
       }
     ]
   }
@@ -24023,162 +24243,8 @@ export const generatedPosts: BlogPost[] = [
 
 export const generatedUpcoming: UpcomingPost[] = [
   {
-    "slug": "obaachan-chie-yojo",
-    "date": "2026.12.15",
-    "ja": {
-      "title": "朝の白湯、あずきカイロ、鼻血の止め方——毎日の養生の「おばあちゃんの知恵」を医師が確かめました",
-      "excerpt": "「鼻血が出たら上を向かない」。このおばあちゃんの知恵は、今の医学から見ても満点です。",
-      "subcategory": "睡眠・休養"
-    },
-    "en": {
-      "title": "Morning hot water, azuki bean warmers, stopping nosebleeds — a doctor checks grandma's everyday wisdom",
-      "excerpt": "\"Don't tilt your head back for a nosebleed.\" This piece of grandma's wisdom gets full marks from modern medicine.",
-      "subcategory": "Sleep & rest"
-    }
-  },
-  {
-    "slug": "benpi-nannichi-kiken",
-    "date": "2026.12.16",
-    "ja": {
-      "title": "便が何日出なかったら危ない？——日数よりも大切な、腸閉塞のサイン",
-      "excerpt": "「もう4日も出ていない」。その不安、日数だけで決めなくて大丈夫です。",
-      "subcategory": "胃腸・消化器"
-    },
-    "en": {
-      "title": "How many days without a bowel movement is dangerous? The signs of bowel obstruction matter more than the count",
-      "excerpt": "\"It's been four days.\" You don't need to judge the danger by the number of days alone.",
-      "subcategory": "Stomach & digestion"
-    }
-  },
-  {
-    "slug": "tannouen-gimon",
-    "date": "2026.12.17",
-    "ja": {
-      "title": "胆のう炎は自然に治る？ 手術しないとだめ？——よく調べられている7つの疑問に、医師が答えます",
-      "excerpt": "痛みが引いたから、もう大丈夫。実はそこが、胆のう炎でいちばん多い勘違いです。",
-      "subcategory": "胃腸・消化器"
-    },
-    "en": {
-      "title": "Does cholecystitis heal on its own? Do I need surgery? A doctor answers 7 common questions",
-      "excerpt": "\"The pain is gone, so I'm fine.\" That's actually the most common misunderstanding about cholecystitis.",
-      "subcategory": "Stomach & digestion"
-    }
-  },
-  {
-    "slug": "koureisha-ketsuatsu-mokuhyou",
-    "date": "2026.12.18",
-    "ja": {
-      "title": "年をとったら、血圧は少し高めでいい？——「下げるとふらつく」が心配な方へ",
-      "excerpt": "「年をとったら、血圧は高めのほうが安心なんですよね？」——実は、新しいガイドラインの答えは少し違います。",
-      "subcategory": "血圧"
-    },
-    "en": {
-      "title": "Is slightly high blood pressure fine as you get older? — For those worried that lowering it will make them unsteady",
-      "excerpt": "\"Isn't it safer for older people to keep their blood pressure a bit high?\" The new guideline actually gives a slightly different answer.",
-      "subcategory": "Blood pressure"
-    }
-  },
-  {
-    "slug": "ketsuatsu-130-asa",
-    "date": "2026.12.19",
-    "ja": {
-      "title": "痛くもかゆくもないから、血圧はまだ大丈夫？——40代・50代からの「130」と「朝の1回」",
-      "excerpt": "職場の血圧計で「ちょっと高いかも」。そのまま忘れてしまっていませんか？",
-      "subcategory": "血圧"
-    },
-    "en": {
-      "title": "No pain, no problem? Blood pressure in your 40s and 50s — starting with \"130\" and \"one morning reading\"",
-      "excerpt": "The blood pressure monitor at work said \"a bit high\" — and then you forgot about it?",
-      "subcategory": "Blood pressure"
-    }
-  },
-  {
-    "slug": "ai-shirabete-jushin",
-    "date": "2026.12.20",
-    "ja": {
-      "title": "「AIに聞いてきたんですが…」大歓迎です——血圧やお薬をAIで調べたあとに、診察室でしてほしいこと",
-      "excerpt": "AIの答えと医師の説明が違ったとき、どちらを信じればいいのでしょう。",
-      "subcategory": "血圧"
-    },
-    "en": {
-      "title": "\"I asked an AI before coming...\" — Welcome! What to do in the exam room after looking up your blood pressure or medicine with AI",
-      "excerpt": "When the AI's answer and your doctor's explanation differ, which should you trust?",
-      "subcategory": "Blood pressure"
-    }
-  },
-  {
-    "slug": "kouatsu-kusuri-fueru",
-    "date": "2026.12.21",
-    "ja": {
-      "title": "薬を飲んでいるのに、血圧が目標に届かないのはなぜ？——薬が増えるのは「悪化」ではありません",
-      "excerpt": "「薬が増える＝悪くなっている」。そう思って、ひそかに落ちこんでいませんか？",
-      "subcategory": "血圧"
-    },
-    "en": {
-      "title": "Why isn't my blood pressure reaching the target even with medicine? — More medicine doesn't mean you're getting worse",
-      "excerpt": "\"More medicine means I'm getting worse.\" Is that thought quietly getting you down?",
-      "subcategory": "Blood pressure"
-    }
-  },
-  {
-    "slug": "ketsuatsu-tashizan-kintore",
-    "date": "2026.12.22",
-    "ja": {
-      "title": "減塩ばかりで、食べる楽しみがなくなった？——血圧のための「足し算」の習慣と、おうちでできる筋トレ",
-      "excerpt": "「あれもダメ、これもダメ」に疲れたら、今日は「足すこと」から考えてみませんか。",
-      "subcategory": "血圧"
-    },
-    "en": {
-      "title": "Has cutting salt taken the joy out of eating? — \"Adding\" habits for blood pressure, and strength training at home",
-      "excerpt": "Tired of \"don't eat this, don't eat that\"? Today, let's start by thinking about what to add.",
-      "subcategory": "Blood pressure"
-    }
-  },
-  {
-    "slug": "katei-ketsuatsu-issho-ni",
-    "date": "2026.12.23",
-    "ja": {
-      "title": "「病院では緊張するだけ。家では低い日もあるから大丈夫」？——家の血圧を味方にして、治療を「一緒に決める」",
-      "excerpt": "高い日は「たまたま」、低い日は「やっぱり大丈夫」。その見方、少しもったいないかもしれません。",
-      "subcategory": "血圧"
-    },
-    "en": {
-      "title": "\"I'm just nervous at the clinic — it's sometimes low at home, so I'm fine\"? Making home blood pressure your ally, and deciding treatment together",
-      "excerpt": "High days are \"just a fluke,\" low days prove \"I'm fine.\" That way of looking at it may be a bit of a waste.",
-      "subcategory": "Blood pressure"
-    }
-  },
-  {
-    "slug": "ketsuatsu-kosodate-sedai",
-    "date": "2026.12.24",
-    "ja": {
-      "title": "血圧の話は、シニア世代だけのもの？——子育て世代こそ「気づいた今」がチャンスです",
-      "excerpt": "整形外科や婦人科で、思いがけず「血圧が高いですね」と言われたことはありませんか？",
-      "subcategory": "血圧"
-    },
-    "en": {
-      "title": "Is blood pressure only a concern for seniors? — For parents raising kids, \"now that you've noticed\" is your chance",
-      "excerpt": "Have you ever been told \"your blood pressure is high\" unexpectedly, at an orthopedic or gynecology visit?",
-      "subcategory": "Blood pressure"
-    }
-  },
-  {
-    "slug": "hanamizu-tankiri",
-    "date": "2026.12.25",
-    "ja": {
-      "title": "鼻水なのに「たんを切る薬」？——止めるより、治して出し切るための薬です",
-      "excerpt": "薬局で「たんを切るお薬です」。でも、出ているのは鼻水なんです。",
-      "subcategory": "肺・呼吸器・アレルギー"
-    },
-    "en": {
-      "title": "A \"phlegm medicine\" for a runny nose? — It's for healing and clearing, not just stopping",
-      "excerpt": "\"This one loosens phlegm,\" says the pharmacist. But it's your nose that's running.",
-      "subcategory": "Lungs, breathing and allergies"
-    }
-  },
-  {
     "slug": "rinyushoku-allergy-yobou",
-    "date": "2026.12.26",
+    "date": "2026.12.16",
     "ja": {
       "title": "卵は1歳まで待ったほうがいい？——子どものアレルギー、「遅らせて守る」から「食べて守る」へ",
       "excerpt": "「卵は、アレルギーが怖いから遅めに」。上の子のときに、そう教わった方も多いと思います。",
@@ -24192,7 +24258,7 @@ export const generatedUpcoming: UpcomingPost[] = [
   },
   {
     "slug": "hada-are-shokumotsu-allergy",
-    "date": "2026.12.27",
+    "date": "2026.12.17",
     "ja": {
       "title": "食物アレルギーの入り口は「口」より「肌」だった？——離乳食の前に、まず肌をつるつるに",
       "excerpt": "食べてもいない食べ物に、なぜアレルギーが出るのでしょう。答えは、赤ちゃんの肌にありました。",
@@ -24206,7 +24272,7 @@ export const generatedUpcoming: UpcomingPost[] = [
   },
   {
     "slug": "ige-yousei-taberu",
-    "date": "2026.12.28",
+    "date": "2026.12.18",
     "ja": {
       "title": "アレルギーの血液検査で「陽性」、もう食べさせてはいけない？——検査の数字より大切なこと",
       "excerpt": "毎日おいしく食べていた小麦。検査の結果を見たとたん、食べさせるのが怖くなっていませんか。",
@@ -24220,7 +24286,7 @@ export const generatedUpcoming: UpcomingPost[] = [
   },
   {
     "slug": "steroid-nurikata",
-    "date": "2026.12.29",
+    "date": "2026.12.19",
     "ja": {
       "title": "ステロイドの塗り薬、「薄く・少しだけ・すぐやめる」になっていませんか？——きれいに見える肌の「隠れ炎症」",
       "excerpt": "赤みが引いたから、塗るのをやめた。数日後、また同じ所が赤くなる。そのくり返しには理由があります。",
@@ -24234,7 +24300,7 @@ export const generatedUpcoming: UpcomingPost[] = [
   },
   {
     "slug": "nyuji-shisshin-souki",
-    "date": "2026.12.30",
+    "date": "2026.12.20",
     "ja": {
       "title": "「ただの乳児湿しんだから、様子を見よう」の落とし穴——かゆい湿しんは、早めの治療が近道です",
       "excerpt": "赤ちゃんの顔のぶつぶつ。「そのうち治るよ」と言われて、もう2か月。本当に待っていて大丈夫でしょうか。",
@@ -24248,7 +24314,7 @@ export const generatedUpcoming: UpcomingPost[] = [
   },
   {
     "slug": "jokyo-goal",
-    "date": "2026.12.31",
+    "date": "2026.12.21",
     "ja": {
       "title": "食物アレルギーのゴールは「完全に食べない」ではありません——「食べられる量」を見つけて、少しずつ",
       "excerpt": "「小学校に上がるまでは、卵は一切だめ」。そう決めて、何年もがんばってきたご家族へ。",
@@ -24262,7 +24328,7 @@ export const generatedUpcoming: UpcomingPost[] = [
   },
   {
     "slug": "kafun-kuchi-igaiga",
-    "date": "2027.01.01",
+    "date": "2026.12.22",
     "ja": {
       "title": "リンゴやモモ、豆乳で口がイガイガ。花粉症の子に増えている、食べ物と花粉の「そっくりさん」問題",
       "excerpt": "ずっと好きだったリンゴを食べたら、「口の中がかゆい」。急に重いアレルギーになったのでしょうか。",
@@ -24276,7 +24342,7 @@ export const generatedUpcoming: UpcomingPost[] = [
   },
   {
     "slug": "kodomo-zensoku-hai",
-    "date": "2027.01.02",
+    "date": "2026.12.23",
     "ja": {
       "title": "子どものぜんそく、発作がなくなったら「卒業」？——本当のゴールは、肺がしっかり育つこと",
       "excerpt": "もう1年、発作は出ていません。吸入をやめて、通院も卒業していいですよね？",
@@ -24290,7 +24356,7 @@ export const generatedUpcoming: UpcomingPost[] = [
   },
   {
     "slug": "tamago-kanetsu",
-    "date": "2027.01.03",
+    "date": "2026.12.24",
     "ja": {
       "title": "卵アレルギーでも、固ゆで卵やクッキーなら食べられることがある？——生と加熱で変わる「原因のたんぱく質」",
       "excerpt": "卵アレルギーと言われた日から、卵の入った物は全部だめ。でも、本当に「全部」でしょうか。",
@@ -24304,7 +24370,7 @@ export const generatedUpcoming: UpcomingPost[] = [
   },
   {
     "slug": "allergy-chiryo-shinka",
-    "date": "2027.01.04",
+    "date": "2026.12.25",
     "ja": {
       "title": "重いぜんそくやアトピーも「体質だから」とあきらめないで——子どものアレルギー治療は、ここまで変わりました",
       "excerpt": "「この子の体質だから、一生付き合うしかない」。そう思ってきたご家族に、知ってほしい変化があります。",
@@ -24314,6 +24380,146 @@ export const generatedUpcoming: UpcomingPost[] = [
       "title": "Severe asthma or eczema? Don't give up because \"it's just their constitution\" — how far children's allergy care has come",
       "excerpt": "\"It's just how my child is. We'll live with it forever.\" If you've thought that, here's what has changed.",
       "subcategory": "Children's health"
+    }
+  },
+  {
+    "slug": "benpi-nannichi-kiken",
+    "date": "2026.12.26",
+    "ja": {
+      "title": "便が何日出なかったら危ない？——日数よりも大切な、腸閉塞のサイン",
+      "excerpt": "「もう4日も出ていない」。その不安、日数だけで決めなくて大丈夫です。",
+      "subcategory": "胃腸・消化器"
+    },
+    "en": {
+      "title": "How many days without a bowel movement is dangerous? The signs of bowel obstruction matter more than the count",
+      "excerpt": "\"It's been four days.\" You don't need to judge the danger by the number of days alone.",
+      "subcategory": "Stomach & digestion"
+    }
+  },
+  {
+    "slug": "tannouen-gimon",
+    "date": "2026.12.27",
+    "ja": {
+      "title": "胆のう炎は自然に治る？ 手術しないとだめ？——よく調べられている7つの疑問に、医師が答えます",
+      "excerpt": "痛みが引いたから、もう大丈夫。実はそこが、胆のう炎でいちばん多い勘違いです。",
+      "subcategory": "胃腸・消化器"
+    },
+    "en": {
+      "title": "Does cholecystitis heal on its own? Do I need surgery? A doctor answers 7 common questions",
+      "excerpt": "\"The pain is gone, so I'm fine.\" That's actually the most common misunderstanding about cholecystitis.",
+      "subcategory": "Stomach & digestion"
+    }
+  },
+  {
+    "slug": "koureisha-ketsuatsu-mokuhyou",
+    "date": "2026.12.28",
+    "ja": {
+      "title": "年をとったら、血圧は少し高めでいい？——「下げるとふらつく」が心配な方へ",
+      "excerpt": "「年をとったら、血圧は高めのほうが安心なんですよね？」——実は、新しいガイドラインの答えは少し違います。",
+      "subcategory": "血圧"
+    },
+    "en": {
+      "title": "Is slightly high blood pressure fine as you get older? — For those worried that lowering it will make them unsteady",
+      "excerpt": "\"Isn't it safer for older people to keep their blood pressure a bit high?\" The new guideline actually gives a slightly different answer.",
+      "subcategory": "Blood pressure"
+    }
+  },
+  {
+    "slug": "ketsuatsu-130-asa",
+    "date": "2026.12.29",
+    "ja": {
+      "title": "痛くもかゆくもないから、血圧はまだ大丈夫？——40代・50代からの「130」と「朝の1回」",
+      "excerpt": "職場の血圧計で「ちょっと高いかも」。そのまま忘れてしまっていませんか？",
+      "subcategory": "血圧"
+    },
+    "en": {
+      "title": "No pain, no problem? Blood pressure in your 40s and 50s — starting with \"130\" and \"one morning reading\"",
+      "excerpt": "The blood pressure monitor at work said \"a bit high\" — and then you forgot about it?",
+      "subcategory": "Blood pressure"
+    }
+  },
+  {
+    "slug": "ai-shirabete-jushin",
+    "date": "2026.12.30",
+    "ja": {
+      "title": "「AIに聞いてきたんですが…」大歓迎です——血圧やお薬をAIで調べたあとに、診察室でしてほしいこと",
+      "excerpt": "AIの答えと医師の説明が違ったとき、どちらを信じればいいのでしょう。",
+      "subcategory": "血圧"
+    },
+    "en": {
+      "title": "\"I asked an AI before coming...\" — Welcome! What to do in the exam room after looking up your blood pressure or medicine with AI",
+      "excerpt": "When the AI's answer and your doctor's explanation differ, which should you trust?",
+      "subcategory": "Blood pressure"
+    }
+  },
+  {
+    "slug": "kouatsu-kusuri-fueru",
+    "date": "2026.12.31",
+    "ja": {
+      "title": "薬を飲んでいるのに、血圧が目標に届かないのはなぜ？——薬が増えるのは「悪化」ではありません",
+      "excerpt": "「薬が増える＝悪くなっている」。そう思って、ひそかに落ちこんでいませんか？",
+      "subcategory": "血圧"
+    },
+    "en": {
+      "title": "Why isn't my blood pressure reaching the target even with medicine? — More medicine doesn't mean you're getting worse",
+      "excerpt": "\"More medicine means I'm getting worse.\" Is that thought quietly getting you down?",
+      "subcategory": "Blood pressure"
+    }
+  },
+  {
+    "slug": "ketsuatsu-tashizan-kintore",
+    "date": "2027.01.01",
+    "ja": {
+      "title": "減塩ばかりで、食べる楽しみがなくなった？——血圧のための「足し算」の習慣と、おうちでできる筋トレ",
+      "excerpt": "「あれもダメ、これもダメ」に疲れたら、今日は「足すこと」から考えてみませんか。",
+      "subcategory": "血圧"
+    },
+    "en": {
+      "title": "Has cutting salt taken the joy out of eating? — \"Adding\" habits for blood pressure, and strength training at home",
+      "excerpt": "Tired of \"don't eat this, don't eat that\"? Today, let's start by thinking about what to add.",
+      "subcategory": "Blood pressure"
+    }
+  },
+  {
+    "slug": "katei-ketsuatsu-issho-ni",
+    "date": "2027.01.02",
+    "ja": {
+      "title": "「病院では緊張するだけ。家では低い日もあるから大丈夫」？——家の血圧を味方にして、治療を「一緒に決める」",
+      "excerpt": "高い日は「たまたま」、低い日は「やっぱり大丈夫」。その見方、少しもったいないかもしれません。",
+      "subcategory": "血圧"
+    },
+    "en": {
+      "title": "\"I'm just nervous at the clinic — it's sometimes low at home, so I'm fine\"? Making home blood pressure your ally, and deciding treatment together",
+      "excerpt": "High days are \"just a fluke,\" low days prove \"I'm fine.\" That way of looking at it may be a bit of a waste.",
+      "subcategory": "Blood pressure"
+    }
+  },
+  {
+    "slug": "ketsuatsu-kosodate-sedai",
+    "date": "2027.01.03",
+    "ja": {
+      "title": "血圧の話は、シニア世代だけのもの？——子育て世代こそ「気づいた今」がチャンスです",
+      "excerpt": "整形外科や婦人科で、思いがけず「血圧が高いですね」と言われたことはありませんか？",
+      "subcategory": "血圧"
+    },
+    "en": {
+      "title": "Is blood pressure only a concern for seniors? — For parents raising kids, \"now that you've noticed\" is your chance",
+      "excerpt": "Have you ever been told \"your blood pressure is high\" unexpectedly, at an orthopedic or gynecology visit?",
+      "subcategory": "Blood pressure"
+    }
+  },
+  {
+    "slug": "hanamizu-tankiri",
+    "date": "2027.01.04",
+    "ja": {
+      "title": "鼻水なのに「たんを切る薬」？——止めるより、治して出し切るための薬です",
+      "excerpt": "薬局で「たんを切るお薬です」。でも、出ているのは鼻水なんです。",
+      "subcategory": "肺・呼吸器・アレルギー"
+    },
+    "en": {
+      "title": "A \"phlegm medicine\" for a runny nose? — It's for healing and clearing, not just stopping",
+      "excerpt": "\"This one loosens phlegm,\" says the pharmacist. But it's your nose that's running.",
+      "subcategory": "Lungs, breathing and allergies"
     }
   },
   {

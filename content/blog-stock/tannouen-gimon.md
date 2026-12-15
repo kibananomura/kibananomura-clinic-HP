@@ -1,5 +1,5 @@
 ---
-date: 2026.12.17
+date: 2026.12.27
 cover: /blog/tannouen-gimon.jpg
 category_ja: 健康・予防の話
 category_en: Health and prevention
