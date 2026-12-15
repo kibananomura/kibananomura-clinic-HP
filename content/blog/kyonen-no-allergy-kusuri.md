@@ -24,7 +24,7 @@ sources:
 
 ただ、診察室では「ちゃんと薬を飲んでいるのに、今年はなぜか効かないんです」というお話をよくお聞きします。その多くは、薬そのものが悪いのではなく、**いまの症状と「効く相手（ターゲット）」が違う薬を選んでいたり、組み合わせが合っていなかったりする**ことが原因です。
 
-先にお答えすると、**抗アレルギー薬は「どれを飲んでも同じ」ではありません。いまの症状に合った薬を選べば、驚くほど楽に過ごせます。**この記事では、抗アレルギー薬の種類と組み合わせの考え方、そして残った薬を自己判断で飲むときの落とし穴をお話しします。
+先にお答えすると、**抗アレルギー薬は「どれを飲んでも同じ」ではありません。いまの症状に合った薬を選ぶと、症状が軽くなることが多いです。**この記事では、抗アレルギー薬の種類と組み合わせの考え方、そして残った薬を自己判断で飲むときの落とし穴をお話しします。
 
 ## 抗アレルギー薬は、大きく分けて「2つのタイプ」があります
 
@@ -93,7 +93,7 @@ sources:
 
 去年の薬は、**去年のあなたの体と症状**に合わせて選ばれたものです。その後に始めたお薬との飲み合わせ、新しく見つかった病気、妊娠・授乳などで、同じ薬が合わなくなっていることがあります。また、**ご家族に処方された薬**は、年齢や体重に合わせて量が決められているため、ほかの方が飲むのは避けてください。
 
-## 「今年のアレルギー」は「今年の診察」で治すのが一番の近道
+## 「今年のアレルギー」は「今年の診察」で薬を見直す
 
 花粉の飛ぶ量は年によって大きく違い、その年の体調によっても症状の出方は変わります。**去年はくしゃみ・鼻水がメインだったのに、今年は鼻づまりがつらい**——ということも珍しくありません。
 
@@ -111,7 +111,7 @@ sources:
 
 ## 所長からのメッセージ
 
-抗アレルギー薬は、いまの症状にピタリと合えば、**驚くほど快適に過ごせる**お薬です。せっかく毎日飲んでいるのに効果が出なかったり、お体に負担がかかったりするのは、本当にもったいないことです。
+抗アレルギー薬は、いまの症状にピタリと合えば、**毎日を過ごしやすくしてくれる**お薬です。せっかく毎日飲んでいるのに効果が出なかったり、お体に負担がかかったりするのは、本当にもったいないことです。
 
 「今年の症状に効いていない気がする」「手元の薬をどう飲めばいいかわからない」——そんなときは、どうぞ気軽に、かかりつけ医などにご相談ください（開所後は当診療所へ）。あなたの「いまの症状」に合わせて、一緒にお薬を選びましょう。
 
@@ -123,7 +123,7 @@ With busy days, making time to see a doctor isn't easy. Wanting to get by with w
 
 But in the clinic, we often hear, “I'm taking my medicine properly, but this year it just doesn't seem to work.” In many cases, the medicine itself isn't the problem. **The medicine is aimed at a different target from the symptoms you have now, or the combination doesn't fit.**
 
-Here's the short answer: **allergy medicines are not all the same. When the medicine matches your current symptoms, you can feel remarkably better.** In this article, we explain the main types of allergy medicine, how they're combined, and the pitfalls of taking leftover medicine on your own judgment.
+Here's the short answer: **allergy medicines are not all the same. When the medicine matches your current symptoms, your symptoms often ease.** In this article, we explain the main types of allergy medicine, how they're combined, and the pitfalls of taking leftover medicine on your own judgment.
 
 ## Allergy medicines come in two main types
 
@@ -192,7 +192,7 @@ Some antihistamines **cause drowsiness, and you should avoid driving on days you
 
 Last year's medicine was chosen for **last year's you and last year's symptoms**. Interactions with medicines you've started since then, newly diagnosed conditions, pregnancy or breastfeeding can all make the same medicine unsuitable. Also, **medicine prescribed for a family member** is dosed for their age and weight, so please don't share it.
 
-## This year's allergy is best treated with this year's check-up
+## Review this year's allergy medicine at this year's check-up
 
 Pollen levels vary greatly from year to year, and your symptoms can change with your health that year. It's not unusual for **sneezing and a runny nose to be the main problem one year, and a blocked nose the next.**
 
@@ -210,6 +210,6 @@ When you visit, please bring **any leftover medicine and your medication record 
 
 ## A message from the director
 
-When an allergy medicine matches your current symptoms, it can make you **feel remarkably comfortable**. It's a real shame to take medicine every day and not feel the benefit, or to put unnecessary strain on your body.
+When an allergy medicine matches your current symptoms, it can **make your days easier**. It's a real shame to take medicine every day and not feel the benefit, or to put unnecessary strain on your body.
 
 If you feel “my medicine isn't working this year,” or you're unsure how to take what you have at home, please feel free to talk with your family doctor (or with us, once we open). Let's choose the right medicine for your symptoms right now, together.

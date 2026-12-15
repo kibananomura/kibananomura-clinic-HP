@@ -28,7 +28,7 @@ related: [kara-no-michi-2, iryou-wo-wasurete-kuraseru, kibana-no-namae]
 
 千葉で生まれ育った私にとって、ここ木花は、妻を育ててくれた大切な土地です。医師不足が指摘されるこの地域だからこそ、自分が支える側になりたいと思いました。自衛隊の医官として、立場も背景も様々な方を数多く診てきた経験は、初対面の方や急な受診にも、落ち着いて向き合う力になっています。旅先での体調不良も、いつものかかりつけの方も、同じように温かくお迎えしたいと思っています。
 
-「専門医」の看板は一枚、手放しました。それでも、木花の皆さんにとって一番近くで頼れる「かかりつけ医」であり続けることを、ここでお約束します。
+「専門医」の看板は一枚、手放しました。それでも、木花の皆さんにとって、身近で頼っていただける「かかりつけ医」でありたいと思います。
 
 ## en
 
@@ -46,4 +46,4 @@ The importance of treating stomach cancer itself hasn't faded for me at all. But
 
 Having grown up in Chiba, Kibana is precious to me as the place that raised my wife. In a region known for its shortage of doctors, I wanted to be someone who helps carry that weight. My years as a medical officer in the Self-Defense Forces, treating people from every kind of background and circumstance, gave me the ability to stay calm and get my bearings quickly — even with first-time patients or sudden visits. Whether it's sudden trouble on a trip or a familiar face from down the street, I want to welcome you just the same.
 
-I set down one title: specialist. But I promise you this — I'll remain the family doctor you can count on, closest to home, here in Kibana.
+I set down one title: specialist. But I hope to be a family doctor you can count on, close to home, here in Kibana.

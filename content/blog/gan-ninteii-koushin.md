@@ -28,7 +28,7 @@ related: [hikari-onnetsu-kenkyu, i-gekai-kara-kakaritsukei, kara-no-michi-2]
 
 肩書は更新しませんでしたが、何千人もの患者さんのお腹を、そして全身を診てきた経験そのものは、消えてなくなるものではありません。日々の内視鏡検査で、ちょっとした粘膜の変化を見逃さない目。腹痛の裏に隠れた病変を疑う勘。それらは今も、私の診療の中でそのまま生きています。
 
-「がんの専門医」という看板はありません。それでも、皆さんの日常のお腹の不安を、誰よりも丁寧に、正確に受け止める「身近で頼れる医師」であり続けると、ここでお約束します。
+「がんの専門医」という看板はありません。それでも、皆さんの日常のお腹の不安を、丁寧に受け止める「身近で頼れる医師」でありたいと考えています。
 
 ## en
 
@@ -46,4 +46,4 @@ To safely continue outpatient chemotherapy at a clinic, you need infrastructure 
 
 I didn't renew the title, but the experience of examining thousands of patients' abdomens — and their whole bodies — doesn't simply vanish. The eye that catches a subtle change in the mucosa during a routine endoscopy. The instinct to suspect something hidden behind abdominal pain. Both are still very much alive in how I practice today.
 
-I no longer carry the title of cancer specialist. But I promise you this: I'll remain the doctor close to home who takes your everyday worries about your health seriously, with care and precision, just the same.
+I no longer carry the title of cancer specialist. But I hope to remain the doctor close to home who takes your everyday worries about your health seriously and with care.

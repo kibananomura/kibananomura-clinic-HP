@@ -402,7 +402,7 @@ const ja: SiteDict = {
     guide: [
       {
         title: "保険診療",
-        body: "内科・外科に対応予定（内科ではアレルギー・小児の一次対応も行う予定）。CT・胃カメラ・エコー・外科小手術に診療所内で対応できる体制を整備予定です。",
+        body: "内科・外科・小児科に対応予定。CT・胃カメラ・エコー・外科小手術に診療所内で対応できる体制を整備予定です。",
       },
       {
         title: "自費診療",
@@ -435,7 +435,7 @@ const ja: SiteDict = {
       },
       {
         title: "バリュー（日々の行動指針）",
-        body: "「病んでいること」を忘れられる毎日に寄り添う（安心と共感）\n持病や年齢による体の変化があっても、上手にコントロールして日常生活を邪魔させない。仕事、子育て、趣味に夢中になれる「心地よい当たり前」を支えます。\n\n根本から見つめ、自立した健康を育てる（内科・自立支援）\n検査数値を薬だけで抑え込むのではなく、食事・運動・日々の過ごし方に二人三脚で向き合います。必要に応じてお薬の見直しも一緒に考え、患者さん自身の力で元気を保てるよう伴走します。\n\n手術が必要かどうかも見極め、一人ひとりに合った回復の道筋を示す（外科・総合診療）\nケガや長引く関節痛に対し、ていねいに診察し、手術が必要な状態（適応）かどうかを見極めます。連携病院への迅速な橋渡しから、手術をしない治療（保存療法）まで、一人ひとりに合った、日常生活へ戻るための方法を一緒に考えます。\n\n家族の未来を見据え、健やかな土台を育む（小児科・予防）\n子どもの頃からの丈夫な体づくりと適切なケアを通じて、将来にわたって健やかに育っていけるよう支えます。",
+        body: "「病んでいること」を忘れられる毎日に寄り添う（安心と共感）\n持病や年齢による体の変化があっても、上手にコントロールして日常生活を邪魔させない。仕事、子育て、趣味に夢中になれる「心地よい当たり前」を支えます。\n\n根本から見つめ、自立した健康を育てる（内科・自立支援）\n検査数値を薬だけで抑え込むのではなく、食事・運動・日々の過ごし方に二人三脚で向き合います。必要に応じてお薬の見直しも一緒に考え、患者さん自身の力で元気を保てるよう伴走します。\n\n手術が必要かどうかも見極め、一人ひとりに合った回復の道筋を示す（外科）\nケガや長引く関節痛に対し、ていねいに診察し、手術が必要な状態（適応）かどうかを見極めます。連携病院への迅速な橋渡しから、手術をしない治療（保存療法）まで、一人ひとりに合った、日常生活へ戻るための方法を一緒に考えます。\n\n家族の未来を見据え、健やかな土台を育む（小児科・予防）\n子どもの頃からの丈夫な体づくりと適切なケアを通じて、将来にわたって健やかに育っていけるよう支えます。",
       },
     ],
     visionQuote: "病気や痛みを忘れて暮らせる日常と、薬や通院に頼りすぎない健やかさを届ける。",
@@ -640,7 +640,7 @@ const ja: SiteDict = {
           { label: "お子さんの鼻水・鼻づまり", href: "/symptoms/child-runny-nose" },
           { label: "お子さんの嘔吐・下痢が心配", href: "/symptoms/child-vomiting-diarrhea" },
         ],
-        note: "所長は消化器外科・内科を専門としていますが、近くに小児科が少ない地域だからこそ、お子さんの急なかぜ・発熱・胃腸炎や予防接種など、身近な病気の最初の窓口として、ていねいに診療します。より専門的な検査や治療が必要なときは、近隣の小児科専門医や病院へ速やかにご紹介します。",
+        note: "所長の専門は消化器外科ですが、近くに小児科が少ない地域だからこそ、お子さんの急なかぜ・発熱・胃腸炎や予防接種など、身近な病気の最初の窓口として、ていねいに診療します。より専門的な検査や治療が必要なときは、近隣の小児科専門医や病院へ速やかにご紹介します。",
         wide: false,
       },
       {
@@ -654,14 +654,14 @@ const ja: SiteDict = {
           { label: "海外渡航のためのワクチン" },
           { label: "その他 各種ワクチン" },
         ],
-        note: "接種をご希望の方は、お電話やLINEでお気軽にお問い合わせください。海外渡航に伴うワクチン接種証明書の発行（外国語対応）も行っております。",
+        note: "接種をご希望の方は、お電話やLINEでお気軽にお問い合わせください。海外渡航に伴うワクチン接種証明書の発行（外国語対応）も行う予定です。",
         wide: true,
       },
     ],
     insuranceBadge: "保険診療",
     insuranceTitle: "診療所内の検査・設備",
     insuranceBody:
-      "CT・胃カメラ・エコーから外科小手術まで、必要な検査や処置を診療所内で行えます。気になる症状をその日のうちに調べられます。",
+      "CT・胃カメラ・エコーから外科小手術まで、必要な検査や処置を診療所内で行えます。気になる症状をその日のうちに調べられる場合があります。",
     insuranceTags: [
       "16列CT",
       "経鼻内視鏡（胃カメラ）",
@@ -733,7 +733,7 @@ const ja: SiteDict = {
       },
       {
         title: "診療所内の検査・設備",
-        body: "CT・胃カメラ・エコーなどを診療所内にそろえ、気になる症状をその日のうちに調べられます。",
+        body: "CT・胃カメラ・エコーなどを診療所内にそろえ、気になる症状をその日のうちに調べられる場合があります。",
         tags: ["16列CT", "胃カメラ", "エコー", "X線"],
         href: "/equipment",
         link: "検査・設備を見る →",
@@ -1073,11 +1073,11 @@ const ja: SiteDict = {
             approval: "ウリプリスタル酢酸エステル（30mg）は、日本国内では承認されていない医薬品（未承認医薬品）です。国内で承認されている同じ成分の医薬品はありません。同じ目的で国内で承認されているお薬として、レボノルゲストレル製剤（性交後72時間以内に内服、薬局でも購入可）があります。入手経路：当診療所の医師が、医薬品医療機器等法に基づく輸入確認の手続きを行い、診療に用いる目的で海外から個人輸入したものです。個人輸入の医薬品については、厚生労働省の「個人輸入において注意すべき医薬品等について」もご確認ください。ウリプリスタル酢酸エステル（30mg）は、欧州連合（欧州医薬品庁、2009年）、米国（食品医薬品局、2010年）などで緊急避妊薬として承認されています。主な副作用は頭痛・吐き気・腹痛・生理の乱れなどで、まれに発疹・顔のむくみなどのアレルギー反応が報告されています。同じ成分で子宮筋腫の治療のために長期間使う製剤では重い肝障害が報告されましたが、欧州医薬品庁は、緊急避妊のための1回の使用ではこの懸念はないと評価しています。国内で承認されていないため、重い副作用が起きた場合に、国の医薬品副作用被害救済制度の対象外となります。",
           },
           {
-            name: "にんにく注射",
+            name: "ビタミンB1注射（いわゆる「にんにく注射」）",
             price: "準備中",
             overview: "ビタミンB1等を含む注射による、一時的な疲労感の緩和を目的とした自費診療です。",
             risks: "まれにアレルギー反応、注射部位の痛み・発赤等が起こることがあります。",
-            approval: "使用する製剤は国内で承認されたビタミン剤等です。",
+            approval: "使用する製剤は国内で承認されたビタミンB1製剤等ですが、疲労感の緩和は承認された効能・効果に含まれないため、適応外使用（医師の判断による承認外の使い方）となります。適応外使用で重い副作用が起きた場合、医薬品副作用被害救済制度の対象とならないことがあります。",
           },
           {
             name: "インフルエンザ予防接種",
@@ -1180,10 +1180,10 @@ const ja: SiteDict = {
     deptDescs: [
       "生活習慣病の長期管理から急性症状・消化器の不調・アレルギー疾患まで総合的に対応します。CT・胃カメラ・エコー・FeNO測定などを診療所内で行い、その日のうちに結果をお伝えできる場合があります。",
       "外科専門医（消化器外科専門医）が担当します。傷・やけどの処置から粉瘤・脂肪腫などの日帰り小手術・巻き爪の処置まで対応。外科的な判断が必要な腹部症状にも CT・エコーを用いて対応します。",
-      "お子さんの総合診療科として、発熱・かぜ・消化器症状を中心に診察します。「この症状、受診すべきかな？」とためらう場面でも気軽にご相談いただける環境を目指しています。一部の乳幼児健診や定期接種については、かかりつけの小児科をご案内する場合があります。",
+      "お子さんの身近な最初の窓口として、発熱・かぜ・消化器症状を中心に診察します。「この症状、受診すべきかな？」とためらう場面でも気軽にご相談いただける環境を目指しています。一部の乳幼児健診や定期接種については、かかりつけの小児科をご案内する場合があります。",
       "定期的な予防接種に加え、成人向けワクチン（帯状疱疹・肺炎球菌・HPVなど）も対応します。ご希望の方はお電話・LINEでお問い合わせください。",
     ],
-    selfpayHeading: "自費診療（美容・予防・生活習慣の改善）",
+    selfpayHeading: "自費診療（予防・生活習慣の改善など）",
     selfpayIntro:
       "保険診療では対応が難しい治療・予防医療について、自費診療（公的医療保険の適用外・全額自己負担）として対応します。初回に医師が主なリスク・副作用・標準的な費用を十分にご説明したうえで治療方針を決定します。ご相談だけでもお気軽にどうぞ。料金は準備中のものが多く、確定次第こちらに掲載いたします。",
     selfpayItems: [
@@ -1243,7 +1243,7 @@ const ja: SiteDict = {
     steps: [
       { num: "01", title: "ご予約（開所後）", body: "電話・Web・LINEにてご予約いただけます（開所後に受付開始）。当日のご来所も受け付けます。**予約優先制**のため、事前予約をお勧めします。ご予約のキャンセル・変更は、**今後設定する当診療所の電話番号**におかけください（電話番号は決まり次第お知らせします）。" },
       { num: "02", title: "来所・受付", body: "受付にてマイナ保険証（または資格確認書）・お薬手帳をご提示ください。Web問診システム（スマートフォン対応）で事前に症状をご入力いただくこともできますし、ご来所時に直接ご入力いただいても構いません。__検査の有無や診察の準備状況により、お呼びする順番が受付順と前後することがあります__。あらかじめご了承ください。Web問診や予約システムなどの医療DXを活用し、待ち時間をできる限り短くできるよう努めます。" },
-      { num: "03", title: "問診・診察", body: "医師が症状をていねいにお聞きします。CTやエコーなど必要な検査はその日のうちに診療所内で行えます。胃カメラ（鼻から入れる細いカメラ）は**予約制**で、**午前中**に行います。__※前日21時以降は絶食が必要です（水・お茶は可）。__ 枠に限りがありますので、事前のWeb・お電話でのご予約をおすすめします。" },
+      { num: "03", title: "問診・診察", body: "医師が症状をていねいにお聞きします。CTやエコーなど必要な検査は、その日のうちに診療所内で行える場合があります。胃カメラ（鼻から入れる細いカメラ）は**予約制**で、**午前中**に行います。__※前日21時以降は絶食が必要です（水・お茶は可）。__ 枠に限りがありますので、事前のWeb・お電話でのご予約をおすすめします。" },
       { num: "04", title: "会計・お薬", body: "セミセルフレジで会計をスムーズに行います。お薬が処方される場合は処方箋をお渡ししますので、**院外の調剤薬局**にお持ちください。" },
     ],
     prepHeading: "持ち物チェックリスト",
@@ -1630,7 +1630,7 @@ const en: SiteDict = {
           { label: "Travel vaccines" },
           { label: "Other vaccines" },
         ],
-        note: "If you would like a vaccination, please feel free to contact us by phone or LINE. We also issue vaccination certificates for international travel, with support in foreign languages.",
+        note: "If you would like a vaccination, please feel free to contact us by phone or LINE. We also plan to issue vaccination certificates for international travel, with support in foreign languages.",
         wide: true,
       },
     ],
@@ -1709,7 +1709,7 @@ const en: SiteDict = {
       },
       {
         title: "Tests & equipment",
-        body: "With CT, gastroscopy and ultrasound in-house, worrying symptoms can be checked the same day.",
+        body: "With CT, gastroscopy and ultrasound in-house, worrying symptoms can often be checked the same day.",
         tags: ["16-row CT", "Gastroscopy", "Ultrasound", "X-ray"],
         href: "/equipment",
         link: "See tests & equipment →",
@@ -2133,10 +2133,10 @@ const en: SiteDict = {
     deptDescs: [
       "We cover everything from chronic disease management to acute symptoms, digestive issues and allergic conditions. Tests including CT, gastroscopy, ultrasound and FeNO are available in-house, and in many cases results can be shared the same day.",
       "Our board-certified surgeon (gastroenterological surgery) handles wound and burn care, day-surgery for cysts and lipomas, ingrown nail treatment and more. Abdominal symptoms requiring surgical assessment are also handled with CT and ultrasound on-site.",
-      "We serve as a general children's practice, focusing on fever, colds and digestive symptoms. We aim to be a place you feel comfortable consulting even when you're unsure whether a visit is warranted.",
+      "We serve as a familiar first point of contact for children, focusing on fever, colds and digestive symptoms. We aim to be a place you feel comfortable consulting even when you're unsure whether a visit is warranted.",
       "We offer routine vaccinations as well as adult vaccines such as shingles, pneumococcal and HPV. Please contact us by phone or LINE if you'd like a vaccination.",
     ],
-    selfpayHeading: "Self-pay care (cosmetic, preventive & lifestyle)",
+    selfpayHeading: "Self-pay care (preventive, lifestyle and more)",
     selfpayIntro:
       "For treatments and preventive medicine not covered by insurance, we offer self-pay options. All self-pay treatments are not covered by public health insurance and are paid fully out-of-pocket. On the first visit, the physician will explain the treatment plan, standard costs and main risks and side effects in full before starting treatment. You are welcome to come just for a consultation. Pricing is still being finalised and will be published here when confirmed.",
     selfpayItems: [

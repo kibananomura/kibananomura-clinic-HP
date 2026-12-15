@@ -195,7 +195,7 @@ function TodayStatus() {
         <b className="text-base leading-snug">{head}</b>
       </p>
       {tone === "on" && (
-        <p className="mt-1 pl-5 text-sm text-ink/70">待ち時間の目安 <b className="text-ink">30分ほど</b><span className="ml-1 text-xs text-ink/45">（見本・{fmt(Math.max(t - 7, open!.open))}更新）</span></p>
+        <p className="mt-1 pl-5 text-sm text-ink/70">待ち時間の目安 <b className="text-ink">—分</b><span className="ml-1 text-xs text-ink/45">（見本・{fmt(Math.max(t - 7, open!.open))}更新）</span></p>
       )}
       {slots.length > 0 && (
         <p className="mt-1 pl-5 text-xs text-ink/55">

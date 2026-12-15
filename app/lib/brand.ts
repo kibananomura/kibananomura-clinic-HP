@@ -21,6 +21,6 @@ export const BRAND = {
     copyright: "Kibana Nomura Clinic",
     alternateNames: [] as const,
     seoDescription:
-      "Kibana Nomura Clinic in Kumano, Miyazaki City (opening October 2027). Centered on internal medicine, surgery and pediatric care, with on-site CT, gastroscopy and minor surgery.",
+      "Kibana Nomura Clinic in Kumano, Miyazaki City (opening October 2027). Centered on internal medicine, surgery and pediatric care, with on-site CT, gastroscopy and minor surgery planned.",
   },
 } as const;

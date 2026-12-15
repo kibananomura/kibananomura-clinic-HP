@@ -3048,7 +3048,7 @@ export const generatedPosts: BlogPost[] = [
       "body": [
         {
           "kind": "text",
-          "text": "「検査で抗酸菌が出ていますね」。健診の再検査や、長引くせきで受診された方にそうお伝えすると、少し身構えた表情をされることがあります。「抗酸菌……酸を出す菌ですか？」「胃酸も平気な、すごく強い菌なんですか？」。これまでの診療の中で、そうした質問をいただいたことは一度や二度ではありません。"
+          "text": "「検査で抗酸菌が出ていますね」。健診の再検査や、長引くせきで受診された方にそうお伝えすると、少し身構えた表情をされることがあります。「抗酸菌……酸を出す菌ですか？」「胃酸も平気な、すごく強い菌なんですか？」。医師として外来に立つなかで、そうした質問をいただいたことは一度や二度ではありません。"
         },
         {
           "kind": "text",
@@ -4146,7 +4146,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "「同じ量を飲んでいるのに、症状が出る人と出ない人がいるのはなぜですか」と、これまでの診療の中で聞かれたことがあります。年齢や筋肉量、他のお薬との飲み合わせなど理由はいくつかありますが、近年の研究で注目されているのが**腸内細菌（お腹の中の菌の集まり）**です。"
+          "text": "「同じ量を飲んでいるのに、症状が出る人と出ない人がいるのはなぜですか」と、医師として外来に立つなかで聞かれたことがあります。年齢や筋肉量、他のお薬との飲み合わせなど理由はいくつかありますが、近年の研究で注目されているのが**腸内細菌（お腹の中の菌の集まり）**です。"
         },
         {
           "kind": "text",
@@ -4694,7 +4694,7 @@ export const generatedPosts: BlogPost[] = [
       "body": [
         {
           "kind": "text",
-          "text": "「先生、このお薬、一生付き合っていくんですか」。高血圧や糖尿病の患者さんから、これまでの診療の中でよくそう聞かれてきました。その声には、「治らないのか」という落胆と、「ずっと病気の自分でいるのか」という寂しさが、いつも少しだけ混じっているように感じます。"
+          "text": "「先生、このお薬、一生付き合っていくんですか」。高血圧や糖尿病の患者さんから、医師として外来に立つなかでよくそう聞かれてきました。その声には、「治らないのか」という落胆と、「ずっと病気の自分でいるのか」という寂しさが、いつも少しだけ混じっているように感じます。"
         },
         {
           "kind": "text",
@@ -4988,7 +4988,7 @@ export const generatedPosts: BlogPost[] = [
       "body": [
         {
           "kind": "text",
-          "text": "これまでの診療の中で、健診で「中性脂肪が高いですね」「血糖値が気になります」「血圧が高めです」とお伝えすると、患者さんの表情がさっと曇ることが何度もありました。ご本人に聞いてみると、「好きなものを全部禁止されるんじゃないか」「毎日カロリーを計算して、塩分を何グラムまでと言われるんじゃないか」と身構えていたとのことでした。そう思うと、病院に行くこと自体を後回しにしてしまう気持ちも、よく分かります。"
+          "text": "医師として外来に立つなかで、健診で「中性脂肪が高いですね」「血糖値が気になります」「血圧が高めです」とお伝えすると、患者さんの表情がさっと曇ることが何度もありました。ご本人に聞いてみると、「好きなものを全部禁止されるんじゃないか」「毎日カロリーを計算して、塩分を何グラムまでと言われるんじゃないか」と身構えていたとのことでした。そう思うと、病院に行くこと自体を後回しにしてしまう気持ちも、よく分かります。"
         },
         {
           "kind": "text",
@@ -4996,7 +4996,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "実際のところ、これまでの診療の中で「これは一切禁止」「あれも絶対にダメ」というような細かい食事制限をお伝えすることは、ほとんどありませんでした。"
+          "text": "実際のところ、医師として外来に立つなかで「これは一切禁止」「あれも絶対にダメ」というような細かい食事制限をお伝えすることは、ほとんどありませんでした。"
         },
         {
           "kind": "text",
@@ -5210,7 +5210,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "「専門医」の看板は一枚、手放しました。それでも、木花の皆さんにとって一番近くで頼れる「かかりつけ医」であり続けることを、ここでお約束します。"
+          "text": "「専門医」の看板は一枚、手放しました。それでも、木花の皆さんにとって、身近で頼っていただける「かかりつけ医」でありたいと思います。"
         }
       ]
     },
@@ -5250,7 +5250,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "I set down one title: specialist. But I promise you this — I'll remain the family doctor you can count on, closest to home, here in Kibana."
+          "text": "I set down one title: specialist. But I hope to be a family doctor you can count on, close to home, here in Kibana."
         }
       ]
     },
@@ -5325,7 +5325,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "「がんの専門医」という看板はありません。それでも、皆さんの日常のお腹の不安を、誰よりも丁寧に、正確に受け止める「身近で頼れる医師」であり続けると、ここでお約束します。"
+          "text": "「がんの専門医」という看板はありません。それでも、皆さんの日常のお腹の不安を、丁寧に受け止める「身近で頼れる医師」でありたいと考えています。"
         }
       ]
     },
@@ -5365,7 +5365,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "I no longer carry the title of cancer specialist. But I promise you this: I'll remain the doctor close to home who takes your everyday worries about your health seriously, with care and precision, just the same."
+          "text": "I no longer carry the title of cancer specialist. But I hope to remain the doctor close to home who takes your everyday worries about your health seriously and with care."
         }
       ]
     },
@@ -5524,7 +5524,7 @@ export const generatedPosts: BlogPost[] = [
       "body": [
         {
           "kind": "text",
-          "text": "「健診のオプションで腫瘍マーカーを測ったら、基準値を超えていた」。結果通知の数字を前に、夜も眠れないほど「がんなのでは」と思い詰めてしまった——これまでの診療の中で、そんなご相談を受けることがありました。数字だけを見ると、どうしても最悪のケースを想像してしまうお気持ちは、本当によく分かります。"
+          "text": "「健診のオプションで腫瘍マーカーを測ったら、基準値を超えていた」。結果通知の数字を前に、夜も眠れないほど「がんなのでは」と思い詰めてしまった——医師として外来に立つなかで、そんなご相談を受けることがありました。数字だけを見ると、どうしても最悪のケースを想像してしまうお気持ちは、本当によく分かります。"
         },
         {
           "kind": "text",
@@ -5927,7 +5927,7 @@ export const generatedPosts: BlogPost[] = [
       "body": [
         {
           "kind": "text",
-          "text": "これまでの診療の中で、よくこんな会話になりました。"
+          "text": "医師として外来に立つなかで、よくこんな会話になりました。"
         },
         {
           "kind": "text",
@@ -6503,7 +6503,7 @@ export const generatedPosts: BlogPost[] = [
       "body": [
         {
           "kind": "text",
-          "text": "「先生、この胃薬、ずっと飲み続けて大丈夫ですか？」これまでの診療の中で、本当によく聞かれてきた質問です。逆流性食道炎（胃酸が食道に逆流して起こる炎症）や胃潰瘍の予防のために、胃の壁にある「胃酸を作り出す出口（プロトンポンプ）」そのものにふたをして、胃酸の分泌を根本から強力に抑えるお薬（プロトンポンプ阻害薬。頭文字をとって「PPI」と呼ばれることもあります）を処方されている方は多く、症状が落ち着いた後も飲み続けている方ほど、ふとこの疑問が浮かぶのだと思います。"
+          "text": "「先生、この胃薬、ずっと飲み続けて大丈夫ですか？」医師として外来に立つなかで、本当によく聞かれてきた質問です。逆流性食道炎（胃酸が食道に逆流して起こる炎症）や胃潰瘍の予防のために、胃の壁にある「胃酸を作り出す出口（プロトンポンプ）」そのものにふたをして、胃酸の分泌を根本から強力に抑えるお薬（プロトンポンプ阻害薬。頭文字をとって「PPI」と呼ばれることもあります）を処方されている方は多く、症状が落ち着いた後も飲み続けている方ほど、ふとこの疑問が浮かぶのだと思います。"
         },
         {
           "kind": "text",
@@ -6712,7 +6712,7 @@ export const generatedPosts: BlogPost[] = [
       "body": [
         {
           "kind": "text",
-          "text": "高熱と喉の痛みで仕事も家事も手につかない。「一刻も早く楽になりたい、できれば一番効く薬がほしい」——これまでの診療の中で、そう感じて受診される方を、本当に多く見てきました。つらいときほど、強い薬にすがりたくなるお気持ちは、痛いほどよく分かります。"
+          "text": "高熱と喉の痛みで仕事も家事も手につかない。「一刻も早く楽になりたい、できれば一番効く薬がほしい」——医師として外来に立つなかで、そう感じて受診される方を、本当に多く見てきました。つらいときほど、強い薬にすがりたくなるお気持ちは、痛いほどよく分かります。"
         },
         {
           "kind": "text",
@@ -6945,7 +6945,7 @@ export const generatedPosts: BlogPost[] = [
       "body": [
         {
           "kind": "text",
-          "text": "「インフルエンザワクチン、打つべきですか？」。これまでの診療の中で、毎年この時期になると、本当によく聞かれてきた質問です。「打っても、かかる人はかかるって聞くし……」「副反応も気になる」「絶対に安全で、絶対に効くって言ってもらえるなら打つんですけど」。そうやって迷いながら、結局決めきれないまま今年も時期だけが過ぎていく——そんなお気持ち、とてもよく分かります。"
+          "text": "「インフルエンザワクチン、打つべきですか？」。医師として外来に立つなかで、毎年この時期になると、本当によく聞かれてきた質問です。「打っても、かかる人はかかるって聞くし……」「副反応も気になる」「絶対に安全で、絶対に効くって言ってもらえるなら打つんですけど」。そうやって迷いながら、結局決めきれないまま今年も時期だけが過ぎていく——そんなお気持ち、とてもよく分かります。"
         },
         {
           "kind": "text",
@@ -7435,7 +7435,7 @@ export const generatedPosts: BlogPost[] = [
       "body": [
         {
           "kind": "text",
-          "text": "「注射じゃなくて、鼻にスプレーするワクチンがあるって聞いたんですが……うちの子にも使えますか？」。これまでの診療の中で、この時期になるとそうご質問いただくことが増えてきました。2024年から日本でも使えるようになった、鼻から接種するインフルエンザワクチン「フルミスト」のことですね。注射が苦手なお子さんや、毎年泣いて嫌がるお子さんを連れて行く保護者の方にとって、本当に心強い選択肢だと思います。"
+          "text": "「注射じゃなくて、鼻にスプレーするワクチンがあるって聞いたんですが……うちの子にも使えますか？」。医師として外来に立つなかで、この時期になるとそうご質問いただくことが増えてきました。2024年から日本でも使えるようになった、鼻から接種するインフルエンザワクチン「フルミスト」のことですね。注射が苦手なお子さんや、毎年泣いて嫌がるお子さんを連れて行く保護者の方にとって、本当に心強い選択肢だと思います。"
         },
         {
           "kind": "text",
@@ -10237,7 +10237,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "先にお答えすると、**抗アレルギー薬は「どれを飲んでも同じ」ではありません。いまの症状に合った薬を選べば、驚くほど楽に過ごせます。**この記事では、抗アレルギー薬の種類と組み合わせの考え方、そして残った薬を自己判断で飲むときの落とし穴をお話しします。"
+          "text": "先にお答えすると、**抗アレルギー薬は「どれを飲んでも同じ」ではありません。いまの症状に合った薬を選ぶと、症状が軽くなることが多いです。**この記事では、抗アレルギー薬の種類と組み合わせの考え方、そして残った薬を自己判断で飲むときの落とし穴をお話しします。"
         },
         {
           "kind": "text",
@@ -10369,7 +10369,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "## 「今年のアレルギー」は「今年の診察」で治すのが一番の近道"
+          "text": "## 「今年のアレルギー」は「今年の診察」で薬を見直す"
         },
         {
           "kind": "text",
@@ -10401,7 +10401,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "抗アレルギー薬は、いまの症状にピタリと合えば、**驚くほど快適に過ごせる**お薬です。せっかく毎日飲んでいるのに効果が出なかったり、お体に負担がかかったりするのは、本当にもったいないことです。"
+          "text": "抗アレルギー薬は、いまの症状にピタリと合えば、**毎日を過ごしやすくしてくれる**お薬です。せっかく毎日飲んでいるのに効果が出なかったり、お体に負担がかかったりするのは、本当にもったいないことです。"
         },
         {
           "kind": "text",
@@ -10430,7 +10430,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "Here's the short answer: **allergy medicines are not all the same. When the medicine matches your current symptoms, you can feel remarkably better.** In this article, we explain the main types of allergy medicine, how they're combined, and the pitfalls of taking leftover medicine on your own judgment."
+          "text": "Here's the short answer: **allergy medicines are not all the same. When the medicine matches your current symptoms, your symptoms often ease.** In this article, we explain the main types of allergy medicine, how they're combined, and the pitfalls of taking leftover medicine on your own judgment."
         },
         {
           "kind": "text",
@@ -10562,7 +10562,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "## This year's allergy is best treated with this year's check-up"
+          "text": "## Review this year's allergy medicine at this year's check-up"
         },
         {
           "kind": "text",
@@ -10594,7 +10594,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "When an allergy medicine matches your current symptoms, it can make you **feel remarkably comfortable**. It's a real shame to take medicine every day and not feel the benefit, or to put unnecessary strain on your body."
+          "text": "When an allergy medicine matches your current symptoms, it can **make your days easier**. It's a real shame to take medicine every day and not feel the benefit, or to put unnecessary strain on your body."
         },
         {
           "kind": "text",

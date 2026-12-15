@@ -9,18 +9,18 @@ export const equipment: Equipment[] = [
     image: "/equipment/ct.jpg",
     ja: {
       name: "16列CT",
-      body: "体の断面を撮影し、頭部からおなかまで詳しく調べられる検査です。放射線を遮断する専用の検査室で安全に撮影します。装置自体は**開放的な造り**で、トンネルのように長く囲まれることがありません。狭いところが苦手・不安という方も、写真のとおり開口部が広いため、リラックスして検査を受けていただけます。撮影自体は__わずかな時間で終わります__。",
+      body: "体の断面を撮影し、頭部からおなかまで詳しく調べられる検査です。放射線を遮断する専用の検査室で安全に撮影します。装置自体は**開放的な造り**で、トンネルのように長く囲まれることがありません。狭いところが苦手・不安という方も、開口部の広い装置で検査を受けていただけます。撮影自体は__わずかな時間で終わります__。",
     },
     en: {
       name: "16-row CT",
-      body: "A scan that images cross-sections of the body, allowing detailed examination from the head to the abdomen. Imaging is performed safely in a dedicated, radiation-shielded room. The scanner itself has an **open design** and does not enclose you in a long tunnel. Even if small spaces make you anxious, the wide opening shown in the photo lets you relax during the scan. __The scan itself takes only a short time.__",
+      body: "A scan that images cross-sections of the body, allowing detailed examination from the head to the abdomen. Imaging is performed safely in a dedicated, radiation-shielded room. The scanner itself has an **open design** and does not enclose you in a long tunnel. Even if small spaces make you anxious, the wide opening of the scanner can help. __The scan itself takes only a short time.__",
     },
   },
   {
     image: "/equipment/endoscope.jpg",
     ja: {
       name: "経鼻内視鏡（胃カメラ）",
-      body: "鼻から挿入できる細いカメラで、のどや胃の中を観察します。鼻から入れるため**「オエッ」となりにくく**、会話をしながら比較的楽に受けられるのが特長です。経鼻のため__全身麻酔は不要__で、局所麻酔で痛みをコントロールしながら行います。",
+      body: "鼻から挿入できる細いカメラで、のどや胃の中を観察します。鼻から入れるため**「オエッ」となりにくく**、口から入れる胃カメラに比べて、会話をしながら受けやすいのが特長です。経鼻のため__全身麻酔は不要__で、局所麻酔で痛みをコントロールしながら行います。",
     },
     en: {
       name: "Transnasal endoscopy (gastroscopy)",
@@ -42,7 +42,7 @@ export const equipment: Equipment[] = [
     image: "/equipment/xray.jpg",
     ja: {
       name: "デジタルX線（レントゲン）",
-      body: "胸やおなか、骨などを撮影します。デジタル化により、**少ない被ばく量**で、その場ですぐに画像を確認できます。",
+      body: "胸やおなか、骨などを撮影します。デジタル化により、**フィルムを使う装置に比べて少ない被ばく量**で、その場ですぐに画像を確認できます。",
     },
     en: {
       name: "Digital X-ray",

@@ -51,7 +51,7 @@ const DIRECTOR = {
   name: "野村信介",
   honorificSuffix: "所長",
   jobTitle: "所長",
-  medicalSpecialty: ["Surgery", "Gastroenterology"],
+  medicalSpecialty: ["Surgery"],
   hasCredential: [
     { "@type": "EducationalOccupationalCredential", credentialCategory: "防衛医科大学校卒" },
     { "@type": "EducationalOccupationalCredential", credentialCategory: "医学博士" },
@@ -100,8 +100,6 @@ export default function ClinicJsonLd() {
       "Internal Medicine",
       "Pediatrics",
       "Surgery",
-      "Gastroenterology",
-      "Allergy",
     ],
     availableLanguage: ["Japanese", "English"],
     founder: DIRECTOR,
