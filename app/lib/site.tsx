@@ -1003,13 +1003,6 @@ const ja: SiteDict = {
             approval: "国内で承認されている医薬品を、保険適用外の自由診療として処方します（未承認医薬品ではありません）。",
           },
           {
-            name: "AGA治療（ミノキシジル 塗り薬）",
-            price: "8,000円（税込・30日分・初診料と再診料を含む・予定）",
-            overview: "髪の成長を促すとされる塗り薬です。当診療所で処方するのは海外製の国内未承認品です（濃度は開所までに記載）。同じ成分の男性用5%の塗り薬は国内で市販薬として承認されており、日本皮膚科学会のガイドラインで推奨度Aとされているのはこの濃度の塗り薬です。",
-            risks: "かゆみ・かぶれ・ふけなど、頭皮の症状が出ることがあります。使い始めに一時的に抜け毛が増えることがあります。",
-            approval: "国内で承認されていない医薬品です。同じ成分の市販薬（一般用医薬品）は国内で承認されています。入手経路：海外で製造された医薬品を、当診療所の医師が、医薬品医療機器等法にもとづく手続き（厚生労働省による輸入の確認）を受けたうえで、診療に使う目的で輸入します（輸入の手続きは国内の業者に依頼します。製品名・製造国・濃度は開所までにこのページに記載します）。重い副作用が起きても医薬品副作用被害救済制度の対象になりません。",
-          },
-          {
             name: "AGA治療の血液検査",
             price: "3,000円（1回・予定）",
             overview: "AGAの薬を始める前と、その後は医師が必要と判断したときに、肝臓の働きなどを確かめます。",
@@ -1079,10 +1072,11 @@ const ja: SiteDict = {
             risks: "まれにアレルギー反応、注射部位の痛み・発赤等が起こることがあります。",
             approval: "使用する製剤は国内で承認されたビタミンB1製剤等ですが、疲労感の緩和は承認された効能・効果に含まれないため、適応外使用（医師の判断による承認外の使い方）となります。適応外使用で重い副作用が起きた場合、医薬品副作用被害救済制度の対象とならないことがあります。",
           },
+          // インフルエンザの料金は、接種の時期の直前に掲載する（2026-12-16 所長指示。予定は1回3,000円・定期接種は市の定める額）
           {
             name: "インフルエンザ予防接種",
-            price: "1回3,000円",
-            overview: "インフルエンザワクチンの接種です。65歳以上の方など（定期接種の対象の方）は1,400円です。お住まいの自治体からの助成により、自己負担額が異なる場合があります。",
+            price: "準備中（接種の時期の前にご案内します）",
+            overview: "インフルエンザワクチンの接種です。料金は、接種の時期の前にこのページでご案内します。65歳以上の方など定期接種の対象の方は、宮崎市が定める自己負担額になります（当診療所が市の委託医療機関となった後）。",
             risks: "接種部位の腫れ・痛み、発熱等の一般的な副反応のほか、まれにアナフィラキシー（急に起こる、全身の強いアレルギー反応）等の重い副反応が報告されています。",
             approval: "国内で承認されているワクチンを使用します。",
           },
@@ -1190,7 +1184,7 @@ const ja: SiteDict = {
     selfpayItems: [
       {
         name: "AGA（男性型脱毛症）",
-        desc: "フィナステリド・デュタステリドの飲み薬を中心に、ご希望に応じてミノキシジルの塗り薬（国内未承認品）も扱います。性機能への影響・肝機能障害、塗り薬では頭皮のかゆみ・かぶれなどが報告されています。3か月ごとに効果と副作用を確かめます。",
+        desc: "フィナステリド・デュタステリドの飲み薬を処方します（どちらも国内承認薬）。性機能への影響・肝機能障害などが報告されています。3か月ごとに効果と副作用を確かめます。",
         slug: "aga",
       },
       {
@@ -1979,10 +1973,10 @@ const en: SiteDict = {
         items: [
           {
             name: "AGA (male pattern hair loss)",
-            price: "Coming soon",
-            overview: "Mainly oral finasteride or dutasteride. On request, we also prescribe topical minoxidil (a product not approved in Japan). We do not prescribe oral minoxidil. Results and side effects are checked every 3 months.",
-            risks: "Effects on sexual function and, rarely, liver problems; PSA readings come out lower; no blood donation during and for a period after treatment; women and children must not touch the medicine. Topical minoxidil may cause itching or rash on the scalp.",
-            approval: "Some medications are not approved in Japan. See the Japanese AGA page.",
+            price: "Finasteride ¥6,200 / dutasteride ¥10,000 (incl. tax, 30 days, consultation fees included, planned). Blood test ¥3,000 per test (planned)",
+            overview: "Oral finasteride or dutasteride (both approved in Japan). We do not prescribe topical or oral minoxidil. Results and side effects are checked every 3 months.",
+            risks: "Effects on sexual function and, rarely, liver problems; PSA readings come out lower; no blood donation during and for a period after treatment; women and children must not touch the medicine.",
+            approval: "Uses medicines approved in Japan for AGA, prescribed as self-pay care (not unapproved or off-label use).",
           },
           {
             name: "FAGA (female hair loss)",
@@ -2035,8 +2029,8 @@ const en: SiteDict = {
           },
           {
             name: "Flu shot",
-            price: "¥3,000 per dose",
-            overview: "Influenza vaccination. For people aged 65 and over and others eligible for routine vaccination, it is ¥1,400. The co-payment may differ depending on subsidies from your local municipality.",
+            price: "Coming soon (announced before the vaccination season)",
+            overview: "Influenza vaccination. The fee will be posted on this page before the vaccination season. For people eligible for routine vaccination, such as those aged 65 and over, the co-payment is set by Miyazaki City (once we are a city-contracted provider).",
             risks: "Common reactions include injection-site swelling and pain, and fever; rare but serious reactions such as anaphylaxis have been reported.",
             approval: "Uses vaccines approved in Japan.",
           },
@@ -2143,7 +2137,7 @@ const en: SiteDict = {
     selfpayItems: [
       {
         name: "AGA (male pattern hair loss)",
-        desc: "Mainly oral finasteride or dutasteride. On request, we also prescribe topical minoxidil (a product not approved in Japan); we do not prescribe oral minoxidil. Reported risks include effects on sexual function and liver, and scalp irritation with topical minoxidil. We check results and side effects every 3 months.",
+        desc: "Oral finasteride or dutasteride (both approved in Japan); we do not prescribe topical or oral minoxidil. Reported risks include effects on sexual function and liver. We check results and side effects every 3 months.",
         slug: "aga",
       },
       {
