@@ -121,6 +121,12 @@ const CAL_CLS: Record<string, string> = {
 };
 
 function Calendar() {
+  // 見本の月の第3週（15〜21日）で、今日と同じ曜日の日に枠を付ける。上の診療時間の表の「今日」とそろえる（2026-12-16 所長指摘：固定の18日〈木〉とずれていた）
+  const [mark, setMark] = useState(-1);
+  useEffect(() => {
+    const g = new Date().getDay();
+    setMark(15 + (g === 0 ? 6 : g - 1));
+  }, []);
   return (
     <div>
       <div className="flex items-baseline justify-between">
@@ -132,7 +138,7 @@ function Calendar() {
           <div key={w} className={`font-bold ${i === 5 ? "text-[#2f6fb5]" : i === 6 ? "text-[#c0392b]" : "text-ink/50"}`}>{w}</div>
         ))}
         {CAL.map((c) => (
-          <div key={c.d} className={`min-h-[42px] rounded-lg px-0.5 py-1 leading-tight ${CAL_CLS[c.k]} ${c.d === 18 ? "outline outline-2 outline-primary" : ""}`}>
+          <div key={c.d} className={`min-h-[42px] rounded-lg px-0.5 py-1 leading-tight ${CAL_CLS[c.k]} ${c.d === mark ? "outline outline-2 outline-primary" : ""}`}>
             <b className="block text-[13px]">{c.d}</b>
             <span className="block text-[9px] font-bold">{c.s}</span>
             {"e" in c && c.e && <span className="block text-[9px] font-bold">{c.e}</span>}
