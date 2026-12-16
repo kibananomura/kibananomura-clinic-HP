@@ -199,17 +199,6 @@ export const PATIENT_LINK_GROUPS: PatientLinkGroup[] = [
         },
       },
       {
-        href: "https://www.pref.miyazaki.lg.jp/yakumukansensho/kurashi/hoken/20240315162547.html",
-        ja: {
-          label: "発熱時の相談・受診（宮崎県）",
-          desc: "発熱などの症状がある場合の受診の考え方。かかりつけ医への事前連絡など。",
-        },
-        en: {
-          label: "Fever & when to seek care (Miyazaki Prefecture)",
-          desc: "Guidance on consulting your family doctor when you have a fever.",
-        },
-      },
-      {
         href: "https://www.pref.miyazaki.lg.jp/iryoseisaku/kurashi/iryo/20251222112444.html",
         ja: {
           label: "医療機能情報（宮崎県）",

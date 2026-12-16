@@ -1446,8 +1446,8 @@ export const DISEASES: DiseaseEntry[] = [
     tip: "__「虫に刺されただけ」と様子を見ているうちに、数日後に高熱や消化器症状が出て初めてマダニに刺されていたことに気づく__ケースも少なくありません。__現時点でSFTSに有効なワクチンはなく、「刺されないこと」が最大の予防策__です。__草むら・畑・山林に入る際は、長袖・長ズボンを着用し、忌避剤（DEET・イカリジン等）を活用し、屋外活動の後は体を確認する__ことを習慣にしましょう。__マダニに刺されているのを見つけた場合や、刺された後に原因不明の発熱・体調不良が出た場合__は、様子を見過ぎずに早めにご相談ください。",
     sources: [
       {
-        label: "国立健康危機管理研究機構（旧国立感染症研究所）「重症熱性血小板減少症候群（SFTS）」",
-        url: "https://www.niid.go.jp/niid/ja/diseases/sa/sfts.html",
+        label: "国立健康危機管理研究機構 感染症情報提供サイト「重症熱性血小板減少症候群（SFTS）」",
+        url: "https://id-info.jihs.go.jp/infectious-diseases/severe-fever-with-thrombocytopenia-syndrome/index.html",
       },
     ],
     lastReviewed: "2026-10-14",
