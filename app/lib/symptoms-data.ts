@@ -1353,7 +1353,7 @@ const ALL_SYMPTOMS: SymptomEntry[] = [
       ],
       risks:
         "性欲の低下・勃起しにくくなるなど性機能への影響、まれに肝機能障害が報告されています。前立腺がんの検査（PSA）の値が低く出る、服用中と中止後一定期間は献血ができない、女性・子どもは薬に触れない、などの注意があります。やめると、時間とともに治療前の状態に戻っていくとされています。ミノキシジルは、塗り薬・飲み薬とも処方しません。",
-      contactNote: "詳しい費用・リスクは、初回診察時に医師よりご説明します。ご不明な点はLINE・お電話（開所後）でお問い合わせください。",
+      contactNote: "料金は開所に向けた予定の金額で、仕入れの費用などにより開所までに変わることがあります（確定したら料金ページでお知らせします）。詳しい費用・リスクは、初回診察時に医師よりご説明します。ご不明な点はLINE・お電話（開所後）でお問い合わせください。",
     },
     en: {
       title: "Concerned about thinning hair (AGA treatment)",
@@ -1379,7 +1379,7 @@ const ALL_SYMPTOMS: SymptomEntry[] = [
         ],
         risks:
           "Effects on sexual function (lower libido, erectile difficulty) and, rarely, liver problems have been reported. PSA (prostate cancer test) readings come out lower, blood donation is not allowed while taking it and for a period after stopping, and women and children should not touch the medicine. After stopping, hair is said to gradually return to its pre-treatment state. We do not prescribe topical or oral minoxidil.",
-        contactNote: "We'll explain the detailed costs and risks at your first visit. For questions, please reach out via LINE or by phone (once we're open).",
+        contactNote: "These are planned prices and may change before we open, for example as supply costs are settled (we'll announce the confirmed prices on our Pricing page). We'll explain the detailed costs and risks at your first visit. For questions, please reach out via LINE or by phone (once we're open).",
       },
     },
   },

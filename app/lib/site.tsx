@@ -269,6 +269,8 @@ export interface SiteDict {
     eyebrow: string;
     heading: string;
     intro: string;
+    /** 開所前のお知らせ（料金が変わる可能性）。料金ページの上に枠で出す */
+    prelaunchNotice: { title: string; body: string };
     groups: {
       title: string;
       items: {
@@ -973,7 +975,11 @@ const ja: SiteDict = {
     eyebrow: "料金",
     heading: "料金のご案内",
     intro:
-      "保険診療は各種健康保険が適用されます。自費診療の料金は現時点の参考価格です。金額が最終確定し次第、こちらを更新いたします。",
+      "保険診療は各種健康保険が適用されます。自費診療の料金は、開所に向けた予定の金額です。金額が確定し次第、こちらを更新いたします。",
+    prelaunchNotice: {
+      title: "開所前のお知らせ：料金は変わることがあります",
+      body: "このページの自費診療の料金とシステム利用料は、開所（2027年10月予定）に向けた予定の金額です。医療機器・お薬・検査の仕入れの費用がまだ決まっていないため、開所までに金額が変わることがあります。確定した料金は、開所前にこのページでお知らせします。",
+    },
     groups: [
       {
         title: "保険診療",
@@ -981,8 +987,8 @@ const ja: SiteDict = {
           { name: "内科・外科・小児科", price: "各種保険適用" },
           { name: "各種検査（CT・胃カメラ・エコー など）", price: "保険診療に準じます" },
           { name: "外科処置・日帰り手術（粉瘤・脂肪腫など）", price: "保険診療（大きさ・部位・必要な検査などで変わるため、診察のうえでご説明します）" },
-          { name: "管理栄養士の栄養指導（2回目以降をオンラインで受ける場合のシステム利用料）", price: "1回1,000円（税込）。保険診療の自己負担とは別にいただきます" },
-          { name: "オンライン診療（通院中のかかりつけの方。システム利用料）", price: "1回1,000円（税込）。保険診療の自己負担とは別にいただきます" },
+          { name: "管理栄養士の栄養指導（2回目以降をオンラインで受ける場合のシステム利用料）", price: "1回1,000円（税込・予定）。保険診療の自己負担とは別にいただきます" },
+          { name: "オンライン診療（通院中のかかりつけの方。システム利用料）", price: "1回1,000円（税込・予定）。保険診療の自己負担とは別にいただきます" },
         ],
       },
       {
@@ -1004,7 +1010,7 @@ const ja: SiteDict = {
           },
           {
             name: "AGA治療の血液検査",
-            price: "3,000円（1回・予定）",
+            price: "3,000円（税込・1回・予定）",
             overview: "AGAの薬を始める前と、その後は医師が必要と判断したときに、肝臓の働きなどを確かめます。",
             risks: "採血に伴う内出血・痛み等が起こることがあります。",
             approval: "保険適用外の自由診療として行います。",
@@ -1082,7 +1088,7 @@ const ja: SiteDict = {
           },
           {
             name: "診断書（当診療所書式）",
-            price: "2,500円",
+            price: "2,500円（税込・予定）",
             overview: "当診療所の書式で作成する診断書です（保険適用外）。",
           },
           {
@@ -1146,7 +1152,7 @@ const ja: SiteDict = {
           },
           {
             name: "血液型検査（ABO式・Rh式）",
-            price: "2,200円",
+            price: "2,200円（税込・予定）",
             overview: "ご希望の方に、自費で行う血液型の検査です（保険診療の対象外です）。",
             risks: "採血に伴う内出血・痛み等が起こることがあります。",
           },
@@ -1158,14 +1164,15 @@ const ja: SiteDict = {
           },
           {
             name: "法定健診（雇入時の健康診断 等）",
-            price: "10,000円",
+            price: "10,000円（税込・予定）",
             overview: "事業所の皆さまを対象とした、労働安全衛生法に基づく雇入時の健康診断です。既往歴（これまでにかかった病気）・自覚症状の確認、身体計測、血圧測定、胸部X線、血液・尿検査、心電図等を含みます。保険診療ではなく、事業所・ご本人による自費のお支払いとなります。",
+            risks: "採血に伴う内出血・痛み等が起こることがあります。胸部X線検査では、わずかな放射線を受けます。",
           },
         ],
       },
     ],
     disclaimer:
-      "※ 自費診療の料金は2026年時点の参考価格であり、開所前に正式決定いたします。表示はすべて税込予定です。各治療の主なリスク・副作用は治療内容ごとに異なるため、診察時に医師より個別にご説明します。お問い合わせは、メール（contact@kibananomura.jp）で受け付けています。電話・LINEの窓口は、開所前に決まり次第ご案内します。",
+      "※ 自費診療の料金とシステム利用料は予定の金額で、仕入れの費用などにより開所までに変わることがあります。開所前に正式に決めて、このページでお知らせします。表示はすべて税込予定です。各治療の主なリスク・副作用は治療内容ごとに異なるため、診察時に医師より個別にご説明します。お問い合わせは、メール（contact@kibananomura.jp）で受け付けています。電話・LINEの窓口は、開所前に決まり次第ご案内します。",
     servicesLinkLabel: "各治療内容・主なリスクの詳細は診療案内ページをご覧ください →",
   },
   servicesPage: {
@@ -1945,7 +1952,11 @@ const en: SiteDict = {
     eyebrow: "Pricing",
     heading: "Pricing information",
     intro:
-      "Insured care is covered by public health insurance. Self-pay pricing is still being finalized — we'll publish the amounts here as soon as they're confirmed.",
+      "Insured care is covered by public health insurance. Self-pay prices shown here are planned amounts for our opening — we'll update this page as soon as they're confirmed.",
+    prelaunchNotice: {
+      title: "Before we open: prices may change",
+      body: "The self-pay prices and system fees on this page are planned amounts for our opening (planned for October 2027). Because the costs of medical equipment, medicines and lab tests have not yet been settled, these amounts may change before we open. We will announce the confirmed prices on this page before opening.",
+    },
     groups: [
       {
         title: "Insured care",
@@ -1964,9 +1975,9 @@ const en: SiteDict = {
           },
           {
             name: "Nutrition counselling by a registered dietitian (system fee for follow-up sessions held online)",
-            price: "¥1,000 per session (incl. tax), charged separately from your insurance co-payment",
+            price: "¥1,000 per session (incl. tax, planned), charged separately from your insurance co-payment",
           },
-          { name: "Online consultation (for patients who already see us regularly; system fee)", price: "¥1,000 per session (incl. tax), charged separately from your insurance co-payment" },
+          { name: "Online consultation (for patients who already see us regularly; system fee)", price: "¥1,000 per session (incl. tax, planned), charged separately from your insurance co-payment" },
         ],
       },
       {
@@ -2037,7 +2048,7 @@ const en: SiteDict = {
           },
           {
             name: "Medical certificate (clinic format)",
-            price: "¥2,500",
+            price: "¥2,500 (incl. tax, planned)",
             overview: "A medical certificate issued in our clinic's own format (not covered by insurance).",
           },
           {
@@ -2100,7 +2111,7 @@ const en: SiteDict = {
           },
           {
             name: "Blood type test (ABO and Rh)",
-            price: "¥2,200",
+            price: "¥2,200 (incl. tax, planned)",
             overview: "A self-pay blood type test for those who wish to know their blood type (not covered by health insurance).",
             risks: "Blood draws can cause bruising or pain.",
           },
@@ -2112,14 +2123,15 @@ const en: SiteDict = {
           },
           {
             name: "Statutory health checkup (pre-employment checkup, etc.)",
-            price: "¥10,000",
+            price: "¥10,000 (incl. tax, planned)",
             overview: "A pre-employment health checkup for local businesses, as required under Japan's Industrial Safety and Health Act. Includes a history review, physical measurements, blood pressure, chest X-ray, blood and urine tests, and an ECG. This is self-pay, billed to the employer or individual rather than through insurance.",
+            risks: "Blood sampling may cause bruising or pain. The chest X-ray involves a very small dose of radiation.",
           },
         ],
       },
     ],
     disclaimer:
-      "* All prices will be tax-included and are subject to change. The main risks and side effects vary by treatment and will be explained individually by the physician at your consultation. For inquiries, please email contact@kibananomura.jp. Phone and LINE contact details will be announced before opening.",
+      "* All prices are planned amounts, will be tax-included, and may change before we open (for example, as equipment and supply costs are settled). The main risks and side effects vary by treatment and will be explained individually by the physician at your consultation. For inquiries, please email contact@kibananomura.jp. Phone and LINE contact details will be announced before opening.",
     servicesLinkLabel: "See our Services page for treatment details and main risks →",
   },
   servicesPage: {

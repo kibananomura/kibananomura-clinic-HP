@@ -46,6 +46,14 @@ export default function PricingPageClient() {
           </p>
         </FadeIn>
 
+        {/* 開所前のお知らせ：料金は仕入れの費用しだいで変わることがある（2026-12-16 所長指示） */}
+        <FadeIn delay={0.06} className="mx-auto mt-6 max-w-3xl">
+          <div role="note" className="rounded-2xl border-2 border-amber-300 bg-amber-50 px-5 py-4 text-ink">
+            <p className="text-[15px] font-bold">{t.pricing.prelaunchNotice.title}</p>
+            <p className="mt-2 text-sm leading-relaxed text-ink/80">{t.pricing.prelaunchNotice.body}</p>
+          </div>
+        </FadeIn>
+
         {/* 保険診療の自己負担（1〜3割・子ども医療費・生活保護）のページへ */}
         <FadeIn delay={0.07} className="mx-auto mt-8 max-w-3xl">
           <Link
