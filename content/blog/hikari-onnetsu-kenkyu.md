@@ -55,7 +55,7 @@ related: [kara-no-michi, gan-ninteii-koushin, kara-no-michi-2]
 - 42℃：**5匹中3匹** で消失
 - 43℃：**5匹すべて** で消失
 
-わずか2℃の違いで、結果がまったく変わったのです。また、がんのない場所に光を当てても温度はほとんど上がらず、薬ががん以外にはほとんど集まっていないことも確かめました。温度を「狙って保てる」ようになったことで、必要以上に熱くしなくても確実な効果を得られる可能性が見えてきました。人の治療へと発展させていくための足がかりになると考えています。なお、照射部位の温度を測りながら治療する光治療システムとして、国際特許出願も行いました（WO2018/061201）。
+わずか2℃の違いで、結果がまったく変わったのです。また、がんのない場所に光を当てても温度はほとんど上がらず、薬ががん以外にはほとんど集まっていないことも確かめました。温度を「狙って保てる」ようになったことで、必要以上に熱くしなくても効果を得られる可能性が見えてきました。人の治療へと発展させていくための足がかりになると考えています。なお、照射部位の温度を測りながら治療する光治療システムとして、国際特許出願も行いました（WO2018/061201）。
 
 一方で、限界もあります。測っていたのはがんの「表面」の温度で、内部の温度までは確認できていません。また、調べたのはマウスの大腸がん1種類だけで、他のがんでは効く温度が違うかもしれません。
 
@@ -130,7 +130,7 @@ Next, using this system, we set target temperatures of 40°C, 41°C, 42°C and 4
 - 42°C: tumors disappeared in **3 of 5**
 - 43°C: tumors disappeared in **all 5**
 
-A difference of just two degrees changed the result completely. We also confirmed that shining the light on areas without a tumor barely raised the temperature, showing that the drug hardly gathered anywhere other than the tumor. Being able to aim for a temperature and hold it there suggested that reliable results might be possible without heating more than necessary — a foothold, we believe, for developing this into a treatment for people. We also filed an international patent application for a light-therapy system that treats while measuring the temperature of the irradiated area (WO2018/061201).
+A difference of just two degrees changed the result completely. We also confirmed that shining the light on areas without a tumor barely raised the temperature, showing that the drug hardly gathered anywhere other than the tumor. Being able to aim for a temperature and hold it there suggested that results might be possible without heating more than necessary — a foothold, we believe, for developing this into a treatment for people. We also filed an international patent application for a light-therapy system that treats while measuring the temperature of the irradiated area (WO2018/061201).
 
 There are limitations, too. We measured the tumor's surface temperature and couldn't confirm the temperature inside it. And we studied only one type of cancer — colon cancer in mice — so the effective temperature may differ for other cancers.
 

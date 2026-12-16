@@ -1670,7 +1670,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "わずか2℃の違いで、結果がまったく変わったのです。また、がんのない場所に光を当てても温度はほとんど上がらず、薬ががん以外にはほとんど集まっていないことも確かめました。温度を「狙って保てる」ようになったことで、必要以上に熱くしなくても確実な効果を得られる可能性が見えてきました。人の治療へと発展させていくための足がかりになると考えています。なお、照射部位の温度を測りながら治療する光治療システムとして、国際特許出願も行いました（WO2018/061201）。"
+          "text": "わずか2℃の違いで、結果がまったく変わったのです。また、がんのない場所に光を当てても温度はほとんど上がらず、薬ががん以外にはほとんど集まっていないことも確かめました。温度を「狙って保てる」ようになったことで、必要以上に熱くしなくても効果を得られる可能性が見えてきました。人の治療へと発展させていくための足がかりになると考えています。なお、照射部位の温度を測りながら治療する光治療システムとして、国際特許出願も行いました（WO2018/061201）。"
         },
         {
           "kind": "text",
@@ -1810,7 +1810,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "A difference of just two degrees changed the result completely. We also confirmed that shining the light on areas without a tumor barely raised the temperature, showing that the drug hardly gathered anywhere other than the tumor. Being able to aim for a temperature and hold it there suggested that reliable results might be possible without heating more than necessary — a foothold, we believe, for developing this into a treatment for people. We also filed an international patent application for a light-therapy system that treats while measuring the temperature of the irradiated area (WO2018/061201)."
+          "text": "A difference of just two degrees changed the result completely. We also confirmed that shining the light on areas without a tumor barely raised the temperature, showing that the drug hardly gathered anywhere other than the tumor. Being able to aim for a temperature and hold it there suggested that results might be possible without heating more than necessary — a foothold, we believe, for developing this into a treatment for people. We also filed an international patent application for a light-therapy system that treats while measuring the temperature of the irradiated area (WO2018/061201)."
         },
         {
           "kind": "text",
@@ -6344,7 +6344,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "現代のお薬はとても優秀です。血圧や血糖値、コレステロールの数値を下げることが得意で、合併症のリスクを確実に減らしてくれます。ただ、ここで一つだけ知っておいていただきたいことがあります。**お薬はあくまで「今の体を守るためのサポート」**だということです。高くなった数値の背景には、日々の食事や運動、睡眠、ストレスといった生活習慣があり、そこに手を入れていくことこそが根本的な治療になります。"
+          "text": "現代のお薬はとても優秀です。血圧や血糖値、コレステロールの数値を下げることが得意で、合併症のリスクを減らすことが分かっています。ただ、ここで一つだけ知っておいていただきたいことがあります。**お薬はあくまで「今の体を守るためのサポート」**だということです。高くなった数値の背景には、日々の食事や運動、睡眠、ストレスといった生活習慣があり、そこに手を入れていくことこそが根本的な治療になります。"
         },
         {
           "kind": "text",
@@ -6417,7 +6417,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "Modern medications are remarkably good at what they do — lowering blood pressure, blood sugar, and cholesterol, and reliably reducing the risk of complications. But there's one thing worth knowing: **medication is, at its core, support to protect your body as it is right now.** Behind an elevated number are everyday habits — diet, exercise, sleep, stress — and addressing those is what actually treats the underlying cause."
+          "text": "Modern medications are remarkably good at what they do — lowering blood pressure, blood sugar, and cholesterol, and they are known to reduce the risk of complications. But there's one thing worth knowing: **medication is, at its core, support to protect your body as it is right now.** Behind an elevated number are everyday habits — diet, exercise, sleep, stress — and addressing those is what actually treats the underlying cause."
         },
         {
           "kind": "text",

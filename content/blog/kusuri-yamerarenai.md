@@ -30,7 +30,7 @@ sources:
 
 ![お薬は今の体を守るサポートで、食事・運動・睡眠などの生活習慣を整えることが土台になる関係の図](/blog/figs/kusuri-yamerarenai-1.jpg "お薬はあくまで「今の体を守るためのサポート」。日々の食事や運動、睡眠といった生活習慣に手を入れていくことが根本的な治療になります。")
 
-現代のお薬はとても優秀です。血圧や血糖値、コレステロールの数値を下げることが得意で、合併症のリスクを確実に減らしてくれます。ただ、ここで一つだけ知っておいていただきたいことがあります。**お薬はあくまで「今の体を守るためのサポート」**だということです。高くなった数値の背景には、日々の食事や運動、睡眠、ストレスといった生活習慣があり、そこに手を入れていくことこそが根本的な治療になります。
+現代のお薬はとても優秀です。血圧や血糖値、コレステロールの数値を下げることが得意で、合併症のリスクを減らすことが分かっています。ただ、ここで一つだけ知っておいていただきたいことがあります。**お薬はあくまで「今の体を守るためのサポート」**だということです。高くなった数値の背景には、日々の食事や運動、睡眠、ストレスといった生活習慣があり、そこに手を入れていくことこそが根本的な治療になります。
 
 ですから、「お薬が始まった」というのは「もう手遅れ」という合図ではありません。むしろ、**今が生活を見直す絶好のチャンス**だと捉え直していただきたいのです。
 
@@ -62,7 +62,7 @@ By the end of this post, you'll know the answer to that fear — it's no — and
 
 ![Diagram showing medicine as support and daily habits such as diet, exercise and sleep as the foundation](/blog/figs/kusuri-yamerarenai-1.jpg "Medicine is support to protect your body now; working on daily habits such as diet, exercise and sleep is the fundamental treatment.")
 
-Modern medications are remarkably good at what they do — lowering blood pressure, blood sugar, and cholesterol, and reliably reducing the risk of complications. But there's one thing worth knowing: **medication is, at its core, support to protect your body as it is right now.** Behind an elevated number are everyday habits — diet, exercise, sleep, stress — and addressing those is what actually treats the underlying cause.
+Modern medications are remarkably good at what they do — lowering blood pressure, blood sugar, and cholesterol, and they are known to reduce the risk of complications. But there's one thing worth knowing: **medication is, at its core, support to protect your body as it is right now.** Behind an elevated number are everyday habits — diet, exercise, sleep, stress — and addressing those is what actually treats the underlying cause.
 
 So starting a medication isn't a sign that it's "too late." If anything, I'd like you to see it as **a perfect moment to take a fresh look at your daily habits.**
 

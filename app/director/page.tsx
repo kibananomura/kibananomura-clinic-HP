@@ -29,8 +29,8 @@ const personJsonLd = {
   alumniOf: { "@type": "CollegeOrUniversity", name: "防衛医科大学校" },
   hasCredential: [
     { "@type": "EducationalOccupationalCredential", credentialCategory: "医学博士" },
-    { "@type": "EducationalOccupationalCredential", credentialCategory: "日本外科学会認定 外科専門医" },
-    { "@type": "EducationalOccupationalCredential", credentialCategory: "日本消化器外科学会認定 消化器外科専門医" },
+    { "@type": "EducationalOccupationalCredential", credentialCategory: "外科専門医（日本外科学会）" },
+    { "@type": "EducationalOccupationalCredential", credentialCategory: "消化器外科専門医（日本消化器外科学会）" },
     { "@type": "EducationalOccupationalCredential", credentialCategory: "日本医師会認定 健康スポーツ医" },
   ],
   worksFor: { "@type": "MedicalClinic", name: "木花のむら診療所", url: BASE_URL },

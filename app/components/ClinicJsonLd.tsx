@@ -59,8 +59,8 @@ const DIRECTOR = {
   hasCredential: [
     { "@type": "EducationalOccupationalCredential", credentialCategory: "防衛医科大学校卒" },
     { "@type": "EducationalOccupationalCredential", credentialCategory: "医学博士" },
-    { "@type": "EducationalOccupationalCredential", credentialCategory: "日本外科学会専門医" },
-    { "@type": "EducationalOccupationalCredential", credentialCategory: "日本消化器外科学会専門医" },
+    { "@type": "EducationalOccupationalCredential", credentialCategory: "外科専門医（日本外科学会）" },
+    { "@type": "EducationalOccupationalCredential", credentialCategory: "消化器外科専門医（日本消化器外科学会）" },
     { "@type": "EducationalOccupationalCredential", credentialCategory: "日本医師会認定健康スポーツ医" },
   ],
   url: `${BASE_URL}/director`,

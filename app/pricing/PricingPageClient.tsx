@@ -76,7 +76,7 @@ export default function PricingPageClient() {
                                 ▾
                               </span>
                             </span>
-                            <span className="whitespace-nowrap text-sm font-bold text-primary-dark">
+                            <span className="min-w-0 text-sm font-bold text-primary-dark">
                               {item.price}
                             </span>
                           </summary>

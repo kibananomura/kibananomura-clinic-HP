@@ -9,33 +9,33 @@ export const equipment: Equipment[] = [
     image: "/equipment/ct.jpg",
     ja: {
       name: "16列CT",
-      body: "体の断面を撮影し、頭部からおなかまで詳しく調べられる検査です。放射線を遮断する専用の検査室で安全に撮影します。装置自体は**開放的な造り**で、トンネルのように長く囲まれることがありません。狭いところが苦手・不安という方も、開口部の広い装置で検査を受けていただけます。撮影自体は__わずかな時間で終わります__。",
+      body: "体の断面を撮影し、頭部からおなかまで詳しく調べられる検査です。放射線を遮断する専用の検査室で撮影する予定です。撮影自体は__短い時間で終わることが多い検査__です。導入する装置の詳しい仕様は、決まり次第ご案内します。",
     },
     en: {
       name: "16-row CT",
-      body: "A scan that images cross-sections of the body, allowing detailed examination from the head to the abdomen. Imaging is performed safely in a dedicated, radiation-shielded room. The scanner itself has an **open design** and does not enclose you in a long tunnel. Even if small spaces make you anxious, the wide opening of the scanner can help. __The scan itself takes only a short time.__",
+      body: "A scan that images cross-sections of the body, allowing detailed examination from the head to the abdomen. Scans are planned in a dedicated, radiation-shielded room. __The scan itself usually takes only a short time.__ Details of the scanner will be announced once it is chosen.",
     },
   },
   {
     image: "/equipment/endoscope.jpg",
     ja: {
       name: "経鼻内視鏡（胃カメラ）",
-      body: "鼻から挿入できる細いカメラで、のどや胃の中を観察します。鼻から入れるため**「オエッ」となりにくく**、口から入れる胃カメラに比べて、会話をしながら受けやすいのが特長です。経鼻のため__全身麻酔は不要__で、局所麻酔で痛みをコントロールしながら行います。",
+      body: "鼻から挿入できる細いカメラで、のどや胃の中を観察します。鼻から入れるため**「オエッ」となりにくい**とされ、検査中に会話ができる方法です（感じ方には個人差があります）。経鼻のため__全身麻酔は不要__で、局所麻酔を使って行う予定です。",
     },
     en: {
       name: "Transnasal endoscopy (gastroscopy)",
-      body: "A thin camera inserted through the nose to observe the throat and stomach. Because it goes through the nose, **it triggers less gagging**, and you can take it relatively comfortably while talking. Since it's transnasal, __general anesthesia isn't needed__ — local anesthesia is used to keep it comfortable.",
+      body: "A thin camera inserted through the nose to observe the throat and stomach. Because it goes through the nose, **it is said to trigger less gagging**, and you can talk during the exam (experiences vary from person to person). Since it's transnasal, __general anesthesia isn't needed__; local anesthesia is planned.",
     },
   },
   {
     image: "/equipment/ultrasound.jpg",
     ja: {
       name: "腹部エコー（超音波）",
-      body: "おなかにあてるだけで、肝臓・胆のう・腎臓などの様子を観察できる検査です。__痛みも被ばくもなく__、お子さんからご高齢の方まで安心して受けていただけます。",
+      body: "おなかにあてるだけで、肝臓・胆のう・腎臓などの様子を観察できる検査です。__痛みや被ばくのない検査__で、お子さんからご高齢の方まで受けていただけます。",
     },
     en: {
       name: "Abdominal ultrasound (echo)",
-      body: "Simply placed on the abdomen to observe organs such as the liver, gallbladder and kidneys. __With no pain and no radiation__, it can be taken with peace of mind by everyone from children to the elderly.",
+      body: "Simply placed on the abdomen to observe organs such as the liver, gallbladder and kidneys. __It involves no pain and no radiation__, and is suitable for everyone from children to the elderly.",
     },
   },
   {
@@ -64,11 +64,11 @@ export const equipment: Equipment[] = [
     image: "/equipment/surgery.jpg",
     ja: {
       name: "処置室（外科小手術）",
-      body: "粉瘤（皮膚の下にできる袋状のできもの）や脂肪腫（皮膚の下の脂肪のかたまり）の切除、巻き爪の処置、きずの縫合など、**日帰りでの小手術・処置**に対応します。清潔な処置室で、__外科専門医__が丁寧に行います。",
+      body: "粉瘤（皮膚の下にできる袋状のできもの）や脂肪腫（皮膚の下の脂肪のかたまり）の切除、巻き爪の処置、きずの縫合など、**日帰りでの小手術・処置**を行う予定です。処置室で、__外科専門医__が担当します。",
     },
     en: {
       name: "Treatment room (minor surgery)",
-      body: "We handle **day-surgery procedures** such as removing cysts and lipomas, treating ingrown nails, and suturing wounds. They are performed carefully by a __board-certified surgeon__ in a clean treatment room.",
+      body: "We plan to offer **day-surgery procedures** such as removing cysts and lipomas, treating ingrown nails, and suturing wounds, performed by a __board-certified surgeon__ in our treatment room.",
     },
   },
 ];

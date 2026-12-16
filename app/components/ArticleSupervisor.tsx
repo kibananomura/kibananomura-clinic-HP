@@ -32,7 +32,7 @@ export default function ArticleSupervisor() {
           <p className="mt-1 text-sm leading-relaxed text-ink/70">
             {lang === "en"
               ? t.director.qualifications.join(" / ")
-              : "防衛医科大学校卒／日本外科学会専門医／日本消化器外科学会専門医／日本医師会認定健康スポーツ医"}
+              : "防衛医科大学校卒／外科専門医（日本外科学会）／消化器外科専門医（日本消化器外科学会）／日本医師会認定健康スポーツ医"}
           </p>
           <Link
             href="/director"

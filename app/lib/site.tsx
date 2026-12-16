@@ -516,7 +516,7 @@ const ja: SiteDict = {
     roleLabel: "所長",
     name: "野村 信介",
     reading: "のむら しんすけ",
-    qualifications: ["医学博士", "日本外科学会認定 外科専門医", "日本消化器外科学会認定 消化器外科専門医", "日本医師会認定 健康スポーツ医"],
+    qualifications: ["医学博士", "外科専門医（日本外科学会）", "消化器外科専門医（日本消化器外科学会）", "日本医師会認定 健康スポーツ医"],
     storyIntro:
       "防衛医科大学校を卒業。同校は、医師である幹部自衛官（自衛隊医官）としての使命感を持ち、プライマリケアや総合臨床に対応できる人材の育成を理念に掲げており、その中で幅広い診療科に対応する力を培いました。卒業後は大学病院や地域の病院で消化器外科を中心に診療を重ね、手術室をはじめ、さまざまな現場で患者さんと向き合ってきました。",
     storyMore: "所長ブログでキャリアの話を読む",
@@ -1012,9 +1012,9 @@ const ja: SiteDict = {
           {
             name: "FAGA（女性の薄毛）",
             price: "準備中",
-            overview: "女性の薄毛（FAGA）に対する自費診療です。具体的な治療内容は提供開始までにご案内します。",
-            risks: "使用薬剤に応じたリスク・副作用は、提供開始までに個別にご案内します。",
-            approval: "使用薬剤の国内承認状況は、提供開始までに個別にご案内します。",
+            overview: "女性の薄毛（FAGA）の自費診療です。原因の確認、塗り薬の使い方の説明、経過の確認の費用で、お薬代は含みません（お薬はご自身でご用意いただきます）。",
+            risks: "ミノキシジル1%の塗り薬では、頭皮のかゆみ・かぶれ・ふけ、使い始めの一時的な抜け毛の増加、顔などの毛が濃くなること、まれにどうき・めまい・むくみなどが報告されています。",
+            approval: "国内で女性の壮年性脱毛症に承認されている一般用医薬品（ミノキシジル1%の塗り薬）だけを使います。これより濃い塗り薬や飲み薬（国内未承認・適応外）は使いません。",
           },
           {
             name: "LOH症候群・TRT",
@@ -1189,7 +1189,7 @@ const ja: SiteDict = {
       },
       {
         name: "FAGA（女性の薄毛）",
-        desc: "女性ホルモンのバランスやストレス・栄養状態を考慮しながら、ミノキシジル外用を中心に対応します。頭皮刺激症状が出る場合があります。",
+        desc: "ほかの原因がないかを確かめたうえで、国内で承認されている女性用のミノキシジル1%の塗り薬（一般用医薬品。お薬はご自身でご用意いただきます）について、使い方の説明と経過の確認を行います。頭皮のかゆみ・かぶれなどが出ることがあります。",
         slug: "faga",
       },
       {
@@ -1981,9 +1981,9 @@ const en: SiteDict = {
           {
             name: "FAGA (female hair loss)",
             price: "Coming soon",
-            overview: "Self-pay treatment for female pattern hair loss. Details will be announced before this service launches.",
-            risks: "Risks will depend on the medication used and will be explained before this service launches.",
-            approval: "Approval status of the medication used will be explained before this service launches.",
+            overview: "Self-pay care for female hair loss. The fee covers checking the cause, explaining how to use the topical medicine and follow-up; it does not include the medicine itself, which you obtain yourself.",
+            risks: "Topical 1% minoxidil may cause scalp itching, rash or flaking, temporary extra shedding at the start, increased facial hair and, rarely, palpitations, dizziness or swelling.",
+            approval: "We use only the over-the-counter 1% minoxidil solution approved in Japan for female pattern hair loss. We do not use stronger topical or oral minoxidil (unapproved or off-label in Japan).",
           },
           {
             name: "LOH syndrome / TRT",
@@ -2142,7 +2142,7 @@ const en: SiteDict = {
       },
       {
         name: "FAGA (female hair loss)",
-        desc: "Treatment centred on topical minoxidil, with consideration for hormonal balance, stress and nutritional factors. Scalp irritation may occur.",
+        desc: "After ruling out other causes, we guide you on using the over-the-counter 1% minoxidil solution for women approved in Japan (which you obtain yourself) and check progress. Scalp itching or rash may occur.",
         slug: "faga",
       },
       {
