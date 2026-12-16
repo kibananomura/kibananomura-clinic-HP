@@ -74,7 +74,8 @@ export default function EquipmentPageClient() {
             return (
               <FadeIn key={c.name} delay={Math.min(i * 0.05, 0.2)}>
                 <article className="grid items-stretch gap-0 overflow-hidden rounded-3xl bg-surface/90 shadow-card sm:grid-cols-2">
-                  <div className="relative aspect-[16/10] sm:aspect-auto sm:min-h-[220px]">
+                  {/* iPhone（Safari）では、中身が fill の画像だけだと grid の中で幅・高さが0になり写真が消えるため、幅と高さを明示する（2026-12-16） */}
+                  <div className="relative h-[58vw] max-h-[380px] w-full sm:h-auto sm:max-h-none sm:min-h-[220px]">
                     <Image
                       src={item.image}
                       alt={c.name}
