@@ -9,6 +9,16 @@ import { useSite } from "../lib/site";
 import { equipment } from "../lib/equipment";
 import InlineRichText from "../components/InlineRichText";
 
+/** 設備ページ冒頭の一覧（日本語のみ） */
+const EQUIPMENT_SUMMARY = [
+  { name: "16列CT", feature: "専用の検査室で撮影、短時間で終わることが多い", use: "腹部・頭部の精査、外傷後の確認等" },
+  { name: "経鼻内視鏡（胃カメラ）", feature: "鼻から挿入、検査中に会話ができる", use: "胃痛・胸やけ・ピロリ菌精査等" },
+  { name: "腹部エコー（超音波）", feature: "痛み・被ばくなし、お子さんから高齢の方まで", use: "肝臓・胆のう・腎臓等の観察" },
+  { name: "デジタルX線（レントゲン）", feature: "低被ばく、その場ですぐ画像確認", use: "胸部・骨・副鼻腔の確認等" },
+  { name: "FeNO（呼気NO検査）", feature: "息を吐くだけ、数分で終了", use: "長引く咳・気管支喘息の診断と経過確認" },
+  { name: "処置室（外科小手術）", feature: "外科専門医による日帰り対応", use: "粉瘤・脂肪腫の切除、巻き爪処置、縫合等" },
+];
+
 export default function EquipmentPageClient() {
   const { t, lang } = useSite();
 
@@ -35,8 +45,26 @@ export default function EquipmentPageClient() {
 
         {lang === "ja" && (
           <FadeIn delay={0.07}>
-            <div className="mx-auto mt-8 max-w-4xl overflow-x-auto rounded-2xl border border-primary/10">
-              <table className="w-full min-w-[560px] border-collapse text-left text-sm">
+            {/* スマホでは横にずれる表だと検査名が見えなくなるため、カードで縦に並べる（2026-12-16 所長指摘）。sm 以上は表 */}
+            <ul className="mx-auto mt-8 max-w-4xl space-y-3 sm:hidden" aria-label="診療所内で即日実施可能な主な検査一覧">
+              {EQUIPMENT_SUMMARY.map((row) => (
+                <li key={row.name} className="rounded-2xl border border-primary/10 bg-surface px-5 py-4">
+                  <p className="font-bold text-primary-dark">{row.name}</p>
+                  <dl className="mt-2 space-y-1.5 text-sm leading-relaxed text-ink/80">
+                    <div>
+                      <dt className="inline font-bold text-ink">特徴：</dt>
+                      <dd className="inline">{row.feature}</dd>
+                    </div>
+                    <div>
+                      <dt className="inline font-bold text-ink">こんな時に：</dt>
+                      <dd className="inline">{row.use}</dd>
+                    </div>
+                  </dl>
+                </li>
+              ))}
+            </ul>
+            <div className="mx-auto mt-8 hidden max-w-4xl overflow-hidden rounded-2xl border border-primary/10 sm:block">
+              <table className="w-full border-collapse text-left text-sm">
                 <caption className="sr-only">診療所内で即日実施可能な主な検査一覧</caption>
                 <thead>
                   <tr className="bg-primary/10 text-primary-dark">
@@ -46,14 +74,7 @@ export default function EquipmentPageClient() {
                   </tr>
                 </thead>
                 <tbody>
-                  {[
-                    { name: "16列CT", feature: "専用の検査室で撮影、短時間で終わることが多い", use: "腹部・頭部の精査、外傷後の確認等" },
-                    { name: "経鼻内視鏡（胃カメラ）", feature: "鼻から挿入、検査中に会話ができる", use: "胃痛・胸やけ・ピロリ菌精査等" },
-                    { name: "腹部エコー（超音波）", feature: "痛み・被ばくなし、お子さんから高齢の方まで", use: "肝臓・胆のう・腎臓等の観察" },
-                    { name: "デジタルX線（レントゲン）", feature: "低被ばく、その場ですぐ画像確認", use: "胸部・骨・副鼻腔の確認等" },
-                    { name: "FeNO（呼気NO検査）", feature: "息を吐くだけ、数分で終了", use: "長引く咳・気管支喘息の診断と経過確認" },
-                    { name: "処置室（外科小手術）", feature: "外科専門医による日帰り対応", use: "粉瘤・脂肪腫の切除、巻き爪処置、縫合等" },
-                  ].map((row) => (
+                  {EQUIPMENT_SUMMARY.map((row) => (
                     <tr key={row.name} className="odd:bg-surface even:bg-cream/60">
                       <th scope="row" className="whitespace-nowrap px-4 py-3 align-top font-bold text-ink">
                         {row.name}
