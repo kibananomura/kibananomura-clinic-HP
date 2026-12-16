@@ -7455,17 +7455,17 @@ export const generatedPosts: BlogPost[] = [
     "ja": {
       "category": "健康・予防の話",
       "subcategory": "感染症・ワクチン",
-      "title": "鼻からのインフルエンザワクチン「フルミスト」、鼻水が出ていても大丈夫？",
+      "title": "鼻からのインフルエンザワクチン、鼻水が出ていても大丈夫？",
       "excerpt": "「注射が苦手な子にスプレーのワクチンがあるって聞いたんですが」——そうご質問いただくことが増えました。実はこのワクチン、鼻の状態によって効果が左右されることがあるのです。",
-      "seoDescription": "鼻にスプレーするインフルエンザワクチン「フルミスト」は、鼻水や鼻づまりがひどいと効果が落ちやすいワクチンです。鼻から接種する理由、生ワクチンの仕組み、接種前に確かめたい鼻の状態と延期の考え方、対象年齢（2歳以上19歳未満）を医師が解説します。",
+      "seoDescription": "鼻にスプレーするインフルエンザワクチン（経鼻弱毒生インフルエンザワクチン）は、鼻水や鼻づまりがひどいと効果が落ちやすいワクチンです。鼻から接種する理由、生ワクチンの仕組み、接種前に確かめたい鼻の状態と延期の考え方、対象年齢（2歳以上19歳未満）を医師が解説します。",
       "body": [
         {
           "kind": "text",
-          "text": "「注射じゃなくて、鼻にスプレーするワクチンがあるって聞いたんですが……うちの子にも使えますか？」。医師として外来に立つなかで、この時期になるとそうご質問いただくことが増えてきました。2024年から日本でも使えるようになった、鼻から接種するインフルエンザワクチン「フルミスト」のことですね。注射が苦手なお子さんや、毎年泣いて嫌がるお子さんを連れて行く保護者の方にとって、本当に心強い選択肢だと思います。"
+          "text": "「注射じゃなくて、鼻にスプレーするワクチンがあるって聞いたんですが……うちの子にも使えますか？」。医師として外来に立つなかで、この時期になるとそうご質問いただくことが増えてきました。2024年から日本でも使えるようになった、鼻から接種するインフルエンザワクチン（経鼻弱毒生インフルエンザワクチン）のことですね。注射が苦手なお子さんや、毎年泣いて嫌がるお子さんを連れて行く保護者の方にとって、本当に心強い選択肢だと思います。"
         },
         {
           "kind": "text",
-          "text": "先にお答えすると、**フルミストは鼻の粘膜に直接働きかけるワクチンなので、鼻水や鼻づまりがひどいときは効果が十分に発揮されにくい**ことがあります。せっかく受けるなら、鼻のコンディションを整えてから受けることが大切です。"
+          "text": "先にお答えすると、**このワクチンは鼻の粘膜に直接働きかけるので、鼻水や鼻づまりがひどいときは効果が十分に発揮されにくい**ことがあります。せっかく受けるなら、鼻のコンディションを整えてから受けることが大切です。"
         },
         {
           "kind": "text",
@@ -7489,7 +7489,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "通常の注射のワクチン（不活化ワクチン）は、腕に接種して、血液の中に抗体をつくることで備えます。一方のフルミストは、毒性を弱めたウイルスを使う**「生ワクチン」**で、インフルエンザウイルスが実際に入り込んでくる入り口である**鼻の粘膜**に、直接スプレーして接種します。"
+          "text": "通常の注射のワクチン（不活化ワクチン）は、腕に接種して、血液の中に抗体をつくることで備えます。一方、鼻から接種するワクチンは、毒性を弱めたウイルスを使う**「生ワクチン」**で、インフルエンザウイルスが実際に入り込んでくる入り口である**鼻の粘膜**に、直接スプレーして接種します。"
         },
         {
           "kind": "text",
@@ -7517,11 +7517,11 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "アレルギー性鼻炎をお持ちのお子さんは、事前に鼻炎の治療で症状を落ち着かせておくと、フルミスト本来の効果を発揮しやすくなります。"
+          "text": "アレルギー性鼻炎をお持ちのお子さんは、事前に鼻炎の治療で症状を落ち着かせておくと、ワクチン本来の効果を発揮しやすくなります。"
         },
         {
           "kind": "text",
-          "text": "実際に、鼻炎があってフルミストを受けられないお子さんは、一定の割合でいらっしゃいます。"
+          "text": "実際に、鼻炎があって鼻から接種するワクチンを受けられないお子さんは、一定の割合でいらっしゃいます。"
         },
         {
           "kind": "text",
@@ -7529,7 +7529,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "また、フルミストは生きたウイルスを使うワクチンのため、**対象は原則2歳以上19歳未満**です。その年齢であっても、次のような方は接種をお勧めできない場合があります。"
+          "text": "また、鼻から接種するワクチンは生きたウイルスを使うワクチンのため、**対象は原則2歳以上19歳未満**です。その年齢であっても、次のような方は接種をお勧めできない場合があります。"
         },
         {
           "kind": "text",
@@ -7560,17 +7560,17 @@ export const generatedPosts: BlogPost[] = [
     "en": {
       "category": "Health and prevention",
       "subcategory": "Infections & vaccines",
-      "title": "FluMist, the nasal-spray flu vaccine — is it okay with a runny nose?",
+      "title": "The nasal-spray flu vaccine — is it okay with a runny nose?",
       "excerpt": "“I heard there's a spray vaccine for kids who hate needles” — I've been hearing this more and more. What many people don't know is that how well it works can depend on the condition of your nose.",
-      "seoDescription": "FluMist, the nasal spray flu vaccine, may work less well when your child's nose is very runny or blocked. A doctor explains why it goes in the nose, how a live vaccine works, which nasal symptoms to check before the dose, when to postpone, and who can receive it (ages 2 to 18).",
+      "seoDescription": "The nasal spray flu vaccine (live attenuated influenza vaccine) may work less well when your child's nose is very runny or blocked. A doctor explains why it goes in the nose, how a live vaccine works, which nasal symptoms to check before the dose, when to postpone, and who can receive it (ages 2 to 18).",
       "body": [
         {
           "kind": "text",
-          "text": "\"I heard there's a flu vaccine you spray in the nose instead of a shot... can my child have it?\" In my practice, I've been hearing this question more and more around this time of year. It's FluMist, the nasal-spray flu vaccine that became available in Japan from 2024. For children who hate needles — and for parents who face tears every year — it's a genuinely reassuring option."
+          "text": "\"I heard there's a flu vaccine you spray in the nose instead of a shot... can my child have it?\" In my practice, I've been hearing this question more and more around this time of year. It's the nasal-spray flu vaccine (live attenuated influenza vaccine) that became available in Japan from 2024. For children who hate needles — and for parents who face tears every year — it's a genuinely reassuring option."
         },
         {
           "kind": "text",
-          "text": "By the end of this post, you'll understand how FluMist works and **what to check before getting it.** Here's the short answer: **because FluMist works directly on the lining of the nose, it may not work as well when there's a lot of nasal discharge or congestion.** If you're going to get it, it's worth making sure the nose is in good condition first."
+          "text": "By the end of this post, you'll understand how the nasal vaccine works and **what to check before getting it.** Here's the short answer: **because the nasal vaccine works directly on the lining of the nose, it may not work as well when there's a lot of nasal discharge or congestion.** If you're going to get it, it's worth making sure the nose is in good condition first."
         },
         {
           "kind": "text",
@@ -7594,7 +7594,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "A standard flu shot (an inactivated vaccine) is injected into the arm and prepares the body by building antibodies in the blood. FluMist, on the other hand, is a **live vaccine** made from a weakened virus, and it's sprayed directly onto the **lining of the nose** — the very entry point where the flu virus actually gets in."
+          "text": "A standard flu shot (an inactivated vaccine) is injected into the arm and prepares the body by building antibodies in the blood. The nasal vaccine, on the other hand, is a **live vaccine** made from a weakened virus, and it's sprayed directly onto the **lining of the nose** — the very entry point where the flu virus actually gets in."
         },
         {
           "kind": "text",
@@ -7622,11 +7622,11 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "If your child has allergic rhinitis, treating it beforehand to calm the symptoms helps FluMist work as intended."
+          "text": "If your child has allergic rhinitis, treating it beforehand to calm the symptoms helps the vaccine work as intended."
         },
         {
           "kind": "text",
-          "text": "In practice, a certain proportion of children can't receive FluMist because of rhinitis."
+          "text": "In practice, a certain proportion of children can't receive the nasal vaccine because of rhinitis."
         },
         {
           "kind": "text",
@@ -7634,7 +7634,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "Also, because FluMist uses a live virus, **it's generally for people aged 2 to under 19.** Even within that age range, it may not be recommended for people who:"
+          "text": "Also, because the nasal vaccine uses a live virus, **it's generally for people aged 2 to under 19.** Even within that age range, it may not be recommended for people who:"
         },
         {
           "kind": "text",
@@ -7658,7 +7658,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "If you're wondering \"Is my child's nose okay for it right now?\" or \"Should we go with the shot or the spray?\", please feel free to ask. Let's think it through together."
+          "text": "If you're wondering \"Is my child's nose okay for it right now?\" or \"Should we go with the shot or the spray?\", please feel free to ask your family doctor (or us, once we open). Let's think it through together."
         }
       ]
     },
@@ -13098,8 +13098,8 @@ export const generatedPosts: BlogPost[] = [
       },
       {
         "slug": "furumisuto-hana-no-jotai",
-        "ja": "鼻からのインフルエンザワクチン「フルミスト」、鼻水が出ていても大丈夫？",
-        "en": "FluMist, the nasal-spray flu vaccine — is it okay with a runny nose?"
+        "ja": "鼻からのインフルエンザワクチン、鼻水が出ていても大丈夫？",
+        "en": "The nasal-spray flu vaccine — is it okay with a runny nose?"
       },
       {
         "slug": "kansen-2026-11",

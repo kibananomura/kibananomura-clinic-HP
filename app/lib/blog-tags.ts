@@ -36,7 +36,7 @@ export const BLOG_TAGS: Record<string, BlogTags> = {
 
   // 感染症・ワクチン
   "flu-vaccine-timing": { ja: ["インフルエンザ", "予防接種"], en: ["Influenza", "Vaccination"] },
-  "furumisuto-hana-no-jotai": { ja: ["インフルエンザ", "予防接種", "フルミスト"], en: ["Influenza", "Vaccination", "FluMist"] },
+  "furumisuto-hana-no-jotai": { ja: ["インフルエンザ", "予防接種", "経鼻インフルエンザワクチン"], en: ["Influenza", "Vaccination", "Nasal flu vaccine"] },
   "fuyu-shokuchudoku": { ja: ["食中毒", "ノロウイルス", "おう吐", "下痢"], en: ["Food poisoning", "Norovirus", "Vomiting", "Diarrhea"] },
   "hotai-card": { ja: ["とげ", "腫れ", "免疫"], en: ["Splinters", "Swelling", "Immunity"] },
   "influenza-vaccine-mayoi": { ja: ["インフルエンザ", "予防接種"], en: ["Influenza", "Vaccination"] },
