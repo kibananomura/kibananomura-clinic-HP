@@ -1,8 +1,14 @@
 import { trackLineClick } from "./line-track";
 
-/** 診療時間・曜日アンケート（Googleフォーム） */
+/**
+ * 診療時間・曜日アンケート（Googleフォーム）。
+ * 最後の任意の問い「何で知りましたか」（entry.1744693976、2026-12-17 追加）で
+ * 「ホームページ・所長ブログ」が選ばれた状態で開く（事前入力リンク）。答える人は選び直せる。
+ * 短いURL（forms.gle）だと事前入力が付かないので、長いURLを使う。
+ */
 export const SURVEY_FORM_URL =
-  "https://forms.gle/i5YCRkvWt2quXaxU7";
+  "https://docs.google.com/forms/d/e/1FAIpQLSd4mOtR0iXcNq8WzEuyQXsDyy4fQgQ8aX-kFhDC9X51peFijA/viewform?usp=pp_url&entry.1744693976=" +
+  encodeURIComponent("ホームページ・所長ブログ");
 
 /**
  * HP上のアンケートの入口が押されたことを数える（2026-12-17 Muse提案・所長承認）。
