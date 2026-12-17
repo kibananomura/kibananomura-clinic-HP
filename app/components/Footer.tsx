@@ -10,6 +10,7 @@ import {
 import { BRAND } from "../lib/brand";
 import LineLink from "./LineLink";
 import { FACEBOOK_URL, INSTAGRAM_URL, YOUTUBE_URL } from "../lib/site-config";
+import { SURVEY_FORM_URL, trackSurveyClick } from "../lib/survey";
 
 export default function Footer() {
   const { t, lang } = useSite();
@@ -168,6 +169,18 @@ export default function Footer() {
             <Link href="/contact" className="inline-block py-1.5 text-white/60 transition-colors hover:text-white">
               {t.footer.contactLabel}
             </Link>
+            {/* 診療時間アンケートの入口（2026-12-17 所長承認。締め切り 2027年2月末を過ぎたら外す） */}
+            {lang === "ja" && (
+              <a
+                href={SURVEY_FORM_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={() => trackSurveyClick("footer")}
+                className="inline-block py-1.5 font-bold text-white/80 transition-colors hover:text-white"
+              >
+                診療時間アンケート（約1分）
+              </a>
+            )}
             <Link href="/blog" className="inline-block py-1.5 text-white/60 transition-colors hover:text-white">
               {t.footer.blogLabel}
             </Link>

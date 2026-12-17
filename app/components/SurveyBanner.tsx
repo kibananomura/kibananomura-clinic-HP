@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from "react";
 import { useSite } from "../lib/site";
-import { SURVEY_FORM_URL } from "../lib/survey";
+import { SURVEY_FORM_URL, trackSurveyClick } from "../lib/survey";
 
 const STORAGE_KEY = "kibana-survey-dismissed";
 
@@ -63,6 +63,7 @@ export default function SurveyBanner() {
             href={SURVEY_FORM_URL}
             target="_blank"
             rel="noopener noreferrer"
+            onClick={() => trackSurveyClick("top_banner")}
             className="inline-flex w-full shrink-0 items-center justify-center gap-2 rounded-full bg-primary px-5 py-3 text-sm font-bold text-white shadow-soft transition-transform hover:scale-[1.03] hover:bg-primary-dark lg:w-auto lg:px-8 lg:py-3.5 lg:text-lg"
           >
             {s.cta}
