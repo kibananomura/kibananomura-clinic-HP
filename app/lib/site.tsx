@@ -17,9 +17,9 @@ import { FAQ_CATEGORIES_EN, FAQ_CATEGORIES_JA, type FaqCategory } from "./faq-da
  */
 export const PARKING_STATUS = {
   ja: "駐車場32台 完備予定",
-  ja_short: "32台（うち発熱の方専用5台）完備予定",
+  ja_short: "32台（うち車いすの方などの優先駐車1台・発熱の方専用4台）完備予定",
   en: "32 parking spaces planned",
-  en_short: "32 spaces planned (5 reserved for patients with a fever)",
+  en_short: "32 spaces planned (including 1 accessible space and 4 reserved for patients with a fever)",
 } as const;
 
 export type Lang = "ja" | "en";
@@ -781,7 +781,7 @@ const ja: SiteDict = {
       { label: "近くの学校から（お車で）", value: "約2〜5分：木花中学校・木花小学校・学園木花台小学校\n約7〜8分：清武小学校・清武中学校・国富小学校・鏡洲小学校\n約11〜13分：本郷小学校・本郷中学校・赤江中学校・青島小学校・青島中学校\n約14〜15分：宮崎南小学校・加納小学校・加納中学校・赤江東中学校\n約20〜21分：田野小学校・田野中学校\n（所要時間はいずれも目安です）" },
       { label: "バス", value: "最寄りの下原バス停から徒歩約3分" },
       { label: "薬局", value: "隣の敷地に調剤薬局が開設予定" },
-      { label: "バリアフリー", value: "診療所内はバリアフリー設計で、車いすのままお入りいただけます。車いす用トイレもございます" },
+      { label: "バリアフリー", value: "診療所内はバリアフリー設計で、車いすのままお入りいただけます。車いす用トイレと、車いすの方などの優先駐車スペース（1台）もございます" },
     ],
     openLabel: "開所",
     openValue: "2027年10月1日 予定（現在 建設準備中）",
@@ -1267,7 +1267,7 @@ const ja: SiteDict = {
       "診察の前にトイレに行かれる場合は、**受付にひと声おかけください**。腹痛や背中・腰の痛みがある方（尿管結石などが疑われる場合）や、高血圧・高尿酸血症（尿酸値が高い状態）で通院中の方などは、尿検査を行うことがあります。我慢できないときは遠慮なくどうぞ",
       "お水などのお飲み物は、待合室の**ウォーターサーバー**をご利用いただけます（設置予定）。自動販売機の設置予定はありません",
       "**英語での診察**も歓迎です。診察は、米国ボストンに留学していた所長が担当します。受付などでは、必要に応じて翻訳アプリも使ってご案内します",
-      "駐車場は**32台**（一般27台・発熱の方専用5台）完備予定です",
+      "駐車場は**32台**（一般27台・車いすの方などの優先駐車1台・発熱の方専用4台）完備予定です",
       "受付からお会計までの時間は、症状や検査の内容によって変わります。医師として外来に立ってきた経験を活かし、**できるだけ短くなるよう努めます**。そのために、ご来所前の**Web問診のご入力**にご協力をお願いいたします",
     ],
   },
@@ -1278,7 +1278,7 @@ const ja: SiteDict = {
     intro: "発熱や、感染症が疑われる症状がある方は、ほかの患者さんと接することなく受診いただけるよう、**お車の中でお待ちいただく形**を予定しています。インフルエンザ・新型コロナなどの検査も行います（開所後）。",
     steps: [
       "開所後にご用意する**Web予約の発熱の方用の枠**からご予約ください。",
-      "ご予約の時間に、**診療所の横のひさしの下（発熱の方専用の駐車区画・5台）**へ、**頭から入れる形で駐車**し、そのまま車内でお待ちください。",
+      "ご予約の時間に、**診療所の横のひさしの下（発熱の方専用の駐車区画・4台）**へ、**頭から入れる形で駐車**し、そのまま車内でお待ちください。",
       "カメラでご来所を確認し、スタッフの準備が整い次第、お車まで伺います。",
     ],
     notes: [
@@ -1759,7 +1759,7 @@ const en: SiteDict = {
       { label: "From nearby schools (by car)", value: "About 2–5 min: 木花中学校, 木花小学校, 学園木花台小学校\n7–8 min: 清武小学校, 清武中学校, 国富小学校, 鏡洲小学校\n11–13 min: 本郷小学校, 本郷中学校, 赤江中学校, 青島小学校, 青島中学校\n14–15 min: 宮崎南小学校, 加納小学校, 加納中学校, 赤江東中学校\n20–21 min: 田野小学校, 田野中学校\n(All times are approximate.)" },
       { label: "Bus", value: "About a 3-minute walk from the nearest stop, “下原”" },
       { label: "Pharmacy", value: "A dispensing pharmacy is planned on the neighbouring lot" },
-      { label: "Accessibility", value: "The clinic is barrier-free and wheelchair accessible, with a wheelchair-accessible restroom" },
+      { label: "Accessibility", value: "The clinic is barrier-free and wheelchair accessible, with a wheelchair-accessible restroom and 1 accessible parking space" },
     ],
     openLabel: "Opening",
     openValue: "October 2027 (currently under construction)",
@@ -2226,7 +2226,7 @@ const en: SiteDict = {
       "If you need the restroom before your consultation, **please let reception know first**. Patients with abdominal, back or flank pain (such as when a kidney or ureteral stone is suspected), or those being treated for high blood pressure or high uric acid, may need a urine test. Please do not hesitate if you cannot wait.",
       "For drinking water, a **water dispenser** is planned for the waiting room. There are no plans for a vending machine.",
       "**Consultations in English** are welcome. Our director, who studied in Boston, USA, will see you. At the front desk and elsewhere, we may also use a translation app when needed.",
-      "**32 parking spaces** are planned on-site (27 general, 5 reserved for patients with a fever).",
+      "**32 parking spaces** are planned on-site (27 general, 1 accessible space, and 4 reserved for patients with a fever).",
       "The time from reception to payment depends on your symptoms and any tests. Drawing on the director's experience in outpatient care, **we will do our best to keep it as short as possible**. To help with this, please **fill in the web questionnaire** before your visit",
     ],
   },
@@ -2237,7 +2237,7 @@ const en: SiteDict = {
     intro: "If you have a fever or symptoms that may be infectious, we plan to have you **wait in your car**, so you never come into contact with other patients. We also test for influenza, COVID-19 and similar infections (after opening).",
     steps: [
       "Book a **fever outpatient slot** through the online reservation system we will provide after opening.",
-      "At your appointment time, **park nose-in under the canopy beside the clinic** (the 5 spaces reserved for patients with a fever) and stay in your car.",
+      "At your appointment time, **park nose-in under the canopy beside the clinic** (the 4 spaces reserved for patients with a fever) and stay in your car.",
       "We will see that you have arrived on camera, and a staff member will come out to your car as soon as we are ready.",
     ],
     notes: [

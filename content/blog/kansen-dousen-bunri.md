@@ -7,8 +7,8 @@ title_ja: 発熱の方の動線を、他の患者さんと完全に分けてい�
 title_en: Why we keep patients with a fever completely separate from everyone else
 excerpt_ja: 「熱があるとき、病院に行くこと自体が怖い」。その不安に、当診療所は建物の設計段階から向き合っています。駐車場から診療所内の動線まで、理由をお話しします。
 excerpt_en: Going to the clinic itself feels scary when you have a fever — we took that worry seriously from the very first stage of designing this building.
-seo_description_ja: "木花のむら診療所は、熱のある方の動線をほかの患者さんと分けています。駐車場の発熱専用の5台分、車の中での診察や検体の採取、専用の屋外トイレなど、建物の設計段階から感染対策を組み込んだ理由を所長が説明します。"
-seo_description_en: "Kibana Nomura Clinic keeps patients with fever on a separate route from everyone else: five dedicated parking spaces, exams and sample collection from your car, and a separate outdoor restroom. The director explains why infection control was built in from the design stage."
+seo_description_ja: "木花のむら診療所は、熱のある方の動線をほかの患者さんと分けています。駐車場の発熱専用の4台分、車の中での診察や検体の採取、専用の屋外トイレなど、建物の設計段階から感染対策を組み込んだ理由を所長が説明します。"
+seo_description_en: "Kibana Nomura Clinic keeps patients with fever on a separate route from everyone else: four dedicated parking spaces, exams and sample collection from your car, and a separate outdoor restroom. The director explains why infection control was built in from the design stage."
 ---
 
 ## ja
@@ -21,7 +21,7 @@ seo_description_en: "Kibana Nomura Clinic keeps patients with fever on a separat
 
 ### 駐車場の時点で、すでに分かれています
 
-当診療所の駐車場は、**発熱・感染が疑われる方専用の区画を5台分**確保したうえで、それとは別に一般の方用の区画を**27台分**設ける計画で進めています。来所された時点で、発熱の症状がある方は専用の区画へ、それ以外の方は一般の区画へと、自然に動線が分かれる設計です。駐車場に着いた瞬間から、一般の患者さんと交わらない動線が始まっている、とイメージしていただくと分かりやすいかもしれません。
+当診療所の駐車場は、**発熱・感染が疑われる方専用の区画を4台分**確保したうえで、それとは別に一般の方用の区画を**27台分**設ける計画で進めています。車いすの方などの優先駐車スペース（1台）は発熱の方の区画の入口側に置きますが、発熱の方の区画とは仕切って分けます。来所された時点で、発熱の症状がある方は専用の区画へ、それ以外の方は一般の区画へと、自然に動線が分かれる設計です。駐車場に着いた瞬間から、一般の患者さんと交わらない動線が始まっている、とイメージしていただくと分かりやすいかもしれません。
 
 ### 診療所内に入らず、車の中で済ませられることも
 
@@ -51,7 +51,7 @@ By the end of this post, you'll understand how Kibananomura Clinic has separated
 
 ### The separation starts right at the parking lot
 
-We're planning our parking lot with **5 spaces reserved specifically for patients with a fever**, set apart from a general parking area of **27 spaces**. From the moment you arrive, the flow naturally splits — patients with a fever head to the dedicated area, while everyone else uses the general area. Think of it as a separation that begins the instant you park, well before you ever reach the front door.
+We're planning our parking lot with **4 spaces reserved specifically for patients with a fever**, set apart from a general parking area of **27 spaces**. One accessible space sits on the entrance side of the fever area, but it is physically separated from the fever spaces. From the moment you arrive, the flow naturally splits — patients with a fever head to the dedicated area, while everyone else uses the general area. Think of it as a separation that begins the instant you park, well before you ever reach the front door.
 
 ### Sometimes, you won't even need to come inside
 

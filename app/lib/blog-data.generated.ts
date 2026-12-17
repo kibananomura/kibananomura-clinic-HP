@@ -4543,7 +4543,7 @@ export const generatedPosts: BlogPost[] = [
       "category": "診療所づくり",
       "title": "発熱の方の動線を、他の患者さんと完全に分けている理由",
       "excerpt": "「熱があるとき、病院に行くこと自体が怖い」。その不安に、当診療所は建物の設計段階から向き合っています。駐車場から診療所内の動線まで、理由をお話しします。",
-      "seoDescription": "木花のむら診療所は、熱のある方の動線をほかの患者さんと分けています。駐車場の発熱専用の5台分、車の中での診察や検体の採取、専用の屋外トイレなど、建物の設計段階から感染対策を組み込んだ理由を所長が説明します。",
+      "seoDescription": "木花のむら診療所は、熱のある方の動線をほかの患者さんと分けています。駐車場の発熱専用の4台分、車の中での診察や検体の採取、専用の屋外トイレなど、建物の設計段階から感染対策を組み込んだ理由を所長が説明します。",
       "body": [
         {
           "kind": "text",
@@ -4563,7 +4563,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "当診療所の駐車場は、**発熱・感染が疑われる方専用の区画を5台分**確保したうえで、それとは別に一般の方用の区画を**27台分**設ける計画で進めています。来所された時点で、発熱の症状がある方は専用の区画へ、それ以外の方は一般の区画へと、自然に動線が分かれる設計です。駐車場に着いた瞬間から、一般の患者さんと交わらない動線が始まっている、とイメージしていただくと分かりやすいかもしれません。"
+          "text": "当診療所の駐車場は、**発熱・感染が疑われる方専用の区画を4台分**確保したうえで、それとは別に一般の方用の区画を**27台分**設ける計画で進めています。車いすの方などの優先駐車スペース（1台）は発熱の方の区画の入口側に置きますが、発熱の方の区画とは仕切って分けます。来所された時点で、発熱の症状がある方は専用の区画へ、それ以外の方は一般の区画へと、自然に動線が分かれる設計です。駐車場に着いた瞬間から、一般の患者さんと交わらない動線が始まっている、とイメージしていただくと分かりやすいかもしれません。"
         },
         {
           "kind": "text",
@@ -4607,7 +4607,7 @@ export const generatedPosts: BlogPost[] = [
       "category": "Building the clinic",
       "title": "Why we keep patients with a fever completely separate from everyone else",
       "excerpt": "Going to the clinic itself feels scary when you have a fever — we took that worry seriously from the very first stage of designing this building.",
-      "seoDescription": "Kibana Nomura Clinic keeps patients with fever on a separate route from everyone else: five dedicated parking spaces, exams and sample collection from your car, and a separate outdoor restroom. The director explains why infection control was built in from the design stage.",
+      "seoDescription": "Kibana Nomura Clinic keeps patients with fever on a separate route from everyone else: four dedicated parking spaces, exams and sample collection from your car, and a separate outdoor restroom. The director explains why infection control was built in from the design stage.",
       "body": [
         {
           "kind": "text",
@@ -4627,7 +4627,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "We're planning our parking lot with **5 spaces reserved specifically for patients with a fever**, set apart from a general parking area of **27 spaces**. From the moment you arrive, the flow naturally splits — patients with a fever head to the dedicated area, while everyone else uses the general area. Think of it as a separation that begins the instant you park, well before you ever reach the front door."
+          "text": "We're planning our parking lot with **4 spaces reserved specifically for patients with a fever**, set apart from a general parking area of **27 spaces**. One accessible space sits on the entrance side of the fever area, but it is physically separated from the fever spaces. From the moment you arrive, the flow naturally splits — patients with a fever head to the dedicated area, while everyone else uses the general area. Think of it as a separation that begins the instant you park, well before you ever reach the front door."
         },
         {
           "kind": "text",
@@ -24264,38 +24264,548 @@ export const generatedPosts: BlogPost[] = [
         "en": "Slept plenty but still tired? What matters more than hours is how rested you feel the next morning"
       }
     ]
-  }
-];
-
-export const generatedUpcoming: UpcomingPost[] = [
+  },
   {
     "slug": "rinyushoku-allergy-yobou",
     "date": "2026.12.16",
+    "cover": "/blog/rinyushoku-allergy-yobou.jpg",
+    "coverVersion": "ffbfcf6b",
+    "coverWidth": 1600,
+    "coverHeight": 900,
+    "sources": [
+      {
+        "label": "日本小児アレルギー学会「鶏卵アレルギー発症予防に関する提言」（2017年）",
+        "url": "https://www.jspaci.jp/news/member/20170616-504/"
+      },
+      {
+        "label": "食物アレルギー研究会「食物アレルギーの診療の手引き2023」",
+        "url": "https://www.foodallergy.jp/care-guide2023/"
+      },
+      {
+        "label": "Du Toit G, et al. Randomized Trial of Peanut Consumption in Infants at Risk for Peanut Allergy. N Engl J Med. 2015;372:803-813.",
+        "url": "https://doi.org/10.1056/NEJMoa1414850"
+      },
+      {
+        "label": "Natsume O, et al. Two-step egg introduction for prevention of egg allergy in high-risk infants with eczema (PETIT). Lancet. 2017;389:276-286.",
+        "url": "https://doi.org/10.1016/S0140-6736(16)31418-0"
+      }
+    ],
     "ja": {
+      "category": "健康・予防の話",
+      "subcategory": "子どもの健康",
       "title": "卵は1歳まで待ったほうがいい？——子どものアレルギー、「遅らせて守る」から「食べて守る」へ",
       "excerpt": "「卵は、アレルギーが怖いから遅めに」。上の子のときに、そう教わった方も多いと思います。",
-      "subcategory": "子どもの健康"
+      "seoTitle": "離乳食の卵はいつから？ 食物アレルギーは「遅らせる」より「少しずつ早めに」｜免疫寛容と始め方の注意",
+      "seoDescription": "離乳食の卵などは遅らせたほうがアレルギーを防げる、という考え方は変わりました。少しずつ早めに食べると体が「安全な食べ物」と覚える仕組み（免疫寛容）、卵の始め方、先に医師に相談したい赤ちゃんを医師が解説します。",
+      "body": [
+        {
+          "kind": "text",
+          "text": "「先生、卵はアレルギーが怖いので、1歳を過ぎるまで待ったほうがいいですよね？」"
+        },
+        {
+          "kind": "text",
+          "text": "医師として外来に立つなかで、とてもよくいただく質問です。上のお子さんのときに、実際にそう教わったという方も多いと思います。それは決して間違った子育てではありませんでした。当時は、それが一番安全だと考えられていたのです。"
+        },
+        {
+          "kind": "text",
+          "text": "ただ、この10年ほどで、医学の考え方は大きく変わりました。"
+        },
+        {
+          "kind": "text",
+          "text": "### 「遅らせて守る」から「食べて守る」へ"
+        },
+        {
+          "kind": "text",
+          "text": "先にお伝えすると、いまは**卵などを、生後早い時期から少しずつ食べ始めたほうが、食物アレルギーになりにくい**と考えられています。"
+        },
+        {
+          "kind": "text",
+          "text": "日本小児アレルギー学会は2017年に、医療関係者に向けて、「湿しんのある赤ちゃんは、**医師のもとで肌の治療を受けてきれいにしたうえで、医師と相談しながら、生後6か月ごろからごく少量のしっかり加熱した卵**を食べ始める」ことをすすめる提言を出しました（すでに卵アレルギーが疑われる赤ちゃんは対象外です）。「アレルギーが怖いから遅らせる」は、いまはすすめられていません。"
+        },
+        {
+          "kind": "text",
+          "text": "### なぜ考え方が変わったのか"
+        },
+        {
+          "kind": "text",
+          "text": "きっかけになったのは、海外と日本で行われた大切な研究です。"
+        },
+        {
+          "kind": "text",
+          "text": "- **イギリスのピーナッツの研究（2015年）**：アレルギーになりやすい赤ちゃんを2つに分け、片方は生後4〜11か月から少しずつピーナッツを食べ、もう片方は避けました。5歳の時点で、食べていた子のほうが**ピーナッツアレルギーがずっと少なかった**のです\n- **日本の卵の研究（2017年）**：湿しんのある赤ちゃんで、生後6か月からごく少量の加熱卵を食べた子は、1歳の時点の**卵アレルギーが大きく減りました**"
+        },
+        {
+          "kind": "text",
+          "text": "ここで働いているのが「**免疫寛容（めんえきかんよう）**」という体の仕組みです。口から入った食べ物は、腸を通るときに、体の守りの仕組み（免疫）に「これは敵ではない、安全な栄養だ」と教えられます。早めに、少しずつ、くり返し食べることで、体がその食べ物を「味方」として覚えていくのです。"
+        },
+        {
+          "kind": "text",
+          "text": "反対に、食べるのを遅らせているあいだに、荒れた肌などから先にその食べ物の成分が入ってしまうと、体が「敵」として覚えてしまうことがあります。このお話は、次の記事でくわしくお伝えします。"
+        },
+        {
+          "kind": "text",
+          "text": "### 今日からできること"
+        },
+        {
+          "kind": "text",
+          "text": "- **卵は、固ゆでの卵黄から**：まずはしっかり加熱した卵黄を、耳かき1杯ほどから。ゆで上がったら、すぐに白身と分けます（白身の成分が卵黄に移るため）。慣れてきたら、少しずつ量を増やし、卵白へ進みます\n- **少しずつでも、間をあけずに続ける**：一度食べて終わりではなく、続けて食べることで、体が「味方」として覚えていきます\n- **新しい食べ物は、平日の午前中に**：もし具合が悪くなっても、すぐ医療機関に相談できる時間に試しましょう\n- **1種類ずつ**：新しい食べ物は、一度に1つだけにすると、何に反応したのかが分かりやすくなります\n- **ピーナッツなど豆やナッツは、粒のまま与えない**：のどに詰まる（誤えん・窒息）危険があるため、5歳以下の子には粒のまま与えません。なお、ピーナッツを早めに始めることは、日本では一律にはすすめられていません"
+        },
+        {
+          "kind": "text",
+          "text": "### 先に医師に相談してほしい赤ちゃん"
+        },
+        {
+          "kind": "text",
+          "text": "次のような場合は、自己判断で始めず、まず医師に相談してください。"
+        },
+        {
+          "kind": "text",
+          "text": "- 顔や体に、かゆい湿しんが広がっている\n- すでに、ほかの食べ物で症状が出たことがある\n- 食べたあとに、じんましん、せき込み、おう吐などが出た"
+        },
+        {
+          "kind": "text",
+          "text": "肌の状態によっては、先に湿しんの治療をしてから始めたほうが安全です。"
+        },
+        {
+          "kind": "text",
+          "text": "### すぐ受診したい症状"
+        },
+        {
+          "kind": "text",
+          "text": "- 食べたあとに、じんましんが広がる、せき込む、ゼーゼーする、ぐったりする\n- **食べてから1〜4時間ほどたって、くり返し吐く、顔色が悪い、ぐったりする**（卵黄で起こることがある、おなかに出るタイプの反応です）"
+        },
+        {
+          "kind": "text",
+          "text": "息苦しさや、ぐったりして反応が弱いときは、救急車を呼んでください。"
+        },
+        {
+          "kind": "text",
+          "text": "### よくある質問：小麦や牛乳も、早めがいいの？"
+        },
+        {
+          "kind": "text",
+          "text": "卵以外の食べ物も、基本の考え方は同じです。ことさらに遅らせる必要はなく、お子さんの発達に合わせて、ほかの離乳食と同じ時期に、少量から始めてかまいません。"
+        },
+        {
+          "kind": "text",
+          "text": "ただし、はちみつは乳児ボツリヌス症の危険があるため、1歳までは与えません。牛乳を飲み物として与えるのも1歳を過ぎてからが目安です（離乳食の材料として少量使うのは問題ありません）。「早めに」と「何でも早く」は違う、と覚えておいてくださいね。"
+        },
+        {
+          "kind": "text",
+          "text": "### 所長からひと言"
+        },
+        {
+          "kind": "text",
+          "text": "「上の子のときは遅らせてしまった」と、心配になる必要はありません。医学は、たくさんの親子の協力があって少しずつ進んできました。大切なのは、いま分かっていることを、これからに生かすことです。"
+        },
+        {
+          "kind": "text",
+          "text": "離乳食の進め方で迷ったら、ひとりで抱えずに相談してくださいね。"
+        },
+        {
+          "kind": "text",
+          "text": "※木花のむら診療所は2027年10月開所予定です。いまお困りの方は、かかりつけ医などにご相談ください（開所後は当診療所へ）。"
+        }
+      ]
     },
     "en": {
+      "category": "Health and prevention",
+      "subcategory": "Children's health",
       "title": "Should you wait until age 1 to give eggs? — Child allergies: from protecting by delaying to protecting by eating",
       "excerpt": "\"Hold off on eggs, just in case.\" Many parents heard that with their first child.",
-      "subcategory": "Children's health"
-    }
+      "seoTitle": "When can babies start eggs? Food allergy prevention has shifted from delaying to starting small and early",
+      "seoDescription": "Delaying foods like egg was once thought to prevent food allergy. That advice has changed. A doctor explains oral tolerance, how to start egg in small amounts, and which babies should see a doctor first.",
+      "body": [
+        {
+          "kind": "text",
+          "text": "\"Doctor, I should wait until after age 1 to give eggs because of allergies, right?\""
+        },
+        {
+          "kind": "text",
+          "text": "This is one of the most common questions doctors hear. Many parents were told exactly that with their first child. That was not a mistake. At the time, it was believed to be the safest approach."
+        },
+        {
+          "kind": "text",
+          "text": "Over the past ten years or so, though, medical thinking has changed a great deal."
+        },
+        {
+          "kind": "text",
+          "text": "### From protecting by delaying to protecting by eating"
+        },
+        {
+          "kind": "text",
+          "text": "In short, we now believe that **starting foods like egg early, in small amounts, makes food allergy less likely**."
+        },
+        {
+          "kind": "text",
+          "text": "In 2017, the Japanese Society of Pediatric Allergy and Clinical Immunology advised health professionals that babies with eczema should **have their skin treated by a doctor until it is clear, then, with a doctor's guidance, start a tiny amount of well-cooked egg from around 6 months of age** (babies already suspected of egg allergy are excluded). Delaying eggs \"just to be safe\" is no longer advised."
+        },
+        {
+          "kind": "text",
+          "text": "### Why the thinking changed"
+        },
+        {
+          "kind": "text",
+          "text": "Two important studies, one abroad and one in Japan, led the way."
+        },
+        {
+          "kind": "text",
+          "text": "- **A peanut study in the UK (2015)**: Babies at high risk of allergy were split into two groups. One group ate small amounts of peanut from 4 to 11 months of age; the other avoided it. At age 5, **far fewer children who had eaten peanut had a peanut allergy**\n- **An egg study in Japan (2017)**: Babies with eczema who ate a tiny amount of cooked egg from 6 months had **much less egg allergy** at age 1"
+        },
+        {
+          "kind": "text",
+          "text": "The mechanism at work is called **oral tolerance**. When food passes through the gut, the immune system learns, \"This is not an enemy. This is safe nutrition.\" Eating a food early, a little at a time and repeatedly, teaches the body to treat it as a friend."
+        },
+        {
+          "kind": "text",
+          "text": "On the other hand, while a food is being delayed, its proteins can enter first through irritated skin, and the body may learn to treat it as an enemy. We'll look at this in the next article."
+        },
+        {
+          "kind": "text",
+          "text": "### What you can do starting today"
+        },
+        {
+          "kind": "text",
+          "text": "- **Start with hard-boiled egg yolk**: Begin with about the amount on the tip of an ear pick. Separate the yolk from the white right after boiling (white proteins move into the yolk). Increase slowly, then move on to egg white\n- **Keep going, even in small amounts**: Eating it regularly, not just once, helps the body learn it as a friend\n- **Try new foods on weekday mornings**: If your baby reacts, you can contact a clinic right away\n- **One new food at a time**: It makes it easier to tell what caused a reaction\n- **Never give whole peanuts or nuts**: They are a choking hazard, so don't give them whole to children aged 5 and under. Starting peanut early is not uniformly recommended in Japan"
+        },
+        {
+          "kind": "text",
+          "text": "### Please talk to a doctor first if"
+        },
+        {
+          "kind": "text",
+          "text": "- Your baby has itchy eczema spreading over the face or body\n- Your baby has already reacted to another food\n- Your baby had hives, coughing or vomiting after eating"
+        },
+        {
+          "kind": "text",
+          "text": "Depending on the skin, it may be safer to treat the eczema first."
+        },
+        {
+          "kind": "text",
+          "text": "### Seek care right away if"
+        },
+        {
+          "kind": "text",
+          "text": "- Hives spread, or your baby coughs, wheezes or becomes limp after eating\n- **One to four hours after eating, your baby vomits repeatedly, looks pale or becomes limp** (a gut-type reaction that can occur with egg yolk)"
+        },
+        {
+          "kind": "text",
+          "text": "Call an ambulance for breathing trouble or if your baby is limp and hard to rouse."
+        },
+        {
+          "kind": "text",
+          "text": "### FAQ: Should wheat and milk also start early?"
+        },
+        {
+          "kind": "text",
+          "text": "The same basic idea applies to other foods. There's no need to delay them on purpose. Start small, at the same time as other baby foods, in step with your child's development."
+        },
+        {
+          "kind": "text",
+          "text": "But never give honey before age 1 because of the risk of infant botulism, and wait until after age 1 to give cow's milk as a drink (small amounts in cooking are fine). \"Early\" doesn't mean \"everything early.\""
+        },
+        {
+          "kind": "text",
+          "text": "### A word from the director"
+        },
+        {
+          "kind": "text",
+          "text": "There's no need to worry that you delayed eggs with an older child. Medicine moves forward thanks to many families. What matters is using what we know now from here on."
+        },
+        {
+          "kind": "text",
+          "text": "If you are unsure how to move ahead with baby food, please don't carry it alone. Ask us."
+        },
+        {
+          "kind": "text",
+          "text": "Kibana Nomura Clinic is scheduled to open in October 2027. Until then, please consult your regular doctor (and us once we open)."
+        }
+      ]
+    },
+    "related": [
+      {
+        "slug": "hada-are-shokumotsu-allergy",
+        "ja": "食物アレルギーの入り口は「口」より「肌」だった？——離乳食の前に、まず肌をつるつるに",
+        "en": "Does food allergy start in the skin, not the mouth? — Before baby food, get the skin smooth"
+      },
+      {
+        "slug": "kodomo-outo-geri-suibun",
+        "ja": "吐いたあと、すぐに水を飲ませていませんか？〜子どものおう吐・下痢のときの水分のとり方〜",
+        "en": "Giving water right after your child vomits? — How to give fluids when children have vomiting and diarrhea"
+      },
+      {
+        "slug": "kodomo-netsu-jushin",
+        "ja": "子どもの熱、何度になったら受診する？〜夜中に迷ったときの見分け方〜",
+        "en": "How high does a child's fever need to be before you see a doctor? — How to tell, even in the middle of the night"
+      }
+    ],
+    "upcoming": [
+      {
+        "slug": "ige-yousei-taberu",
+        "ja": "アレルギーの血液検査で「陽性」、もう食べさせてはいけない？——検査の数字より大切なこと",
+        "en": "A \"positive\" allergy blood test: should my child stop eating that food? — What matters more than the number"
+      },
+      {
+        "slug": "jokyo-goal",
+        "ja": "食物アレルギーのゴールは「完全に食べない」ではありません——「食べられる量」を見つけて、少しずつ",
+        "en": "The goal for food allergy isn't \"never eat it\" — find a safe amount and build up little by little"
+      }
+    ]
   },
   {
     "slug": "hada-are-shokumotsu-allergy",
     "date": "2026.12.17",
+    "cover": "/blog/hada-are-shokumotsu-allergy.jpg",
+    "coverVersion": "c0b23b05",
+    "coverWidth": 1600,
+    "coverHeight": 900,
+    "sources": [
+      {
+        "label": "Lack G. Epidemiologic risks for food allergy. J Allergy Clin Immunol. 2008;121:1331-1336.",
+        "url": "https://doi.org/10.1016/j.jaci.2008.04.032"
+      },
+      {
+        "label": "Lack G, et al. Factors associated with the development of peanut allergy in childhood. N Engl J Med. 2003;348:977-985.",
+        "url": "https://doi.org/10.1056/NEJMoa013536"
+      },
+      {
+        "label": "食物アレルギー研究会「食物アレルギーの診療の手引き2023」",
+        "url": "https://www.foodallergy.jp/care-guide2023/"
+      },
+      {
+        "label": "日本皮膚科学会・日本アレルギー学会「アトピー性皮膚炎診療ガイドライン2024」",
+        "url": "https://www.dermatol.or.jp/modules/guideline/index.php?content_id=2"
+      }
+    ],
     "ja": {
+      "category": "健康・予防の話",
+      "subcategory": "子どもの健康",
       "title": "食物アレルギーの入り口は「口」より「肌」だった？——離乳食の前に、まず肌をつるつるに",
       "excerpt": "食べてもいない食べ物に、なぜ検査で反応が出るのでしょう。答えは、赤ちゃんの肌にありました。",
-      "subcategory": "子どもの健康"
+      "seoTitle": "食物アレルギーは肌荒れから？ 経皮感作の仕組みと、離乳食の前にできる赤ちゃんのスキンケア",
+      "seoDescription": "食物アレルギーは、湿しんで荒れた肌から食べ物の成分が入ることで起こりやすくなります（経皮感作）。昔と今の考え方の違い、口から入ると味方・肌から入ると敵になる仕組み、離乳食の前に肌を整えるスキンケアを医師が解説します。",
+      "body": [
+        {
+          "kind": "text",
+          "text": "「まだ一度も卵を食べさせていないのに、検査で卵が陽性と出ました。どうしてですか？」"
+        },
+        {
+          "kind": "text",
+          "text": "こうした驚きの声を、医師としてたびたび聞いてきました。食べていないものに、なぜアレルギーが出るのか。不思議に思いますよね。"
+        },
+        {
+          "kind": "text",
+          "text": "### 昔の考え方と、いまの考え方"
+        },
+        {
+          "kind": "text",
+          "text": "以前は、「食べた物が原因で湿しん（アトピー性皮膚炎）ができ、そこから食物アレルギーになる」と考えられていました。だから「湿しんがある子は、食べ物を除いて様子を見る」という指導がよく行われていました。"
+        },
+        {
+          "kind": "text",
+          "text": "いまは、順番が逆だと分かってきました。**湿しんで荒れた肌から、食べ物の成分が入り込むことで、アレルギーが始まる**ことが多いのです。これを「**経皮感作（けいひかんさ）**」といいます。「経皮」は皮膚を通って、「感作」は体がその物を敵として覚えること、という意味です。"
+        },
+        {
+          "kind": "text",
+          "text": "### 同じ食べ物でも、入り口で結果が変わる"
+        },
+        {
+          "kind": "text",
+          "text": "体の守りの仕組み（免疫）は、食べ物がどこから入ってきたかを見ています。"
+        },
+        {
+          "kind": "text",
+          "text": "- **口から（腸から）入る** →「毎日やってくる栄養だ」と、味方として覚えやすい\n- **荒れた肌から入る** →「ふだん入ってこない所から来た侵入者だ」と、敵として覚えやすい"
+        },
+        {
+          "kind": "text",
+          "text": "健康な肌は、レンガの壁のように外からの物をはね返します。ところが湿しんがあると、そのレンガにすき間ができます。家のほこり、テーブル、家族の手、寝具などには、卵や小麦、牛乳などのごく小さなかけらが、目に見えないほど付いています。それが、すき間から少しずつ入り込んでしまうのです。"
+        },
+        {
+          "kind": "text",
+          "text": "実際に、湿しんが早く始まった子、重い子ほど、食物アレルギーになりやすいことが分かっています。イギリスでは、ピーナッツ油を含む保湿剤を赤ちゃんの荒れた肌に使っていた子に、ピーナッツアレルギーが多かったという報告もあります。"
+        },
+        {
+          "kind": "text",
+          "text": "「食べる前に肌から覚えてしまう」。これが、食べていない物にアレルギーが出る理由のひとつです。"
+        },
+        {
+          "kind": "text",
+          "text": "### 今日からできること"
+        },
+        {
+          "kind": "text",
+          "text": "湿しんがあれば、早めに治すことが大切です。肌の治療と離乳食は並行して進め、離乳食を遅らせる必要はありません。なお、湿しんのない赤ちゃんに保湿をするだけで食物アレルギーを防げるかどうかは、まだはっきり分かっていません。"
+        },
+        {
+          "kind": "text",
+          "text": "- **毎日のお風呂**：よく泡立てたせっけんで、こすらずに手でやさしく洗い、しっかり流します\n- **お風呂のあと、すぐ保湿**：肌が少ししっとりしているうちに、保湿剤を全身に。量は、塗ったあとに肌が少しテカるくらいが目安です\n- **食事のあとは、口のまわりをふく**：食べこぼしが肌に残らないよう、やさしくふき取り、保湿しておきます\n- **保湿だけで治らない赤みやかゆみは、早めに受診**：炎症が続いている肌は、保湿だけでは治りません。塗り薬で炎症をしずめる必要があります"
+        },
+        {
+          "kind": "text",
+          "text": "赤ちゃんがかゆがって顔をこすりつける、眠りが浅い、といった様子があれば、それも受診の目安です。"
+        },
+        {
+          "kind": "text",
+          "text": "### よくある質問：保湿剤は、どれを選べばいい？"
+        },
+        {
+          "kind": "text",
+          "text": "高価な物である必要はありません。大切なのは、毎日、十分な量を続けられることです。季節や肌の状態で、乳液、クリーム、ワセリンなどを使い分けてもかまいません。"
+        },
+        {
+          "kind": "text",
+          "text": "ひとつだけ気をつけたいのは、**食べ物の成分が入った保湿剤やせっけん**です。小麦や大豆、ナッツなどの成分が入った物を荒れた肌に使うと、それがアレルギーのきっかけになることがあります。成分表示を見て、迷ったら医師や薬剤師に聞いてみてください。"
+        },
+        {
+          "kind": "text",
+          "text": "### 所長からひと言"
+        },
+        {
+          "kind": "text",
+          "text": "「湿しんのある子は食べ物を控えて」と言われて、一生懸命に守ってこられた方もいらっしゃると思います。それは、当時の正しい知識に従った、愛情のある選択でした。"
+        },
+        {
+          "kind": "text",
+          "text": "いまは、「肌を治すこと」と「口から少しずつ食べること」を両方そろえるのが、アレルギーを防ぐ近道だと分かっています。赤ちゃんの肌のことで気になることがあれば、気軽に相談してくださいね。"
+        },
+        {
+          "kind": "text",
+          "text": "※木花のむら診療所は2027年10月開所予定です。いまお困りの方は、かかりつけ医などにご相談ください（開所後は当診療所へ）。"
+        }
+      ]
     },
     "en": {
+      "category": "Health and prevention",
+      "subcategory": "Children's health",
       "title": "Does food allergy start in the skin, not the mouth? — Before baby food, get the skin smooth",
       "excerpt": "How can a baby test positive to a food they've never eaten? The answer lies in their skin.",
-      "subcategory": "Children's health"
-    }
-  },
+      "seoTitle": "Can food allergy start from irritated skin? How skin sensitization works, and baby skin care before solids",
+      "seoDescription": "Food allergy can begin when food proteins enter through eczema-damaged skin. A doctor explains how the thinking has changed, why the gut teaches tolerance but the skin can teach allergy, and how to care for your baby's skin before starting solids.",
+      "body": [
+        {
+          "kind": "text",
+          "text": "\"My baby has never eaten egg, but the test came back positive for egg. How is that possible?\""
+        },
+        {
+          "kind": "text",
+          "text": "Doctors hear this kind of surprise often. How can a child be allergic to something they've never eaten? It's a fair question."
+        },
+        {
+          "kind": "text",
+          "text": "### The old view and the new view"
+        },
+        {
+          "kind": "text",
+          "text": "It used to be thought that food caused eczema (atopic dermatitis), and that eczema then led to food allergy. So children with eczema were often told to avoid certain foods."
+        },
+        {
+          "kind": "text",
+          "text": "Now we know the order is often the reverse. **Allergy frequently begins when food proteins enter through eczema-damaged skin.** This is called **skin (percutaneous) sensitization**: the body learns to treat a food as an enemy through the skin."
+        },
+        {
+          "kind": "text",
+          "text": "### Same food, different door, different result"
+        },
+        {
+          "kind": "text",
+          "text": "The immune system pays attention to where something comes in."
+        },
+        {
+          "kind": "text",
+          "text": "- **Through the mouth and gut**: \"This is daily nutrition.\" It tends to be accepted as a friend\n- **Through irritated skin**: \"This is an intruder coming in where nothing should.\" It tends to be marked as an enemy"
+        },
+        {
+          "kind": "text",
+          "text": "Healthy skin works like a brick wall. Eczema opens gaps between the bricks. Tiny, invisible traces of egg, wheat and milk are in house dust, on tables, on family members' hands and on bedding, and they can slip in through those gaps."
+        },
+        {
+          "kind": "text",
+          "text": "Children whose eczema starts earlier or is more severe are indeed more likely to develop food allergy. In the UK, babies whose irritated skin was treated with creams containing peanut oil were found to have more peanut allergy."
+        },
+        {
+          "kind": "text",
+          "text": "Learning a food through the skin before eating it is one reason children react to foods they've never eaten."
+        },
+        {
+          "kind": "text",
+          "text": "### What you can do starting today"
+        },
+        {
+          "kind": "text",
+          "text": "If there is eczema, treat it early. Skin treatment and baby food can go forward together; there's no need to delay solids. Whether moisturizing alone prevents food allergy in babies without eczema is not yet clear."
+        },
+        {
+          "kind": "text",
+          "text": "- **Bathe every day**: Wash gently by hand with well-lathered soap, no scrubbing, and rinse well\n- **Moisturize right after the bath**: While the skin is still a little damp, apply moisturizer all over, enough to leave a slight shine\n- **Wipe around the mouth after meals**: Gently wipe off food and moisturize\n- **See a doctor early for redness or itch that moisturizer doesn't fix**: Inflamed skin needs medicated cream to calm it"
+        },
+        {
+          "kind": "text",
+          "text": "If your baby rubs their face from itching or sleeps poorly, that is also a reason to see a doctor."
+        },
+        {
+          "kind": "text",
+          "text": "### FAQ: Which moisturizer should I choose?"
+        },
+        {
+          "kind": "text",
+          "text": "It doesn't need to be expensive. What matters is using enough, every day. You can switch between lotion, cream or petroleum jelly depending on the season and skin."
+        },
+        {
+          "kind": "text",
+          "text": "One caution: **moisturizers or soaps containing food ingredients**. Products with wheat, soy or nut ingredients used on irritated skin can trigger allergy. Check the label, and ask a doctor or pharmacist if unsure."
+        },
+        {
+          "kind": "text",
+          "text": "### A word from the director"
+        },
+        {
+          "kind": "text",
+          "text": "Some of you carefully kept foods away from a child with eczema because you were told to. That was a loving choice based on the best knowledge of the time."
+        },
+        {
+          "kind": "text",
+          "text": "Now we know that treating the skin and eating small amounts by mouth, together, is the shortcut to preventing allergy. If anything about your baby's skin worries you, please ask."
+        },
+        {
+          "kind": "text",
+          "text": "Kibana Nomura Clinic is scheduled to open in October 2027. Until then, please consult your regular doctor (and us once we open)."
+        }
+      ]
+    },
+    "related": [
+      {
+        "slug": "rinyushoku-allergy-yobou",
+        "ja": "卵は1歳まで待ったほうがいい？——子どものアレルギー、「遅らせて守る」から「食べて守る」へ",
+        "en": "Should you wait until age 1 to give eggs? — Child allergies: from protecting by delaying to protecting by eating"
+      },
+      {
+        "slug": "kodomo-outo-geri-suibun",
+        "ja": "吐いたあと、すぐに水を飲ませていませんか？〜子どものおう吐・下痢のときの水分のとり方〜",
+        "en": "Giving water right after your child vomits? — How to give fluids when children have vomiting and diarrhea"
+      },
+      {
+        "slug": "kodomo-netsu-jushin",
+        "ja": "子どもの熱、何度になったら受診する？〜夜中に迷ったときの見分け方〜",
+        "en": "How high does a child's fever need to be before you see a doctor? — How to tell, even in the middle of the night"
+      }
+    ],
+    "upcoming": [
+      {
+        "slug": "steroid-nurikata",
+        "ja": "ステロイドの塗り薬、「薄く・少しだけ・すぐやめる」になっていませんか？——きれいに見える肌の「隠れ炎症」",
+        "en": "Using steroid cream \"thinly, sparingly, and stopping fast\"? — The hidden inflammation under skin that looks clear"
+      },
+      {
+        "slug": "nyuji-shisshin-souki",
+        "ja": "「ただの乳児湿しんだから、様子を見よう」の落とし穴——かゆい湿しんは、早めの治療が近道です",
+        "en": "\"It's just baby eczema, let's wait and see\" — why itchy rashes are best treated early"
+      }
+    ]
+  }
+];
+
+export const generatedUpcoming: UpcomingPost[] = [
   {
     "slug": "ige-yousei-taberu",
     "date": "2026.12.18",
