@@ -102,7 +102,7 @@ export const CAREERS_PAGE = {
     conditionsLabel: "募集要項（案）",
     applyHeading: "お問い合わせ・ご応募",
     applyBody:
-      "ご興味のある方は、メール（recruit@kibananomura.jp）または下記の LINE から、お気軽にお問い合わせください。最初の面談は Zoom（オンライン）で行います。ご自宅から参加でき、お越しいただく必要はありません。対面での面接は、2027年4月以降に行う予定です。正式なご応募は、2027年4月にハローワークへ掲載する予定の求人からお願いします（採用の決定は6月1日の予定です）。それまでのご質問や、最初の面談のご希望は、メールまたは LINE でお気軽にどうぞ。ご応募いただいた方には、どなたにも同じ流れでご案内しています。面談の日程や詳細条件は個別にご案内いたします。面接は複数回を予定しています（お互いに合うかどうかを、時間をかけて確かめるためです）。",
+      "ご興味のある方は、メール（recruit@kibananomura.jp）または下記の LINE から、お気軽にお問い合わせください。最初の面談は Zoom（オンライン）で行います。ご自宅から参加でき、お越しいただく必要はありません。対面での面接は、2027年4月以降に行う予定です。正式なご応募は、2027年4月にハローワークへ掲載する予定の求人からお願いします（採用の決定は6月1日の予定です）。それまでの最初の面談は、診療所の説明とご質問のための場で、選考には含みません。ご質問や面談のご希望は、メールまたは LINE でお気軽にどうぞ。ご応募いただいた方には、どなたにも同じ流れでご案内しています。面談の日程や詳細条件は個別にご案内いたします。面接は複数回を予定しています（お互いに合うかどうかを、時間をかけて確かめるためです）。",
     applyLineButton: "LINE で問い合わせる",
     applyLineNote:
       "※ メッセージに「採用について」とお書き添えいただけるとスムーズです。",
@@ -183,7 +183,7 @@ export const CAREERS_PAGE = {
     conditionsLabel: "Employment conditions (draft)",
     applyHeading: "Inquiries & applications",
     applyBody:
-      "If you are interested, please contact us by email (recruit@kibananomura.jp) or via LINE below. The first interview is held online via Zoom, so you can join from home without visiting us. In-person interviews are planned from April 2027 onward. Formal applications will be accepted through Hello Work (the public employment service), where we plan to post the job openings in April 2027; hiring decisions are expected on June 1. Until then, feel free to contact us by email or LINE with questions or to request a first interview. Every applicant goes through the same steps. We will arrange interviews and share details individually. We plan to hold more than one interview, so that we both have time to make sure it is a good fit.",
+      "If you are interested, please contact us by email (recruit@kibananomura.jp) or via LINE below. The first interview is held online via Zoom, so you can join from home without visiting us. In-person interviews are planned from April 2027 onward. Formal applications will be accepted through Hello Work (the public employment service), where we plan to post the job openings in April 2027; hiring decisions are expected on June 1. The first interview before then is an informal information session and is not part of the selection process. Feel free to contact us by email or LINE with questions or to request one. Every applicant goes through the same steps. We will arrange interviews and share details individually. We plan to hold more than one interview, so that we both have time to make sure it is a good fit.",
     applyLineButton: "Contact via LINE",
     applyLineNote:
       '* Please include "Recruitment inquiry" in your message.',
