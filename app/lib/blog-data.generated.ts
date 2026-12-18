@@ -24857,6 +24857,10 @@ export const generatedPosts: BlogPost[] = [
       "body": [
         {
           "kind": "text",
+          "text": "たとえば、こんなふうに迷っていませんか。"
+        },
+        {
+          "kind": "text",
           "text": "「念のため調べたら、小麦と大豆が『陽性』でした。毎日パンも豆腐も食べていたんですが、もうやめたほうがいいですよね？」"
         },
         {
@@ -24957,6 +24961,10 @@ export const generatedPosts: BlogPost[] = [
       "seoTitle": "Positive IgE allergy test but no symptoms: can my child still eat it? What a positive result really means",
       "seoDescription": "A positive IgE blood test does not always mean food allergy if your child eats the food without symptoms. A doctor explains what the test can and cannot tell you, why removing tolerated foods can backfire, and what to do with the result.",
       "body": [
+        {
+          "kind": "text",
+          "text": "For example, are you wondering something like this?"
+        },
         {
           "kind": "text",
           "text": "\"We had a test just in case, and wheat and soy came back positive. My child eats bread and tofu every day. Should we stop?\""

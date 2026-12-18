@@ -25,6 +25,8 @@ sources:
 
 ## ja
 
+たとえば、こんなふうに迷っていませんか。
+
 「念のため調べたら、小麦と大豆が『陽性』でした。毎日パンも豆腐も食べていたんですが、もうやめたほうがいいですよね？」
 
 検査の紙に並ぶ数字や「陽性」の文字を見て、急に食べさせるのが怖くなる。そのお気持ちは、とてもよく分かります。わが子を守りたいからこそ、ですよね。
@@ -77,6 +79,8 @@ sources:
 ※木花のむら診療所は2027年10月開所予定です。いまお困りの方は、かかりつけ医などにご相談ください（開所後は当診療所へ）。
 
 ## en
+
+For example, are you wondering something like this?
 
 "We had a test just in case, and wheat and soy came back positive. My child eats bread and tofu every day. Should we stop?"
 
