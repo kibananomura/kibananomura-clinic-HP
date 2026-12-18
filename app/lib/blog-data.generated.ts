@@ -8627,6 +8627,13 @@ export const generatedPosts: BlogPost[] = [
         "ja": "吐いたあと、すぐに水を飲ませていませんか？〜子どものおう吐・下痢のときの水分のとり方〜",
         "en": "Giving water right after your child vomits? — How to give fluids when children have vomiting and diarrhea"
       }
+    ],
+    "upcoming": [
+      {
+        "slug": "kansen-2026-12-3",
+        "ja": "【続報】宮崎市のインフルエンザは警報の目安のまま。おなかの風邪が増え始めました",
+        "en": "Update: Flu in Miyazaki City stays at the warning level, and stomach bugs are starting to rise"
+      }
     ]
   },
   {
@@ -8868,6 +8875,13 @@ export const generatedPosts: BlogPost[] = [
         "slug": "touen-toukou-itsukara",
         "ja": "熱が下がったのに、まだ登園できないの？〜「出席停止」の日数の数え方〜",
         "en": "The fever's gone, so why can't they go back to daycare yet? — How to count \"attendance suspension\" days"
+      }
+    ],
+    "upcoming": [
+      {
+        "slug": "kansen-2026-12-3",
+        "ja": "【続報】宮崎市のインフルエンザは警報の目安のまま。おなかの風邪が増え始めました",
+        "en": "Update: Flu in Miyazaki City stays at the warning level, and stomach bugs are starting to rise"
       }
     ]
   },
@@ -18572,6 +18586,13 @@ export const generatedPosts: BlogPost[] = [
         "ja": "梅干し、大根おろし、すりおろしりんご——お腹の不調の「おばあちゃんの知恵」を医師が確かめました",
         "en": "Pickled plums, grated radish, grated apple — a doctor checks grandma's tummy remedies"
       }
+    ],
+    "upcoming": [
+      {
+        "slug": "kansen-2026-12-3",
+        "ja": "【続報】宮崎市のインフルエンザは警報の目安のまま。おなかの風邪が増え始めました",
+        "en": "Update: Flu in Miyazaki City stays at the warning level, and stomach bugs are starting to rise"
+      }
     ]
   },
   {
@@ -23323,6 +23344,13 @@ export const generatedPosts: BlogPost[] = [
         "ja": "子どもの熱、何度になったら受診する？〜夜中に迷ったときの見分け方〜",
         "en": "How high does a child's fever need to be before you see a doctor? — How to tell, even in the middle of the night"
       }
+    ],
+    "upcoming": [
+      {
+        "slug": "kansen-2026-12-3",
+        "ja": "【続報】宮崎市のインフルエンザは警報の目安のまま。おなかの風邪が増え始めました",
+        "en": "Update: Flu in Miyazaki City stays at the warning level, and stomach bugs are starting to rise"
+      }
     ]
   },
   {
@@ -24529,26 +24557,21 @@ export const generatedPosts: BlogPost[] = [
         "en": "Does food allergy start in the skin, not the mouth? — Before baby food, get the skin smooth"
       },
       {
-        "slug": "kodomo-outo-geri-suibun",
-        "ja": "吐いたあと、すぐに水を飲ませていませんか？〜子どものおう吐・下痢のときの水分のとり方〜",
-        "en": "Giving water right after your child vomits? — How to give fluids when children have vomiting and diarrhea"
-      },
-      {
-        "slug": "kodomo-netsu-jushin",
-        "ja": "子どもの熱、何度になったら受診する？〜夜中に迷ったときの見分け方〜",
-        "en": "How high does a child's fever need to be before you see a doctor? — How to tell, even in the middle of the night"
+        "slug": "ige-yousei-taberu",
+        "ja": "アレルギーの血液検査で「陽性」、もう食べさせてはいけない？——検査の数字より大切なこと",
+        "en": "A \"positive\" allergy blood test: should my child stop eating that food? — What matters more than the number"
       }
     ],
     "upcoming": [
       {
-        "slug": "ige-yousei-taberu",
-        "ja": "アレルギーの血液検査で「陽性」、もう食べさせてはいけない？——検査の数字より大切なこと",
-        "en": "A \"positive\" allergy blood test: should my child stop eating that food? — What matters more than the number"
-      },
-      {
         "slug": "jokyo-goal",
         "ja": "食物アレルギーのゴールは「完全に食べない」ではありません——「食べられる量」を見つけて、少しずつ",
         "en": "The goal for food allergy isn't \"never eat it\" — find a safe amount and build up little by little"
+      },
+      {
+        "slug": "tamago-kanetsu",
+        "ja": "卵アレルギーでも、固ゆで卵やクッキーなら食べられることがある？——生と加熱で変わる「原因のたんぱく質」",
+        "en": "Egg allergy, yet hard-boiled egg or cookies may be okay? — How cooking changes the proteins behind the allergy"
       }
     ]
   },
@@ -24780,14 +24803,14 @@ export const generatedPosts: BlogPost[] = [
         "en": "Should you wait until age 1 to give eggs? — Child allergies: from protecting by delaying to protecting by eating"
       },
       {
+        "slug": "ige-yousei-taberu",
+        "ja": "アレルギーの血液検査で「陽性」、もう食べさせてはいけない？——検査の数字より大切なこと",
+        "en": "A \"positive\" allergy blood test: should my child stop eating that food? — What matters more than the number"
+      },
+      {
         "slug": "kodomo-outo-geri-suibun",
         "ja": "吐いたあと、すぐに水を飲ませていませんか？〜子どものおう吐・下痢のときの水分のとり方〜",
         "en": "Giving water right after your child vomits? — How to give fluids when children have vomiting and diarrhea"
-      },
-      {
-        "slug": "kodomo-netsu-jushin",
-        "ja": "子どもの熱、何度になったら受診する？〜夜中に迷ったときの見分け方〜",
-        "en": "How high does a child's fever need to be before you see a doctor? — How to tell, even in the middle of the night"
       }
     ],
     "upcoming": [
@@ -24802,22 +24825,277 @@ export const generatedPosts: BlogPost[] = [
         "en": "\"It's just baby eczema, let's wait and see\" — why itchy rashes are best treated early"
       }
     ]
+  },
+  {
+    "slug": "ige-yousei-taberu",
+    "date": "2026.12.18",
+    "cover": "/blog/ige-yousei-taberu.jpg",
+    "coverVersion": "9bbf0688",
+    "coverWidth": 1600,
+    "coverHeight": 900,
+    "sources": [
+      {
+        "label": "食物アレルギー研究会「食物アレルギーの診療の手引き2023」",
+        "url": "https://www.foodallergy.jp/care-guide2023/"
+      },
+      {
+        "label": "Du Toit G, et al. Randomized Trial of Peanut Consumption in Infants at Risk for Peanut Allergy. N Engl J Med. 2015;372:803-813.",
+        "url": "https://doi.org/10.1056/NEJMoa1414850"
+      },
+      {
+        "label": "アレルギーポータル（日本アレルギー学会・厚生労働省補助事業）",
+        "url": "https://allergyportal.jp/"
+      }
+    ],
+    "ja": {
+      "category": "健康・予防の話",
+      "subcategory": "子どもの健康",
+      "title": "アレルギーの血液検査で「陽性」、もう食べさせてはいけない？——検査の数字より大切なこと",
+      "excerpt": "毎日おいしく食べていた小麦。検査の結果を見たとたん、食べさせるのが怖くなっていませんか。",
+      "seoTitle": "アレルギー検査（IgE抗体）で陽性でも食べられる？ 陽性と食物アレルギーの違いと、自己判断で除去しない理由",
+      "seoDescription": "血液検査でIgE抗体が陽性でも、食べて症状が出なければ食物アレルギーとは限りません。検査で分かること・分からないこと、食べられている物を除くとかえって治りにくくなる理由、結果を見たときの相談の仕方を医師が解説します。",
+      "body": [
+        {
+          "kind": "text",
+          "text": "「念のため調べたら、小麦と大豆が『陽性』でした。毎日パンも豆腐も食べていたんですが、もうやめたほうがいいですよね？」"
+        },
+        {
+          "kind": "text",
+          "text": "検査の紙に並ぶ数字や「陽性」の文字を見て、急に食べさせるのが怖くなる。そのお気持ちは、とてもよく分かります。わが子を守りたいからこそ、ですよね。"
+        },
+        {
+          "kind": "text",
+          "text": "### 結論：「陽性」と「食べてはいけない」は別のこと"
+        },
+        {
+          "kind": "text",
+          "text": "先にお答えします。**血液検査が陽性でも、ふだんから食べていて何も起きていないなら、多くの場合は食べ続けてかまいません**。むしろ、検査の結果だけで除いてしまうと、かえってアレルギーを長引かせることがあります。"
+        },
+        {
+          "kind": "text",
+          "text": "以前は「陽性なら、症状がなくても念のため除去」という考え方もありました。いまの診療の手引きでは、**診断でいちばん大切なのは「実際に食べて症状が出るかどうか」**とされています。"
+        },
+        {
+          "kind": "text",
+          "text": "### 血液検査で分かること・分からないこと"
+        },
+        {
+          "kind": "text",
+          "text": "アレルギーの血液検査でよく測るのは「**IgE（アイジーイー）抗体**」です。これは、体がある物に対して作る「見張り役」のようなものです。"
+        },
+        {
+          "kind": "text",
+          "text": "ただ、見張り役がいることと、実際に騒ぎ（症状）が起きることは別です。"
+        },
+        {
+          "kind": "text",
+          "text": "- 見張り役（IgE抗体）がいても、**食べて何も起きない子はたくさんいます**。これを「感作（かんさ）されているが、アレルギーの症状はない」状態といいます\n- 数値が高いほど症状が出やすい傾向はありますが、**数値だけで「食べられるか」は決められません**\n- 特に、湿しんのある子は、多くの食べ物で陽性になりやすいことが分かっています"
+        },
+        {
+          "kind": "text",
+          "text": "つまり、検査は「可能性」を見るもので、診断そのものではないのです。"
+        },
+        {
+          "kind": "text",
+          "text": "### 食べられている物を除くと、なぜよくないのか"
+        },
+        {
+          "kind": "text",
+          "text": "前の記事でお伝えしたとおり、口から食べ続けることで、体は「これは味方だ」と覚え続けます（免疫寛容）。"
+        },
+        {
+          "kind": "text",
+          "text": "ところが、食べられていた物をやめてしまうと、この「味方の記憶」が保たれにくくなります。その間に、荒れた肌などから成分が入ると、体が「敵」として覚え直してしまうこともあります。実際、食べられていた物をやめたあとに、強い症状が出るようになった例も報告されています。"
+        },
+        {
+          "kind": "text",
+          "text": "さらに、除去する物が増えると、食事の楽しみや栄養のかたより、保育園や学校での負担も大きくなります。"
+        },
+        {
+          "kind": "text",
+          "text": "### 検査の結果を見たら、こうしてみましょう"
+        },
+        {
+          "kind": "text",
+          "text": "- **自己判断で除去を始めない**：ふだんから食べていて症状が出ない物は、医師と相談するまで、いつもどおり食べさせてかまいません。久しぶりに食べる物や、たまにしか食べない物は、医師に相談してからにしましょう\n- **「食べたときの様子」をメモする**：何を、どのくらい食べて、どれくらいの時間で、どんな症状が出たか（出なかったか）。これが診断のいちばんの手がかりです\n- **「念のための検査」は慎重に**：症状がないのに、たくさんの項目を調べると、陽性の項目が見つかって不安だけが増えることがあります。調べる項目は、医師と相談して決めましょう\n- **すぐ受診したい症状**：食べたあとに、じんましんが広がる、せき込む、ゼーゼーする、くり返し吐く、ぐったりする、といった症状が出たら、すぐに医療機関へ。息苦しさや意識の変化があれば救急車を呼んでください"
+        },
+        {
+          "kind": "text",
+          "text": "### よくある質問：陰性なら、絶対に大丈夫？"
+        },
+        {
+          "kind": "text",
+          "text": "実は、その逆もあります。血液検査が陰性でも、食べると症状が出る子もいます。検査には「見落とし」もあるのです。"
+        },
+        {
+          "kind": "text",
+          "text": "ですから、**検査の結果がどうであれ、「食べてどうだったか」がいちばん大切な情報**になります。陽性でも陰性でも、気になることがあれば、結果だけで決めずに、食べたときの様子とあわせて相談してください。"
+        },
+        {
+          "kind": "text",
+          "text": "### 所長からひと言"
+        },
+        {
+          "kind": "text",
+          "text": "検査の結果は、お子さんを守るための大切な情報です。でも、その数字だけで食卓から好きな物が消えてしまうのは、とてももったいないことです。"
+        },
+        {
+          "kind": "text",
+          "text": "「この結果、どう考えたらいい？」と迷ったら、結果の紙と、食べたときの様子のメモを持って、相談してくださいね。一緒に整理していきましょう。"
+        },
+        {
+          "kind": "text",
+          "text": "※木花のむら診療所は2027年10月開所予定です。いまお困りの方は、かかりつけ医などにご相談ください（開所後は当診療所へ）。"
+        }
+      ]
+    },
+    "en": {
+      "category": "Health and prevention",
+      "subcategory": "Children's health",
+      "title": "A \"positive\" allergy blood test: should my child stop eating that food? — What matters more than the number",
+      "excerpt": "Your child has eaten bread happily every day. Then a test result made you afraid to serve it.",
+      "seoTitle": "Positive IgE allergy test but no symptoms: can my child still eat it? What a positive result really means",
+      "seoDescription": "A positive IgE blood test does not always mean food allergy if your child eats the food without symptoms. A doctor explains what the test can and cannot tell you, why removing tolerated foods can backfire, and what to do with the result.",
+      "body": [
+        {
+          "kind": "text",
+          "text": "\"We had a test just in case, and wheat and soy came back positive. My child eats bread and tofu every day. Should we stop?\""
+        },
+        {
+          "kind": "text",
+          "text": "Seeing \"positive\" on a test report can suddenly make you afraid to serve those foods. That feeling comes from wanting to protect your child."
+        },
+        {
+          "kind": "text",
+          "text": "### Bottom line: \"positive\" and \"must not eat\" are different things"
+        },
+        {
+          "kind": "text",
+          "text": "**If your child eats the food regularly without any problems, they can usually keep eating it, even with a positive blood test.** Removing foods based only on test results can actually make allergy last longer."
+        },
+        {
+          "kind": "text",
+          "text": "In the past, some advised removing any positive food \"just in case.\" Current Japanese guidance says **the most important thing in diagnosis is whether eating the food actually causes symptoms**."
+        },
+        {
+          "kind": "text",
+          "text": "### What the blood test can and cannot tell you"
+        },
+        {
+          "kind": "text",
+          "text": "Allergy blood tests usually measure **IgE antibodies**, which are like lookouts the body makes against a particular substance."
+        },
+        {
+          "kind": "text",
+          "text": "But having lookouts is not the same as having an alarm go off."
+        },
+        {
+          "kind": "text",
+          "text": "- **Many children have IgE antibodies yet eat the food without any reaction.** This is called sensitization without clinical allergy\n- Higher numbers tend to mean a higher chance of symptoms, but **the number alone cannot decide whether your child can eat the food**\n- Children with eczema in particular tend to test positive to many foods"
+        },
+        {
+          "kind": "text",
+          "text": "In other words, the test shows a possibility, not a diagnosis."
+        },
+        {
+          "kind": "text",
+          "text": "### Why removing tolerated foods is a problem"
+        },
+        {
+          "kind": "text",
+          "text": "As we explained before, eating a food regularly keeps teaching the body that it is a friend (oral tolerance)."
+        },
+        {
+          "kind": "text",
+          "text": "Stopping a food that was fine makes that memory harder to maintain. If proteins then enter through irritated skin, the body may relearn the food as an enemy. Cases have also been reported where strong reactions appeared after a previously tolerated food was stopped."
+        },
+        {
+          "kind": "text",
+          "text": "More restrictions also mean less enjoyment at meals, a risk of unbalanced nutrition, and more burden at daycare and school."
+        },
+        {
+          "kind": "text",
+          "text": "### When you get test results"
+        },
+        {
+          "kind": "text",
+          "text": "- **Don't start removing foods on your own**: Foods your child eats regularly without symptoms can stay on the menu until you talk with a doctor. For foods eaten rarely or not for a while, ask a doctor first\n- **Note what happens when your child eats**: What, how much, how soon, and what symptoms appeared or didn't. This is the most useful clue\n- **Be careful with \"just in case\" testing**: Testing many items without symptoms can turn up positives that only add worry. Decide what to test with a doctor\n- **Seek care right away if** hives spread, your child coughs hard, wheezes, vomits repeatedly or becomes limp after eating. Call an ambulance for breathing trouble or changes in consciousness"
+        },
+        {
+          "kind": "text",
+          "text": "### FAQ: Does a negative result mean it's definitely safe?"
+        },
+        {
+          "kind": "text",
+          "text": "Not always. Some children react to a food even with a negative blood test. Tests can miss things too."
+        },
+        {
+          "kind": "text",
+          "text": "So **whatever the result, what happened when your child ate the food is the most important information**. Positive or negative, if something concerns you, don't decide by the result alone. Talk it over along with what you've observed."
+        },
+        {
+          "kind": "text",
+          "text": "### A word from the director"
+        },
+        {
+          "kind": "text",
+          "text": "Test results are valuable information for protecting your child. But it would be a shame for favorite foods to disappear from the table because of a number alone."
+        },
+        {
+          "kind": "text",
+          "text": "If you're unsure what a result means, bring the report and your notes, and let's sort it out together."
+        },
+        {
+          "kind": "text",
+          "text": "Kibana Nomura Clinic is scheduled to open in October 2027. Until then, please consult your regular doctor (and us once we open)."
+        }
+      ]
+    },
+    "related": [
+      {
+        "slug": "rinyushoku-allergy-yobou",
+        "ja": "卵は1歳まで待ったほうがいい？——子どものアレルギー、「遅らせて守る」から「食べて守る」へ",
+        "en": "Should you wait until age 1 to give eggs? — Child allergies: from protecting by delaying to protecting by eating"
+      },
+      {
+        "slug": "hada-are-shokumotsu-allergy",
+        "ja": "食物アレルギーの入り口は「口」より「肌」だった？——離乳食の前に、まず肌をつるつるに",
+        "en": "Does food allergy start in the skin, not the mouth? — Before baby food, get the skin smooth"
+      },
+      {
+        "slug": "kodomo-outo-geri-suibun",
+        "ja": "吐いたあと、すぐに水を飲ませていませんか？〜子どものおう吐・下痢のときの水分のとり方〜",
+        "en": "Giving water right after your child vomits? — How to give fluids when children have vomiting and diarrhea"
+      }
+    ],
+    "upcoming": [
+      {
+        "slug": "jokyo-goal",
+        "ja": "食物アレルギーのゴールは「完全に食べない」ではありません——「食べられる量」を見つけて、少しずつ",
+        "en": "The goal for food allergy isn't \"never eat it\" — find a safe amount and build up little by little"
+      },
+      {
+        "slug": "kafun-kuchi-igaiga",
+        "ja": "リンゴやモモ、豆乳で口がイガイガ。花粉症の子に増えている、食べ物と花粉の「そっくりさん」問題",
+        "en": "Itchy mouth from apples, peaches or soy milk? Why children with hay fever react to pollen look-alikes in food"
+      }
+    ]
   }
 ];
 
 export const generatedUpcoming: UpcomingPost[] = [
   {
-    "slug": "ige-yousei-taberu",
-    "date": "2026.12.18",
+    "slug": "kansen-2026-12-3",
+    "date": "2026.12.19",
     "ja": {
-      "title": "アレルギーの血液検査で「陽性」、もう食べさせてはいけない？——検査の数字より大切なこと",
-      "excerpt": "毎日おいしく食べていた小麦。検査の結果を見たとたん、食べさせるのが怖くなっていませんか。",
-      "subcategory": "子どもの健康"
+      "title": "【続報】宮崎市のインフルエンザは警報の目安のまま。おなかの風邪が増え始めました",
+      "excerpt": "インフルエンザは高いまま横ばい。代わりに、吐いたり下したりする胃腸炎がじわりと増えています。",
+      "subcategory": "感染症・ワクチン"
     },
     "en": {
-      "title": "A \"positive\" allergy blood test: should my child stop eating that food? — What matters more than the number",
-      "excerpt": "Your child has eaten bread happily every day. Then a test result made you afraid to serve it.",
-      "subcategory": "Children's health"
+      "title": "Update: Flu in Miyazaki City stays at the warning level, and stomach bugs are starting to rise",
+      "excerpt": "Flu is holding steady at a high level, while stomach bugs with vomiting and diarrhea are slowly rising.",
+      "subcategory": "Infections & vaccines"
     }
   },
   {
