@@ -44,6 +44,7 @@ export interface SiteDict {
     subLocation: string;
     subDept: string;
     subOpen: string;
+    reassure: string;
     ctaLine: string;
     ctaGuide: string;
     guide: Titled[];
@@ -197,6 +198,8 @@ export interface SiteDict {
     body: string;
     button: string;
     qrCaption: string;
+    noLineTitle: string;
+    noLine: string;
     note: string;
   };
   footer: {
@@ -399,6 +402,7 @@ const ja: SiteDict = {
     subLocation: "宮崎市熊野",
     subDept: "内科・外科・小児科",
     subOpen: "2027年10月1日 開所予定",
+    reassure: "スマホが苦手な方も大丈夫です。開所後は、受付で職員がお手伝いします。",
     ctaLine: "開所情報を受け取る（LINE登録）",
     ctaGuide: "診療のご案内",
     guide: [
@@ -482,8 +486,8 @@ const ja: SiteDict = {
         body: "16列CT・デジタルX線・エコー・経鼻内視鏡を診療所内に整備予定。まずは何でもご相談いただき、できる限り診療所内で検査・対応できる体制を目指します（内容によっては適切な専門医療機関をご紹介します）。",
       },
       {
-        title: "待ち時間を短くする工夫",
-        body: "Web問診（スマホ事前入力）・セミセルフレジ・車内でのオンライン受付で、できるだけ早くお帰りいただける体制を目指します。診療所内の呼び出し番号は、待合室の画面だけでなく、お車の中からスマホでも確認できるようにする予定です。もちろんWebを使わないご来所・直接のご予約も可能です。テクノロジーは、人に寄り添うための道具です。",
+        title: "スマホがなくても大丈夫。そのうえで、待ち時間を短く",
+        body: "もちろん、Webを使わずにそのままご来所いただいても、直接ご予約いただいても大丈夫です。テクノロジーは、人に寄り添うための道具です。スマホをお使いの方は、問診を前もって入力したり、お車の中で受付や呼び出し番号の確認をしたりできるようにして、できるだけ早くお帰りいただける体制を目指します。お支払いは現金・クレジットカードに対応する予定です。わからないことは、受付で職員がお手伝いします。",
       },
       {
         title: "地元の医師が、長く診続ける",
@@ -794,6 +798,8 @@ const ja: SiteDict = {
     body: "2027年10月1日の開所に向けて、準備状況・内覧会情報・予約開始のお知らせを、LINE公式アカウントでご連絡します。",
     button: "LINE で登録する",
     qrCaption: "パソコンの方はスマホのLINEで読み取り",
+    noLineTitle: "LINEを使わない方へ",
+    noLine: "開所のお知らせは、このホームページでもご案内します。電話番号は決まり次第ここに載せ、開所が近づいたら診療所の前にも掲示します。",
     note: "※ 現在は建設準備中のため、ご予約の受付は開所前に開始いたします。",
   },
   footer: {
@@ -1371,6 +1377,7 @@ const en: SiteDict = {
     subLocation: "Kumano, Miyazaki",
     subDept: "Internal Medicine, Surgery, Pediatrics",
     subOpen: "Opening October 1, 2027",
+    reassure: "Not comfortable with smartphones? That's fine. Once we open, our reception staff will help you.",
     ctaLine: "Get opening updates (LINE)",
     ctaGuide: "Our Services",
     guide: [
@@ -1454,8 +1461,8 @@ const en: SiteDict = {
         body: "16-row CT, digital X-ray, ultrasound and transnasal endoscopy on-site. We aim to see you first for just about anything, testing and treating as much as possible in-house (and referring you to the right specialist when needed).",
       },
       {
-        title: "Shorter waits, by design",
-        body: "AI pre-screening on your phone, semi-self payment kiosks, and online check-in from your car are all meant to get you home as soon as possible. We also plan to let you check your call number not only on the waiting-room screen but from your car on your phone. Walking in or booking without using the web is also perfectly fine. Technology is simply a tool to stay close to people.",
+        title: "No smartphone needed, and shorter waits too",
+        body: "Of course, you are welcome to simply walk in or book directly without using the web. Technology is simply a tool to stay close to people. If you use a smartphone, you will be able to fill in your questionnaire ahead of time and check in or see your call number from your car, so we can get you home as soon as possible. We plan to accept cash and credit cards. If anything is unclear, our reception staff will help you.",
       },
       {
         title: "A local doctor who keeps caring, long-term",
@@ -1771,6 +1778,8 @@ const en: SiteDict = {
     body: "Ahead of our October 2027 opening, we'll share construction updates, open-house information and booking start dates via our official LINE account.",
     button: "Register on LINE",
     qrCaption: "On a computer? Scan with LINE on your phone",
+    noLineTitle: "Don't use LINE?",
+    noLine: "We will also post opening news on this website. Our phone number will be listed here once it is set, and notices will be posted in front of the clinic as opening approaches.",
     note: "* As we are still under construction, booking will begin before we open.",
   },
   footer: {

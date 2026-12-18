@@ -32,6 +32,11 @@ export default function RegisterCTA() {
             <LineQr caption={t.register.qrCaption} className="text-white/85" />
           </div>
 
+          <div className="mx-auto mt-8 max-w-xl rounded-2xl bg-white/15 px-6 py-5 text-left">
+            <p className="text-base font-bold">{t.register.noLineTitle}</p>
+            <p className="mt-2 text-[15px] leading-relaxed text-white/90">{t.register.noLine}</p>
+          </div>
+
           <p className="mt-5 text-xs text-white/70">{t.register.note}</p>
         </FadeIn>
       </div>

@@ -114,6 +114,15 @@ export default function Hero() {
             <OpeningCountdown />
           </motion.p>
 
+          <motion.p
+            className="mt-3 inline-block rounded-2xl bg-white/80 px-4 py-2 text-base font-bold text-primary-dark backdrop-blur sm:text-lg"
+            initial={false}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.7, delay: 0.25 }}
+          >
+            {t.hero.reassure}
+          </motion.p>
+
           <motion.div
             className="mt-8 hidden gap-3 sm:flex sm:flex-wrap"
             initial={false}
