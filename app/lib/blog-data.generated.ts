@@ -231,7 +231,7 @@ export const generatedPosts: BlogPost[] = [
       "category": "健康・予防の話",
       "subcategory": "感染症・ワクチン",
       "title": "宮崎県内で今、増えている感染症は？ 夏に気をつけたいこと",
-      "excerpt": "今、宮崎市内の医療機関では1日あたり4〜5人がコロナで受診している計算に——最新データで分かった、夏に増えている感染症と気をつけたいポイントをまとめました。",
+      "excerpt": "宮崎県のコロナの報告が前月の約1.5倍に——最新データで分かった、夏に増えている感染症と気をつけたいポイントをまとめました。",
       "seoDescription": "宮崎県の感染症週報（2026年夏）から、いま増えている感染症をまとめました。新型コロナと感染性胃腸炎の広がり、子どもに多い病気、夏に気をつけたい食中毒や腸管出血性大腸菌感染症、少し落ち着いてきたものを医師が解説します。",
       "body": [
         {
@@ -256,11 +256,11 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "まず新型コロナウイルス感染症ですが、報告数は874人、定点あたり31.2人で、前月の約1.5倍に増加しています。1週間あたりの数字なので、**1つの医療機関に1日4〜5人ほどコロナの患者さんが受診している**計算です。**15歳未満のお子さんが全体の約8割を占めている**のが今回の特徴で、学校や園での集団生活の中で広がりやすい時期です。発熱・せき・のどの痛みがあれば、無理をさせずゆっくり休ませてあげてください。"
+          "text": "まず新型コロナウイルス感染症ですが、報告数は874人、定点あたり31.2人で、**前月の約1.5倍に増加しています**。**15歳未満のお子さんが全体の約8割を占めている**のが今回の特徴で、学校や園での集団生活の中で広がりやすい時期です。発熱・せき・のどの痛みがあれば、無理をさせずゆっくり休ませてあげてください。"
         },
         {
           "kind": "text",
-          "text": "感染性胃腸炎（いわゆる「おなかの風邪」）も、報告数485人・定点あたり32.3人と、前月の約1.4倍に増えています。こちらも1日あたりに直すと、**1つの医療機関に1日4〜5人ほど**が受診している計算になります。宮崎市を含む中央保健所管内でも定点あたり31.0人の報告があり、宮崎市内でも流行していることがわかります。**1〜3歳のお子さんが全体の約4割**を占めています。おう吐や下痢が続くと、小さなお子さんは特に脱水になりやすいので、水分がとれているか、おしっこの回数が減っていないかを注意して見てあげてください。"
+          "text": "感染性胃腸炎（いわゆる「おなかの風邪」）も、報告数485人・定点あたり32.3人と、**前月の約1.4倍に増えています**。宮崎市を含む中央保健所管内でも定点あたり31.0人の報告があり、宮崎市内でも流行していることがわかります。**1〜3歳のお子さんが全体の約4割**を占めています。おう吐や下痢が続くと、小さなお子さんは特に脱水になりやすいので、水分がとれているか、おしっこの回数が減っていないかを注意して見てあげてください。"
         },
         {
           "kind": "text",
@@ -316,7 +316,7 @@ export const generatedPosts: BlogPost[] = [
       "category": "Health and prevention",
       "subcategory": "Infections & vaccines",
       "title": "What infections are on the rise in Miyazaki right now? Things to watch for this summer",
-      "excerpt": "Right now, a single clinic in Miyazaki City is seeing roughly 4-5 COVID patients a day — here's what the latest data shows about infections on the rise this summer, and what to watch for.",
+      "excerpt": "COVID-19 reports in Miyazaki Prefecture are up about 1.5 times from last month — here's what the latest data shows about infections on the rise this summer, and what to watch for.",
       "seoDescription": "Highlights from Miyazaki Prefecture's summer 2026 infectious disease reports: the rise of COVID-19 and stomach bugs, illnesses common in children, summer food poisoning including E. coli O157, and what has started to calm down.",
       "body": [
         {
@@ -341,11 +341,11 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "COVID-19 reports reached 874 cases, or 31.2 per sentinel site, about 1.5 times last month's level. Since that's a weekly figure, it works out to **roughly 4-5 COVID patients a day at a single reporting clinic**. **Children under 15 made up about 80% of all cases** this time — a sign it's spreading easily through school and daycare settings. If there's fever, coughing, or a sore throat, please let your child rest without pushing through it."
+          "text": "COVID-19 reports reached 874 cases, or 31.2 per sentinel site, **about 1.5 times last month's level**. **Children under 15 made up about 80% of all cases** this time — a sign it's spreading easily through school and daycare settings. If there's fever, coughing, or a sore throat, please let your child rest without pushing through it."
         },
         {
           "kind": "text",
-          "text": "Infectious gastroenteritis (a general stomach bug) also rose, with 485 reported cases, or 32.3 per sentinel site — about 1.4 times last month. That also works out to **roughly 4-5 patients a day** at a single clinic. The central health center area, which covers Miyazaki City, reported 31.0 cases per sentinel site, so this is going around here too, not just elsewhere in the prefecture. **Children aged 1 to 3 made up about 40%** of cases. Young children dehydrate quickly with ongoing vomiting or diarrhea, so please keep an eye on whether they're able to keep fluids down and whether they're urinating as often as usual."
+          "text": "Infectious gastroenteritis (a general stomach bug) also rose, with 485 reported cases, or 32.3 per sentinel site — **about 1.4 times last month**. The central health center area, which covers Miyazaki City, reported 31.0 cases per sentinel site, so this is going around here too, not just elsewhere in the prefecture. **Children aged 1 to 3 made up about 40%** of cases. Young children dehydrate quickly with ongoing vomiting or diarrhea, so please keep an eye on whether they're able to keep fluids down and whether they're urinating as often as usual."
         },
         {
           "kind": "text",
