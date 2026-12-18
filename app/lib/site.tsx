@@ -44,7 +44,6 @@ export interface SiteDict {
     subLocation: string;
     subDept: string;
     subOpen: string;
-    reassure: string;
     ctaLine: string;
     ctaGuide: string;
     guide: Titled[];
@@ -198,8 +197,6 @@ export interface SiteDict {
     body: string;
     button: string;
     qrCaption: string;
-    noLineTitle: string;
-    noLine: string;
     note: string;
   };
   footer: {
@@ -402,7 +399,6 @@ const ja: SiteDict = {
     subLocation: "宮崎市熊野",
     subDept: "内科・外科・小児科",
     subOpen: "2027年10月1日 開所予定",
-    reassure: "スマホが苦手な方も大丈夫です。開所後は、受付で職員がお手伝いします。",
     ctaLine: "開所情報を受け取る（LINE登録）",
     ctaGuide: "診療のご案内",
     guide: [
@@ -798,8 +794,6 @@ const ja: SiteDict = {
     body: "2027年10月1日の開所に向けて、準備状況・内覧会情報・予約開始のお知らせを、LINE公式アカウントでご連絡します。",
     button: "LINE で登録する",
     qrCaption: "パソコンの方はスマホのLINEで読み取り",
-    noLineTitle: "LINEを使わない方へ",
-    noLine: "開所のお知らせは、このホームページでもご案内します。電話番号は決まり次第ここに載せ、開所が近づいたら診療所の前にも掲示します。",
     note: "※ 現在は建設準備中のため、ご予約の受付は開所前に開始いたします。",
   },
   footer: {
@@ -1377,7 +1371,6 @@ const en: SiteDict = {
     subLocation: "Kumano, Miyazaki",
     subDept: "Internal Medicine, Surgery, Pediatrics",
     subOpen: "Opening October 1, 2027",
-    reassure: "Not comfortable with smartphones? That's fine. Once we open, our reception staff will help you.",
     ctaLine: "Get opening updates (LINE)",
     ctaGuide: "Our Services",
     guide: [
@@ -1778,8 +1771,6 @@ const en: SiteDict = {
     body: "Ahead of our October 2027 opening, we'll share construction updates, open-house information and booking start dates via our official LINE account.",
     button: "Register on LINE",
     qrCaption: "On a computer? Scan with LINE on your phone",
-    noLineTitle: "Don't use LINE?",
-    noLine: "We will also post opening news on this website. Our phone number will be listed here once it is set, and notices will be posted in front of the clinic as opening approaches.",
     note: "* As we are still under construction, booking will begin before we open.",
   },
   footer: {
