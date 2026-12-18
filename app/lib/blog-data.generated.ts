@@ -248,7 +248,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "対象は令和8年6月29日〜8月2日（第27週〜第31週）のデータです。「定点あたり」という言葉がよく出てきますが、これは「1つの医療機関あたりの患者数」という意味だと思っていただければ大丈夫です。数が多いほど、身の回りで流行しているということになります。"
+          "text": "対象は令和8年6月29日〜8月2日（第27週〜第31週）のデータです。「定点あたり」という言葉がよく出てきますが、これは「決められた医療機関1か所あたり、1週間に何人の届け出があったか（平均）」という意味です。数が多いほど、身の回りで流行しているということになります。"
         },
         {
           "kind": "text",
@@ -333,7 +333,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "This covers the period from June 29 to August 2, 2026. You'll see the term \"cases per sentinel site\" below, which simply means the average number of patients seen at a single reporting clinic — the higher the number, the more it's going around nearby."
+          "text": "This covers the period from June 29 to August 2, 2026. You'll see the term \"cases per sentinel site\" below, which means the average number of patients reported per designated clinic in a week — the higher the number, the more it's going around nearby."
         },
         {
           "kind": "text",
@@ -6932,14 +6932,14 @@ export const generatedPosts: BlogPost[] = [
         "en": "Took some leftover cold medicine and got overwhelmingly sleepy? — what's inside a combination cold medicine, and the real reason for the drowsiness"
       },
       {
+        "slug": "kansen-2026-12-3",
+        "ja": "【続報】宮崎市のインフルエンザは警報の目安のまま。おなかの風邪が増え始めました",
+        "en": "Update: Flu in Miyazaki City stays at the warning level, and stomach bugs are starting to rise"
+      },
+      {
         "slug": "kansen-2026-12-2",
         "ja": "【続報】宮崎市のインフルエンザが警報の目安を超えました。1週間で約2.3倍に",
         "en": "Update: Flu in Miyazaki City passes the warning threshold, up about 2.3 times in a week"
-      },
-      {
-        "slug": "obaachan-chie-kaze",
-        "ja": "はちみつ大根、焼きネギ、卵酒——風邪のときの「おばあちゃんの知恵」を医師が確かめました",
-        "en": "Honey-soaked radish, roasted leeks, egg sake — a doctor checks grandma's cold remedies"
       }
     ]
   },
@@ -7669,14 +7669,14 @@ export const generatedPosts: BlogPost[] = [
         "en": "When is the best time to get a flu shot? — planning backward from exams and other important days"
       },
       {
+        "slug": "kansen-2026-12-3",
+        "ja": "【続報】宮崎市のインフルエンザは警報の目安のまま。おなかの風邪が増え始めました",
+        "en": "Update: Flu in Miyazaki City stays at the warning level, and stomach bugs are starting to rise"
+      },
+      {
         "slug": "kansen-2026-12-2",
         "ja": "【続報】宮崎市のインフルエンザが警報の目安を超えました。1週間で約2.3倍に",
         "en": "Update: Flu in Miyazaki City passes the warning threshold, up about 2.3 times in a week"
-      },
-      {
-        "slug": "obaachan-chie-kaze",
-        "ja": "はちみつ大根、焼きネギ、卵酒——風邪のときの「おばあちゃんの知恵」を医師が確かめました",
-        "en": "Honey-soaked radish, roasted leeks, egg sake — a doctor checks grandma's cold remedies"
       }
     ]
   },
@@ -8017,6 +8017,11 @@ export const generatedPosts: BlogPost[] = [
     },
     "related": [
       {
+        "slug": "kansen-2026-12-3",
+        "ja": "【続報】宮崎市のインフルエンザは警報の目安のまま。おなかの風邪が増え始めました",
+        "en": "Update: Flu in Miyazaki City stays at the warning level, and stomach bugs are starting to rise"
+      },
+      {
         "slug": "kansen-2026-12-2",
         "ja": "【続報】宮崎市のインフルエンザが警報の目安を超えました。1週間で約2.3倍に",
         "en": "Update: Flu in Miyazaki City passes the warning threshold, up about 2.3 times in a week"
@@ -8025,11 +8030,6 @@ export const generatedPosts: BlogPost[] = [
         "slug": "obaachan-chie-kaze",
         "ja": "はちみつ大根、焼きネギ、卵酒——風邪のときの「おばあちゃんの知恵」を医師が確かめました",
         "en": "Honey-soaked radish, roasted leeks, egg sake — a doctor checks grandma's cold remedies"
-      },
-      {
-        "slug": "kansen-2026-12",
-        "ja": "【続報】宮崎市のインフルエンザ、1週間で約1.4倍に。延岡・日南では警報の目安も超えました",
-        "en": "Update: Flu in Miyazaki City up about 1.4 times in a week, with Nobeoka and Nichinan past the warning threshold"
       }
     ]
   },
@@ -8608,6 +8608,11 @@ export const generatedPosts: BlogPost[] = [
         "en": "Update: Flu in Miyazaki City passes the warning threshold, up about 2.3 times in a week"
       },
       {
+        "slug": "kansen-2026-12-3",
+        "ja": "【続報】宮崎市のインフルエンザは警報の目安のまま。おなかの風邪が増え始めました",
+        "en": "Update: Flu in Miyazaki City stays at the warning level, and stomach bugs are starting to rise"
+      },
+      {
         "slug": "kansen-2026-12",
         "ja": "【続報】宮崎市のインフルエンザ、1週間で約1.4倍に。延岡・日南では警報の目安も超えました",
         "en": "Update: Flu in Miyazaki City up about 1.4 times in a week, with Nobeoka and Nichinan past the warning threshold"
@@ -8621,18 +8626,6 @@ export const generatedPosts: BlogPost[] = [
         "slug": "flu-vaccine-timing",
         "ja": "インフルエンザワクチン、いつ打つのが一番いい？〜受験や大切な日から「逆算」する接種スケジュール〜",
         "en": "When is the best time to get a flu shot? — planning backward from exams and other important days"
-      },
-      {
-        "slug": "kodomo-outo-geri-suibun",
-        "ja": "吐いたあと、すぐに水を飲ませていませんか？〜子どものおう吐・下痢のときの水分のとり方〜",
-        "en": "Giving water right after your child vomits? — How to give fluids when children have vomiting and diarrhea"
-      }
-    ],
-    "upcoming": [
-      {
-        "slug": "kansen-2026-12-3",
-        "ja": "【続報】宮崎市のインフルエンザは警報の目安のまま。おなかの風邪が増え始めました",
-        "en": "Update: Flu in Miyazaki City stays at the warning level, and stomach bugs are starting to rise"
       }
     ]
   },
@@ -8867,6 +8860,11 @@ export const generatedPosts: BlogPost[] = [
         "en": "Infections in Miyazaki City: warning signs for each generation — hand, foot and mouth disease in kids, lingering coughs in adults, and getting ready for flu"
       },
       {
+        "slug": "kansen-2026-12-3",
+        "ja": "【続報】宮崎市のインフルエンザは警報の目安のまま。おなかの風邪が増え始めました",
+        "en": "Update: Flu in Miyazaki City stays at the warning level, and stomach bugs are starting to rise"
+      },
+      {
         "slug": "kodomo-netsu-jushin",
         "ja": "子どもの熱、何度になったら受診する？〜夜中に迷ったときの見分け方〜",
         "en": "How high does a child's fever need to be before you see a doctor? — How to tell, even in the middle of the night"
@@ -8875,13 +8873,6 @@ export const generatedPosts: BlogPost[] = [
         "slug": "touen-toukou-itsukara",
         "ja": "熱が下がったのに、まだ登園できないの？〜「出席停止」の日数の数え方〜",
         "en": "The fever's gone, so why can't they go back to daycare yet? — How to count \"attendance suspension\" days"
-      }
-    ],
-    "upcoming": [
-      {
-        "slug": "kansen-2026-12-3",
-        "ja": "【続報】宮崎市のインフルエンザは警報の目安のまま。おなかの風邪が増え始めました",
-        "en": "Update: Flu in Miyazaki City stays at the warning level, and stomach bugs are starting to rise"
       }
     ]
   },
@@ -12050,14 +12041,14 @@ export const generatedPosts: BlogPost[] = [
         "en": "Is disinfecting a scrape actually counterproductive? Why “wash it, and don't let it dry out” heals faster and cleaner"
       },
       {
+        "slug": "kansen-2026-12-3",
+        "ja": "【続報】宮崎市のインフルエンザは警報の目安のまま。おなかの風邪が増え始めました",
+        "en": "Update: Flu in Miyazaki City stays at the warning level, and stomach bugs are starting to rise"
+      },
+      {
         "slug": "kansen-2026-12-2",
         "ja": "【続報】宮崎市のインフルエンザが警報の目安を超えました。1週間で約2.3倍に",
         "en": "Update: Flu in Miyazaki City passes the warning threshold, up about 2.3 times in a week"
-      },
-      {
-        "slug": "obaachan-chie-kaze",
-        "ja": "はちみつ大根、焼きネギ、卵酒——風邪のときの「おばあちゃんの知恵」を医師が確かめました",
-        "en": "Honey-soaked radish, roasted leeks, egg sake — a doctor checks grandma's cold remedies"
       }
     ]
   },
@@ -12384,7 +12375,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "今回のデータは、宮崎県が発表した2026年第44週（10月26日〜11月1日）の「宮崎県感染症週報」です。「定点あたり」は、「1つの医療機関に1週間で何人来たか」という意味だと思っていただければ大丈夫です。"
+          "text": "今回のデータは、宮崎県が発表した2026年第44週（10月26日〜11月1日）の「宮崎県感染症週報」です。「定点あたり」は、「決められた医療機関1か所あたり、1週間に何人の届け出があったか（平均）」という意味です。"
         },
         {
           "kind": "text",
@@ -12489,7 +12480,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "The data comes from the “Miyazaki Prefecture Infectious Disease Weekly Report” for week 44 of 2026 (October 26 – November 1). “Per sentinel” simply means “how many patients one medical institution saw in a week.”"
+          "text": "The data comes from the “Miyazaki Prefecture Infectious Disease Weekly Report” for week 44 of 2026 (October 26 – November 1). “Per sentinel” means “the average number of patients reported per designated clinic in a week.”"
         },
         {
           "kind": "text",
@@ -14482,7 +14473,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "今回のもとになっているのは、11月12日に発表された「宮崎県感染症週報」（11月2日〜8日のデータ）です。「定点あたり」は、「決められた1つの医療機関に、1週間で何人来たか」という意味だと思っていただければ大丈夫です。[前回の続報](/blog/kansen-2026-11)とあわせてお読みください。"
+          "text": "今回のもとになっているのは、11月12日に発表された「宮崎県感染症週報」（11月2日〜8日のデータ）です。「定点あたり」は、「決められた医療機関1か所あたり、1週間に何人の届け出があったか（平均）」という意味です。[前回の続報](/blog/kansen-2026-11)とあわせてお読みください。"
         },
         {
           "kind": "text",
@@ -14583,7 +14574,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "This article is based on the Miyazaki Prefecture Infectious Disease Weekly Report published on November 12 (data for November 2–8). “Per sentinel” simply means “how many patients one designated medical institution saw in a week.” Please read it together with [our previous update](/blog/kansen-2026-11)."
+          "text": "This article is based on the Miyazaki Prefecture Infectious Disease Weekly Report published on November 12 (data for November 2–8). “Per sentinel” means “the average number of patients reported per designated clinic in a week.” Please read it together with [our previous update](/blog/kansen-2026-11)."
         },
         {
           "kind": "text",
@@ -18582,13 +18573,6 @@ export const generatedPosts: BlogPost[] = [
         "en": "What infections are on the rise in Miyazaki right now? Things to watch for this summer"
       },
       {
-        "slug": "obaachan-chie-ichou",
-        "ja": "梅干し、大根おろし、すりおろしりんご——お腹の不調の「おばあちゃんの知恵」を医師が確かめました",
-        "en": "Pickled plums, grated radish, grated apple — a doctor checks grandma's tummy remedies"
-      }
-    ],
-    "upcoming": [
-      {
         "slug": "kansen-2026-12-3",
         "ja": "【続報】宮崎市のインフルエンザは警報の目安のまま。おなかの風邪が増え始めました",
         "en": "Update: Flu in Miyazaki City stays at the warning level, and stomach bugs are starting to rise"
@@ -18639,7 +18623,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "今回のもとになっているのは、11月26日に発表された「宮崎県感染症週報」（11月16日〜22日のデータ）です。「定点あたり」は、「決められた1つの医療機関に、1週間で何人来たか」という意味です。[前回の続報](/blog/kansen-2026-11-2)とあわせてお読みください。"
+          "text": "今回のもとになっているのは、11月26日に発表された「宮崎県感染症週報」（11月16日〜22日のデータ）です。「定点あたり」は、「決められた医療機関1か所あたり、1週間に何人の届け出があったか（平均）」という意味です。[前回の続報](/blog/kansen-2026-11-2)とあわせてお読みください。"
         },
         {
           "kind": "text",
@@ -18713,7 +18697,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "This update is based on the Miyazaki Prefecture infectious disease weekly report published on November 26 (data for November 16–22). \"Per sentinel site\" means \"how many patients came to one designated clinic in a week.\" Please read it together with [the previous update](/blog/kansen-2026-11-2)."
+          "text": "This update is based on the Miyazaki Prefecture infectious disease weekly report published on November 26 (data for November 16–22). \"Per sentinel site\" means \"the average number of patients reported per designated clinic in a week.\" Please read it together with [the previous update](/blog/kansen-2026-11-2)."
         },
         {
           "kind": "text",
@@ -21072,7 +21056,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "今回のもとになっているのは、12月3日に発表された「宮崎県感染症週報」（11月23日〜29日のデータ）です。「定点あたり」は、「決められた1つの医療機関に、1週間で何人来たか」という意味です。[前回の続報](/blog/kansen-2026-11-3)とあわせてお読みください。"
+          "text": "今回のもとになっているのは、12月3日に発表された「宮崎県感染症週報」（11月23日〜29日のデータ）です。「定点あたり」は、「決められた医療機関1か所あたり、1週間に何人の届け出があったか（平均）」という意味です。[前回の続報](/blog/kansen-2026-11-3)とあわせてお読みください。"
         },
         {
           "kind": "text",
@@ -21150,7 +21134,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "This update is based on the Miyazaki Prefecture infectious disease weekly report published on December 3 (data for November 23–29). \"Per sentinel site\" means \"how many patients came to one designated clinic in a week.\" Please read it together with [the previous update](/blog/kansen-2026-11-3)."
+          "text": "This update is based on the Miyazaki Prefecture infectious disease weekly report published on December 3 (data for November 23–29). \"Per sentinel site\" means \"the average number of patients reported per designated clinic in a week.\" Please read it together with [the previous update](/blog/kansen-2026-11-3)."
         },
         {
           "kind": "text",
@@ -23190,7 +23174,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "今回のもとになっているのは、12月10日に発表された「宮崎県感染症週報」（11月30日〜12月6日のデータ）です。「定点あたり」は、「決められた1つの医療機関に、1週間で何人来たか」という意味です。[前回の続報](/blog/kansen-2026-12)では宮崎市は13.44でしたから、短い間に大きく増えたことになります。"
+          "text": "今回のもとになっているのは、12月10日に発表された「宮崎県感染症週報」（11月30日〜12月6日のデータ）です。「定点あたり」は、「決められた医療機関1か所あたり、1週間に何人の届け出があったか（平均）」という意味です。[前回の続報](/blog/kansen-2026-12)では宮崎市は13.44でしたから、短い間に大きく増えたことになります。"
         },
         {
           "kind": "text",
@@ -23268,7 +23252,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "This update is based on the Miyazaki Prefecture infectious disease weekly report published on December 10 (data for November 30–December 6). \"Per sentinel site\" means \"how many patients came to one designated clinic in a week.\" In [the previous update](/blog/kansen-2026-12), Miyazaki City was at 13.44, so this is a big rise in a short time."
+          "text": "This update is based on the Miyazaki Prefecture infectious disease weekly report published on December 10 (data for November 30–December 6). \"Per sentinel site\" means \"the average number of patients reported per designated clinic in a week.\" In [the previous update](/blog/kansen-2026-12), Miyazaki City was at 13.44, so this is a big rise in a short time."
         },
         {
           "kind": "text",
@@ -23343,9 +23327,7 @@ export const generatedPosts: BlogPost[] = [
         "slug": "kodomo-netsu-jushin",
         "ja": "子どもの熱、何度になったら受診する？〜夜中に迷ったときの見分け方〜",
         "en": "How high does a child's fever need to be before you see a doctor? — How to tell, even in the middle of the night"
-      }
-    ],
-    "upcoming": [
+      },
       {
         "slug": "kansen-2026-12-3",
         "ja": "【続報】宮崎市のインフルエンザは警報の目安のまま。おなかの風邪が増え始めました",
@@ -25088,24 +25070,211 @@ export const generatedPosts: BlogPost[] = [
         "en": "Itchy mouth from apples, peaches or soy milk? Why children with hay fever react to pollen look-alikes in food"
       }
     ]
+  },
+  {
+    "slug": "kansen-2026-12-3",
+    "date": "2026.12.18",
+    "order": 1,
+    "cover": "/blog/kansen-2026-12-3.jpg",
+    "coverVersion": "10d8acc9",
+    "coverWidth": 1600,
+    "coverHeight": 900,
+    "sources": [
+      {
+        "label": "宮崎県感染症情報センター「宮崎県感染症週報」2026年第50週（12/7〜12/13、12月17日発行）",
+        "url": "https://www.pref.miyazaki.lg.jp/contents/org/fukushi/eikanken/center/infectious/"
+      },
+      {
+        "label": "厚生労働省「ノロウイルスに関するQ&A」",
+        "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/syokuchu/kanren/yobou/040204-1.html"
+      },
+      {
+        "label": "厚生労働省「インフルエンザ（総合ページ）」",
+        "url": "https://www.mhlw.go.jp/bunya/kenkou/influenza/"
+      }
+    ],
+    "ja": {
+      "category": "健康・予防の話",
+      "subcategory": "感染症・ワクチン",
+      "title": "【続報】宮崎市のインフルエンザは警報の目安のまま。おなかの風邪が増え始めました",
+      "excerpt": "インフルエンザは高いまま横ばい。代わりに、吐いたり下したりする胃腸炎がじわりと増えています。",
+      "seoTitle": "宮崎市のインフルエンザ・感染性胃腸炎（2026年12月第2週）｜警報の目安のまま、胃腸炎は1.2倍",
+      "seoDescription": "宮崎県感染症週報（12月7日〜13日）で、宮崎市のインフルエンザは定点あたり31.22と警報の目安（30）を超えたまま。感染性胃腸炎は県全体で前の週の約1.2倍に。年末年始に向けた、おう吐物の片付け方と受診の目安を医師がまとめます。",
+      "body": [
+        {
+          "kind": "text",
+          "text": "冬のこの時期は、熱の心配が終わらないうちに、夜中に吐いたり下したりする、おなかの心配が始まることがよくあります。"
+        },
+        {
+          "kind": "text",
+          "text": "先に結論をお伝えします。**宮崎市のインフルエンザは、警報の目安（定点あたり30）を超えたまま、横ばいです。一方で、吐いたり下したりする感染性胃腸炎が、県全体で増え始めました。**"
+        },
+        {
+          "kind": "text",
+          "text": "もとになっているのは、12月17日に発表された「宮崎県感染症週報」（12月7日〜13日のデータ）です。「定点あたり」は、「決められた医療機関1か所あたり、1週間に何人の届け出があったか（平均）」という意味です。"
+        },
+        {
+          "kind": "text",
+          "text": "### インフルエンザ：増えてはいないが、高いまま"
+        },
+        {
+          "kind": "text",
+          "text": "- **宮崎市**：281人（定点あたり31.22）。[前回の続報](/blog/kansen-2026-12-2)の30.89とほぼ同じで、警報の目安を超えたままです\n- **県全体**：692人（定点あたり25.63）。前の週とほぼ同じですが、例年の同じ時期の約3.9倍です\n- **地域**：延岡が39.50、中央が38.50と多く、前の週に多かった日向は23.50に下がりました\n- **年代**：県全体で、15歳未満のお子さんが約6割です\n- **全国**：全国では前の週の約1.4倍に増えていて、まだ広がっている地域があります"
+        },
+        {
+          "kind": "text",
+          "text": "「横ばい」は「減った」という意味ではありません。年末年始は帰省や集まりで人の行き来が増えるので、**ここで気をゆるめないことが大切です。**"
+        },
+        {
+          "kind": "text",
+          "text": "### 感染性胃腸炎：じわりと増え始めました"
+        },
+        {
+          "kind": "text",
+          "text": "- **県全体**：118人（定点あたり8.43）。前の週の約1.2倍です\n- **地域**：日向が27.00、小林が20.00で、警報の目安（20）に達しています。宮崎市は4.60です\n- **年代**：1歳から4歳のお子さんが約4割です"
+        },
+        {
+          "kind": "text",
+          "text": "冬の胃腸炎は、ノロウイルスなどのウイルスが原因のことが多く、急に吐く、下痢をする、おなかが痛くなるのが特徴です。少ない量のウイルスでもうつり、吐いたものや便から家族に広がりやすい病気です。"
+        },
+        {
+          "kind": "text",
+          "text": "### そのほかの動き"
+        },
+        {
+          "kind": "text",
+          "text": "- **溶連菌（A群溶血性レンサ球菌の、のどの感染症）**：宮崎市で11人（定点あたり2.20）。前回の23人から半分ほどに減りました\n- **プール熱（咽頭結膜熱）**：宮崎市で14人（定点あたり2.80）。前回の18人から減り、警報の目安（3）を下回りました。ただし、警報が終わる目安は1なので、まだ気をつけたい時期です\n- **RSウイルス感染症**：県全体で19人。前の週と同じで、1歳のお子さんが約半数です\n- **百日せき**：新たに2人の届け出があり、今年の県内の届け出は61人になりました。2週間以上続くせきは、早めに相談を"
+        },
+        {
+          "kind": "text",
+          "text": "### 吐いたものを片付けるときは"
+        },
+        {
+          "kind": "text",
+          "text": "- **使い捨ての手袋とマスク**をして、ペーパータオルなどで外側から内側へ静かにふき取ります\n- ふいたあとは、**塩素系の漂白剤をうすめた液**でふきます（アルコールは、ノロウイルスには効きにくいとされています）\n- 片付けたあとと食事の前は、**石けんと流水で手洗い**。タオルは家族で分けます\n- 吐いた直後は胃が落ち着くまで少し待ち、**水分はひと口ずつ**。くわしくは「[吐いたあと、すぐに水を飲ませていませんか？](/blog/kodomo-outo-geri-suibun)」をご覧ください"
+        },
+        {
+          "kind": "text",
+          "text": "### こんなときは早めに受診を"
+        },
+        {
+          "kind": "text",
+          "text": "- 水分をとってもすぐに吐いてしまう、おしっこが半日以上出ない\n- 便に血がまじる、おなかの痛みが強く続く\n- ぐったりして、呼びかけへの反応がにぶい\n- 息が苦しい、熱が下がったあとまた上がってきた"
+        },
+        {
+          "kind": "text",
+          "text": "けいれんが5分以上続く、呼びかけに反応しない、くちびるが紫色になっているときは、迷わず119番に電話してください。"
+        },
+        {
+          "kind": "text",
+          "text": "お子さんの熱で迷ったときは「[子どもの熱、何度になったら受診する？](/blog/kodomo-netsu-jushin)」、冬の胃腸炎については「[食中毒は夏だけじゃない？](/blog/fuyu-shokuchudoku)」も参考にしてください。夜間や休日にお子さんのことで迷ったら、こども医療でんわ相談（＃8000）もあります。年末年始に開いている医療機関も、今のうちに確かめておくと安心です。気になる症状があるときは、ひとりで抱えこまずに、かかりつけ医などにご相談ください。"
+        }
+      ]
+    },
+    "en": {
+      "category": "Health and prevention",
+      "subcategory": "Infections & vaccines",
+      "title": "Update: Flu in Miyazaki City stays at the warning level, and stomach bugs are starting to rise",
+      "excerpt": "Flu is holding steady at a high level, while stomach bugs with vomiting and diarrhea are slowly rising.",
+      "seoTitle": "Flu and stomach bugs in Miyazaki City (mid-December 2026): still at warning level, gastroenteritis up 1.2 times",
+      "seoDescription": "In the Miyazaki Prefecture infectious disease weekly report (Dec 7–13), flu in Miyazaki City was 31.22 per sentinel site, still above the warning threshold of 30. Infectious gastroenteritis rose about 1.2 times prefecture-wide. A doctor explains how to clean up vomit safely and when to seek care over the holidays.",
+      "body": [
+        {
+          "kind": "text",
+          "text": "At this time of year, the worry about stomach bugs, with vomiting or diarrhea in the middle of the night, often begins before the worry about fevers is over."
+        },
+        {
+          "kind": "text",
+          "text": "Here is the bottom line first. **Flu in Miyazaki City is holding steady above the warning threshold (30 per sentinel site). Meanwhile, infectious gastroenteritis, with vomiting and diarrhea, has started to rise prefecture-wide.**"
+        },
+        {
+          "kind": "text",
+          "text": "This update is based on the Miyazaki Prefecture infectious disease weekly report published on December 17 (data for December 7–13). \"Per sentinel site\" means \"the average number of patients reported per designated clinic in a week.\""
+        },
+        {
+          "kind": "text",
+          "text": "### Flu: not rising, but still high"
+        },
+        {
+          "kind": "text",
+          "text": "- **Miyazaki City**: 281 cases (31.22 per sentinel site), almost the same as 30.89 in [the previous update](/blog/kansen-2026-12-2), and still above the warning threshold\n- **Prefecture-wide**: 692 cases (25.63 per sentinel site), about the same as the previous week but about 3.9 times the usual level for this time of year\n- **By area**: Nobeoka (39.50) and Chuo (38.50) are the highest, while Hyuga, which was high the week before, dropped to 23.50\n- **Age**: prefecture-wide, children under 15 account for about 60%\n- **Nationwide**: cases across Japan rose about 1.4 times from the previous week, and flu is still spreading in some areas"
+        },
+        {
+          "kind": "text",
+          "text": "\"Holding steady\" does not mean \"going down.\" Over the year-end holidays, trips home and gatherings mean more people moving around, so **this is not the time to let your guard down.**"
+        },
+        {
+          "kind": "text",
+          "text": "### Infectious gastroenteritis: slowly starting to rise"
+        },
+        {
+          "kind": "text",
+          "text": "- **Prefecture-wide**: 118 cases (8.43 per sentinel site), about 1.2 times the previous week\n- **By area**: Hyuga (27.00) and Kobayashi (20.00) have reached the warning threshold (20). Miyazaki City is at 4.60\n- **Age**: children aged 1 to 4 account for about 40%"
+        },
+        {
+          "kind": "text",
+          "text": "Winter gastroenteritis is often caused by viruses such as norovirus, with sudden vomiting, diarrhea and stomach pain. Even a small amount of virus can cause infection, and it spreads easily to family members through vomit and stool."
+        },
+        {
+          "kind": "text",
+          "text": "### Other changes"
+        },
+        {
+          "kind": "text",
+          "text": "- **Strep throat (group A streptococcal pharyngitis)**: 11 cases in Miyazaki City (2.20 per sentinel site), about half of the 23 cases last time\n- **Pool fever (pharyngoconjunctival fever)**: 14 cases in Miyazaki City (2.80 per sentinel site), down from 18 last time and now below the warning threshold (3), though the level for ending a warning is 1, so caution is still needed\n- **RSV infection**: 19 cases prefecture-wide, the same as the previous week, with one-year-olds making up about half\n- **Whooping cough (pertussis)**: two new reports this week, bringing this year's total in the prefecture to 61. A cough lasting two weeks or more is worth asking about early"
+        },
+        {
+          "kind": "text",
+          "text": "### When cleaning up vomit"
+        },
+        {
+          "kind": "text",
+          "text": "- Wear **disposable gloves and a mask**, and gently wipe it up with paper towels, working from the outside in\n- Then wipe the area with **diluted chlorine bleach** (alcohol is considered less effective against norovirus)\n- After cleaning up and before meals, **wash your hands with soap and running water**. Use separate towels within the family\n- Right after vomiting, wait a little for the stomach to settle, then give **fluids a sip at a time**. For details, see \"[Are you giving water right after vomiting?](/blog/kodomo-outo-geri-suibun)\""
+        },
+        {
+          "kind": "text",
+          "text": "### See a doctor promptly if"
+        },
+        {
+          "kind": "text",
+          "text": "- Fluids come straight back up, or there has been no urine for half a day or more\n- There is blood in the stool, or stomach pain is strong and won't go away\n- The person is limp and slow to respond\n- There is difficulty breathing, or a fever comes back after it had gone down"
+        },
+        {
+          "kind": "text",
+          "text": "If a seizure lasts more than five minutes, the person doesn't respond when spoken to, or their lips turn purple, call 119 right away."
+        },
+        {
+          "kind": "text",
+          "text": "If you're unsure about a child's fever, see \"[When should a child with a fever see a doctor?](/blog/kodomo-netsu-jushin)\", and for winter stomach bugs, \"[Food poisoning isn't just a summer problem?](/blog/fuyu-shokuchudoku)\". At night or on holidays, you can also call the children's medical phone line (#8000). It's also reassuring to check now which clinics will be open over the year-end holidays. If you're worried about symptoms, please don't keep it to yourself — talk with your family doctor."
+        }
+      ]
+    },
+    "related": [
+      {
+        "slug": "kansen-2026-12-2",
+        "ja": "【続報】宮崎市のインフルエンザが警報の目安を超えました。1週間で約2.3倍に",
+        "en": "Update: Flu in Miyazaki City passes the warning threshold, up about 2.3 times in a week"
+      },
+      {
+        "slug": "kodomo-outo-geri-suibun",
+        "ja": "吐いたあと、すぐに水を飲ませていませんか？〜子どものおう吐・下痢のときの水分のとり方〜",
+        "en": "Giving water right after your child vomits? — How to give fluids when children have vomiting and diarrhea"
+      },
+      {
+        "slug": "fuyu-shokuchudoku",
+        "ja": "食中毒は夏だけじゃない？——冬のノロウイルス、家でできることと受診の目安",
+        "en": "Food poisoning isn't just a summer thing — norovirus in winter, what to do at home and when to see a doctor"
+      },
+      {
+        "slug": "kodomo-netsu-jushin",
+        "ja": "子どもの熱、何度になったら受診する？〜夜中に迷ったときの見分け方〜",
+        "en": "How high does a child's fever need to be before you see a doctor? — How to tell, even in the middle of the night"
+      }
+    ]
   }
 ];
 
 export const generatedUpcoming: UpcomingPost[] = [
-  {
-    "slug": "kansen-2026-12-3",
-    "date": "2026.12.19",
-    "ja": {
-      "title": "【続報】宮崎市のインフルエンザは警報の目安のまま。おなかの風邪が増え始めました",
-      "excerpt": "インフルエンザは高いまま横ばい。代わりに、吐いたり下したりする胃腸炎がじわりと増えています。",
-      "subcategory": "感染症・ワクチン"
-    },
-    "en": {
-      "title": "Update: Flu in Miyazaki City stays at the warning level, and stomach bugs are starting to rise",
-      "excerpt": "Flu is holding steady at a high level, while stomach bugs with vomiting and diarrhea are slowly rising.",
-      "subcategory": "Infections & vaccines"
-    }
-  },
   {
     "slug": "steroid-nurikata",
     "date": "2026.12.19",
