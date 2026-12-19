@@ -1,6 +1,6 @@
 "use client";
 
-import { LINE_URL } from "../lib/site-config";
+import { LINE_URL, lineUrlWithUtm } from "../lib/site-config";
 import { trackLineClick } from "../lib/line-track";
 
 type LineButtonProps = {
@@ -10,6 +10,8 @@ type LineButtonProps = {
   size?: "md" | "lg";
   /** 押された場所の記号（数えるため） */
   place?: string;
+  /** リンクに付ける UTM（例 { utm_source: "blog", utm_medium: "article_end" }） */
+  utm?: Record<string, string>;
 };
 
 /**
@@ -43,6 +45,7 @@ export default function LineButton({
   className = "",
   size = "md",
   place = "page",
+  utm,
 }: LineButtonProps) {
   const sizing =
     size === "lg" ? "px-7 py-4 text-base" : "px-6 py-3.5 text-[15px]";
@@ -60,7 +63,7 @@ export default function LineButton({
 
   return (
     <a
-      href={LINE_URL}
+      href={utm ? lineUrlWithUtm(utm) : LINE_URL}
       target="_blank"
       rel="noopener noreferrer"
       aria-label={label}

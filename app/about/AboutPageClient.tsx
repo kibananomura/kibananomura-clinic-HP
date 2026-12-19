@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import FadeIn from "../components/FadeIn";
+import LineButton from "../components/LineButton";
 import SectionHeading from "../components/SectionHeading";
 import { SoftBlob, Blossom } from "../components/Decor";
 import { useSite } from "../lib/site";
@@ -41,6 +42,21 @@ export default function AboutPageClient({ diseaseGroups }: { diseaseGroups: Abou
             ))}
           </dl>
           <p className="mt-4 text-sm leading-relaxed text-ink/65">{o.note}</p>
+        </div>
+
+        {/* 公式LINEの案内（基本情報の直下。2026-12-19 所長承認。押し付けない・特典は書かない） */}
+        <div className="mx-auto mt-5 flex max-w-3xl flex-col gap-4 rounded-[1.75rem] border-2 border-line/30 bg-[#f1fbf4] px-6 py-5 sm:flex-row sm:items-center sm:justify-between sm:px-8">
+          <p className="jp-wrap text-[15px] leading-relaxed text-ink/85">
+            {lang === "en"
+              ? "Toward our opening on October 1, 2027, we share updates on our preparations and invitations to our open house on our official LINE."
+              : "2027年10月1日の開所に向けて、準備の様子と内覧会のご案内を公式LINEでお届けしています。"}
+          </p>
+          <LineButton
+            label={lang === "en" ? "Add our official LINE" : "公式LINEに登録する"}
+            place="about_basic_info"
+            utm={{ utm_source: "about", utm_medium: "basic_info" }}
+            className="shrink-0 self-start sm:self-auto"
+          />
         </div>
 
         {/* 主な病気と症状（病気の解説ページを自動で並べる） */}

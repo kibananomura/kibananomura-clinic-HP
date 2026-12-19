@@ -318,7 +318,7 @@ export default function BlogArticle({ relatedDiseases = [] }: { relatedDiseases?
             </div>
           )}
 
-          <BlogLineCta lang={lang === "en" ? "en" : "ja"} className="mt-12" />
+          <BlogLineCta lang={lang === "en" ? "en" : "ja"} slug={post.slug} className="mt-12" />
 
           {lang !== "en" && <BlogSurveyCta className="mt-6" />}
 

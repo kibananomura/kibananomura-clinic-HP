@@ -15,3 +15,16 @@ export const INSTAGRAM_URL = "https://www.instagram.com/kibananomura/";
 
 /** YouTubeチャンネル（2026-11-14開設。所長が所長ブログの内容を短く話すショート動画） */
 export const YOUTUBE_URL = "https://www.youtube.com/@kibananomura";
+
+/**
+ * LINE_URL に媒体別の UTM を付けたURLを返す（どの入口から登録されたかを分けて見るため。2026-12-19 所長承認）。
+ * LINE_URL がすでにクエリを持っていれば & でつなぐ。LINE_URL が空なら空のまま返す。
+ */
+export function lineUrlWithUtm(utm: Record<string, string>): string {
+  if (!LINE_URL) return LINE_URL;
+  const q = new URLSearchParams(utm).toString();
+  if (!q) return LINE_URL;
+  const [base, hash] = LINE_URL.split("#");
+  const sep = base.includes("?") ? (base.endsWith("?") || base.endsWith("&") ? "" : "&") : "?";
+  return `${base}${sep}${q}${hash !== undefined ? `#${hash}` : ""}`;
+}
