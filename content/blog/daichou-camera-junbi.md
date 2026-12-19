@@ -16,6 +16,7 @@ sources:
     url: "https://ganjoho.jp/public/pre_scr/screening/colon.html"
   - label: "日本消化器病学会「患者さんとご家族のための大腸ポリープガイド2023」"
     url: "https://www.jsge.or.jp/committees/guideline/disease/pdf/cp_2023.pdf"
+related: [daichou-polyp, ikamera-junbi]
 ---
 
 ## ja

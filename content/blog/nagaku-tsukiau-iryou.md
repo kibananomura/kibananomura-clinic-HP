@@ -9,6 +9,7 @@ excerpt_ja: 「一生このお薬と付き合うんですか」。高血圧や�
 excerpt_en: Am I going to be on this medication for the rest of my life? I've heard that question often from patients with high blood pressure or diabetes throughout my career — here's how I think about it.
 seo_description_ja: "「一生この薬と付き合うんですか」。高血圧や糖尿病で長く通う方の不安に、医師はどう向き合うのか。「治らない」と「悪くならない」の違い、無理なく続けられる治療の距離感、数値の裏にある暮らしを見ることの大切さを所長がつづります。"
 seo_description_en: "Will I be on this medicine for life? The director describes how he answers people living with high blood pressure or diabetes: the difference between not being cured and not getting worse, a pace of treatment you can keep up, and paying attention to the life behind the numbers."
+related: [kouatsu-kusuri-tsuzukeru]
 ---
 
 ## ja

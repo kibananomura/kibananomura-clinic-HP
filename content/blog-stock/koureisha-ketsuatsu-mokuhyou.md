@@ -13,7 +13,7 @@ seo_title_ja: "高齢者の血圧の目標は？ 75歳以上も130/80未満に�
 seo_description_ja: "高血圧の新しいガイドライン（JSH2025）では、75歳以上も含めて年齢に関係なく130/80mmHg未満が目標になりました。「高めのほうが安心」と言われてきた理由、一人ひとりに合わせる考え方、ふらついたときに家で確かめる測り方を医師が解説します。"
 seo_title_en: "What blood pressure target for older adults? Under 130/80 regardless of age (JSH2025), and how to check when you feel unsteady"
 seo_description_en: "Under Japan's 2025 hypertension guideline, the target is below 130/80 mmHg regardless of age, including people 75 and over. A doctor explains why \"a bit high is safer\" lingers, how targets are tailored, and how to measure at home when you feel unsteady."
-related: [kouatsu-genryou-fuan, kouatsu-kusuri-tsuzukeru, shita-no-ketsuatsu]
+related: [kouatsu-genryou-fuan, kouatsu-kusuri-tsuzukeru, shita-no-ketsuatsu, asa-ketsuatsu-takai]
 sources:
   - label: "日本高血圧学会「高血圧管理・治療ガイドライン2025」"
     url: "https://www.jpnsh.jp/guideline.html"

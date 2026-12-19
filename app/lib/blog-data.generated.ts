@@ -96,6 +96,11 @@ export const generatedPosts: BlogPost[] = [
         "slug": "iryou-wo-wasurete-kuraseru",
         "ja": "「医療を忘れて暮らせる明日」を創る〜私たちが、この言葉にたどり着くまで〜",
         "en": "Creating “a tomorrow where you can live without thinking about medical care” — how we arrived at these words"
+      },
+      {
+        "slug": "jushin-meiro",
+        "ja": "「何科に行けばいいかわからない」をなくしたい",
+        "en": "I want to end 'which department do I even go to?'"
       }
     ]
   },
@@ -915,6 +920,11 @@ export const generatedPosts: BlogPost[] = [
         "en": "The hardest part of a colonoscopy is the day before — What to expect from preparation to aftercare"
       },
       {
+        "slug": "daichou-polyp",
+        "ja": "「大腸ポリープがあります」と言われたら〜取る？様子を見る？次の検査はいつ？〜",
+        "en": "Told you have a colon polyp? — Remove it or watch it, and when's the next exam?"
+      },
+      {
         "slug": "shukuben",
         "ja": "「宿便がたまっている」って本当？——腸の中で、実際に起きていること",
         "en": "Is \"old stool stuck in your gut\" real? What's actually happening inside your bowel"
@@ -1152,6 +1162,11 @@ export const generatedPosts: BlogPost[] = [
         "en": "Told you have a colon polyp? — Remove it or watch it, and when's the next exam?"
       },
       {
+        "slug": "ikamera-junbi",
+        "ja": "胃カメラの前日・当日・検査後、どう過ごせばいい？",
+        "en": "Getting a gastroscopy? How to spend the day before, the day of, and after"
+      },
+      {
         "slug": "shukuben",
         "ja": "「宿便がたまっている」って本当？——腸の中で、実際に起きていること",
         "en": "Is \"old stool stuck in your gut\" real? What's actually happening inside your bowel"
@@ -1355,6 +1370,16 @@ export const generatedPosts: BlogPost[] = [
     },
     "related": [
       {
+        "slug": "bensenketsu-yousei",
+        "ja": "便の検査で「要精密検査」。でも「じのせいだろう」と思っていませんか？",
+        "en": "Your stool test came back \"further testing needed\" — but are you telling yourself it's just hemorrhoids?"
+      },
+      {
+        "slug": "daichou-camera-junbi",
+        "ja": "大腸カメラ、いちばん大変なのは「前の日」でした〜準備から検査後までの流れ〜",
+        "en": "The hardest part of a colonoscopy is the day before — What to expect from preparation to aftercare"
+      },
+      {
         "slug": "tumor-marker-checkup",
         "ja": "健診のオプションで「腫瘍マーカー」が高かった方へ",
         "en": "If your optional tumor marker test came back high"
@@ -1363,11 +1388,6 @@ export const generatedPosts: BlogPost[] = [
         "slug": "ikamera-nansai-kara",
         "ja": "胃カメラは何歳から？どのくらいの間隔で受ければいい？",
         "en": "When should you start getting gastroscopies — and how often?"
-      },
-      {
-        "slug": "daichou-camera-junbi",
-        "ja": "大腸カメラ、いちばん大変なのは「前の日」でした〜準備から検査後までの流れ〜",
-        "en": "The hardest part of a colonoscopy is the day before — What to expect from preparation to aftercare"
       }
     ]
   },
@@ -2221,19 +2241,14 @@ export const generatedPosts: BlogPost[] = [
     },
     "related": [
       {
+        "slug": "daichou-camera-junbi",
+        "ja": "大腸カメラ、いちばん大変なのは「前の日」でした〜準備から検査後までの流れ〜",
+        "en": "The hardest part of a colonoscopy is the day before — What to expect from preparation to aftercare"
+      },
+      {
         "slug": "ikamera-nansai-kara",
         "ja": "胃カメラは何歳から？どのくらいの間隔で受ければいい？",
         "en": "When should you start getting gastroscopies — and how often?"
-      },
-      {
-        "slug": "obaachan-chie-ichou",
-        "ja": "梅干し、大根おろし、すりおろしりんご——お腹の不調の「おばあちゃんの知恵」を医師が確かめました",
-        "en": "Pickled plums, grated radish, grated apple — a doctor checks grandma's tummy remedies"
-      },
-      {
-        "slug": "shippu-i-arenai",
-        "ja": "「貼り薬だから安心」は本当？——湿布で胃が悪くなる理由と、正しい使い方",
-        "en": "Is a pain patch always safe? Why patches can upset your stomach, and how to use them properly"
       }
     ]
   },
@@ -5157,6 +5172,16 @@ export const generatedPosts: BlogPost[] = [
     },
     "related": [
       {
+        "slug": "hontou-no-chiryou",
+        "ja": "生活習慣病の本当の治療は、診察室の外にあります",
+        "en": "The real treatment for lifestyle diseases happens outside the consultation room"
+      },
+      {
+        "slug": "ichinichi-isshoku-yasenai",
+        "ja": "1日一食しか食べてないのに痩せないあなたへ",
+        "en": "To everyone who eats only one meal a day and still can't lose weight"
+      },
+      {
         "slug": "purin-tai-yurai",
         "ja": "プリン体って、あの「プリン」と関係あるの？〜名前の由来と、多い食べ物の意外な共通点〜",
         "en": "Do purines have anything to do with pudding? — where the name comes from, and what purine-rich foods have in common"
@@ -5919,6 +5944,11 @@ export const generatedPosts: BlogPost[] = [
         "slug": "ashi-nanika",
         "ja": "足が痛い、むくむ。でも、何科に行けばいいの？〜日本で遅れていた「足の医療」と、受診のコツ〜",
         "en": "My feet hurt and swell — but which department should I see? — Japan's late start in “foot medicine,” and tips for getting care"
+      },
+      {
+        "slug": "hajimemashite",
+        "ja": "はじめまして。所長の野村です。",
+        "en": "Hello — I'm Dr. Nomura, the director."
       }
     ]
   },
@@ -6281,6 +6311,11 @@ export const generatedPosts: BlogPost[] = [
         "slug": "honne-ga-ienai",
         "ja": "「もうやれることはやったのに」——その言葉、診察室で言っていいんです",
         "en": "“I've already done everything I can” — it's okay to say that in the exam room"
+      },
+      {
+        "slug": "hontou-no-chiryou",
+        "ja": "生活習慣病の本当の治療は、診察室の外にあります",
+        "en": "The real treatment for lifestyle diseases happens outside the consultation room"
       },
       {
         "slug": "kouatsu-kusuri-tsuzukeru",
@@ -7248,6 +7283,18 @@ export const generatedPosts: BlogPost[] = [
         "slug": "tetsu-vitamin-c-ekiden",
         "ja": "鉄分をとっているのに、貧血が良くならない？〜カギはビタミンC。走る子に貧血が多い理由と、まぶたのセルフチェック〜",
         "en": "Taking iron, but your anemia isn't improving? — vitamin C is the key, plus why young runners often become anemic and a simple eyelid self-check"
+      }
+    ],
+    "upcoming": [
+      {
+        "slug": "ketsuatsu-130-asa",
+        "ja": "痛くもかゆくもないから、血圧はまだ大丈夫？——40代・50代からの「130」と「朝の1回」",
+        "en": "No pain, no problem? Blood pressure in your 40s and 50s — starting with \"130\" and \"one morning reading\""
+      },
+      {
+        "slug": "katei-ketsuatsu-issho-ni",
+        "ja": "「病院では緊張するだけ。家では低い日もあるから大丈夫」？——家の血圧を味方にして、治療を「一緒に決める」",
+        "en": "\"I'm just nervous at the clinic — it's sometimes low at home, so I'm fine\"? Making home blood pressure your ally, and deciding treatment together"
       }
     ]
   },
@@ -9238,6 +9285,11 @@ export const generatedPosts: BlogPost[] = [
         "en": "Eating less but not losing weight? After 40, it's about adding, not subtracting"
       },
       {
+        "slug": "mainichi-chigau-mono",
+        "ja": "生活習慣病の方の食事指導の実際",
+        "en": "What diet guidance actually looks like for lifestyle-related conditions"
+      },
+      {
         "slug": "taiju-yori-condition",
         "ja": "体重計の数字に、一喜一憂していませんか？——体重より「体の調子」で考える、姿勢・筋力・日々の動き",
         "en": "Riding the ups and downs of the scale? Think in terms of how your body feels — posture, strength and everyday movement"
@@ -9808,6 +9860,16 @@ export const generatedPosts: BlogPost[] = [
         "en": "“I've already done everything I can” — it's okay to say that in the exam room"
       },
       {
+        "slug": "seikatsu-shukanbyo-gokai",
+        "ja": "「生活習慣病」のレッテルで、ご自身を責めないでください",
+        "en": "Please don't blame yourself for the label \"lifestyle disease\""
+      },
+      {
+        "slug": "mainichi-chigau-mono",
+        "ja": "生活習慣病の方の食事指導の実際",
+        "en": "What diet guidance actually looks like for lifestyle-related conditions"
+      },
+      {
         "slug": "yasete-iru-noni-ldl",
         "ja": "痩せているのに、なぜコレステロールが高いの？——薬をやめると数値が戻ってしまう本当の理由",
         "en": "Slim, but high cholesterol? The real reason your numbers bounce back when you stop the medicine"
@@ -9816,11 +9878,6 @@ export const generatedPosts: BlogPost[] = [
         "slug": "iryou-wo-wasurete-kuraseru",
         "ja": "「医療を忘れて暮らせる明日」を創る〜私たちが、この言葉にたどり着くまで〜",
         "en": "Creating “a tomorrow where you can live without thinking about medical care” — how we arrived at these words"
-      },
-      {
-        "slug": "shinsatsushitsu-no-chikara",
-        "ja": "同じ言葉なのに、診察室だと心に届くのはなぜ？〜「場」が持つ、もうひとつの治療の力〜",
-        "en": "Why do the same words reach you differently in the exam room? — the other healing power of a “place”"
       }
     ]
   },
@@ -20764,6 +20821,18 @@ export const generatedPosts: BlogPost[] = [
         "slug": "kouatsu-genryou-fuan",
         "ja": "血圧が低いけれど、お薬を減らしても大丈夫？〜減量の目安とよくある不安〜",
         "en": "My blood pressure is running low — is it okay to cut back on medication?"
+      }
+    ],
+    "upcoming": [
+      {
+        "slug": "koureisha-ketsuatsu-mokuhyou",
+        "ja": "年をとったら、血圧は少し高めでいい？——「下げるとふらつく」が心配な方へ",
+        "en": "Is slightly high blood pressure fine as you get older? — For those worried that lowering it will make them unsteady"
+      },
+      {
+        "slug": "ketsuatsu-130-asa",
+        "ja": "痛くもかゆくもないから、血圧はまだ大丈夫？——40代・50代からの「130」と「朝の1回」",
+        "en": "No pain, no problem? Blood pressure in your 40s and 50s — starting with \"130\" and \"one morning reading\""
       }
     ]
   },

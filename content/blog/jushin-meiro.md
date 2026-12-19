@@ -9,6 +9,7 @@ excerpt_ja: お子さんの体調不良で「小児科？耳鼻科？」、ご�
 excerpt_en: Have you ever been unsure whether your child needed pediatrics or an ENT, or whether you yourself needed internal medicine or dermatology? Here's the story behind why we're opening this clinic.
 seo_description_ja: "「小児科？耳鼻科？」「内科？皮膚科？」と、何科に行けばいいか迷ったことはありませんか。わが子のぜんそくと鼻の症状で受診先を決めきれなかった夜の話と、まず相談できる場所を木花につくろうと決めた、木花のむら診療所の原点を所長がつづります。"
 seo_description_en: "Pediatrics or ENT? Internal medicine or dermatology? The director recalls a night when his child's asthma and nose symptoms left the family unsure where to go, and how that led to Kibana Nomura Clinic, a place in Kibana where you can always start by asking."
+related: [hajimemashite]
 ---
 
 ## ja

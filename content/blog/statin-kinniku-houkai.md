@@ -20,6 +20,7 @@ sources:
     url: "https://doi.org/10.1016/S0140-6736(22)01545-8"
   - label: "Vieira-Silva S, et al. Statin therapy is associated with lower prevalence of gut microbiota dysbiosis. Nature. 2020;581:310-315"
     url: "https://doi.org/10.1038/s41586-020-2269-x"
+related: [yasete-iru-noni-ldl]
 ---
 
 ## ja

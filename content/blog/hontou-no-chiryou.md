@@ -14,6 +14,7 @@ seo_description_en: "Taking your pills every day, yet your blood pressure or blo
 sources:
   - label: "Crum AJ, Langer EJ. Mind-set matters: exercise and the placebo effect. Psychol Sci. 2007;18:165-171"
     url: "https://doi.org/10.1111/j.1467-9280.2007.01867.x"
+related: [seikatsu-shukanbyo-gokai, mainichi-chigau-mono]
 ---
 
 ## ja

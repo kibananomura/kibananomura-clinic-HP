@@ -19,6 +19,7 @@ sources:
     url: "https://www.mhlw.go.jp/stf/newpage_44138.html"
   - label: "Jakubowicz D, et al. High caloric intake at breakfast vs. dinner differentially influences weight loss of overweight and obese women. Obesity. 2013"
     url: "https://doi.org/10.1002/oby.20460"
+related: [herashitemo-yasenai, mainichi-chigau-mono]
 ---
 
 ## ja

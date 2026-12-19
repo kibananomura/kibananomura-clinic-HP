@@ -16,6 +16,7 @@ sources:
     url: "https://ganjoho.jp/public/pre_scr/screening/colon.html"
   - label: "国立がん研究センター がん情報サービス「大腸がん（結腸がん・直腸がん）」"
     url: "https://ganjoho.jp/public/cancer/colon/index.html"
+related: [daichou-camera-junbi, daichou-polyp]
 ---
 
 ## ja

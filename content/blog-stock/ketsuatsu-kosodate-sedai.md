@@ -13,7 +13,7 @@ seo_title_ja: "30代・40代でも高血圧になる？｜別の科や妊娠前�
 seo_description_ja: "高血圧はシニアだけのものではありません。整形外科や婦人科、妊娠を考える時期など、思わぬ場面で見つかる血圧の高さ、子育て世代の家族の食卓から始める減塩、血圧手帳やスマホでの気軽な記録のコツを医師が解説します。"
 seo_title_en: "Can you have high blood pressure in your 30s and 40s? Blood pressure found at other clinics or before pregnancy, family-friendly salt reduction, and simple record keeping"
 seo_description_en: "High blood pressure isn't only for seniors. A doctor explains how it can turn up unexpectedly — at orthopedics or gynecology, or when planning a pregnancy — plus salt reduction that starts at the family table, and easy ways to keep a blood pressure log."
-related: [ketsuatsu-130-asa, ketsuatsu-tashizan-kintore, katei-ketsuatsu-issho-ni]
+related: [ketsuatsu-130-asa, ketsuatsu-tashizan-kintore, katei-ketsuatsu-issho-ni, asa-ketsuatsu-takai]
 sources:
   - label: "Mindsガイドラインライブラリ「高血圧管理・治療ガイドライン2025」（目次：女性のライフステージ・プレコンセプションケア、青年期、周産期、小児領域の高血圧）"
     url: "https://minds.jcqhc.or.jp/summary/c00890/"

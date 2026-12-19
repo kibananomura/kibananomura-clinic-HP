@@ -13,7 +13,7 @@ seo_title_ja: "朝の血圧が高いのはなぜ？ 早朝高血圧とモーニ�
 seo_description_ja: "朝はだれでも血圧が上がりますが、家庭血圧で135/85以上が続くなら早朝高血圧です。朝に上がる仕組み、2つのタイプ（夜も下がらない・明け方に急に上がる）、正しい測り方、寒い朝の対策、受診の目安を医師が解説します。"
 seo_title_en: "Why is my blood pressure high in the morning? Morning hypertension and morning surge — the 135/85 mark and what to do today"
 seo_description_en: "Everyone's blood pressure rises in the morning, but home readings of 135/85 or higher that keep coming back mean morning hypertension. A doctor explains why it happens, the two patterns, how to measure, cold-morning tips, and when to see a doctor."
-related: [shita-no-ketsuatsu, kouatsu-kusuri-tsuzukeru, kouatsu-genryou-fuan]
+related: [shita-no-ketsuatsu, kouatsu-kusuri-tsuzukeru, kouatsu-genryou-fuan, ketsuatsu-130-asa, katei-ketsuatsu-issho-ni]
 sources:
   - label: "日本高血圧学会「高血圧管理・治療ガイドライン2025」"
     url: "https://www.jpnsh.jp/guideline.html"

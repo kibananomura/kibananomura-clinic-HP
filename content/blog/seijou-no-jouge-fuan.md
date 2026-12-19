@@ -16,6 +16,7 @@ sources:
     url: "https://www.jpnsh.jp/guideline.html"
   - label: "日本動脈硬化学会「動脈硬化性疾患予防ガイドライン2022年版」"
     url: "https://www.j-athero.org/jp/jas_gl2022/"
+related: [ketsuatsu-130-asa, katei-ketsuatsu-issho-ni]
 ---
 
 ## ja

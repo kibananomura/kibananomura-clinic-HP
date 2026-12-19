@@ -18,6 +18,7 @@ sources:
     url: "https://www.j-athero.org/jp/jas_gl2022/"
   - label: "日本糖尿病学会「糖尿病診療ガイドライン2024」"
     url: "https://minds.jcqhc.or.jp/summary/c00864/"
+related: [kouatsu-kusuri-tsuzukeru, yasete-iru-noni-ldl]
 ---
 
 ## ja

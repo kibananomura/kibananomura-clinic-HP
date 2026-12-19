@@ -13,7 +13,7 @@ seo_title_ja: "血圧や薬をAI（ChatGPTなど）で調べてもいい？｜AI
 seo_description_ja: "血圧の数値や薬について、受診前にChatGPTなどの生成AIで調べる方が増えています。AIで調べるよい点と気をつけたい落とし穴、診察室での話し合いが欠かせない理由、AIを「下調べ役」として使うコツを医師が解説します。"
 seo_title_en: "Is it okay to look up blood pressure or medicine with AI (like ChatGPT)? When AI and your doctor disagree, and how to use AI before a visit"
 seo_description_en: "More people look up their blood pressure numbers and medicines with generative AI before seeing a doctor. A doctor explains the benefits and pitfalls, why the conversation in the exam room still matters, and how to use AI as a smart \"research assistant\"."
-related: [koureisha-ketsuatsu-mokuhyou, ketsuatsu-130-asa, shinsatsushitsu-no-chikara]
+related: [koureisha-ketsuatsu-mokuhyou, ketsuatsu-130-asa, shinsatsushitsu-no-chikara, katei-ketsuatsu-issho-ni, ketsuatsu-kosodate-sedai]
 sources:
   - label: "日本高血圧学会「血圧に関する大切なお知らせ」（2024年）"
     url: "https://www.jpnsh.jp/topics/791.html"
