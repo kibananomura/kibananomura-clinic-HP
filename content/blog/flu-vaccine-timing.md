@@ -11,7 +11,7 @@ excerpt_ja: "「先生、インフルエンザワクチンって、いつ打つ�
 excerpt_en: "“Doctor, when's the best time to get a flu shot?” It's a question that weighs most on people with a day they absolutely can't miss, like an exam or a wedding."
 seo_description_ja: "インフルエンザワクチンは打ってから約2週間で効き始め、効果はおよそ5か月続きます。受験や結婚式など大切な日から逆算した接種の時期、13歳未満の2回接種のスケジュール、「直前に打てば長持ち」の落とし穴を医師が解説します。"
 seo_description_en: "A flu shot starts working about two weeks after the injection and lasts roughly five months. A doctor explains how to time it backward from exams, weddings and other big days, the two-dose schedule for children under 13, and the pitfall of waiting until the last minute."
-related: [influenza-vaccine-mayoi, furumisuto-hana-no-jotai, kansen-2026-11]
+related: [influenza-vaccine-mayoi, furumisuto-hana-no-jotai, kodomo-netsu-jushin]
 sources:
   - label: "厚生労働省「令和8年度冬季 急性呼吸器感染症（ARI）総合対策に関するQ&A」"
     url: "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/infulenza/QA2026.html"
@@ -62,7 +62,7 @@ sources:
 
 効果が出るまでの2週間は、まだ守りが整っていない期間です。流行が始まってから打つと、その間にかかってしまうおそれがあります。
 
-特に今シーズンの宮崎県では、インフルエンザが例年の同じ時期の約15倍という、かなり早いペースで広がっています（くわしくは「[【続報】宮崎でインフルエンザが例年の約15倍に](/blog/kansen-2026-11)」）。**今年は「遅らせる」より「早めに打つ」ほうが安心**です。
+特に今シーズンの宮崎県では、インフルエンザが例年の同じ時期の約15倍という、かなり早いペースで広がっています（今週の数字は「[宮崎市のインフルエンザ流行状況](/kansen/influenza)」で毎週お知らせしています）。**今年は「遅らせる」より「早めに打つ」ほうが安心**です。
 
 また、ワクチンの効果は時間とともに少しずつ下がりますが、海外の研究でも、その下がり方は1か月ごとに数％から1割ほどと、ゆるやかなものです。11月に打っても、2月〜3月の本番まで十分に守りが期待できます。
 
@@ -118,7 +118,7 @@ Some people think, “I want the effect to last until the big day, so I'll get i
 
 The 2 weeks before the vaccine takes effect are a period when your defenses aren't ready yet. If you get the shot after the flu has started spreading, you could catch it during that time.
 
-This season in Miyazaki in particular, flu is spreading quite early — about 15 times the usual level for this time of year (see “[Update: Flu in Miyazaki is about 15 times the usual level](/blog/kansen-2026-11)”). **This year, getting it early is safer than putting it off.**
+This season in Miyazaki in particular, flu is spreading quite early — about 15 times the usual level for this time of year (this week's figures are updated every week on “[Flu in Miyazaki City](/kansen/influenza)”). **This year, getting it early is safer than putting it off.**
 
 The vaccine's effect does decline gradually over time, but overseas research shows the decline is gradual — from a few percent up to about 10% per month. Even with a shot in November, you can expect solid protection through February and March.
 

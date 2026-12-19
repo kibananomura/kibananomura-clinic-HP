@@ -1,0 +1,222 @@
+{
+  "year": 2026,
+  "week": 43,
+  "period": {
+    "start": "2026-10-19",
+    "end": "2026-10-25"
+  },
+  "published": "2026-10-29",
+  "source": "https://www.pref.miyazaki.lg.jp/contents/org/fukushi/eikanken/center/infectious/pdf/202643.pdf",
+  "diseases": {
+    "influenza": {
+      "pref": {
+        "count": 178,
+        "perSite": 6.36
+      },
+      "prefPrev": {
+        "count": 150,
+        "perSite": 5.36
+      },
+      "city": {
+        "count": 53,
+        "perSite": 5.89
+      },
+      "areas": {
+        "miyazakiCity": 5.89,
+        "miyakonojo": 2.75,
+        "nobeoka": 2.33,
+        "nichinan": 5.0,
+        "kobayashi": 15.5,
+        "takanabe": 6.0,
+        "takachiho": 19.0,
+        "hyuga": 3.0,
+        "chuo": 5.0
+      }
+    },
+    "covid-19": {
+      "pref": {
+        "count": 5,
+        "perSite": 0.18
+      },
+      "prefPrev": {
+        "count": 3,
+        "perSite": 0.11
+      },
+      "city": {
+        "count": 1,
+        "perSite": 0.11
+      },
+      "areas": {
+        "miyazakiCity": 0.11,
+        "miyakonojo": 0.0,
+        "nobeoka": 0.67,
+        "nichinan": 0.0,
+        "kobayashi": 0.5,
+        "takanabe": 0.0,
+        "takachiho": 0.0,
+        "hyuga": 0.0,
+        "chuo": 0.5
+      }
+    },
+    "rsv": {
+      "pref": {
+        "count": 28,
+        "perSite": 1.87
+      },
+      "prefPrev": {
+        "count": 36,
+        "perSite": 2.4
+      },
+      "city": {
+        "count": 9,
+        "perSite": 1.8
+      },
+      "areas": {
+        "miyazakiCity": 1.8,
+        "miyakonojo": 4.0,
+        "nobeoka": 1.5,
+        "nichinan": 0.0,
+        "kobayashi": 4.0,
+        "takanabe": 0.0,
+        "takachiho": 0.0,
+        "hyuga": 4.0,
+        "chuo": 0.0
+      }
+    },
+    "pcf": {
+      "pref": {
+        "count": 5,
+        "perSite": 0.33
+      },
+      "prefPrev": {
+        "count": 5,
+        "perSite": 0.33
+      },
+      "city": {
+        "count": 2,
+        "perSite": 0.4
+      },
+      "areas": {
+        "miyazakiCity": 0.4,
+        "miyakonojo": 0.0,
+        "nobeoka": 0.0,
+        "nichinan": 0.0,
+        "kobayashi": 0.0,
+        "takanabe": 1.0,
+        "takachiho": 0.0,
+        "hyuga": 1.0,
+        "chuo": 1.0
+      }
+    },
+    "strep-a": {
+      "pref": {
+        "count": 23,
+        "perSite": 1.53
+      },
+      "prefPrev": {
+        "count": 32,
+        "perSite": 2.13
+      },
+      "city": {
+        "count": 8,
+        "perSite": 1.6
+      },
+      "areas": {
+        "miyazakiCity": 1.6,
+        "miyakonojo": 3.5,
+        "nobeoka": 0.0,
+        "nichinan": 1.0,
+        "kobayashi": 2.0,
+        "takanabe": 1.0,
+        "takachiho": 0.0,
+        "hyuga": 3.0,
+        "chuo": 1.0
+      }
+    },
+    "gastroenteritis": {
+      "pref": {
+        "count": 97,
+        "perSite": 6.47
+      },
+      "prefPrev": {
+        "count": 76,
+        "perSite": 5.07
+      },
+      "city": {
+        "count": 20,
+        "perSite": 4.0
+      },
+      "areas": {
+        "miyazakiCity": 4.0,
+        "miyakonojo": 10.5,
+        "nobeoka": 1.5,
+        "nichinan": 4.0,
+        "kobayashi": 15.0,
+        "takanabe": 6.0,
+        "takachiho": 0.0,
+        "hyuga": 20.0,
+        "chuo": 8.0
+      }
+    },
+    "varicella": {
+      "pref": {
+        "count": 2,
+        "perSite": 0.13
+      },
+      "prefPrev": {
+        "count": 2,
+        "perSite": 0.13
+      },
+      "city": {
+        "count": 2,
+        "perSite": 0.4
+      },
+      "areas": {
+        "miyazakiCity": 0.4,
+        "miyakonojo": 0.0,
+        "nobeoka": 0.0,
+        "nichinan": 0.0,
+        "kobayashi": 0.0,
+        "takanabe": 0.0,
+        "takachiho": 0.0,
+        "hyuga": 0.0,
+        "chuo": 0.0
+      }
+    },
+    "hfmd": {
+      "pref": {
+        "count": 9,
+        "perSite": 0.6
+      },
+      "prefPrev": {
+        "count": 6,
+        "perSite": 0.4
+      },
+      "city": {
+        "count": 6,
+        "perSite": 1.2
+      },
+      "areas": {
+        "miyazakiCity": 1.2,
+        "miyakonojo": 0.5,
+        "nobeoka": 0.0,
+        "nichinan": 1.0,
+        "kobayashi": 0.0,
+        "takanabe": 0.0,
+        "takachiho": 0.0,
+        "hyuga": 0.0,
+        "chuo": 1.0
+      }
+    }
+  },
+  "mycoplasma": {
+    "pref": {
+      "count": 0,
+      "perSite": 0.0
+    },
+    "prefPrev": {
+      "count": 0,
+      "perSite": 0.0
+    }
+  }
+}

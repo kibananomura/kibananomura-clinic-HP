@@ -1,5 +1,6 @@
 import Hero from "./components/Hero";
 import SurveyBanner from "./components/SurveyBanner";
+import KansenHomeStrip from "./components/KansenHomeStrip";
 import Features from "./components/Features";
 import Director from "./components/Director";
 import PurposeBand from "./components/PurposeBand";
@@ -13,6 +14,7 @@ export default function Home() {
     <>
       <Hero />
       <SurveyBanner />
+      <KansenHomeStrip />
       <PurposeBand />
       <Director />
       <BlogTeaser />

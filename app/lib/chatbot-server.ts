@@ -141,7 +141,7 @@ const HEALTH_INDEX_PAGES = [
  * （受診方法や料金など、一番知りたい答えが直接載っているページを先頭にする） */
 function orderSources(sources: { title: string; url: string }[]) {
   const guide = /^\/(faq|first-visit|pricing|insurance|services|#access)/;
-  const rank = (url: string) => (guide.test(url) ? 0 : /^\/(symptoms|diseases|blog)\//.test(url) ? 1 : 2);
+  const rank = (url: string) => (guide.test(url) ? 0 : /^\/(symptoms|diseases|blog)\/|^\/kansen/.test(url) ? 1 : 2);
   return [...sources].sort((a, b) => rank(a.url) - rank(b.url));
 }
 

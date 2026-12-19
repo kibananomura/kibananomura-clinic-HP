@@ -34,19 +34,12 @@ export const BLOG_TAGS: Record<string, BlogTags> = {
   "shippu-i-arenai": { ja: ["湿布", "胃の荒れ", "痛み止め"], en: ["Pain patches", "Stomach irritation", "Painkillers"] },
   "tannouen-gimon": { ja: ["胆のう炎", "胆石", "腹痛"], en: ["Cholecystitis", "Gallstones", "Abdominal pain"] },
 
-  // 感染症・ワクチン
+  // 感染症・ワクチン（感染症の週報は 2026-12-19 から /kansen の1ページに。「感染症週報」タグの記事はなくなった）
   "flu-vaccine-timing": { ja: ["インフルエンザ", "予防接種"], en: ["Influenza", "Vaccination"] },
   "furumisuto-hana-no-jotai": { ja: ["インフルエンザ", "予防接種", "経鼻インフルエンザワクチン"], en: ["Influenza", "Vaccination", "Nasal flu vaccine"] },
   "fuyu-shokuchudoku": { ja: ["食中毒", "ノロウイルス", "おう吐", "下痢"], en: ["Food poisoning", "Norovirus", "Vomiting", "Diarrhea"] },
   "hotai-card": { ja: ["とげ", "腫れ", "免疫"], en: ["Splinters", "Swelling", "Immunity"] },
   "influenza-vaccine-mayoi": { ja: ["インフルエンザ", "予防接種"], en: ["Influenza", "Vaccination"] },
-  "kansen-2026-07": { ja: ["感染症週報", "感染症の流行", "夏の感染症"], en: ["Weekly infection report", "Infection trends", "Summer infections"] },
-  "kansen-2026-11-2": { ja: ["感染症週報", "感染症の流行", "手足口病", "胃腸炎", "長引くせき", "インフルエンザ"], en: ["Weekly infection report", "Infection trends", "Hand, foot and mouth disease", "Gastroenteritis", "Lingering cough", "Influenza"] },
-  "kansen-2026-11-3": { ja: ["感染症週報", "感染症の流行", "インフルエンザ", "みずぼうそう"], en: ["Weekly infection report", "Infection trends", "Influenza", "Chickenpox"] },
-  "kansen-2026-12-3": { ja: ["感染症週報", "感染症の流行", "インフルエンザ", "感染性胃腸炎", "おう吐・下痢"], en: ["Weekly infection report", "Infection trends", "Influenza", "Infectious gastroenteritis", "Vomiting and diarrhea"] },
-  "kansen-2026-12-2": { ja: ["感染症週報", "感染症の流行", "インフルエンザ", "プール熱", "溶連菌"], en: ["Weekly infection report", "Infection trends", "Influenza", "Pharyngoconjunctival fever", "Strep throat"] },
-  "kansen-2026-12": { ja: ["感染症週報", "感染症の流行", "インフルエンザ", "プール熱", "溶連菌"], en: ["Weekly infection report", "Infection trends", "Influenza", "Pharyngoconjunctival fever", "Strep throat"] },
-  "kansen-2026-11": { ja: ["感染症週報", "感染症の流行", "インフルエンザ", "RSウイルス", "マダニ"], en: ["Weekly infection report", "Infection trends", "Influenza", "RSV", "Ticks"] },
   "kaze-taisho-ryoho": { ja: ["風邪", "抗生剤"], en: ["Common cold", "Antibiotics"] },
   "legionella": { ja: ["レジオネラ菌", "肺炎"], en: ["Legionella", "Pneumonia"] },
   "sougou-kanyaku-nemuke": { ja: ["風邪", "風邪薬", "眠気"], en: ["Common cold", "Cold medicine", "Drowsiness"] },

@@ -78,6 +78,26 @@ function genBlog() {
   }
 }
 
+function genKansen() {
+  try {
+    execSync("node scripts/gen-kansen.mjs", { cwd: projectRoot, stdio: "inherit" });
+  } catch {
+    log("kansen:gen failed — check content/kansen/*.json for errors");
+  }
+}
+
+function watchKansenContent() {
+  const contentDir = path.join(projectRoot, "content", "kansen");
+  if (!fs.existsSync(contentDir)) return;
+  let timer = null;
+  fs.watch(contentDir, { persistent: false }, (_event, filename) => {
+    if (!filename || !/\.(json|md)$/.test(filename)) return;
+    clearTimeout(timer);
+    timer = setTimeout(genKansen, 300);
+  });
+  log(`Watching ${path.relative(projectRoot, contentDir)} for changes`);
+}
+
 function watchBlogContent() {
   const contentDir = path.join(projectRoot, "content", "blog");
   if (!fs.existsSync(contentDir)) return;
@@ -97,6 +117,8 @@ await sleep(600);
 cleanNextCache();
 genBlog();
 watchBlogContent();
+genKansen();
+watchKansenContent();
 
 log("Starting Next.js dev server (Turbopack)…");
 

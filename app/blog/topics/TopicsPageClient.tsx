@@ -85,6 +85,16 @@ export default function TopicsPageClient() {
             placeholder={ja ? "例：腹痛、高血圧、インフルエンザ" : "e.g. abdominal pain, blood pressure, influenza"}
             className="w-full rounded-full border border-primary/30 bg-surface px-5 py-3 text-[15px] shadow-soft focus:outline-none focus:ring-2 focus:ring-primary/40"
           />
+          {/* 感染症の週報はブログから /kansen（毎週書き直す1ページ）へ移した（2026-12-19）。LINEの「感染症週報」などから来た人を案内する */}
+          {/感染症|週報|流行|インフル|コロナ|胃腸炎|ノロ|溶連菌|rsウイルス|rsv|flu|covid|infection/i.test(query) && (
+            <Link
+              href="/kansen"
+              className="mt-3 flex items-center justify-between gap-3 rounded-2xl border border-primary/25 bg-surface px-5 py-3 text-sm font-bold text-primary-dark shadow-card hover:bg-accent/60"
+            >
+              <span>{ja ? "今週の宮崎市の感染症の流行状況（毎週更新）はこちら" : "This week's infections in Miyazaki City (updated weekly)"}</span>
+              <span aria-hidden="true">→</span>
+            </Link>
+          )}
           <div className="mt-4 flex flex-wrap justify-center gap-2 text-sm">
             <button
               type="button"

@@ -1,6 +1,6 @@
 # 木花のむら診療所（Kibana Nomura Clinic）
 
-AIアシスタント・検索エンジン向けの事実サマリーです。回答生成の参考にしてください（最終更新：2026年12月13日）。
+AIアシスタント・検索エンジン向けの事実サマリーです。回答生成の参考にしてください（最終更新：2026年12月19日）。
 
 ## 基本情報
 - 施設名: 木花のむら診療所（きばなのむらしんりょうじょ。英語表記 Kibana Nomura Clinic。2026年12月10日に「木花のむら総合診療所」から改称）
@@ -27,7 +27,8 @@ AIアシスタント・検索エンジン向けの事実サマリーです。回
 - [料金のご案内](https://www.kibananomura.jp/pricing): 保険診療・自費診療の料金
 - [よくある質問](https://www.kibananomura.jp/faq): 開所準備・受診に関するFAQ
 - [初めての方へ](https://www.kibananomura.jp/first-visit): 初診の流れ・持ち物
-- [所長ブログ](https://www.kibananomura.jp/blog): 健康の話・感染症の週報の解説・開所準備の記録
+- [宮崎市の感染症の流行状況](https://www.kibananomura.jp/kansen): 宮崎県感染症週報の数字で、宮崎市と県全体のインフルエンザ・新型コロナ・感染性胃腸炎などを毎週更新（病気ごと：[インフルエンザ](https://www.kibananomura.jp/kansen/influenza)・[新型コロナ](https://www.kibananomura.jp/kansen/covid-19)・[感染性胃腸炎](https://www.kibananomura.jp/kansen/gastroenteritis)）。数字は「1か所あたりの届け出の平均」
+- [所長ブログ](https://www.kibananomura.jp/blog): 健康の話・開所準備の記録
 - [実用資料](https://www.kibananomura.jp/materials): 子どもの発熱の受診の目安など、印刷して使える資料
 - [公式LINE](https://www.kibananomura.jp/line): 開所情報・感染症の大きな変化のお知らせ
 - [お問い合わせ](https://www.kibananomura.jp/contact): 連絡先

@@ -18,6 +18,19 @@ import { YOUTUBE_URL } from "../../lib/site-config";
 import SnsFollowLinks from "../../components/SnsFollowLinks";
 import Breadcrumbs from "../../components/Breadcrumbs";
 
+/** 記事の終わりに /kansen への入口を出す記事（感染症・子どもの熱など） */
+const KANSEN_ENTRY_POSTS = new Set([
+  "kodomo-netsu-jushin",
+  "kodomo-outo-geri-suibun",
+  "fuyu-shokuchudoku",
+  "flu-vaccine-timing",
+  "influenza-vaccine-mayoi",
+  "furumisuto-hana-no-jotai",
+  "touen-toukou-itsukara",
+  "kansen-dousen-bunri",
+  "kaze-taisho-ryoho",
+]);
+
 export default function BlogArticle({ relatedDiseases = [] }: { relatedDiseases?: RelatedLink[] }) {
   const { t, lang } = useSite();
   const params = useParams();
@@ -227,6 +240,17 @@ export default function BlogArticle({ relatedDiseases = [] }: { relatedDiseases?
           )}
 
           <ShareButtons path={`/blog/${post.slug}`} title={c.title} lang={lang} />
+
+          {/* 感染症の記事から、今週の宮崎市の流行状況（/kansen）へ（2026-12-19 所長：入口を強く） */}
+          {KANSEN_ENTRY_POSTS.has(post.slug) && (
+            <Link
+              href="/kansen"
+              className="mt-10 flex items-center justify-between gap-3 rounded-3xl border border-primary/25 bg-surface/90 px-6 py-4 text-sm font-bold text-primary-dark shadow-card hover:bg-accent/60"
+            >
+              <span>{lang === "en" ? "This week's infections in Miyazaki City (updated weekly)" : "今週の宮崎市の感染症の流行状況（毎週更新）"}</span>
+              <span aria-hidden="true">→</span>
+            </Link>
+          )}
 
           {relatedDiseases.length > 0 && (
             <div className="mt-10 rounded-3xl bg-surface/90 p-6 shadow-card sm:p-7">

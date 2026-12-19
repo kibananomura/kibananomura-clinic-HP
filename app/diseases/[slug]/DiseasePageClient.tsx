@@ -21,7 +21,7 @@ import {
   getDiseaseContent,
   type DiseaseEntry,
 } from "../../lib/disease-shared";
-import type { RelatedLink } from "../../lib/related-content";
+import { KANSEN_BY_DISEASE, type RelatedLink } from "../../lib/related-content";
 import { withWbr } from "../../lib/jp-break";
 import ShareButtons from "../../components/ShareButtons";
 import Breadcrumbs from "../../components/Breadcrumbs";
@@ -133,6 +133,17 @@ export default function DiseasePageClient({
               {c.summary}
             </p>
           </div>
+
+          {/* 宮崎市の今の流行状況（数字と推移）は /kansen に。解説はこのページ、数字はあちら、と役割を分ける（2026-12-19） */}
+          {KANSEN_BY_DISEASE[disease.slug] && (
+            <Link
+              href={KANSEN_BY_DISEASE[disease.slug]}
+              className="mt-5 flex items-center justify-between gap-3 rounded-2xl border border-primary/25 bg-surface px-5 py-3 text-sm font-bold text-primary-dark shadow-card hover:bg-accent/60"
+            >
+              <span>{lang === "en" ? "How much is it going around in Miyazaki City this week? (updated weekly)" : "宮崎市で今どのくらい？ 今週の流行状況（毎週更新）"}</span>
+              <span aria-hidden="true">→</span>
+            </Link>
+          )}
 
           <FadeIn delay={0.03}>
             <p className="mt-6 rounded-2xl bg-surface/90 p-4 text-sm leading-relaxed text-ink/70 shadow-card">

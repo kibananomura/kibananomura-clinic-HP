@@ -35,6 +35,10 @@ const nextConfig = {
       { source: "/symptoms/weight-glp1", destination: "/symptoms", permanent: true },
       // 善玉コレステロールの2本を1本にまとめた（2026-12-19 所長、文章の近さ0.969）
       { source: "/blog/hdl-sagerukata", destination: "/blog/hdl-takasugi", permanent: true },
+      // 感染症の続報は、毎週書き換える1ページ（/kansen）にまとめた（2026-12-19 所長）。各週の要点は /kansen の「これまでの週」
+      ...["kansen-2026-07", "kansen-2026-11", "kansen-2026-11-2", "kansen-2026-11-3", "kansen-2026-12", "kansen-2026-12-2", "kansen-2026-12-3"].map(
+        (slug) => ({ source: `/blog/${slug}`, destination: "/kansen", statusCode: 301 }),
+      ),
     ];
   },
   webpack: (config, { dev }) => {

@@ -184,6 +184,9 @@ export default function Footer() {
             <Link href="/blog" className="inline-block py-1.5 text-white/60 transition-colors hover:text-white">
               {t.footer.blogLabel}
             </Link>
+            <Link href="/kansen" className="inline-block py-1.5 text-white/60 transition-colors hover:text-white">
+              {lang === "en" ? "Infections in Miyazaki City (weekly)" : "宮崎市の感染症（毎週更新）"}
+            </Link>
             <Link href="/news" className="inline-block py-1.5 text-white/60 transition-colors hover:text-white">
               {t.footer.newsLabel}
             </Link>

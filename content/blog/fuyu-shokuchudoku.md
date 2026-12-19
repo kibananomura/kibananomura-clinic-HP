@@ -13,7 +13,7 @@ seo_title_ja: "冬の食中毒・ノロウイルスの症状と潜伏期間、�
 seo_description_ja: "食中毒は夏だけではありません。冬に多いノロウイルスは、潜伏期間が24〜48時間で、吐き気・おう吐・下痢が1〜2日続きます。家でできる水分のとり方、下痢止めを自己判断で使わない理由、家族にうつさない吐いたものの片づけ方、受診の目安を医師が解説します。"
 seo_title_en: "Winter food poisoning and norovirus: symptoms, incubation, cleaning up vomit, and when to see a doctor"
 seo_description_en: "Food poisoning isn't only a summer problem. Norovirus, common in winter, starts 24 to 48 hours after infection and causes nausea, vomiting and diarrhea for 1 to 2 days. A doctor explains fluids at home, why to avoid anti-diarrheal medicine on your own, how to clean up safely, and when to get care."
-related: [kodomo-outo-geri-suibun, kansen-2026-11-2, kansen-2026-07]
+related: [kodomo-outo-geri-suibun, kodomo-netsu-jushin]
 sources:
   - label: "厚生労働省「ノロウイルスに関するQ&A」"
     url: "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/shokuhin/syokuchu/kanren/yobou/040204-1.html"

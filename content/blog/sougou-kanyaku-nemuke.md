@@ -9,7 +9,7 @@ title_ja: "残っていた風邪薬を飲んだら、猛烈に眠くなった？
 title_en: "Took some leftover cold medicine and got overwhelmingly sleepy? — what's inside a combination cold medicine, and the real reason for the drowsiness"
 excerpt_ja: "「熱冷ましのつもりで飲んだだけなのに、気づいたら何時間も寝ていた」——その眠気には、ちゃんとした理由があります。"
 excerpt_en: "“I only took it to bring my fever down, and the next thing I knew I'd slept for hours.” There's a clear reason for that drowsiness."
-related: [kyonen-no-allergy-kusuri, kaze-taisho-ryoho, kansen-2026-11]
+related: [kyonen-no-allergy-kusuri, kaze-taisho-ryoho]
 seo_title_ja: 風邪薬で眠くなるのはなぜ？ 何時間くらい残る？ 総合感冒薬の眠気の理由と運転の注意
 seo_description_ja: 総合感冒薬（市販の風邪薬）で強く眠くなるのは、鼻水を止める抗ヒスタミン成分のため。眠気は翌朝まで残ることもあり、何時間たてば大丈夫とは言い切れません。運転や仕事の前に気をつけたいことを医師が解説します。
 updated: 2026.11.27

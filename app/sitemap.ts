@@ -4,6 +4,7 @@ import { DISEASES } from "./lib/diseases-data";
 import { SELFPAY_ITEMS } from "./lib/selfpay-data";
 import { generatedPosts } from "./lib/blog-data.generated";
 import { BASE_URL } from "./lib/seo";
+import { KANSEN_PAGES, latestWeek, updatedOf } from "./lib/kansen";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const staticRoutes: MetadataRoute.Sitemap = [
@@ -57,5 +58,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     lastModified: entry.lastReviewed,
   }));
 
-  return [...staticRoutes, ...symptomRoutes, ...diseaseRoutes, ...selfPayRoutes, ...blogRoutes];
+  // 感染症の流行状況は毎週書き直す。lastmod は最新の週のデータを書き直した日
+  const kansenUpdated = new Date(updatedOf(latestWeek()));
+  const kansenRoutes: MetadataRoute.Sitemap = [
+    { url: `${BASE_URL}/kansen`, lastModified: kansenUpdated },
+    ...KANSEN_PAGES.map((p) => ({ url: `${BASE_URL}/kansen/${p.slug}`, lastModified: kansenUpdated })),
+  ];
+
+  return [...staticRoutes, ...kansenRoutes, ...symptomRoutes, ...diseaseRoutes, ...selfPayRoutes, ...blogRoutes];
 }

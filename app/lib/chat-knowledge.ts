@@ -18,6 +18,10 @@ import { SITE_TEXT_CHUNKS } from "./chat-site-text.generated";
 import { CAREER_POSITIONS, COMMON_EMPLOYMENT_TERMS } from "./careers";
 import { INSURANCE_COPAY } from "./insurance-copay";
 import { PARKING_STATUS } from "./site";
+import { KANSEN_PAGES, getDiseaseInfo, issueLabel, latestWeek, leadLines, orderedDiseases } from "./kansen";
+
+/** /kansen の参照テキストの題（TOPIC_RULES からも指す） */
+const KANSEN_CHUNK_TITLE = "感染症の流行状況：宮崎市のインフルエンザ・感染症の流行状況【毎週更新】";
 
 export type KnowledgeChunk = { title: string; url: string; text: string };
 
@@ -199,6 +203,26 @@ function buildChunks(): KnowledgeChunk[] {
     ...split("採用情報：共通の雇用条件", "/careers", COMMON_EMPLOYMENT_TERMS.ja.items.map(condition).join("\n"))
   );
 
+  // 宮崎市の感染症の流行状況（/kansen。毎週書き直す）。「インフルエンザ流行ってる？」などの質問に、今週の数字のページを案内する
+  const week = latestWeek();
+  if (week) {
+    const lines = orderedDiseases(week).map((d) => leadLines(d, week, "ja").join(""));
+    chunks.push({
+      title: KANSEN_CHUNK_TITLE,
+      url: "/kansen",
+      text: plain([`${issueLabel(week, "ja")}の数字。`, week.text?.ja?.summary ?? "", ...lines].join("\n")),
+    });
+    for (const page of KANSEN_PAGES) {
+      const info = getDiseaseInfo(page.disease);
+      if (!info) continue;
+      chunks.push({
+        title: `感染症の流行状況：${page.ja.h1}`,
+        url: `/kansen/${page.slug}`,
+        text: plain([page.ja.aliases, ...leadLines(info, week, "ja"), week.text?.ja?.[info.key] ?? ""].join("\n")),
+      });
+    }
+  }
+
   for (const post of posts) {
     const body = post.ja.body
       .filter((b) => b.kind === "text")
@@ -248,6 +272,7 @@ function childSubsidyRules(): { keywords: RegExp; titles: string[] }[] {
  * 拾いきれない定番の質問への保険）。
  */
 const TOPIC_RULES: { keywords: RegExp; titles: string[] }[] = [
+  { keywords: /流行|はやって|流行って|週報|警報|注意報|患者数|発生状況|感染症情報/, titles: [KANSEN_CHUNK_TITLE] },
   { keywords: /所長|先生|医師|ドクター|経歴|出身|学歴|専門医|資格/, titles: ["所長紹介"] },
   { keywords: /駐車|駐輪|自転車|バイク|車で|車は|とめ|停め|止め|車いす|車椅子|優先|ユニバーサル|障害|障がい|身障|parking|wheelchair|accessible/i, titles: [PARKING_QA.title] },
   { keywords: /駐車|駐輪|自転車|バイク|アクセス|場所|住所|行き方|バス|駅|薬局|バリアフリー|車いす|車椅子/, titles: ["アクセス"] },
