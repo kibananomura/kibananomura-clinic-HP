@@ -406,7 +406,7 @@ export function leadLines(info: KansenDiseaseInfo, w: KansenWeek, lang: Lang, wi
       const pw = `the warning reference value listed in the prefecture's weekly report (${info.warning})`;
       const pa = `the advisory reference value listed in the prefecture's weekly report (${info.advisory})`;
       if (lv === "warning" && continuing) {
-        line1 = `${head}${name} in Miyazaki City is at ${fmt(v)} per reporting site. It has fallen below ${pw} but is still above the level at which a warning is considered over (${info.warningEnd}).`;
+        line1 = `${head}${name} in Miyazaki City is at ${fmt(v)} per reporting site. It has fallen below ${pw} but is still above the level (${info.warningEnd}) at which a warning is considered to continue under the national surveillance standard.`;
       } else if (lv === "warning") {
         line1 = `${head}${name} is spreading in Miyazaki City. It is at ${fmt(v)} per reporting site, ${v > info.warning! ? "above" : "at"} ${pw}.`;
       } else if (lv === "advisory") {
@@ -426,7 +426,7 @@ export function leadLines(info: KansenDiseaseInfo, w: KansenWeek, lang: Lang, wi
       const pw = `県の週報に載っている警報の参考値（${info.warning}人）`;
       const pa = `県の週報に載っている注意報の参考値（${info.advisory}人）`;
       if (lv === "warning" && continuing) {
-        line1 = `${head}宮崎市の${name}は1か所あたり${fmt(v)}人で、${pw}は下回りましたが、警報が終わる目安（${info.warningEnd}人）より上です。`;
+        line1 = `${head}宮崎市の${name}は1か所あたり${fmt(v)}人で、${pw}は下回りましたが、国の基準で警報が続いているとみなす目安（${info.warningEnd}人）より上です。`;
       } else if (lv === "warning") {
         line1 = `${head}宮崎市では今、${name}が流行しています。1か所あたり${fmt(v)}人で、${pw}${v > info.warning! ? "を超えています" : "に達しています"}。`;
       } else if (lv === "advisory") {
@@ -484,7 +484,13 @@ export function areasAtLevel(info: KansenDiseaseInfo, w: KansenWeek, lang: Lang)
 
 export type VisitTier = { label: string; tone: "emergency" | "now" | "soon"; items: string[] };
 
-export const VISIT_GUIDE: Record<Lang, { heading: string; tiers: VisitTier[]; night: string; child: string; clinic: string }> = {
+/** 市の救急医療のページ（patient-links.ts と同じ） */
+const EMERGENCY_CITY_URL = "https://www.city.miyazaki.miyazaki.jp/health/disease/486.html";
+
+export const VISIT_GUIDE: Record<
+  Lang,
+  { heading: string; tiers: VisitTier[]; night: string; nightLink: { href: string; label: string }; child: string; clinic: string }
+> = {
   ja: {
     heading: "受診の目安",
     tiers: [
@@ -524,7 +530,8 @@ export const VISIT_GUIDE: Record<Lang, { heading: string; tiers: VisitTier[]; ni
       },
     ],
     night:
-      "夜間に受診先に迷ったときは、宮崎市夜間急病センター（大人も子どもも。毎日19時〜翌7時。内科・外科 0985-77-9915／小児科 0985-29-0119。事前に電話を）があります。",
+      "夜間に受診先に迷ったときは、宮崎市夜間急病センター（大人も子どもも。毎日19時〜翌7時。内科・外科 0985-77-9915／小児科 0985-29-0119。事前に電話を）があります。休日の昼は休日当番医へ。最新の診療時間は宮崎市のページでご確認ください。",
+    nightLink: { href: EMERGENCY_CITY_URL, label: "宮崎市の救急医療体制（宮崎市）" },
     child: "お子さんのことは、＃8000（子ども救急医療電話相談。子ども用の相談窓口）でも相談できます。",
     clinic: "当診療所は2027年10月1日 開所予定で、今は診療を行っていません。気になる症状があるときは、かかりつけ医などにご相談ください。",
   },
@@ -567,7 +574,8 @@ export const VISIT_GUIDE: Record<Lang, { heading: string; tiers: VisitTier[]; ni
       },
     ],
     night:
-      "If you're unsure where to go at night, the Miyazaki City Night Emergency Center sees adults and children (daily 7 PM–7 AM; internal medicine & surgery 0985-77-9915 / pediatrics 0985-29-0119; please call first).",
+      "If you're unsure where to go at night, the Miyazaki City Night Emergency Center sees adults and children (daily 7 PM–7 AM; internal medicine & surgery 0985-77-9915 / pediatrics 0985-29-0119; please call first). On weekend and holiday daytimes, go to the holiday duty doctor. Check the latest hours on Miyazaki City's page.",
+    nightLink: { href: EMERGENCY_CITY_URL, label: "Miyazaki City emergency medical system (Miyazaki City)" },
     child: "For children, you can also call #8000 (the children's emergency phone consultation; for children only).",
     clinic: "Our clinic is scheduled to open on October 1, 2027, and is not seeing patients yet. If you're worried about symptoms, please talk with your family doctor.",
   },
@@ -626,7 +634,7 @@ function schoolFaq(lang: Lang, key?: KansenDiseaseKey): KansenFaq {
       key === "influenza" ? `For ${flu}.` : key === "covid-19" ? `For ${covid}.` : key === "gastroenteritis" ? "" : `For ${flu}; for ${covid}; for ${pcf}.`;
     return {
       q: "How many days should a child stay home from school or nursery?",
-      a: `Schools follow the School Health and Safety Act Enforcement Regulations, and nurseries follow the government's infection control guidelines for nursery schools. ${days ? `${days} The day symptoms began counts as day 0. ` : ""}${key === "gastroenteritis" ? "Infectious gastroenteritis has no fixed number of days; children return once a doctor judges there is no longer a risk of spreading it." : key ? "" : third} The final decision follows your school or nursery's rules.`,
+      a: `Schools follow the School Health and Safety Act Enforcement Regulations, and nurseries follow the government's infection control guidelines for nursery schools. ${days ? `${days} The day symptoms began, the day the fever went down and the day symptoms went away all count as day 0. ` : ""}${key === "gastroenteritis" ? "Infectious gastroenteritis has no fixed number of days; children return once a doctor judges there is no longer a risk of spreading it." : key ? "" : third} The final decision follows your school or nursery's rules.`,
       href: "/school-attendance",
       linkLabel: "School infectious diseases and days off",
     };
@@ -640,7 +648,7 @@ function schoolFaq(lang: Lang, key?: KansenDiseaseKey): KansenFaq {
     key === "influenza" ? `${flu}が` : key === "covid-19" ? `${covid}が` : key === "gastroenteritis" ? "" : `${flu}、${covid}、${pcf}が`;
   return {
     q: "学校や保育園は何日休みますか？",
-    a: `学校は学校保健安全法施行規則、保育園は「保育所における感染症対策ガイドライン」によります。${days ? `${days}出席停止の目安で、発症した日を0日目と数えます。` : ""}${key === "gastroenteritis" ? "感染性胃腸炎は日数が決まっておらず、「医師が感染のおそれがないと認めるまで」が目安です。" : key ? "" : third}最終的には、学校・園の決まりに従ってください。`,
+    a: `学校は学校保健安全法施行規則、保育園は「保育所における感染症対策ガイドライン」によります。${days ? `${days}出席停止の目安で、発症した日・熱が下がった日・症状が消えた日は、いずれも0日目と数えます。` : ""}${key === "gastroenteritis" ? "感染性胃腸炎は日数が決まっておらず、「医師が感染のおそれがないと認めるまで」が目安です。" : key ? "" : third}最終的には、学校・園の決まりに従ってください。`,
     href: "/school-attendance",
     linkLabel: "学校感染症と出席停止期間の基準",
   };

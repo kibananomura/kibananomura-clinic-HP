@@ -11,6 +11,7 @@ import {
   cityPrev,
   dateLabel,
   fmt,
+  isWarningContinuing,
   issueLabel,
   levelAt,
   periodLabel,
@@ -47,6 +48,7 @@ const T = {
     prevWeek: "前の週",
     warning: "警報の目安以上",
     advisory: "注意報の目安以上",
+    continuing: "警報が続いている",
     up: "前の週より増えた",
     down: "前の週より減った",
     flat: "前の週とほぼ同じ",
@@ -70,6 +72,7 @@ const T = {
     prevWeek: "prev. week",
     warning: "At/above warning level",
     advisory: "At/above advisory level",
+    continuing: "Warning continuing",
     up: "up from the previous week",
     down: "down from the previous week",
     flat: "about the same as the previous week",
@@ -99,12 +102,14 @@ export function TrendMark({ trend, lang }: { trend: Trend | null; lang: Lang }) 
   );
 }
 
-export function LevelBadge({ level, lang }: { level: Level; lang: Lang }) {
+export function LevelBadge({ level, lang, continuing = false }: { level: Level; lang: Lang; continuing?: boolean }) {
   if (!level) return null;
   const t = T[lang];
-  const text = level === "warning" ? t.warning : t.advisory;
-  // 狭い画面では「警報の目安／以上」の2行に折れるようにする（表が横にはみ出さないように）
-  const [head, tail] = lang === "ja" ? [text.replace(/以上$/, ""), "以上"] : [text, ""];
+  // 開始の目安を下回ったが警報が続いている週は「警報が続いている」（数字と印が食い違わないように）
+  const text = level === "warning" ? (continuing ? t.continuing : t.warning) : t.advisory;
+  // 狭い画面では「警報の目安／以上」「警報が／続いている」の2行に折れるようにする（表が横にはみ出さないように）
+  const [head, tail] =
+    lang !== "ja" ? [text, ""] : text.endsWith("以上") ? [text.replace(/以上$/, ""), "以上"] : text.startsWith("警報が") ? ["警報が", text.slice(3)] : [text, ""];
   const color = level === "warning" ? "bg-[#FBE3DC] text-[#A33A22]" : "bg-[#FFF1D6] text-[#8A5A00]";
   return (
     <span className={`mt-1 inline-block rounded-lg px-2 py-0.5 text-[10px] font-bold leading-tight sm:rounded-full sm:text-[11px] ${color}`}>
@@ -144,7 +149,7 @@ function NumCell({
           </>
         )}
       </span>
-      <LevelBadge level={levelAt(info, week, scope)} lang={lang} />
+      <LevelBadge level={levelAt(info, week, scope)} continuing={isWarningContinuing(info, week, scope)} lang={lang} />
     </td>
   );
 }
@@ -228,7 +233,7 @@ export function TableNotes({ week, lang }: { week: KansenWeek; lang: Lang }) {
       <ul className="mt-3 space-y-1.5 text-xs leading-relaxed text-ink/65">
         <li>・The large number is the average number of reports per site in one week; below it are the number of cases and the previous week&apos;s figure. Arrows compare with the previous week (↑↓ for a change of 10% or more, → for less). When both weeks have fewer than 10 cases, or a change of 10% or more comes from a difference of fewer than 5 cases, the arrow is → because there are too few cases to tell.</li>
         <li>・Flu and COVID-19 are reported by {s.ari ? `${s.ari} ` : ""}designated clinics; the other illnesses by {s.pediatric ? `${s.pediatric} ` : ""}pediatric clinics. Because the type of site differs, don&apos;t compare figures across these two groups. Many of the sites reporting children&apos;s illnesses are pediatric clinics, so the share of children tends to come out high.</li>
-        <li>・The &quot;At/above warning level&quot; / &quot;At/above advisory level&quot; marks compare the figures with reference values. {LEVEL_ORIGIN.en} Once the warning level is passed, the mark stays until the figure falls below the level for ending it (flu 10, gastroenteritis 12, strep throat 4, pool fever 1). The marks do not mean the prefecture has issued a warning.</li>
+        <li>・The &quot;At/above warning level&quot; / &quot;At/above advisory level&quot; marks compare the figures with reference values. {LEVEL_ORIGIN.en} Once the warning level is passed, a &quot;Warning continuing&quot; mark is shown until the figure falls below the level for ending it (flu 10, gastroenteritis 12, strep throat 4, pool fever 1). The marks do not mean the prefecture has issued a warning.</li>
         {myco && (
           <li>
             ・Mycoplasma pneumonia (a different type of site, so not in the table):{" "}
@@ -245,7 +250,7 @@ export function TableNotes({ week, lang }: { week: KansenWeek; lang: Lang }) {
     <ul className="mt-3 space-y-1.5 text-xs leading-relaxed text-ink/65">
       <li>・大きな数字は「1週間の、1か所あたりの届け出の平均（人）」、その下は届け出の人数と前の週の数字です。矢印は前の週との比べです（1割以上の増減を↑↓、それより小さいものを→）。両方の週とも10人未満のときや、差が5人未満で1割以上動いて見えるときは、数が少ないため増減は判断できないとして→にしています。</li>
       <li>・インフルエンザと新型コロナは県内{s.ari ? `${s.ari}か所の` : "の決められた"}医療機関、ほかの病気は小児科{s.pediatric ? `の${s.pediatric}か所` : ""}からの届け出です。届け出る医療機関の種類がちがうため、この2つのグループの数字どうしは比べないでください。子どもに多い病気は小児科からの届け出が多いため、子どもの割合が高く出やすくなります。</li>
-      <li>・「警報の目安以上」「注意報の目安以上」の印は、目安の値と比べて付けています。{LEVEL_ORIGIN.ja}警報の目安を一度超えたあとは、終わりの目安（インフルエンザ10人、感染性胃腸炎12人、溶連菌4人、プール熱1人）を下回るまで印を残します。県が警報や注意報を出したという意味ではありません。</li>
+      <li>・「警報の目安以上」「注意報の目安以上」の印は、目安の値と比べて付けています。{LEVEL_ORIGIN.ja}警報の目安を一度超えたあとは、終わりの目安（インフルエンザ10人、感染性胃腸炎12人、溶連菌4人、プール熱1人）を下回るまで「警報が続いている」の印を付けます。県が警報や注意報を出したという意味ではありません。</li>
       {myco && (
         <li>
           ・マイコプラズマ肺炎（定点の種類がちがうため、表には入れていません）：
@@ -286,7 +291,7 @@ export function AreaTable({ week, info, lang }: { week: KansenWeek; info: Kansen
                 <td className="px-3 py-2">
                   <span className="font-bold tabular-nums">{fmt(v)}</span>
                   <span className="ml-2 align-middle">
-                    <LevelBadge level={levelAt(info, week, { area: a.key })} lang={lang} />
+                    <LevelBadge level={levelAt(info, week, { area: a.key })} continuing={isWarningContinuing(info, week, { area: a.key })} lang={lang} />
                   </span>
                 </td>
               </tr>
@@ -473,7 +478,13 @@ export function VisitGuide({ lang }: { lang: Lang }) {
           </div>
         ))}
       </div>
-      <p className="mt-3 text-sm leading-relaxed text-ink/75">{g.night}</p>
+      <p className="mt-3 text-sm leading-relaxed text-ink/75">
+        {g.night}{" "}
+        <a href={g.nightLink.href} target="_blank" rel="noopener noreferrer" className="font-bold text-primary-dark underline underline-offset-2">
+          {g.nightLink.label}
+          <span aria-hidden="true" className="ml-0.5">↗</span>
+        </a>
+      </p>
       <p className="mt-2 text-sm leading-relaxed text-ink/75">{g.child}</p>
       <p className="mt-2 text-sm leading-relaxed text-ink/75">{g.clinic}</p>
     </>
