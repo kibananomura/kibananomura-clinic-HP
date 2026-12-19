@@ -48,8 +48,8 @@ export default function AboutPageClient({ diseaseGroups }: { diseaseGroups: Abou
         <div className="mx-auto mt-5 flex max-w-3xl flex-col gap-4 rounded-[1.75rem] border-2 border-line/30 bg-[#f1fbf4] px-6 py-5 sm:flex-row sm:items-center sm:justify-between sm:px-8">
           <p className="jp-wrap text-[15px] leading-relaxed text-ink/85">
             {lang === "en"
-              ? "Toward our opening on October 1, 2027, we share updates on our preparations and invitations to our open house on our official LINE."
-              : "2027年10月1日の開所に向けて、準備の様子と内覧会のご案内を公式LINEでお届けしています。"}
+              ? "Toward our opening on October 1, 2027, we will share updates on our preparations and invitations to our open house on our official LINE."
+              : "2027年10月1日の開所に向けて、準備の様子や内覧会のご案内を、公式LINEでお届けします。"}
           </p>
           <LineButton
             label={lang === "en" ? "Add our official LINE" : "公式LINEに登録する"}
