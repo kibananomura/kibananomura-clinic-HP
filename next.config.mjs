@@ -33,6 +33,8 @@ const nextConfig = {
       // GLP-1のページは載せない（2026-12-09 決定、12-13 所長判断で削除）。来た人は一覧へ
       { source: "/self-pay/glp1", destination: "/symptoms", permanent: true },
       { source: "/symptoms/weight-glp1", destination: "/symptoms", permanent: true },
+      // 善玉コレステロールの2本を1本にまとめた（2026-12-19 所長、文章の近さ0.969）
+      { source: "/blog/hdl-sagerukata", destination: "/blog/hdl-takasugi", permanent: true },
     ];
   },
   webpack: (config, { dev }) => {

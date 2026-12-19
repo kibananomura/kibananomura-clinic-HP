@@ -90,8 +90,7 @@ export const BLOG_TAGS: Record<string, BlogTags> = {
   "koureisha-ketsuatsu-mokuhyou": { ja: ["高血圧", "高齢者の血圧", "ふらつき"], en: ["High blood pressure", "Blood pressure in older adults", "Dizziness"] },
 
   // コレステロール・尿酸
-  "hdl-sagerukata": { ja: ["善玉コレステロール", "HDL", "脂質異常症"], en: ["Good cholesterol", "HDL", "Dyslipidemia"] },
-  "hdl-takasugi": { ja: ["善玉コレステロール", "HDL", "健診"], en: ["Good cholesterol", "HDL", "Health checkup"] },
+  "hdl-takasugi": { ja: ["善玉コレステロール", "HDL", "健診", "脂質異常症"], en: ["Good cholesterol", "HDL", "Health checkup", "Dyslipidemia"] },
   "ldl-mokuhyou-nichibei": { ja: ["悪玉コレステロール", "LDL", "健診"], en: ["Bad cholesterol", "LDL", "Health checkup"] },
   "purin-tai-yurai": { ja: ["プリン体", "尿酸", "痛風"], en: ["Purines", "Uric acid", "Gout"] },
   "statin-kinniku-houkai": { ja: ["コレステロールの薬", "スタチン", "筋肉痛"], en: ["Cholesterol medicine", "Statins", "Muscle pain"] },

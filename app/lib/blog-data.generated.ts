@@ -4536,14 +4536,19 @@ export const generatedPosts: BlogPost[] = [
     },
     "related": [
       {
-        "slug": "hdl-sagerukata",
-        "ja": "高すぎる善玉コレステロール、下げたほうがいい？——タイプ別の向き合い方（善玉コレステロール②）",
-        "en": "Should you lower very high \"good\" cholesterol? What to do for each type (Good cholesterol, part 2)"
+        "slug": "hdl-takasugi",
+        "ja": "善玉コレステロールが高すぎるのは、良いこと？ 下げたほうがいい？——健診で「HDLだけ高い」と言われた方へ",
+        "en": "Is very high \"good\" cholesterol a good thing? Should you lower it? For anyone told only their HDL is high"
       },
       {
-        "slug": "hdl-takasugi",
-        "ja": "善玉コレステロールが高すぎるのは、良いこと？——健診で「HDLだけ高い」と言われた方へ（善玉コレステロール①）",
-        "en": "Is very high \"good\" cholesterol a good thing? For anyone told only their HDL is high"
+        "slug": "ldl-mokuhyou-nichibei",
+        "ja": "健診のコレステロール、アメリカならどう見られる？　日本と目標が違うわけ",
+        "en": "How would your checkup cholesterol be judged in the U.S.? Why the goals differ from Japan"
+      },
+      {
+        "slug": "purin-tai-yurai",
+        "ja": "プリン体って、あの「プリン」と関係あるの？〜名前の由来と、多い食べ物の意外な共通点〜",
+        "en": "Do purines have anything to do with pudding? — where the name comes from, and what purine-rich foods have in common"
       }
     ]
   },
@@ -11221,6 +11226,11 @@ export const generatedPosts: BlogPost[] = [
     },
     "related": [
       {
+        "slug": "hdl-takasugi",
+        "ja": "善玉コレステロールが高すぎるのは、良いこと？ 下げたほうがいい？——健診で「HDLだけ高い」と言われた方へ",
+        "en": "Is very high \"good\" cholesterol a good thing? Should you lower it? For anyone told only their HDL is high"
+      },
+      {
         "slug": "honne-ga-ienai",
         "ja": "「もうやれることはやったのに」——その言葉、診察室で言っていいんです",
         "en": "“I've already done everything I can” — it's okay to say that in the exam room"
@@ -11239,11 +11249,6 @@ export const generatedPosts: BlogPost[] = [
         "slug": "ldl-mokuhyou-nichibei",
         "ja": "健診のコレステロール、アメリカならどう見られる？　日本と目標が違うわけ",
         "en": "How would your checkup cholesterol be judged in the U.S.? Why the goals differ from Japan"
-      },
-      {
-        "slug": "purin-tai-yurai",
-        "ja": "プリン体って、あの「プリン」と関係あるの？〜名前の由来と、多い食べ物の意外な共通点〜",
-        "en": "Do purines have anything to do with pudding? — where the name comes from, and what purine-rich foods have in common"
       }
     ]
   },
@@ -16985,14 +16990,9 @@ export const generatedPosts: BlogPost[] = [
     },
     "related": [
       {
-        "slug": "hdl-sagerukata",
-        "ja": "高すぎる善玉コレステロール、下げたほうがいい？——タイプ別の向き合い方（善玉コレステロール②）",
-        "en": "Should you lower very high \"good\" cholesterol? What to do for each type (Good cholesterol, part 2)"
-      },
-      {
         "slug": "hdl-takasugi",
-        "ja": "善玉コレステロールが高すぎるのは、良いこと？——健診で「HDLだけ高い」と言われた方へ（善玉コレステロール①）",
-        "en": "Is very high \"good\" cholesterol a good thing? For anyone told only their HDL is high"
+        "ja": "善玉コレステロールが高すぎるのは、良いこと？ 下げたほうがいい？——健診で「HDLだけ高い」と言われた方へ",
+        "en": "Is very high \"good\" cholesterol a good thing? Should you lower it? For anyone told only their HDL is high"
       },
       {
         "slug": "seijou-no-jouge-fuan",
@@ -18853,10 +18853,10 @@ export const generatedPosts: BlogPost[] = [
     "ja": {
       "category": "健康・予防の話",
       "subcategory": "コレステロール・尿酸",
-      "title": "善玉コレステロールが高すぎるのは、良いこと？——健診で「HDLだけ高い」と言われた方へ（善玉コレステロール①）",
+      "title": "善玉コレステロールが高すぎるのは、良いこと？ 下げたほうがいい？——健診で「HDLだけ高い」と言われた方へ",
       "excerpt": "「善玉は高いほど良い」と聞いていたのに、基準値を超えていた。そのわけを、お掃除トラックにたとえてお話しします。",
-      "seoTitle": "HDL（善玉）コレステロールが高すぎる原因は？ 悪玉は正常なのに高いときの3つの理由と注意点",
-      "seoDescription": "健診でHDL（善玉）コレステロールだけが高いと言われたら。運動、お酒、生まれつきの体質という3つの理由と、90mg/dL以上のとても高い値で分かってきた注意点、お酒の量や肝臓の数値とあわせた見方、首の血管の検査について医師が解説します。",
+      "seoTitle": "HDL（善玉）コレステロールが高すぎる原因と下げ方は？ 悪玉は正常なのに高い3つの理由と、タイプ別の向き合い方",
+      "seoDescription": "健診でHDL（善玉）コレステロールだけが高いと言われたら。運動、お酒、生まれつきの体質という3つの理由と、90mg/dL以上のとても高い値で分かってきた注意点、お酒の量や肝臓の数値とあわせた見方、首の血管の検査、下げる薬は必要か（お酒・運動・体質のタイプ別の向き合い方）を医師が解説します。",
       "body": [
         {
           "kind": "text",
@@ -18940,19 +18940,67 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
+          "text": "### 下げたほうがいい？——タイプ別の向き合い方"
+        },
+        {
+          "kind": "text",
+          "text": "「では、高すぎる善玉は下げたほうがいいの？ 薬はありますか？」。先にお答えすると、**善玉の数値そのものを下げる飲み薬はありません。そして、お薬で無理に下げる必要もありません。** 大切なのは、**「なぜ高いか」に合わせて、血管の健康を守ること**です。"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/hdl-sagerukata-1.jpg",
+          "caption": "善玉コレステロールが高い理由は、お酒・運動・体質などタイプによって異なります。",
+          "alt": "善玉コレステロールが高くなる3つのタイプ（お酒・運動・体質）の図",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "kind": "text",
+          "text": "**① お酒をよく飲む方 → 休肝日と節酒で、自然に下がってきます**"
+        },
+        {
+          "kind": "text",
+          "text": "お酒の量を減らすと、数か月の単位で数値が下がってくることが多いです。これが、いちばん確かな「下げる方法」です。"
+        },
+        {
+          "kind": "text",
+          "text": "- 週に2日は、飲まない日をつくる\n- 1回に飲む量を、今より少し減らす\n- 次の健診で、善玉と肝臓の数値（γ-GTPなど）をあわせて見比べる"
+        },
+        {
+          "kind": "text",
+          "text": "**② 運動の習慣がある方 → 下げる必要はありません**"
+        },
+        {
+          "kind": "text",
+          "text": "運動で上がった善玉は、よく働くお掃除トラックです。今の習慣を、ぜひ続けてください。"
+        },
+        {
+          "kind": "text",
+          "text": "**③ お酒も飲まず、激しい運動もしない方（体質タイプ） → 数値より「血管の守り」を**"
+        },
+        {
+          "kind": "text",
+          "text": "体質そのものは変えられませんが、おそれる必要はありません。トラックの回収が少しゆっくりな分、**血管にアブラや傷をためない暮らし**が大切です。"
+        },
+        {
+          "kind": "text",
+          "text": "- **タバコを吸わない**：血管を傷つけ、善玉の働きも弱めてしまいます\n- **血圧と血糖を良い状態に保つ**：健診で高めと言われたら、そのままにしない\n- **悪玉（LDL）コレステロールや中性脂肪を増やしすぎない食事**：青魚や野菜を意識して、揚げ物や甘いものはひかえめに"
+        },
+        {
+          "kind": "text",
           "text": "### 所長からのアドバイス"
         },
         {
           "kind": "text",
-          "text": "善玉が高いと言われても、むやみにおそれる必要はありません。大切なのは、**数値ひとつだけで判断しないこと**です。"
+          "text": "善玉が高いと言われても、むやみにおそれる必要はありません。大切なのは、**数値ひとつだけで判断しないこと**です。次のこともあわせて見ます。"
         },
         {
           "kind": "text",
-          "text": "- **お酒の量**：毎日飲んでいる方は、量や休肝日を見直すきっかけに\n- **ほかの数値**：中性脂肪、肝臓の数値（γ-GTPなど）、血糖、血圧\n- **ご家族のこと**：心臓や脳の血管の病気になった方がいるか"
+          "text": "- **ほかの数値**：悪玉、中性脂肪、肝臓の数値（γ-GTPなど）、血糖、血圧\n- **ご家族のこと**：心臓や脳の血管の病気になった方がいるか"
         },
         {
           "kind": "text",
-          "text": "気になる方は、**首の血管の超音波検査（けい動脈エコー）**で、実際の血管の壁の様子を確かめることもできます。痛みのない検査です。"
+          "text": "気になる方は、**首の血管の超音波検査（けい動脈エコー）**で、血管の壁が厚くなっていないかを直接確かめることもできます。痛みのない検査です。"
         },
         {
           "kind": "text",
@@ -18967,10 +19015,10 @@ export const generatedPosts: BlogPost[] = [
     "en": {
       "category": "Health and prevention",
       "subcategory": "Cholesterol & uric acid",
-      "title": "Is very high \"good\" cholesterol a good thing? For anyone told only their HDL is high",
+      "title": "Is very high \"good\" cholesterol a good thing? Should you lower it? For anyone told only their HDL is high",
       "excerpt": "You'd heard \"good\" cholesterol is better the higher it is — yet yours was flagged. Here's why, explained with a garbage-truck analogy.",
-      "seoTitle": "Why is my HDL (good) cholesterol so high? Three reasons when LDL is normal, and what to watch for",
-      "seoDescription": "Told only your HDL is high at a checkup? A doctor explains three reasons (exercise, alcohol, inherited traits), what research shows about very high levels of 90 mg/dL or more, and how to read it alongside alcohol intake, liver tests and a neck artery scan.",
+      "seoTitle": "Why is my HDL (good) cholesterol so high, and should I lower it? Three reasons and what to do by type",
+      "seoDescription": "Told only your HDL is high at a checkup? A doctor explains three reasons (exercise, alcohol, inherited traits), what research shows about very high levels of 90 mg/dL or more, how to read it alongside alcohol intake, liver tests and a neck artery scan, and whether you need to lower it.",
       "body": [
         {
           "kind": "text",
@@ -19054,198 +19102,11 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "### Advice from the director"
+          "text": "### Should you lower it? What to do, by type"
         },
         {
           "kind": "text",
-          "text": "There's no need to fear a high HDL result. What matters is **not judging by one number alone.**"
-        },
-        {
-          "kind": "text",
-          "text": "- **Alcohol**: if you drink daily, use this as a chance to review how much and add alcohol-free days\n- **Other numbers**: triglycerides, liver tests (such as γ-GTP), blood sugar, blood pressure\n- **Family history**: whether relatives have had heart or brain blood vessel disease"
-        },
-        {
-          "kind": "text",
-          "text": "If you're concerned, **an ultrasound of the neck arteries (carotid ultrasound)** can show what your artery walls actually look like. It's painless."
-        },
-        {
-          "kind": "text",
-          "text": "Please bring your checkup results to your regular doctor (after we open, you're welcome to see us). For LDL targets, see also \"[How would your checkup cholesterol be judged in the U.S.?](/blog/ldl-mokuhyou-nichibei)\""
-        },
-        {
-          "kind": "text",
-          "text": "*This article provides general information and is not an individual diagnosis or treatment."
-        }
-      ]
-    },
-    "related": [
-      {
-        "slug": "hdl-sagerukata",
-        "ja": "高すぎる善玉コレステロール、下げたほうがいい？——タイプ別の向き合い方（善玉コレステロール②）",
-        "en": "Should you lower very high \"good\" cholesterol? What to do for each type (Good cholesterol, part 2)"
-      },
-      {
-        "slug": "ldl-mokuhyou-nichibei",
-        "ja": "健診のコレステロール、アメリカならどう見られる？　日本と目標が違うわけ",
-        "en": "How would your checkup cholesterol be judged in the U.S.? Why the goals differ from Japan"
-      },
-      {
-        "slug": "tomato-juice-ryouba",
-        "ja": "毎日のトマトジュース、実は逆効果かもしれません",
-        "en": "Your daily tomato juice might be working against you"
-      }
-    ]
-  },
-  {
-    "slug": "hdl-sagerukata",
-    "date": "2026.11.29",
-    "cover": "/blog/hdl-sagerukata.jpg",
-    "coverVersion": "8b55dc23",
-    "coverWidth": 1600,
-    "coverHeight": 900,
-    "sources": [
-      {
-        "label": "日本動脈硬化学会「動脈硬化性疾患予防ガイドライン2022年版」",
-        "url": "https://www.j-athero.org/jp/jas_gl2022/"
-      },
-      {
-        "label": "Hirata A, et al. Association of extremely high levels of HDL cholesterol with cardiovascular mortality: the EPOCH-JAPAN study. J Clin Lipidol. 2018",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/29506864/"
-      }
-    ],
-    "ja": {
-      "category": "健康・予防の話",
-      "subcategory": "コレステロール・尿酸",
-      "title": "高すぎる善玉コレステロール、下げたほうがいい？——タイプ別の向き合い方（善玉コレステロール②）",
-      "excerpt": "「善玉を下げる薬はありますか？」。答えは、数値よりも「なぜ高いか」にあります。",
-      "seoTitle": "HDL（善玉）コレステロールが高すぎるときの下げ方は？ 薬は必要か、お酒・運動・体質のタイプ別の対処",
-      "seoDescription": "健診でHDL（善玉）コレステロールが90〜100mg/dL以上と高いとき、下げる薬はなく、無理に下げる必要もありません。お酒が原因なら節酒、運動なら続けてよし、体質なら禁煙や血圧・血糖・悪玉の管理で血管を守る。タイプ別の向き合い方を医師が解説します。",
-      "body": [
-        {
-          "kind": "text",
-          "text": "前回の「[善玉コレステロールが高すぎるのは、良いこと？](/blog/hdl-takasugi)」を読んだ方から、いちばん多くいただきそうなのが、この質問です。"
-        },
-        {
-          "kind": "text",
-          "text": "「じゃあ、高すぎる善玉は、どうやって下げればいいんですか？ 薬を飲んだほうがいいですか？」"
-        },
-        {
-          "kind": "text",
-          "text": "先にお答えすると、**善玉コレステロールの数値そのものを下げる飲み薬はありません。そして、お薬で無理に下げる必要もありません。**"
-        },
-        {
-          "kind": "text",
-          "text": "大切なのは、数値の見た目を下げることではなく、**「なぜ高くなっているか」に合わせて、血管の健康を守ること**です。タイプ別に見ていきましょう。"
-        },
-        {
-          "kind": "text",
-          "text": "### タイプ別・向き合い方"
-        },
-        {
-          "kind": "image",
-          "src": "/blog/figs/hdl-sagerukata-1.jpg",
-          "caption": "善玉コレステロールが高い理由は、お酒・運動・体質などタイプによって異なります。",
-          "alt": "善玉コレステロールが高くなる3つのタイプ（お酒・運動・体質）の図",
-          "width": 1600,
-          "height": 900
-        },
-        {
-          "kind": "text",
-          "text": "**① お酒をよく飲む方 → 休肝日と節酒で、自然に下がってきます**"
-        },
-        {
-          "kind": "text",
-          "text": "お酒で善玉が上がっている場合は、お酒の量を減らすと、数か月の単位で数値が下がってくることが多いです。これが、いちばん確かな「下げる方法」ですね。"
-        },
-        {
-          "kind": "text",
-          "text": "肝臓をいたわることにもなるので、まずは次のことから始めてみてください。"
-        },
-        {
-          "kind": "text",
-          "text": "- 週に2日は、飲まない日をつくる\n- 1回に飲む量を、今より少し減らす\n- 次の健診で、善玉と肝臓の数値（γ-GTPなど）をあわせて見比べる"
-        },
-        {
-          "kind": "text",
-          "text": "**② 運動の習慣がある方 → 下げる必要はありません。そのまま続けてください**"
-        },
-        {
-          "kind": "text",
-          "text": "ウォーキングやジョギングで上がった善玉は、血管をきれいに保ってくれる**「働き者のお掃除トラック」**です。下げる必要はまったくありません。今のすばらしい習慣を、ぜひ続けてくださいね。"
-        },
-        {
-          "kind": "text",
-          "text": "**③ お酒も飲まず、激しい運動もしない方（体質タイプ） → 数値より「血管の守り」を固めましょう**"
-        },
-        {
-          "kind": "text",
-          "text": "生まれつきの体質で高い場合、体質そのものを変えることはできません。でも、おそれる必要はありません。"
-        },
-        {
-          "kind": "text",
-          "text": "お掃除トラックの回収が少しゆっくりな分、**血管にゴミ（アブラや傷）をためない暮らし**が大切になります。意識していただきたいのは、次の3つです。"
-        },
-        {
-          "kind": "text",
-          "text": "- **タバコを吸わない**：タバコは血管を傷つけ、善玉の働きも弱めてしまう、血管にとって最大の敵です\n- **血圧と血糖を良い状態に保つ**：健診で高めと言われたら、そのままにしない\n- **悪玉（LDL）コレステロールや中性脂肪を増やしすぎない食事**：青魚や野菜を意識して、揚げ物や甘いものはひかえめに"
-        },
-        {
-          "kind": "text",
-          "text": "### 気になるときに、確かめられること"
-        },
-        {
-          "kind": "text",
-          "text": "「私の善玉は、大丈夫なタイプかな？」と気になったら、医療機関で次のようなことを確かめられます。"
-        },
-        {
-          "kind": "text",
-          "text": "- **血液検査のバランス**：善玉だけでなく、悪玉、中性脂肪、肝臓の数値、血糖をあわせて見る\n- **首の血管の超音波検査（けい動脈エコー）**：血管の壁が厚くなっていないかを、直接見ることができます。痛みのない検査です"
-        },
-        {
-          "kind": "text",
-          "text": "### 所長からのメッセージ"
-        },
-        {
-          "kind": "text",
-          "text": "健診の数値は、体からの大切なサインです。ただ、数字が上がった、下がったということだけで、一喜一憂しなくて大丈夫ですよ。"
-        },
-        {
-          "kind": "text",
-          "text": "数値ひとつではなく、生活の様子や、ほかの数値とあわせた全体のバランスを見ることが大切です。気になる方は、健診の結果を持って、かかりつけ医などに気軽にご相談ください（開所後は当診療所へ）。一緒に見ていきましょう。"
-        },
-        {
-          "kind": "text",
-          "text": "※この記事は一般的な情報で、個別の診断・治療ではありません。"
-        }
-      ]
-    },
-    "en": {
-      "category": "Health and prevention",
-      "subcategory": "Cholesterol & uric acid",
-      "title": "Should you lower very high \"good\" cholesterol? What to do for each type (Good cholesterol, part 2)",
-      "excerpt": "\"Is there a medicine to lower my HDL?\" The answer lies less in the number and more in why it's high.",
-      "seoTitle": "How to lower very high HDL (good) cholesterol? Whether you need medicine, and what to do by type",
-      "seoDescription": "If your HDL is 90–100 mg/dL or higher, there's no medicine to lower it and no need to force it down. Cut back on alcohol if that's the cause, keep exercising if that's why, and protect your arteries if it's inherited. A doctor explains.",
-      "body": [
-        {
-          "kind": "text",
-          "text": "After reading our last article, \"[Is very high 'good' cholesterol a good thing?](/blog/hdl-takasugi)\", this is probably the question we'll hear most:"
-        },
-        {
-          "kind": "text",
-          "text": "\"So how do I bring down my too-high good cholesterol? Should I take medicine?\""
-        },
-        {
-          "kind": "text",
-          "text": "Here's the short answer: **there is no pill that lowers the HDL number itself, and there's no need to force it down with medicine.**"
-        },
-        {
-          "kind": "text",
-          "text": "What matters isn't making the number look lower. It's **protecting your blood vessels in a way that fits why your HDL is high.** Let's go through each type."
-        },
-        {
-          "kind": "text",
-          "text": "### What to do, by type"
+          "text": "\"So should I bring my too-high HDL down? Is there a medicine?\" Here's the short answer: **there is no pill that lowers the HDL number itself, and there's no need to force it down with medicine.** What matters is **protecting your blood vessels in a way that fits why your HDL is high.**"
         },
         {
           "kind": "image",
@@ -19261,11 +19122,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "When alcohol is what's raising your HDL, cutting back usually brings the number down over a few months. That's the most reliable \"way to lower it.\""
-        },
-        {
-          "kind": "text",
-          "text": "It's kind to your liver, too, so try starting with these:"
+          "text": "Cutting back usually brings the number down over a few months. That's the most reliable \"way to lower it.\""
         },
         {
           "kind": "text",
@@ -19273,51 +19130,43 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "**2. If you exercise regularly → no need to lower it. Keep it up**"
+          "text": "**2. If you exercise regularly → no need to lower it**"
         },
         {
           "kind": "text",
-          "text": "HDL that's risen from walking or jogging is a **hard-working garbage truck** that keeps your vessels clean. There's no need to bring it down at all. Please keep up your wonderful habit."
+          "text": "HDL that's risen from exercise is a hard-working garbage truck. Please keep up your habit."
         },
         {
           "kind": "text",
-          "text": "**3. If you don't drink or do intense exercise (the inherited type) → focus on protecting your arteries rather than the number**"
+          "text": "**3. If you don't drink or do intense exercise (the inherited type) → protect your arteries rather than chase the number**"
         },
         {
           "kind": "text",
-          "text": "If your HDL is high because of an inherited trait, the trait itself can't be changed. But there's no need to be afraid."
+          "text": "The trait itself can't be changed, but there's no need to be afraid. Because the trucks collect a little more slowly, **a lifestyle that keeps fat and damage out of your arteries** matters."
         },
         {
           "kind": "text",
-          "text": "Because the trucks collect a little more slowly, **a lifestyle that keeps \"trash\" (fat and damage) out of your arteries** becomes important. Keep these three in mind:"
+          "text": "- **Don't smoke**: it damages blood vessels and weakens HDL's work\n- **Keep blood pressure and blood sugar in good shape**: if a checkup says they're high, don't leave it\n- **Eat in a way that doesn't push up LDL or triglycerides**: favor oily fish and vegetables, and go easy on fried foods and sweets"
         },
         {
           "kind": "text",
-          "text": "- **Don't smoke**: smoking damages blood vessels and weakens HDL's work — it's the biggest enemy of your arteries\n- **Keep blood pressure and blood sugar in good shape**: if a checkup says they're high, don't leave it\n- **Eat in a way that doesn't push up LDL or triglycerides**: favor oily fish and vegetables, and go easy on fried foods and sweets"
+          "text": "### Advice from the director"
         },
         {
           "kind": "text",
-          "text": "### What can be checked if you're concerned"
+          "text": "There's no need to fear a high HDL result. What matters is **not judging by one number alone.** We also look at:"
         },
         {
           "kind": "text",
-          "text": "If you're wondering, \"Is my HDL the harmless kind?\", a medical facility can check things like:"
+          "text": "- **Other numbers**: LDL, triglycerides, liver tests (such as γ-GTP), blood sugar, blood pressure\n- **Family history**: whether relatives have had heart or brain blood vessel disease"
         },
         {
           "kind": "text",
-          "text": "- **The balance in your blood tests**: looking at HDL together with LDL, triglycerides, liver tests and blood sugar\n- **An ultrasound of the neck arteries (carotid ultrasound)**: a direct look at whether the artery walls have thickened. It's painless"
+          "text": "If you're concerned, **an ultrasound of the neck arteries (carotid ultrasound)** can directly show whether your artery walls have thickened. It's painless."
         },
         {
           "kind": "text",
-          "text": "### A message from the director"
-        },
-        {
-          "kind": "text",
-          "text": "Your checkup numbers are important messages from your body. But there's no need to feel up or down over every rise and fall in a number."
-        },
-        {
-          "kind": "text",
-          "text": "What matters is looking at the whole picture, your daily life and your other numbers together, not one number alone. If you're concerned, bring your checkup results to your regular doctor (after we open, you're welcome to see us). Let's look at it together."
+          "text": "Please bring your checkup results to your regular doctor (after we open, you're welcome to see us). For LDL targets, see also \"[How would your checkup cholesterol be judged in the U.S.?](/blog/ldl-mokuhyou-nichibei)\""
         },
         {
           "kind": "text",
@@ -19327,11 +19176,6 @@ export const generatedPosts: BlogPost[] = [
     },
     "related": [
       {
-        "slug": "hdl-takasugi",
-        "ja": "善玉コレステロールが高すぎるのは、良いこと？——健診で「HDLだけ高い」と言われた方へ（善玉コレステロール①）",
-        "en": "Is very high \"good\" cholesterol a good thing? For anyone told only their HDL is high"
-      },
-      {
         "slug": "ldl-mokuhyou-nichibei",
         "ja": "健診のコレステロール、アメリカならどう見られる？　日本と目標が違うわけ",
         "en": "How would your checkup cholesterol be judged in the U.S.? Why the goals differ from Japan"
@@ -19340,6 +19184,11 @@ export const generatedPosts: BlogPost[] = [
         "slug": "tomato-juice-ryouba",
         "ja": "毎日のトマトジュース、実は逆効果かもしれません",
         "en": "Your daily tomato juice might be working against you"
+      },
+      {
+        "slug": "yasete-iru-noni-ldl",
+        "ja": "痩せているのに、なぜコレステロールが高いの？——薬をやめると数値が戻ってしまう本当の理由",
+        "en": "Slim, but high cholesterol? The real reason your numbers bounce back when you stop the medicine"
       }
     ]
   },

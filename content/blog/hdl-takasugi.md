@@ -5,15 +5,15 @@ category_ja: 健康・予防の話
 category_en: Health and prevention
 subcategory_ja: コレステロール・尿酸
 subcategory_en: Cholesterol & uric acid
-title_ja: "善玉コレステロールが高すぎるのは、良いこと？——健診で「HDLだけ高い」と言われた方へ（善玉コレステロール①）"
-title_en: "Is very high \"good\" cholesterol a good thing? For anyone told only their HDL is high"
+title_ja: "善玉コレステロールが高すぎるのは、良いこと？ 下げたほうがいい？——健診で「HDLだけ高い」と言われた方へ"
+title_en: "Is very high \"good\" cholesterol a good thing? Should you lower it? For anyone told only their HDL is high"
 excerpt_ja: "「善玉は高いほど良い」と聞いていたのに、基準値を超えていた。そのわけを、お掃除トラックにたとえてお話しします。"
 excerpt_en: "You'd heard \"good\" cholesterol is better the higher it is — yet yours was flagged. Here's why, explained with a garbage-truck analogy."
-seo_title_ja: "HDL（善玉）コレステロールが高すぎる原因は？ 悪玉は正常なのに高いときの3つの理由と注意点"
-seo_description_ja: "健診でHDL（善玉）コレステロールだけが高いと言われたら。運動、お酒、生まれつきの体質という3つの理由と、90mg/dL以上のとても高い値で分かってきた注意点、お酒の量や肝臓の数値とあわせた見方、首の血管の検査について医師が解説します。"
-seo_title_en: "Why is my HDL (good) cholesterol so high? Three reasons when LDL is normal, and what to watch for"
-seo_description_en: "Told only your HDL is high at a checkup? A doctor explains three reasons (exercise, alcohol, inherited traits), what research shows about very high levels of 90 mg/dL or more, and how to read it alongside alcohol intake, liver tests and a neck artery scan."
-related: [hdl-sagerukata, ldl-mokuhyou-nichibei, tomato-juice-ryouba]
+seo_title_ja: "HDL（善玉）コレステロールが高すぎる原因と下げ方は？ 悪玉は正常なのに高い3つの理由と、タイプ別の向き合い方"
+seo_description_ja: "健診でHDL（善玉）コレステロールだけが高いと言われたら。運動、お酒、生まれつきの体質という3つの理由と、90mg/dL以上のとても高い値で分かってきた注意点、お酒の量や肝臓の数値とあわせた見方、首の血管の検査、下げる薬は必要か（お酒・運動・体質のタイプ別の向き合い方）を医師が解説します。"
+seo_title_en: "Why is my HDL (good) cholesterol so high, and should I lower it? Three reasons and what to do by type"
+seo_description_en: "Told only your HDL is high at a checkup? A doctor explains three reasons (exercise, alcohol, inherited traits), what research shows about very high levels of 90 mg/dL or more, how to read it alongside alcohol intake, liver tests and a neck artery scan, and whether you need to lower it."
+related: [ldl-mokuhyou-nichibei, tomato-juice-ryouba, yasete-iru-noni-ldl]
 sources:
   - label: "日本動脈硬化学会「動脈硬化性疾患予防ガイドライン2022年版」"
     url: "https://www.j-athero.org/jp/jas_gl2022/"
@@ -65,15 +65,40 @@ HDL（善玉）コレステロールは、血管の中の余分なアブラ（�
 
 ただし、これは「善玉が高い人は危ない」という意味ではありません。運動で上がっている方まで心配する必要はありません。
 
+### 下げたほうがいい？——タイプ別の向き合い方
+
+「では、高すぎる善玉は下げたほうがいいの？ 薬はありますか？」。先にお答えすると、**善玉の数値そのものを下げる飲み薬はありません。そして、お薬で無理に下げる必要もありません。** 大切なのは、**「なぜ高いか」に合わせて、血管の健康を守ること**です。
+
+![善玉コレステロールが高くなる3つのタイプ（お酒・運動・体質）の図](/blog/figs/hdl-sagerukata-1.jpg "善玉コレステロールが高い理由は、お酒・運動・体質などタイプによって異なります。")
+
+**① お酒をよく飲む方 → 休肝日と節酒で、自然に下がってきます**
+
+お酒の量を減らすと、数か月の単位で数値が下がってくることが多いです。これが、いちばん確かな「下げる方法」です。
+
+- 週に2日は、飲まない日をつくる
+- 1回に飲む量を、今より少し減らす
+- 次の健診で、善玉と肝臓の数値（γ-GTPなど）をあわせて見比べる
+
+**② 運動の習慣がある方 → 下げる必要はありません**
+
+運動で上がった善玉は、よく働くお掃除トラックです。今の習慣を、ぜひ続けてください。
+
+**③ お酒も飲まず、激しい運動もしない方（体質タイプ） → 数値より「血管の守り」を**
+
+体質そのものは変えられませんが、おそれる必要はありません。トラックの回収が少しゆっくりな分、**血管にアブラや傷をためない暮らし**が大切です。
+
+- **タバコを吸わない**：血管を傷つけ、善玉の働きも弱めてしまいます
+- **血圧と血糖を良い状態に保つ**：健診で高めと言われたら、そのままにしない
+- **悪玉（LDL）コレステロールや中性脂肪を増やしすぎない食事**：青魚や野菜を意識して、揚げ物や甘いものはひかえめに
+
 ### 所長からのアドバイス
 
-善玉が高いと言われても、むやみにおそれる必要はありません。大切なのは、**数値ひとつだけで判断しないこと**です。
+善玉が高いと言われても、むやみにおそれる必要はありません。大切なのは、**数値ひとつだけで判断しないこと**です。次のこともあわせて見ます。
 
-- **お酒の量**：毎日飲んでいる方は、量や休肝日を見直すきっかけに
-- **ほかの数値**：中性脂肪、肝臓の数値（γ-GTPなど）、血糖、血圧
+- **ほかの数値**：悪玉、中性脂肪、肝臓の数値（γ-GTPなど）、血糖、血圧
 - **ご家族のこと**：心臓や脳の血管の病気になった方がいるか
 
-気になる方は、**首の血管の超音波検査（けい動脈エコー）**で、実際の血管の壁の様子を確かめることもできます。痛みのない検査です。
+気になる方は、**首の血管の超音波検査（けい動脈エコー）**で、血管の壁が厚くなっていないかを直接確かめることもできます。痛みのない検査です。
 
 健診の結果を持って、かかりつけ医などに気軽にご相談ください（開所後は当診療所へ）。悪玉コレステロールの目安については「[健診のコレステロール、アメリカならどう見られる？](/blog/ldl-mokuhyou-nichibei)」もご覧ください。
 
@@ -119,15 +144,40 @@ One possible reason is that **some of the trucks may be plentiful but not cleani
 
 This doesn't mean "high HDL is dangerous." If yours is high from exercise, there's no need to worry.
 
+### Should you lower it? What to do, by type
+
+"So should I bring my too-high HDL down? Is there a medicine?" Here's the short answer: **there is no pill that lowers the HDL number itself, and there's no need to force it down with medicine.** What matters is **protecting your blood vessels in a way that fits why your HDL is high.**
+
+![Three types of high HDL (good) cholesterol: alcohol, exercise, and constitution](/blog/figs/hdl-sagerukata-1.jpg "The reason HDL cholesterol is high differs by type: alcohol, exercise, or constitution.")
+
+**1. If you drink often → alcohol-free days and cutting back will bring it down naturally**
+
+Cutting back usually brings the number down over a few months. That's the most reliable "way to lower it."
+
+- Have at least two alcohol-free days a week
+- Drink a little less each time than you do now
+- At your next checkup, compare your HDL along with your liver tests (such as γ-GTP)
+
+**2. If you exercise regularly → no need to lower it**
+
+HDL that's risen from exercise is a hard-working garbage truck. Please keep up your habit.
+
+**3. If you don't drink or do intense exercise (the inherited type) → protect your arteries rather than chase the number**
+
+The trait itself can't be changed, but there's no need to be afraid. Because the trucks collect a little more slowly, **a lifestyle that keeps fat and damage out of your arteries** matters.
+
+- **Don't smoke**: it damages blood vessels and weakens HDL's work
+- **Keep blood pressure and blood sugar in good shape**: if a checkup says they're high, don't leave it
+- **Eat in a way that doesn't push up LDL or triglycerides**: favor oily fish and vegetables, and go easy on fried foods and sweets
+
 ### Advice from the director
 
-There's no need to fear a high HDL result. What matters is **not judging by one number alone.**
+There's no need to fear a high HDL result. What matters is **not judging by one number alone.** We also look at:
 
-- **Alcohol**: if you drink daily, use this as a chance to review how much and add alcohol-free days
-- **Other numbers**: triglycerides, liver tests (such as γ-GTP), blood sugar, blood pressure
+- **Other numbers**: LDL, triglycerides, liver tests (such as γ-GTP), blood sugar, blood pressure
 - **Family history**: whether relatives have had heart or brain blood vessel disease
 
-If you're concerned, **an ultrasound of the neck arteries (carotid ultrasound)** can show what your artery walls actually look like. It's painless.
+If you're concerned, **an ultrasound of the neck arteries (carotid ultrasound)** can directly show whether your artery walls have thickened. It's painless.
 
 Please bring your checkup results to your regular doctor (after we open, you're welcome to see us). For LDL targets, see also "[How would your checkup cholesterol be judged in the U.S.?](/blog/ldl-mokuhyou-nichibei)"
 
