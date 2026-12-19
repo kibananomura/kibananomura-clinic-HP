@@ -5,7 +5,7 @@ import FadeIn from "../components/FadeIn";
 import SectionHeading from "../components/SectionHeading";
 import { SoftBlob, Blossom } from "../components/Decor";
 import { useSite } from "../lib/site";
-import { SELFPAY_PUBLISHED_SLUGS } from "../lib/selfpay-data";
+import { SELFPAY_MENU_OPEN, SELFPAY_PUBLISHED_SLUGS } from "../lib/selfpay-data";
 import { CONSULT_SCHEDULE, WED_PM_INDEX } from "../lib/schedule";
 import { useTodayIndex } from "../lib/use-today-index";
 import { PATIENT_LINK_PAGE } from "../lib/patient-links";
@@ -233,7 +233,11 @@ export default function ServicesPageClient() {
               </h2>
             </div>
             <p className="mt-4 text-[15px] leading-relaxed text-ink/75">
-              {t.servicesPage.selfpayIntro}
+              {SELFPAY_MENU_OPEN
+                ? t.servicesPage.selfpayIntro
+                : lang === "ja"
+                  ? "保険がきかない治療や予防について、自費診療（公的医療保険の適用外・全額自己負担）も行う予定です。メニューと料金は、2027年8月ごろにこのページでご案内します。"
+                  : "We also plan to offer self-pay care (not covered by public health insurance; paid in full by the patient) for treatment and prevention. The menu and prices will be posted on this page around August 2027."}
             </p>
 
             <div className="mt-6 grid gap-4 sm:grid-cols-2">

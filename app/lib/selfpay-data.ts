@@ -367,8 +367,18 @@ const ALL_SELFPAY_ITEMS: SelfPayEntry[] = [
  * 医療広告ガイドラインの限定解除は「内容・費用・リスク」がそろって初めて成り立つため。
  * priceNote に料金を書けば、ページ・サイトマップ・診療案内のカード・チャットボットに自動で出る。
  */
+/**
+ * 自費診療のメニューと料金は、2027年8月ごろにまとめて掲載する（2026-12-19 所長決定）。
+ * それまでは料金が決まっている項目（AGA など）も含めて、自費のページ・料金の行・症状ページの自費の欄・
+ * チャットボットの参照から外し、「自費診療も行う予定」と「8月ごろに掲載」の予告だけを出す。
+ * 掲載するときは true にする（scripts/gen-chat-site-text.mjs もこの行を読む）。
+ * あわせて、diseases-data.ts の DISEASE_LINK_LABELS から外した AGA のリンク3行（/self-pay/aga）と、
+ * site.tsx のトップの自費のカード（tags）・診療のご案内・特定商取引法の「提供サービス」の文を戻す。
+ */
+export const SELFPAY_MENU_OPEN = false;
+
 export function isSelfPayPublished(item: SelfPayEntry): boolean {
-  return !item.priceNote.startsWith("準備中");
+  return SELFPAY_MENU_OPEN && !item.priceNote.startsWith("準備中");
 }
 
 export const SELFPAY_ITEMS: SelfPayEntry[] = ALL_SELFPAY_ITEMS.filter(isSelfPayPublished);

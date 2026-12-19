@@ -408,7 +408,7 @@ const ja: SiteDict = {
       },
       {
         title: "自費診療",
-        body: "AGA治療 など（ほかのメニューは、料金が決まり次第ご案内します）。",
+        body: "行う予定です（メニューと料金は、2027年8月ごろにご案内します）。",
       },
       {
         title: "診療時間",
@@ -750,8 +750,8 @@ const ja: SiteDict = {
       },
       {
         title: "自費診療",
-        body: "AGA・ED治療など、保険がきかないお悩みのご相談にも応じます。",
-        tags: ["AGA", "ED治療", "花粉症注射"],
+        body: "保険がきかない診療も行う予定です。メニューと料金は、2027年8月ごろにご案内します。",
+        tags: [],
         href: "/services#selfpay",
         link: "自費診療を見る →",
       },
@@ -1260,7 +1260,7 @@ const ja: SiteDict = {
       "お支払い：現金・クレジットカード（開所後）",
     ],
     insuranceHeading: "保険診療について",
-    insuranceBody: "各種健康保険・国民健康保険・後期高齢者医療保険に対応予定です。保険の確認は、**マイナ保険証（マイナンバーカード）**または**資格確認書**で行います（従来の健康保険証は使えなくなりました）。労災・自賠責にも対応いたします。**子ども医療費の助成制度**もご利用いただけますので、受診の際は子ども医療費受給資格証などの医療証をお持ちください。自費診療（AGAなど）については別途ご案内します。",
+    insuranceBody: "各種健康保険・国民健康保険・後期高齢者医療保険に対応予定です。保険の確認は、**マイナ保険証（マイナンバーカード）**または**資格確認書**で行います（従来の健康保険証は使えなくなりました）。労災・自賠責にも対応いたします。**子ども医療費の助成制度**もご利用いただけますので、受診の際は子ども医療費受給資格証などの医療証をお持ちください。自費診療のメニューと料金は、2027年8月ごろにご案内します。",
     noteHeading: "ご来所の際のお願い",
     notes: [
       "__発熱・感染症の症状がある方は、上の「発熱・感染症の症状がある方へ」の流れでご来所ください__",
@@ -1315,7 +1315,7 @@ const ja: SiteDict = {
       { label: "電話番号", value: "開所後に公開予定" },
       { label: "メールアドレス", value: "contact@kibananomura.jp" },
       { label: "診療時間", value: "月〜金：午前・午後  土・日・祝：休診" },
-      { label: "提供サービス", value: "自費診療（AGA治療 ほか。ほかのメニューは料金が決まり次第掲載します）" },
+      { label: "提供サービス", value: "自費診療（メニューと料金は、2027年8月ごろに掲載します）" },
       { label: "料金", value: "開所後に確定次第掲載します。初回診察時に医師より詳細をご説明します。表示価格はすべて税込予定。" },
       { label: "支払方法", value: "現金・クレジットカード（開所後に対応予定）" },
       { label: "支払時期", value: "診察・処置終了後、当日お支払い" },
@@ -1381,7 +1381,7 @@ const en: SiteDict = {
       },
       {
         title: "Self-pay care",
-        body: "AGA treatment and more (other options will be listed once prices are set).",
+        body: "Planned (the menu and prices will be posted around August 2027).",
       },
       {
         title: "Clinic hours",
@@ -1728,8 +1728,8 @@ const en: SiteDict = {
       },
       {
         title: "Self-pay care",
-        body: "We also offer consultations for concerns not covered by insurance, such as AGA and ED.",
-        tags: ["AGA", "ED", "Hay fever injection"],
+        body: "We also plan to offer care not covered by insurance. The menu and prices will be posted around August 2027.",
+        tags: [],
         href: "/services#selfpay",
         link: "See self-pay care →",
       },
@@ -2220,7 +2220,7 @@ const en: SiteDict = {
       "Payment: cash or credit card (after opening)",
     ],
     insuranceHeading: "Insurance",
-    insuranceBody: "We plan to accept national health insurance, employees' health insurance and the late-stage elderly medical care system. Insurance is confirmed with a **My Number insurance card (My Number Card)** or an **eligibility certificate** (the old health insurance cards can no longer be used). Workers' compensation and CALI are also accepted. The **children's medical expense subsidy** can be used — please bring your child's medical certificate (such as the subsidy eligibility card). Self-pay treatments (AGA, etc.) are detailed separately.",
+    insuranceBody: "We plan to accept national health insurance, employees' health insurance and the late-stage elderly medical care system. Insurance is confirmed with a **My Number insurance card (My Number Card)** or an **eligibility certificate** (the old health insurance cards can no longer be used). Workers' compensation and CALI are also accepted. The **children's medical expense subsidy** can be used — please bring your child's medical certificate (such as the subsidy eligibility card). The self-pay menu and prices will be posted around August 2027.",
     noteHeading: "Please note",
     notes: [
       "__If you have a fever or possible infection, please follow the steps under \"If you have a fever\" above.__",
@@ -2275,7 +2275,7 @@ const en: SiteDict = {
       { label: "Phone", value: "To be published after opening" },
       { label: "Email", value: "contact@kibananomura.jp" },
       { label: "Clinic hours", value: "Mon–Fri: morning and afternoon  Sat, Sun & holidays: closed" },
-      { label: "Services", value: "Self-pay treatments: AGA treatment and others (other options will be listed once prices are set)" },
+      { label: "Services", value: "Self-pay treatments (the menu and prices will be posted around August 2027)" },
       { label: "Pricing", value: "Full pricing will be published after opening. The physician will provide detailed costs at your first consultation. All prices will be tax-inclusive." },
       { label: "Payment", value: "Cash and credit card (card payment planned after opening)" },
       { label: "Payment timing", value: "Payment is due on the day of consultation/treatment." },

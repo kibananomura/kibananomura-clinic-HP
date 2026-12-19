@@ -5,7 +5,8 @@ import FadeIn from "../components/FadeIn";
 import SectionHeading from "../components/SectionHeading";
 import { SoftBlob, Blossom } from "../components/Decor";
 import { useSite } from "../lib/site";
-import { INSURANCE_COPAY } from "../lib/insurance-copay";
+import { INSURANCE_COPAY } from "../lib/insurance-copay";import { SELFPAY_MENU_OPEN } from "../lib/selfpay-data";
+
 
 const LABELS = {
   ja: { overview: "治療の内容", price: "標準的な費用", risks: "主なリスク・副作用", approval: "未承認医薬品等・適応外使用について" },
@@ -18,12 +19,23 @@ const LABELS = {
  * 医療広告の限定解除は「内容・費用・リスク」がそろって成り立つため。予防接種（広告できる事項）は出す。
  * scripts/gen-chat-site-text.mjs でもチャットボットの参照から同じ行を外している。
  */
-function isHiddenSelfPayRow(groupTitle: string, item: { name: string; price: string }) {
-  const selfPay = groupTitle === "自費診療" || groupTitle === "Self-pay care";
+function isHiddenSelfPayRow(groupTitle: string, item: { name: string; price: string; approval?: string }) {
+  const selfPay = isSelfPayGroup(groupTitle);
   const pending = item.price.startsWith("準備中") || item.price.startsWith("Coming soon");
   const vaccine = /ワクチン|予防接種|vaccin/i.test(item.name);
-  return selfPay && pending && !vaccine;
+  // 2026-12-19：2027年8月ごろまでは、料金が決まっている自費の治療（approval のある行）も出さない。診断書などの文書料と予防接種は出す
+  const treatmentClosed = !SELFPAY_MENU_OPEN && !!item.approval;
+  return selfPay && !vaccine && (pending || treatmentClosed);
 }
+
+function isSelfPayGroup(groupTitle: string) {
+  return groupTitle === "自費診療" || groupTitle === "Self-pay care";
+}
+
+const SELFPAY_NOTICE = {
+  ja: "自費診療（保険がきかない診療）も行う予定です。メニューと料金は、2027年8月ごろにこのページでご案内します。",
+  en: "We also plan to offer self-pay care (treatment not covered by insurance). The menu and prices will be posted on this page around August 2027.",
+} as const;
 
 export default function PricingPageClient() {
   const { t, lang } = useSite();
@@ -72,6 +84,11 @@ export default function PricingPageClient() {
                 <h2 className="border-b border-accent bg-accent/50 px-6 py-4 text-lg font-bold text-primary-dark">
                   {group.title}
                 </h2>
+                {!SELFPAY_MENU_OPEN && isSelfPayGroup(group.title) && (
+                  <p className="border-b border-accent px-6 py-4 text-[15px] leading-relaxed text-ink/80">
+                    {SELFPAY_NOTICE[lang]}
+                  </p>
+                )}
                 <ul className="divide-y divide-accent">
                   {group.items.filter((item) => !isHiddenSelfPayRow(group.title, item)).map((item) =>
                     item.overview || item.risks || item.approval ? (

@@ -30,6 +30,7 @@ export {
   CHEST_PAIN_EMERGENCY_BANNER,
 } from "./symptom-shared";
 import type { SymptomCategory, SymptomEntry } from "./symptom-shared";
+import { SELFPAY_MENU_OPEN } from "./selfpay-data";
 
 /** 当診療所で実施可能な検査の名称（equipment.ts / careers.ts の記載に準拠） */
 export const AVAILABLE_TESTS = {
@@ -1541,8 +1542,9 @@ export function getSymptom(slug: string): SymptomEntry | undefined {
 }
 
 /** 自費診療の症状ページで、料金がすべて「準備中」のものは、料金が決まるまで非公開（2026-12-16 所長指示。selfpay-data.ts と同じ考え方） */
+// 2026-12-19：自費のメニューは2027年8月ごろまでまとめて非公開（selfpay-data.ts の SELFPAY_MENU_OPEN）
 export const SYMPTOMS: SymptomEntry[] = ALL_SYMPTOMS.filter(
-  (s) => !(s.selfPay && s.selfPay.priceItems.every((p) => p.price.startsWith("準備中"))),
+  (s) => !(s.selfPay && (!SELFPAY_MENU_OPEN || s.selfPay.priceItems.every((p) => p.price.startsWith("準備中")))),
 );
 
 export function getSymptomsByCategory(category: SymptomCategory): SymptomEntry[] {

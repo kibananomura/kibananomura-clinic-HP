@@ -5,7 +5,7 @@ import PricingPageClient from "./PricingPageClient";
 export const metadata: Metadata = {
   title: `料金のご案内（保険診療・自費診療） | ${BRAND.ja.titleSuffix}`,
   description:
-    "木花のむら診療所（宮崎市熊野）の保険診療・自費診療（AGA治療 ほか）の料金案内。自費診療は2026年時点の参考価格を掲載しており、開所前に正式決定します。",
+    "木花のむら診療所（宮崎市熊野）の保険診療・自費診療の料金案内。自費診療のメニューと料金は、2027年8月ごろに掲載します。",
   alternates: {
     canonical: "/pricing",
   },

@@ -54,16 +54,18 @@ const jaSource = source
 // ・料金ページの自費の行：price が「準備中」で approval（承認の説明）がある行。予防接種は残す
 // ・診療案内のカード：selfpay-data.ts で priceNote が「準備中」の slug
 const selfpaySource = fs.readFileSync(path.join(root, "app/lib/selfpay-data.ts"), "utf8");
+// 2026-12-19：SELFPAY_MENU_OPEN が false のあいだ（2027年8月ごろまで）は、料金が決まっている自費の治療も外す
+const selfpayMenuOpen = /export const SELFPAY_MENU_OPEN = true;/.test(selfpaySource);
 const hiddenSelfPaySlugs = new Set(
   selfpaySource
     .split(/\n  \{\n    slug: "/)
     .slice(1)
-    .filter((block) => /\n    priceNote: "準備中/.test(block))
+    .filter((block) => !selfpayMenuOpen || /\n    priceNote: "準備中/.test(block))
     .map((block) => block.slice(0, block.indexOf('"'))),
 );
 const visibleJaSource = jaSource
-  .replace(/\n {10}\{\n {12}name: "([^"]*)",\n {12}price: "準備中[^"]*",[\s\S]*?\n {10}\},/g, (block, name) =>
-    /approval:/.test(block) && !/ワクチン|予防接種/.test(name) ? "" : block,
+  .replace(/\n {10}\{\n {12}name: "([^"]*)",\n {12}price: "([^"]*)",[\s\S]*?\n {10}\},/g, (block, name, price) =>
+    /approval:/.test(block) && !/ワクチン|予防接種/.test(name) && (!selfpayMenuOpen || price.startsWith("準備中")) ? "" : block,
   )
   .replace(/\n {6}\{\n {8}name: "[^"]*",\n {8}desc: "[^"]*",\n {8}slug: "([^"]*)",\n {6}\},/g, (block, slug) =>
     hiddenSelfPaySlugs.has(slug) ? "" : block,

@@ -3098,9 +3098,6 @@ export const DISEASE_LINK_LABELS: DiseaseLinkLabel[] = DISEASES
     { label: "慢性腎臓病（CKD）", slug: "chronic-kidney-disease" },
     { label: "甲状腺機能の異常", slug: "thyroid" },
     // 自費診療ページ（/self-pay/）へのリンク
-    { label: "男性型脱毛症（AGA）", slug: "", href: "/self-pay/aga" },
-    { label: "AGA治療（フィナステリド）", slug: "", href: "/self-pay/aga" },
-    { label: "AGA治療（デュタステリド系）", slug: "", href: "/self-pay/aga" },
   ])
   .filter((v, i, arr) => arr.findIndex((x) => x.label === v.label) === i)
   .sort((a, b) => b.label.length - a.label.length);
