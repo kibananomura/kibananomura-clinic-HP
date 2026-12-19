@@ -62,7 +62,7 @@ sources:
 
 効果が出るまでの2週間は、まだ守りが整っていない期間です。流行が始まってから打つと、その間にかかってしまうおそれがあります。
 
-特に今シーズンの宮崎県では、インフルエンザが例年の同じ時期の約15倍という、かなり早いペースで広がっています（今週の数字は「[宮崎市のインフルエンザ流行状況](/kansen/influenza)」で毎週お知らせしています）。**今年は「遅らせる」より「早めに打つ」ほうが安心**です。
+特に今シーズンの宮崎県では、11月初めの時点で、インフルエンザが例年の同じ時期の約15倍という、かなり早いペースで広がっていました（今週の数字は「[宮崎市のインフルエンザ流行状況](/kansen/influenza)」で毎週お知らせしています）。**今年は「遅らせる」より「早めに打つ」ほうが安心**です。
 
 また、ワクチンの効果は時間とともに少しずつ下がりますが、海外の研究でも、その下がり方は1か月ごとに数％から1割ほどと、ゆるやかなものです。11月に打っても、2月〜3月の本番まで十分に守りが期待できます。
 
@@ -118,7 +118,7 @@ Some people think, “I want the effect to last until the big day, so I'll get i
 
 The 2 weeks before the vaccine takes effect are a period when your defenses aren't ready yet. If you get the shot after the flu has started spreading, you could catch it during that time.
 
-This season in Miyazaki in particular, flu is spreading quite early — about 15 times the usual level for this time of year (this week's figures are updated every week on “[Flu in Miyazaki City](/kansen/influenza)”). **This year, getting it early is safer than putting it off.**
+This season in Miyazaki in particular, flu was spreading quite early — as of early November, about 15 times the usual level for this time of year (this week's figures are updated every week on “[Flu in Miyazaki City](/kansen/influenza)”). **This year, getting it early is safer than putting it off.**
 
 The vaccine's effect does decline gradually over time, but overseas research shows the decline is gradual — from a few percent up to about 10% per month. Even with a shot in November, you can expect solid protection through February and March.
 

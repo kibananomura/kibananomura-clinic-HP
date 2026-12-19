@@ -53,8 +53,10 @@ export type KansenDiseaseInfo = {
   advisory?: number;
   /** 警報の目安（1か所あたり。警報の開始の基準値） */
   warning?: number;
-  /** 目安のない病気で「今は少ない」と書く境目（所長・clinical-advisor の確認待ち） */
-  lowBelow?: number;
+  /** 警報が終わる目安（前の週まで警報の目安以上なら、これを下回るまで警報が続くものとして扱う） */
+  warningEnd?: number;
+  /** 流行入りの目安（インフルエンザの1人） */
+  onset?: number;
   /** 病気の解説ページ（/diseases/〇〇） */
   diseaseSlugs: string[];
   /** 病気ごとの流行状況ページ（/kansen/〇〇）があれば */
@@ -69,7 +71,8 @@ export const KANSEN_DISEASES: KansenDiseaseInfo[] = [
     sentinel: "ari",
     advisory: 10,
     warning: 30,
-    lowBelow: 1,
+    warningEnd: 10,
+    onset: 1,
     diseaseSlugs: ["influenza"],
     page: "influenza",
   },
@@ -78,7 +81,6 @@ export const KANSEN_DISEASES: KansenDiseaseInfo[] = [
     ja: { name: "新型コロナ（COVID-19）", short: "新型コロナ" },
     en: { name: "COVID-19", short: "COVID-19" },
     sentinel: "ari",
-    lowBelow: 1,
     diseaseSlugs: ["covid-19"],
     page: "covid-19",
   },
@@ -88,6 +90,7 @@ export const KANSEN_DISEASES: KansenDiseaseInfo[] = [
     en: { name: "Infectious gastroenteritis (norovirus, etc.)", short: "gastroenteritis" },
     sentinel: "pediatric",
     warning: 20,
+    warningEnd: 12,
     diseaseSlugs: ["viral-gastroenteritis", "gastroenteritis"],
     page: "gastroenteritis",
   },
@@ -96,7 +99,6 @@ export const KANSEN_DISEASES: KansenDiseaseInfo[] = [
     ja: { name: "RSウイルス感染症", short: "RSウイルス" },
     en: { name: "RSV infection", short: "RSV" },
     sentinel: "pediatric",
-    lowBelow: 1,
     diseaseSlugs: ["rsv-infection"],
   },
   {
@@ -105,6 +107,7 @@ export const KANSEN_DISEASES: KansenDiseaseInfo[] = [
     en: { name: "Strep throat (group A strep)", short: "strep throat" },
     sentinel: "pediatric",
     warning: 8,
+    warningEnd: 4,
     diseaseSlugs: ["streptococcal-pharyngitis"],
   },
   {
@@ -113,6 +116,7 @@ export const KANSEN_DISEASES: KansenDiseaseInfo[] = [
     en: { name: "Pool fever (pharyngoconjunctival fever)", short: "pool fever" },
     sentinel: "pediatric",
     warning: 3,
+    warningEnd: 1,
     diseaseSlugs: [],
   },
 ];
@@ -240,6 +244,18 @@ export function cityPrev(w: KansenWeek, key: string): KansenNum | undefined {
 
 export type Level = "warning" | "advisory" | null;
 
+/** どこの数字か：宮崎市・県全体・保健所（areas のキー） */
+export type Scope = "city" | "pref" | { area: string };
+
+function valueAt(w: KansenWeek, key: string, scope: Scope): number | undefined {
+  const d = w.diseases[key];
+  if (!d) return undefined;
+  if (scope === "city") return d.city?.perSite;
+  if (scope === "pref") return d.pref?.perSite;
+  return d.areas?.[scope.area];
+}
+
+/** 数字だけで見た目安（前の週を見ない） */
 export function levelOf(info: KansenDiseaseInfo, v: number | undefined): Level {
   if (v === undefined) return null;
   if (info.warning !== undefined && v >= info.warning) return "warning";
@@ -247,16 +263,48 @@ export function levelOf(info: KansenDiseaseInfo, v: number | undefined): Level {
   return null;
 }
 
-export type Trend = "up" | "down" | "flat";
+/**
+ * その週の目安。警報は、一度目安以上になったら、終わりの目安（warningEnd）を下回るまで続くものとして扱う
+ * （国の感染症発生動向調査の警報の考え方。clinical-advisor 2026-12-19）
+ */
+export function levelAt(info: KansenDiseaseInfo, w: KansenWeek, scope: Scope, depth = 0): Level {
+  const v = valueAt(w, info.key, scope);
+  if (v === undefined) return null;
+  if (info.warning !== undefined && v >= info.warning) return "warning";
+  if (info.warningEnd !== undefined && v >= info.warningEnd && depth < 30) {
+    const prev = previousWeek(w);
+    if (prev && levelAt(info, prev, scope, depth + 1) === "warning") return "warning";
+  }
+  if (info.advisory !== undefined && v >= info.advisory) return "advisory";
+  return null;
+}
 
-/** 前の週との比べ（1割以上の増減を「増えた・減った」、それより小さいものを「ほぼ同じ」） */
+/** 警報の目安を下回ったが、終わりの目安より上なので警報が続いている */
+export function isWarningContinuing(info: KansenDiseaseInfo, w: KansenWeek, scope: Scope): boolean {
+  const v = valueAt(w, info.key, scope);
+  return v !== undefined && info.warning !== undefined && v < info.warning && levelAt(info, w, scope) === "warning";
+}
+
+/** few＝数が少なく、増えた・減ったと言えない */
+export type Trend = "up" | "down" | "flat" | "few";
+
+/**
+ * 前の週との比べ。両週とも10件未満、または差が5件未満で1割以上動いて見えるときは「判断できない」（clinical-advisor）。
+ * それ以外は、1割以上の増減を「増えた・減った」、それより小さいものを「ほぼ同じ」
+ */
 export function trendOf(cur?: KansenNum, prev?: KansenNum): Trend | null {
   if (!cur || !prev) return null;
-  if (prev.perSite === 0) return cur.perSite === 0 ? "flat" : "up";
-  const r = cur.perSite / prev.perSite;
-  if (r >= 1.1) return "up";
-  if (r <= 0.9) return "down";
-  return "flat";
+  if (cur.count < 10 && prev.count < 10) return "few";
+  let t: Trend = "flat";
+  if (prev.perSite === 0) t = cur.perSite === 0 ? "flat" : "up";
+  else {
+    const r = cur.perSite / prev.perSite;
+    if (r >= 1.1) t = "up";
+    else if (r <= 0.9) t = "down";
+  }
+  // 差が5件未満なのに1割以上動いて見えるときは、増減とは言わない（数百件で差が数件のときは「ほぼ同じ」のまま）
+  if (t !== "flat" && Math.abs(cur.count - prev.count) < 5) return "few";
+  return t;
 }
 
 const LEVEL_RANK: Record<string, number> = { warning: 2, advisory: 1 };
@@ -271,7 +319,7 @@ export function orderedDiseases(w: KansenWeek): KansenDiseaseInfo[] {
   const month = Number(w.period.end.slice(5, 7));
   const fluSeason = month >= 10 || month <= 4;
   const score = (d: KansenDiseaseInfo) => {
-    const lv = levelOf(d, w.diseases[d.key]?.city?.perSite) ?? levelOf(d, w.diseases[d.key]?.pref?.perSite);
+    const lv = levelAt(d, w, "city") ?? levelAt(d, w, "pref");
     return LEVEL_RANK[lv ?? ""] ?? 0;
   };
   const rest = available.filter((d) => !(fluSeason && d.key === "influenza"));
@@ -321,14 +369,29 @@ function ratioText(cur: number, base: number): string {
   return (cur / base).toFixed(1);
 }
 
+/** 流行していない時期にも出す一文（clinical-advisor 2026-12-19） */
+export const LEAD_NOTE = {
+  ja: "少ない時期でもかかることはあります。症状があるときは、このページの「受診の目安」をご覧ください。",
+  en: "You can still catch it when numbers are low. If you have symptoms, see \"When to see a doctor\" on this page.",
+} as const;
+
+/** このページの立場（marketing-advisor 2026-12-19。更新日の近くと出典の欄に出す） */
+export const KANSEN_DISCLAIMER = {
+  ja: "このページは、木花のむら診療所が宮崎県感染症週報の数字をまとめたもので、宮崎市・宮崎県の公式ページではありません。一般的な情報で、診断を行うものではありません。",
+  en: "This page is Kibana Nomura Clinic's summary of figures from the Miyazaki Prefecture Infectious Disease Weekly Report. It is not an official page of Miyazaki City or Miyazaki Prefecture. It is general information and does not provide a diagnosis.",
+} as const;
+
 /**
  * 最初の2行（検索やAIの概要にそのまま拾われるように、問いへの答えを先に書く）。
- * 1行目：宮崎市の今の状態、2行目：県全体と前の週・例年との比べ
+ * 1行目：宮崎市の今の状態、2行目：県全体と前の週・例年との比べ。
+ * 目安の数字には出どころ（県の週報に載っている参考値）を必ず添える（marketing-advisor）。
+ * 新型コロナ・RSウイルスなど目安のない病気は「少ない」と言い切らず、数字と比べだけを書く（clinical-advisor）
  */
 export function leadLines(info: KansenDiseaseInfo, w: KansenWeek, lang: Lang, withDate = true): [string, string] {
   const d = w.diseases[info.key];
   const city = d?.city;
   const pref = d?.pref;
+  const usual = d?.usual;
   const date = dateLabel(updatedOf(w), lang, false);
   const name = info[lang].name;
   let line1: string;
@@ -336,53 +399,75 @@ export function leadLines(info: KansenDiseaseInfo, w: KansenWeek, lang: Lang, wi
     line1 = lang === "en" ? `There are no Miyazaki City figures for ${name} this week.` : `今週は、宮崎市の${name}の数字がありません。`;
   } else {
     const v = city.perSite;
-    const lv = levelOf(info, v);
+    const lv = levelAt(info, w, "city");
+    const continuing = isWarningContinuing(info, w, "city");
     if (lang === "en") {
       const head = withDate ? `Updated ${date}: ` : "";
-      if (lv === "warning") {
-        line1 = `${head}${name} is spreading in Miyazaki City. It is at ${fmt(v)} per reporting site, ${v > info.warning! ? "above" : "at"} the warning level (${info.warning}).`;
+      const pw = `the warning reference value listed in the prefecture's weekly report (${info.warning})`;
+      const pa = `the advisory reference value listed in the prefecture's weekly report (${info.advisory})`;
+      if (lv === "warning" && continuing) {
+        line1 = `${head}${name} in Miyazaki City is at ${fmt(v)} per reporting site. It has fallen below ${pw} but is still above the level at which a warning is considered over (${info.warningEnd}).`;
+      } else if (lv === "warning") {
+        line1 = `${head}${name} is spreading in Miyazaki City. It is at ${fmt(v)} per reporting site, ${v > info.warning! ? "above" : "at"} ${pw}.`;
       } else if (lv === "advisory") {
-        line1 = `${head}${name} is spreading in Miyazaki City. It is at ${fmt(v)} per reporting site, above the advisory level (${info.advisory}).`;
-      } else if (info.lowBelow !== undefined && v < info.lowBelow) {
-        line1 = `${head}${name} is low in Miyazaki City right now (${fmt(v)} per reporting site).`;
-      } else if (info.advisory !== undefined || info.warning !== undefined) {
-        const t = info.advisory ?? info.warning!;
-        line1 = `${head}${name} in Miyazaki City is at ${fmt(v)} per reporting site, below the ${info.advisory !== undefined ? "advisory" : "warning"} level (${t}).`;
+        line1 = `${head}${name} is spreading in Miyazaki City. It is at ${fmt(v)} per reporting site, above ${pa}.`;
+      } else if (info.onset !== undefined && v >= info.onset) {
+        line1 = `${head}${name} in Miyazaki City is at ${fmt(v)} per reporting site: above the level used to mark the start of the flu season (${info.onset}), and below the advisory reference value (${info.advisory}).`;
+      } else if (info.onset !== undefined) {
+        line1 = `${head}${name} in Miyazaki City is below the level used to mark the start of the flu season (${info.onset}) (${fmt(v)} per reporting site).`;
+      } else if (info.warning !== undefined) {
+        line1 = `${head}${name} in Miyazaki City is at ${fmt(v)} per reporting site, below ${pw}.`;
       } else {
         line1 = `${head}${name} in Miyazaki City is at ${fmt(v)} per reporting site (${city.count} cases).`;
+        if (usual && pref) line1 += ` Prefecture-wide it is about ${ratioText(pref.perSite, usual)} times the usual level for this time of year.`;
       }
     } else {
       const head = withDate ? `${date}更新：` : "";
-      if (lv === "warning") {
-        line1 = `${head}宮崎市では今、${name}が流行しています。1か所あたり${fmt(v)}人で、警報の目安（${info.warning}人）${v > info.warning! ? "を超えています" : "に達しています"}。`;
+      const pw = `県の週報に載っている警報の参考値（${info.warning}人）`;
+      const pa = `県の週報に載っている注意報の参考値（${info.advisory}人）`;
+      if (lv === "warning" && continuing) {
+        line1 = `${head}宮崎市の${name}は1か所あたり${fmt(v)}人で、${pw}は下回りましたが、警報が終わる目安（${info.warningEnd}人）より上です。`;
+      } else if (lv === "warning") {
+        line1 = `${head}宮崎市では今、${name}が流行しています。1か所あたり${fmt(v)}人で、${pw}${v > info.warning! ? "を超えています" : "に達しています"}。`;
       } else if (lv === "advisory") {
-        line1 = `${head}宮崎市では今、${name}が流行しています。1か所あたり${fmt(v)}人で、注意報の目安（${info.advisory}人）を超えています。`;
-      } else if (info.lowBelow !== undefined && v < info.lowBelow) {
-        line1 = `${head}宮崎市の${name}は、今は少ない状態です（1か所あたり${fmt(v)}人）。`;
-      } else if (info.advisory !== undefined || info.warning !== undefined) {
-        const t = info.advisory ?? info.warning!;
-        line1 = `${head}宮崎市の${name}は1か所あたり${fmt(v)}人で、${info.advisory !== undefined ? "注意報" : "警報"}の目安（${t}人）より少ない状態です。`;
+        line1 = `${head}宮崎市では今、${name}が流行しています。1か所あたり${fmt(v)}人で、${pa}を超えています。`;
+      } else if (info.onset !== undefined && v >= info.onset) {
+        line1 = `${head}宮崎市の${name}は1か所あたり${fmt(v)}人で、流行入りの目安（${info.onset}人）を超えていて、注意報の参考値（${info.advisory}人）より下です。`;
+      } else if (info.onset !== undefined) {
+        line1 = `${head}宮崎市の${name}は、流行入りの目安（${info.onset}人）を下回っています（1か所あたり${fmt(v)}人）。`;
+      } else if (info.warning !== undefined) {
+        line1 = `${head}宮崎市の${name}は1か所あたり${fmt(v)}人で、${pw}より下です。`;
       } else {
         line1 = `${head}宮崎市の${name}は、1か所あたり${fmt(v)}人（${city.count}人）でした。`;
+        if (usual && pref) line1 += `県全体は例年の同じ時期の約${ratioText(pref.perSite, usual)}倍です。`;
       }
     }
   }
   let line2 = "";
   if (pref) {
-    const tr = trendOf(pref, d?.prefPrev);
-    const usual = d?.usual;
+    const prev = d?.prefPrev;
+    const tr = trendOf(pref, prev);
+    const showUsual = usual && (info.warning !== undefined || info.onset !== undefined);
     if (lang === "en") {
-      const trend =
-        tr === "up" ? "up from" : tr === "down" ? "down from" : tr === "flat" ? "about the same as" : "";
-      line2 = `Prefecture-wide it is ${fmt(pref.perSite)}${trend && d?.prefPrev ? `, ${trend} ${fmt(d.prefPrev.perSite)} the week before` : ""}.`;
-      if (usual) line2 += ` That is about ${ratioText(pref.perSite, usual)} times the usual level for this time of year.`;
+      if (prev && tr === "few") {
+        line2 = `Prefecture-wide it is ${fmt(pref.perSite)} (previous week ${fmt(prev.perSite)}); the numbers are too small to say whether it is rising or falling.`;
+      } else if (prev && tr) {
+        const t = tr === "up" ? "up from" : tr === "down" ? "down from" : "about the same as";
+        line2 = `Prefecture-wide it is ${fmt(pref.perSite)}, ${t} ${fmt(prev.perSite)} the week before.`;
+      } else {
+        line2 = `Prefecture-wide it is ${fmt(pref.perSite)}.`;
+      }
+      if (showUsual) line2 += ` That is about ${ratioText(pref.perSite, usual!)} times the usual level for this time of year.`;
     } else {
-      const trend = tr === "up" ? "より増えています" : tr === "down" ? "より減っています" : tr === "flat" ? "とほぼ同じです" : "";
-      line2 =
-        trend && d?.prefPrev
-          ? `県全体は1か所あたり${fmt(pref.perSite)}人で、前の週（${fmt(d.prefPrev.perSite)}人）${trend}。`
-          : `県全体は1か所あたり${fmt(pref.perSite)}人です。`;
-      if (usual) line2 += `例年の同じ時期の約${ratioText(pref.perSite, usual)}倍です。`;
+      if (prev && tr === "few") {
+        line2 = `県全体は1か所あたり${fmt(pref.perSite)}人です（前の週 ${fmt(prev.perSite)}人。数が少ないため、増えた・減ったは判断できません）。`;
+      } else if (prev && tr) {
+        const t = tr === "up" ? "より増えています" : tr === "down" ? "より減っています" : "とほぼ同じです";
+        line2 = `県全体は1か所あたり${fmt(pref.perSite)}人で、前の週（${fmt(prev.perSite)}人）${t}。`;
+      } else {
+        line2 = `県全体は1か所あたり${fmt(pref.perSite)}人です。`;
+      }
+      if (showUsual) line2 += `例年の同じ時期の約${ratioText(pref.perSite, usual!)}倍です。`;
     }
   }
   return [line1, line2];
@@ -391,42 +476,102 @@ export function leadLines(info: KansenDiseaseInfo, w: KansenWeek, lang: Lang, wi
 /** 宮崎市以外の保健所のうち、警報の目安以上のところ（例：「日向（27.00人）・小林（20.00人）」） */
 export function areasAtLevel(info: KansenDiseaseInfo, w: KansenWeek, lang: Lang): string {
   const areas = w.diseases[info.key]?.areas ?? {};
-  const hits = AREAS.filter((a) => a.key !== "miyazakiCity" && levelOf(info, areas[a.key]) === "warning");
+  const hits = AREAS.filter((a) => a.key !== "miyazakiCity" && areas[a.key] !== undefined && levelAt(info, w, { area: a.key }) === "warning");
   return hits.map((a) => (lang === "en" ? `${a.en} (${fmt(areas[a.key])})` : `${a.ja}（${fmt(areas[a.key])}人）`)).join(lang === "en" ? ", " : "・");
 }
 
-// ───────── 受診の目安（clinical-advisor の確認を通す。2026-12 の続報で使っていた文と同じ） ─────────
+// ───────── 受診の目安（clinical-advisor 2026-12-19 の指摘で3段に） ─────────
 
-export const VISIT_GUIDE = {
+export type VisitTier = { label: string; tone: "emergency" | "now" | "soon"; items: string[] };
+
+export const VISIT_GUIDE: Record<Lang, { heading: string; tiers: VisitTier[]; night: string; child: string; clinic: string }> = {
   ja: {
     heading: "受診の目安",
-    soon: [
-      "息が苦しい、ぐったりして呼びかけへの反応がにぶい",
-      "水分がとれない、おしっこが半日以上出ない",
-      "熱が下がったあと、また上がってきた",
-      "小さなお子さんで、けいれんした、意味の通らないことを言う",
-      "せきが2週間以上続く",
+    tiers: [
+      {
+        label: "迷わず119番",
+        tone: "emergency",
+        items: [
+          "けいれんが5分以上続く",
+          "けいれんが止まっても、意識が戻らない",
+          "呼びかけに反応しない",
+          "くちびるや顔が紫色・土気色になっている",
+          "息が苦しくて話せない、横になれない",
+        ],
+      },
+      {
+        label: "すぐに受診（夜間・休日でも）",
+        tone: "now",
+        items: [
+          "生後3か月未満の赤ちゃんで、38℃以上の熱がある",
+          "息が速い、肩で息をする、胸やのどがペコペコへこむ",
+          "ぐったりして反応がにぶい、意味の通らないことを言う",
+          "初めてのけいれん（止まったあとも含む）",
+          "水分がほとんどとれず、おしっこが出ない",
+          "緑色の液を吐く、便に血がまじる",
+          "間をおいて激しく泣く・痛がる、いちごジャムのような便が出る（腸重積のことがあります）",
+          "ご高齢の方が、いつもとちがってぼんやりしている",
+        ],
+      },
+      {
+        label: "早めに受診（翌日・診療時間内に）",
+        tone: "soon",
+        items: [
+          "熱が下がったあと、また上がってきた",
+          "せきが2週間以上続く",
+          "食欲がなく、水分が少なめ（ご高齢の方で食欲がないときも）",
+        ],
+      },
     ],
-    soonLead: "次のようなときは、様子を見すぎずに早めに受診してください。",
-    emergency: "けいれんが5分以上続く、呼びかけに反応しない、くちびるが紫色になっているときは、迷わず119番に電話してください。",
-    phone: "夜間や休日にお子さんのことで迷ったときは、こども医療でんわ相談（＃8000）もあります。",
+    night:
+      "夜間に受診先に迷ったときは、宮崎市夜間急病センター（大人も子どもも。毎日19時〜翌7時。内科・外科 0985-77-9915／小児科 0985-29-0119。事前に電話を）があります。",
+    child: "お子さんのことは、＃8000（子ども救急医療電話相談。子ども用の相談窓口）でも相談できます。",
     clinic: "当診療所は2027年10月1日 開所予定で、今は診療を行っていません。気になる症状があるときは、かかりつけ医などにご相談ください。",
   },
   en: {
     heading: "When to see a doctor",
-    soon: [
-      "Difficulty breathing, or limp and slow to respond",
-      "Not able to keep fluids down, or no urine for half a day or more",
-      "A fever that comes back after it had gone down",
-      "In young children: a seizure, or saying things that don't make sense",
-      "A cough that lasts two weeks or more",
+    tiers: [
+      {
+        label: "Call 119 right away",
+        tone: "emergency",
+        items: [
+          "A seizure lasting more than five minutes",
+          "Not regaining consciousness after a seizure stops",
+          "Not responding when spoken to",
+          "Lips or face turning purple or grayish",
+          "Too short of breath to talk or lie down",
+        ],
+      },
+      {
+        label: "See a doctor now (even at night or on holidays)",
+        tone: "now",
+        items: [
+          "A baby under 3 months old with a fever of 38°C or higher",
+          "Fast breathing, breathing with the shoulders, or the chest or throat sinking in with each breath",
+          "Limp and slow to respond, or saying things that don't make sense",
+          "A first-ever seizure (even if it has stopped)",
+          "Hardly able to drink and not urinating",
+          "Vomiting green fluid, or blood in the stool",
+          "Crying or in severe pain on and off, or stool that looks like strawberry jam (possible intussusception)",
+          "An older adult who is unusually drowsy or confused",
+        ],
+      },
+      {
+        label: "See a doctor soon (next day, during clinic hours)",
+        tone: "soon",
+        items: [
+          "A fever that comes back after it had gone down",
+          "A cough lasting two weeks or more",
+          "Poor appetite and drinking less (including older adults who have lost their appetite)",
+        ],
+      },
     ],
-    soonLead: "In the following cases, don't wait too long — see a doctor promptly.",
-    emergency: "If a seizure lasts more than five minutes, the person doesn't respond when spoken to, or their lips turn purple, call 119 right away.",
-    phone: "At night or on holidays, you can also call the children's medical phone line (#8000) if you're unsure about a child.",
+    night:
+      "If you're unsure where to go at night, the Miyazaki City Night Emergency Center sees adults and children (daily 7 PM–7 AM; internal medicine & surgery 0985-77-9915 / pediatrics 0985-29-0119; please call first).",
+    child: "For children, you can also call #8000 (the children's emergency phone consultation; for children only).",
     clinic: "Our clinic is scheduled to open on October 1, 2027, and is not seeing patients yet. If you're worried about symptoms, please talk with your family doctor.",
   },
-} as const;
+};
 
 // ───────── よくある質問（数字の入る答えは週のデータから作る） ─────────
 
@@ -444,57 +589,58 @@ function perSiteFaq(w: KansenWeek, lang: Lang): KansenFaq {
   return lang === "en"
     ? {
         q: 'What does "per reporting site" mean?',
-        a: `It is the number of patients reported in one week by the clinics the prefecture has designated (sentinel sites), averaged per site. It is not the total number of people who are ill, but it shows whether an illness is rising or falling. ${sentinelSentence(w, lang)}`,
+        a: `It is the number of people newly diagnosed that week and reported by the clinics the prefecture has designated (sentinel sites), averaged per site. It is not the total number of people who are ill, but it shows whether an illness is rising or falling. ${sentinelSentence(w, lang)}`,
       }
     : {
         q: "「1か所あたりの届け出の平均」とは何ですか？",
-        a: `宮崎県が決めた医療機関（定点）から1週間に届け出があった患者さんの数を、1か所あたりの平均にした数字です。かかった人全員の数ではありませんが、増えているか減っているかの目安になります。${sentinelSentence(w, lang)}`,
+        a: `宮崎県が決めた医療機関（定点）から、その週に新しく診断されて届け出があった患者さんの数を、1か所あたりの平均にした数字です。かかった人全員の数ではありませんが、増えているか減っているかの目安になります。${sentinelSentence(w, lang)}`,
       };
 }
+
+/** 目安の出どころ（clinical-advisor C5：国の基準値と、県の週報の載せ方を分けて書く） */
+export const LEVEL_ORIGIN = {
+  ja: "注意報・警報の目安は、国の感染症発生動向調査で使われてきた基準値です（宮崎県の週報も、令和6年度まで運用した参考値として一部を載せています）。",
+  en: "The advisory and warning levels are the reference values long used in Japan's national infectious disease surveillance (the Miyazaki Prefecture weekly report also lists some of them as reference values used up to fiscal 2024).",
+} as const;
 
 function levelFaq(lang: Lang): KansenFaq {
   return lang === "en"
     ? {
         q: "What are the advisory and warning levels?",
-        a: "When the number per reporting site passes a set level, it suggests a large outbreak is happening or may be coming. The Miyazaki Prefecture weekly report lists these as reference values (the standards used up to fiscal 2024): flu advisory 10 and warning 30, gastroenteritis warning 20, strep throat warning 8, and pool fever warning 3. The marks on this page compare the figures with those values; they do not mean the prefecture has issued a warning.",
+        a: `When the number per reporting site passes a set level, it suggests a large outbreak is happening or may be coming. ${LEVEL_ORIGIN.en} Flu: advisory 10, warning 30; gastroenteritis: warning 20; strep throat: warning 8; pool fever: warning 3. Once the warning level is passed, this page treats the warning as continuing until the figure falls below the level for ending it (flu 10, gastroenteritis 12, strep throat 4, pool fever 1). The marks on this page compare the figures with those values; they do not mean the prefecture has issued a warning.`,
       }
     : {
         q: "警報・注意報の目安とは何ですか？",
-        a: "1か所あたりの数が決められた目安を超えると、大きな流行が起きている、またはこれから起きるおそれがあるという目安です。宮崎県の週報では、インフルエンザは注意報10人・警報30人、感染性胃腸炎は警報20人、溶連菌は警報8人、プール熱は警報3人を、参考の値（令和6年度まで運用していた基準値）として載せています。このページの印は、その値と比べたもので、県が警報や注意報を出したという意味ではありません。",
+        a: `1か所あたりの数が決められた目安を超えると、大きな流行が起きている、またはこれから起きるおそれがあるという目安です。${LEVEL_ORIGIN.ja}インフルエンザは注意報10人・警報30人、感染性胃腸炎は警報20人、溶連菌は警報8人、プール熱は警報3人です。警報の目安を一度超えたあとは、終わりの目安（インフルエンザ10人、感染性胃腸炎12人、溶連菌4人、プール熱1人）を下回るまで、警報が続いているものとして印を付けています。このページの印は、その値と比べたもので、県が警報や注意報を出したという意味ではありません。`,
       };
 }
 
 function schoolFaq(lang: Lang, key?: KansenDiseaseKey): KansenFaq {
-  const flu = "インフルエンザは「発症した後5日を経過し、かつ、解熱した後2日（幼児は3日）を経過するまで」";
-  const covid = "新型コロナは「発症した後5日を経過し、かつ、症状が軽快した後1日を経過するまで」";
-  const third = "感染性胃腸炎や溶連菌は、法令で日数が決まっておらず、「医師が感染のおそれがないと認めるまで」が目安";
   if (lang === "en") {
-    const parts =
-      key === "gastroenteritis"
-        ? "For infectious gastroenteritis, the law sets no fixed number of days; children may return once a doctor judges there is no longer a risk of spreading it."
-        : key === "covid-19"
-          ? "For COVID-19, the guideline is until 5 days have passed since symptoms began and 1 day has passed since symptoms improved."
-          : key === "influenza"
-            ? "For flu, the guideline is until 5 days have passed since symptoms began and 2 days (3 days for preschool children) have passed since the fever went down."
-            : "For flu, until 5 days after symptoms began and 2 days (3 for preschoolers) after the fever went down; for COVID-19, until 5 days after symptoms began and 1 day after they improved. Gastroenteritis and strep throat have no fixed number of days; children return once a doctor judges there is no risk of spreading.";
+    const flu = "flu: until 5 days have passed since symptoms began and 2 days (3 days for preschool children) since the fever went down";
+    const covid = "COVID-19: until 5 days have passed since symptoms began and 1 day since symptoms improved";
+    const pcf = "pool fever: until 2 days have passed after the main symptoms are gone";
+    const third =
+      "Infectious gastroenteritis and strep throat have no fixed number of days; children return once a doctor judges there is no longer a risk of spreading it. For strep throat, returning is generally considered fine once 24 hours have passed after starting antibiotics and the child feels well overall (guidance from the Japan Society of School Health).";
+    const days =
+      key === "influenza" ? `For ${flu}.` : key === "covid-19" ? `For ${covid}.` : key === "gastroenteritis" ? "" : `For ${flu}; for ${covid}; for ${pcf}.`;
     return {
       q: "How many days should a child stay home from school or nursery?",
-      a: `Under the School Health and Safety Act Enforcement Regulations: ${parts} The final decision follows your school or nursery's rules.`,
+      a: `Schools follow the School Health and Safety Act Enforcement Regulations, and nurseries follow the government's infection control guidelines for nursery schools. ${days ? `${days} The day symptoms began counts as day 0. ` : ""}${key === "gastroenteritis" ? "Infectious gastroenteritis has no fixed number of days; children return once a doctor judges there is no longer a risk of spreading it." : key ? "" : third} The final decision follows your school or nursery's rules.`,
       href: "/school-attendance",
       linkLabel: "School infectious diseases and days off",
     };
   }
-  const parts =
-    key === "gastroenteritis"
-      ? `${third}です。`
-      : key === "covid-19"
-        ? `${covid}が、出席停止の目安です。`
-        : key === "influenza"
-          ? `${flu}が、出席停止の目安です。`
-          : `${flu}、${covid}が、出席停止の目安です。${third}です。`;
+  const flu = "インフルエンザは「発症した後5日を経過し、かつ、解熱した後2日（幼児は3日）を経過するまで」";
+  const covid = "新型コロナは「発症した後5日を経過し、かつ、症状が軽快した後1日を経過するまで」";
+  const pcf = "プール熱は「主な症状が消えた後2日を経過するまで」";
+  const third =
+    "感染性胃腸炎や溶連菌は、日数が決まっておらず、「医師が感染のおそれがないと認めるまで」が目安です。溶連菌は、抗菌薬を飲み始めて24時間たち、全身の具合がよければ登校の目安とされています（学校保健会の指針）。";
+  const days =
+    key === "influenza" ? `${flu}が` : key === "covid-19" ? `${covid}が` : key === "gastroenteritis" ? "" : `${flu}、${covid}、${pcf}が`;
   return {
     q: "学校や保育園は何日休みますか？",
-    a: `学校保健安全法施行規則では、${parts}最終的には、学校・園の決まりに従ってください。`,
+    a: `学校は学校保健安全法施行規則、保育園は「保育所における感染症対策ガイドライン」によります。${days ? `${days}出席停止の目安で、発症した日を0日目と数えます。` : ""}${key === "gastroenteritis" ? "感染性胃腸炎は日数が決まっておらず、「医師が感染のおそれがないと認めるまで」が目安です。" : key ? "" : third}最終的には、学校・園の決まりに従ってください。`,
     href: "/school-attendance",
     linkLabel: "学校感染症と出席停止期間の基準",
   };
@@ -504,11 +650,11 @@ function clinicFaq(lang: Lang): KansenFaq {
   return lang === "en"
     ? {
         q: "Can I be seen at Kibana Nomura Clinic now?",
-        a: "Our clinic is scheduled to open on October 1, 2027, and is not seeing patients yet. If you have symptoms, please talk with your family doctor. At night or on holidays, the children's medical phone line (#8000) is also available.",
+        a: `Our clinic is scheduled to open on October 1, 2027, and is not seeing patients yet. If you have symptoms, please talk with your family doctor. ${VISIT_GUIDE.en.night} ${VISIT_GUIDE.en.child}`,
       }
     : {
         q: "木花のむら診療所で、今みてもらえますか？",
-        a: "当診療所は2027年10月1日 開所予定で、今は診療を行っていません。気になる症状があるときは、かかりつけ医などにご相談ください。夜間や休日のお子さんのことは、こども医療でんわ相談（＃8000）もあります。",
+        a: `当診療所は2027年10月1日 開所予定で、今は診療を行っていません。気になる症状があるときは、かかりつけ医などにご相談ください。${VISIT_GUIDE.ja.night}${VISIT_GUIDE.ja.child}`,
       };
 }
 
@@ -523,7 +669,24 @@ function statusFaq(info: KansenDiseaseInfo, w: KansenWeek, lang: Lang, alias?: s
         : "";
   return {
     q: lang === "en" ? `Is ${alias ?? info.en.short} spreading in Miyazaki City right now?` : `今、宮崎市で${alias ?? info.ja.short}は流行っていますか？`,
-    a: `${l1}${lang === "en" ? " " : ""}${l2}${area}${lang === "en" ? " (" : "（"}${issueLabel(w, lang)}${lang === "en" ? ")" : "）"}`,
+    a:
+      lang === "en"
+        ? `${l1} ${l2}${area} ${LEAD_NOTE.en} (${issueLabel(w, lang)})`
+        : `${l1}${l2}${area}${LEAD_NOTE.ja}（${issueLabel(w, lang)}）`,
+  };
+}
+
+function visitFaq(lang: Lang): KansenFaq {
+  const g = VISIT_GUIDE[lang];
+  if (lang === "en") {
+    return {
+      q: "When should I see a doctor?",
+      a: `${g.tiers.map((t) => `${t.label}: ${t.items.join("; ")}.`).join(" ")} ${g.night} ${g.child}`,
+    };
+  }
+  return {
+    q: "どんなときに受診したらいいですか？",
+    a: `${g.tiers.map((t) => `【${t.label}】${t.items.join("／")}。`).join("")}${g.night}${g.child}`,
   };
 }
 
@@ -540,17 +703,7 @@ export function hubFaqs(w: KansenWeek, lang: Lang): KansenFaq[] {
           q: "数字はいつ更新されますか？",
           a: "宮崎県の感染症週報は、ふだん毎週木曜ごろに、前の週（月曜〜日曜）の数字が出ます。このページは、その数字をもとに毎週金曜ごろ書き直しています（年末年始などは変わることがあります）。公式の数字は、宮崎県のページでもご確認いただけます。",
         };
-  const visit: KansenFaq =
-    lang === "en"
-      ? {
-          q: "When should I see a doctor?",
-          a: `${VISIT_GUIDE.en.soonLead} ${VISIT_GUIDE.en.soon.join("; ")}. ${VISIT_GUIDE.en.emergency} ${VISIT_GUIDE.en.phone}`,
-        }
-      : {
-          q: "どんなときに受診したらいいですか？",
-          a: `${VISIT_GUIDE.ja.soon.map((x) => `「${x}」`).join("")}といったときは、早めに受診してください。${VISIT_GUIDE.ja.emergency}${VISIT_GUIDE.ja.phone}`,
-        };
-  return [statusFaq(flu, w, lang), perSiteFaq(w, lang), levelFaq(lang), schoolFaq(lang), visit, update, clinicFaq(lang)];
+  return [statusFaq(flu, w, lang), perSiteFaq(w, lang), levelFaq(lang), schoolFaq(lang), visitFaq(lang), update, clinicFaq(lang)];
 }
 
 /** /kansen/〇〇 のよくある質問 */
@@ -563,11 +716,11 @@ export function diseaseFaqs(page: KansenPage, w: KansenWeek, lang: Lang): Kansen
       lang === "en"
         ? {
             q: "Where do the COVID-19 figures come from?",
-            a: `Since COVID-19 moved to Category 5 in May 2023, it is counted by the same designated clinics as flu, not by counting every case. ${w.sentinels?.ari ? `In the prefecture, ${w.sentinels.ari} clinics report.` : ""} Because flu and COVID-19 are reported by the same type of site, their trends can be viewed side by side.`,
+            a: `Since COVID-19 moved to Category 5 in May 2023, it is counted by the same designated clinics as flu, not by counting every case. ${w.sentinels?.ari ? `In the prefecture, ${w.sentinels.ari} clinics report.` : ""} Because flu and COVID-19 are reported by the same type of site, you can look at the direction of their rises and falls side by side, but the sizes of the numbers can't be compared directly.`,
           }
         : {
             q: "新型コロナの数字は、どこから届け出があったものですか？",
-            a: `新型コロナは、2023年5月に5類感染症になってから、かかった人全員ではなく、インフルエンザと同じ決められた医療機関（定点）からの届け出で数えています。${w.sentinels?.ari ? `宮崎県では${w.sentinels.ari}か所です。` : ""}インフルエンザと同じ種類の定点なので、増え方・減り方を並べて見ることができます。`,
+            a: `新型コロナは、2023年5月に5類感染症になってから、かかった人全員ではなく、インフルエンザと同じ決められた医療機関（定点）からの届け出で数えています。${w.sentinels?.ari ? `宮崎県では${w.sentinels.ari}か所です。` : ""}インフルエンザと同じ種類の定点なので、増え方・減り方の向きは並べて見られますが、数の大きさはそのまま比べられません。`,
           },
     );
   } else if (page.disease === "gastroenteritis") {
@@ -576,11 +729,11 @@ export function diseaseFaqs(page: KansenPage, w: KansenWeek, lang: Lang): Kansen
       lang === "en"
         ? {
             q: "Do these figures show how many norovirus cases there are?",
-            a: "No. These are figures for infectious gastroenteritis as a whole, reported by pediatric clinics, and they do not show the number for each cause, such as norovirus or rotavirus. In winter, viruses such as norovirus are a common cause.",
+            a: "No. These are figures for infectious gastroenteritis as a whole, and they do not show the number for each cause, such as norovirus or rotavirus. They are reported only by pediatric clinics, so the situation among adults or in care homes for older people does not show up in them. In winter, viruses such as norovirus are a common cause.",
           }
         : {
             q: "ノロウイルスにかかった人の数は分かりますか？",
-            a: "この数字は、小児科の定点から届け出があった感染性胃腸炎（おなかの風邪）全体の数で、ノロウイルスやロタウイルスなど、原因ごとの数は分かりません。冬は、ノロウイルスなどのウイルスが原因のことが多いとされています。",
+            a: "この数字は感染性胃腸炎（おなかの風邪）全体の数で、ノロウイルスやロタウイルスなど、原因ごとの数は分かりません。また、小児科の定点からの届け出だけなので、大人や高齢者施設の状況は表れません。冬は、ノロウイルスなどのウイルスが原因のことが多いとされています。",
           },
     );
   } else {
@@ -590,8 +743,14 @@ export function diseaseFaqs(page: KansenPage, w: KansenWeek, lang: Lang): Kansen
       const list = AREAS.map((a) => (lang === "en" ? `${a.en} ${fmt(areas[a.key] ?? 0)}` : `${a.ja} ${fmt(areas[a.key] ?? 0)}人`)).join(lang === "en" ? ", " : "、");
       out.push(
         lang === "en"
-          ? { q: "What are the figures for each area of the prefecture?", a: `Per reporting site, by public health center area: ${list}. (${issueLabel(w, lang)})` }
-          : { q: "宮崎県内の地域ごとの数は？", a: `保健所ごとの1か所あたりの数は、${list}です（${issueLabel(w, lang)}）。` },
+          ? {
+              q: "What are the figures for each area of the prefecture?",
+              a: `Per reporting site, by public health center area: ${list}. In areas with only one reporting site, the figure is a single clinic's count and can swing widely. (${issueLabel(w, lang)})`,
+            }
+          : {
+              q: "宮崎県内の地域ごとの数は？",
+              a: `保健所ごとの1か所あたりの数は、${list}です。定点が1か所の地域は、1つの医療機関の数なので大きく振れます（${issueLabel(w, lang)}）。`,
+            },
       );
     }
   }
@@ -601,7 +760,7 @@ export function diseaseFaqs(page: KansenPage, w: KansenWeek, lang: Lang): Kansen
   return out;
 }
 
-/** 病気の短い名前（キバナビ・トップの入口用） */
+/** トップの帯・キバナビ用の1行 */
 export function topLine(w: KansenWeek, lang: Lang): string {
   const top = orderedDiseases(w)[0];
   return top ? leadLines(top, w, lang, false)[0] : "";

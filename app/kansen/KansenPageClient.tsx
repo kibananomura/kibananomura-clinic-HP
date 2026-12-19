@@ -7,6 +7,8 @@ import LineLink from "../components/LineLink";
 import ShareButtons from "../components/ShareButtons";
 import { useSite } from "../lib/site";
 import {
+  KANSEN_DISCLAIMER,
+  LEAD_NOTE,
   dateLabel,
   hubFaqs,
   issueLabel,
@@ -103,6 +105,8 @@ export default function KansenPageClient({
             <h1 className="mt-4 text-2xl font-bold leading-relaxed text-ink [text-wrap:balance] sm:text-3xl">{ui.h1}</h1>
             <p className="mt-4 text-[17px] font-bold leading-relaxed text-ink">{l1}</p>
             <p className="mt-1 text-[15px] leading-relaxed text-ink/80">{l2}</p>
+            <p className="mt-1 text-[15px] leading-relaxed text-ink/80">{LEAD_NOTE[lang]}</p>
+            <p className="mt-3 text-xs leading-relaxed text-ink/60">{KANSEN_DISCLAIMER[lang]}</p>
           </div>
 
           {text.summary && (

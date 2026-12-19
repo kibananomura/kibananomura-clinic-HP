@@ -2377,10 +2377,10 @@ export const KANSEN_WEEKS: KansenWeek[] = [
     },
     "text": {
       "ja": {
-        "summary": "インフルエンザが県全体で1か所あたり10.67人となり、今シーズン初めて注意報の目安（10人）を超えました。宮崎市は9.56人で、2週間で2倍以上になりました。宮崎市では水痘（みずぼうそう）が1.40人と増え、溶連菌も県内でいちばん多くなりました。"
+        "summary": "インフルエンザが県全体で1か所あたり10.67人となり、今シーズン初めて注意報の参考値（10人）を超えました。宮崎市は9.56人で、2週間で2倍以上になりました。宮崎市では水痘（みずぼうそう）が1.40人と増え、溶連菌も県内でいちばん多くなりました。"
       },
       "en": {
-        "summary": "Flu reached 10.67 per site prefecture-wide, passing the advisory level (10) for the first time this season. Miyazaki City was at 9.56, more than double in two weeks. In Miyazaki City, chickenpox rose to 1.40, and strep throat was the highest in the prefecture."
+        "summary": "Flu reached 10.67 per site prefecture-wide, passing the advisory reference value (10) for the first time this season. Miyazaki City was at 9.56, more than double in two weeks. In Miyazaki City, chickenpox rose to 1.40, and strep throat was the highest in the prefecture."
       }
     }
   },
@@ -2623,10 +2623,10 @@ export const KANSEN_WEEKS: KansenWeek[] = [
     },
     "text": {
       "ja": {
-        "summary": "宮崎市のインフルエンザは13.44人と1週間で約1.4倍になり、注意報の目安（10人）を超えました。延岡（37.50人）と日南（31.50人）は警報の目安（30人）を超えています。宮崎市ではプール熱（咽頭結膜熱）が県内でいちばん多くなりました。"
+        "summary": "宮崎市のインフルエンザは13.44人と1週間で約1.4倍になり、注意報の参考値（10人）を超えました。延岡（37.50人）と日南（31.50人）は警報の参考値（30人）を超えています。宮崎市ではプール熱（咽頭結膜熱）が県内でいちばん多くなりました。"
       },
       "en": {
-        "summary": "Flu in Miyazaki City rose about 1.4 times in a week to 13.44, passing the advisory level (10). Nobeoka (37.50) and Nichinan (31.50) went above the warning level (30). Pool fever (pharyngoconjunctival fever) in Miyazaki City was the highest in the prefecture."
+        "summary": "Flu in Miyazaki City rose about 1.4 times in a week to 13.44, passing the advisory reference value (10). Nobeoka (37.50) and Nichinan (31.50) went above the warning reference value (30). Pool fever (pharyngoconjunctival fever) in Miyazaki City was the highest in the prefecture."
       }
     }
   },
@@ -2869,10 +2869,10 @@ export const KANSEN_WEEKS: KansenWeek[] = [
     },
     "text": {
       "ja": {
-        "summary": "宮崎市のインフルエンザは30.89人と1週間で約2.3倍になり、警報の目安（30人）を超えました。県内9つの保健所すべてで注意報の目安（10人）以上です。プール熱も宮崎市で3.60人と警報の目安（3人）を超え、溶連菌も前の週の倍ほどに増えました。"
+        "summary": "宮崎市のインフルエンザは30.89人と1週間で約2.3倍になり、警報の参考値（30人）を超えました。県内9つの保健所すべてで注意報の参考値（10人）以上です。プール熱も宮崎市で3.60人と警報の参考値（3人）を超え、溶連菌も前の週の倍ほどに増えました。"
       },
       "en": {
-        "summary": "Flu in Miyazaki City rose about 2.3 times in a week to 30.89, passing the warning level (30). All nine public health center areas in the prefecture were at or above the advisory level (10). Pool fever in Miyazaki City also passed its warning level at 3.60, and strep throat roughly doubled."
+        "summary": "Flu in Miyazaki City rose about 2.3 times in a week to 30.89, passing the warning reference value (30). All nine public health center areas in the prefecture were at or above the advisory reference value (10). Pool fever in Miyazaki City also passed its warning reference value (3) at 3.60, and strep throat roughly doubled."
       }
     }
   },
@@ -3124,19 +3124,19 @@ export const KANSEN_WEEKS: KansenWeek[] = [
     },
     "text": {
       "ja": {
-        "summary": "宮崎市のインフルエンザは1か所あたり31.22人で、警報の目安（30人）を超えたまま、前の週とほぼ同じでした。県全体では例年の同じ時期の約3.9倍で、15歳未満のお子さんが約6割です。吐いたり下したりする感染性胃腸炎は、県全体で前の週の約1.2倍に増え始めました。",
-        "signs": "- **赤ちゃん・小さなお子さん**：RSウイルスは1歳が約半数、感染性胃腸炎は1〜4歳が約4割です。息が速い・ゼーゼーする、水分がとれない、おしっこが半日以上出ないときは、早めに受診してください\n- **小学生・中学生**：インフルエンザは15歳未満が約6割です。熱が出たあと、意味の通らないことを言う、呼びかけへの反応がにぶいときは、急いで受診してください\n- **働く世代**：熱が下がったあとも、せきが2週間以上続くときは相談を。県内では今年、百日せきの届け出が61人になりました\n- **ご高齢の方**：熱があまり上がらなくても、食欲がない、ぼんやりしている、息が苦しいときは、早めにご相談ください",
+        "summary": "宮崎市のインフルエンザは1か所あたり31.22人で、県の週報に載っている警報の参考値（30人）を超えたまま、前の週とほぼ同じでした。県全体では例年の同じ時期の約3.9倍で、15歳未満のお子さんが約6割です（届け出る医療機関に小児科が多いため、子どもの割合は高く出やすくなります）。吐いたり下したりする感染性胃腸炎は、県全体で前の週の約1.2倍に増え始めました。",
+        "signs": "- **赤ちゃん・小さなお子さん**：RSウイルスは1歳が約半数、感染性胃腸炎は1〜4歳が約4割です。息が速い、胸がペコペコへこむ、ミルクが普段の半分も飲めない、生後3か月未満で熱がある、のどれかがあれば急いで受診してください。ゼーゼーする、鼻水で眠りにくいときは早めに受診を。6〜8時間以上おむつがぬれないときも受診してください\n- **小学生・中学生**：インフルエンザは15歳未満が約6割です。熱が出たあと、意味の通らないことを言う、呼びかけへの反応がにぶいときは、急いで受診してください。熱が出てから少なくとも2日間は、薬を飲んだかどうかに関係なく、お子さんを一人にしないでください\n- **働く世代**：熱が下がったあとも、せきが2週間以上続くときは相談を。県内では今年、百日せきの届け出が61人になりました。家に赤ちゃんがいる方は、早めに受診してください\n- **ご高齢の方**：熱があまり上がらなくても、ぼんやりしている、息が苦しいときは、急いで受診してください。食欲がないだけのときも、早めにご相談ください",
         "influenza": "地域別では、延岡（39.50人）と中央（38.50人）が多く、前の週に多かった日向は23.50人に下がりました。全国の最新の数字（12月6日までの週）でも、前の週の約1.4倍に増えていて、まだ広がっている地域があります。「横ばい」は「減った」という意味ではありません。年末年始は人の行き来が増えるので、気をゆるめないことが大切です。",
-        "covid-19": "新型コロナは県全体で7人（1か所あたり0.26人）と、前の週の17人から減りました。宮崎市は5人（0.56人）です。県の検査（11月30日〜12月6日に届いた15検体）では、インフルエンザ（A型）が7件見つかり、新型コロナウイルスは見つかっていません。",
-        "gastroenteritis": "県全体は118人（1か所あたり8.43人）で、前の週の約1.2倍です。例年の同じ時期（14.6人）よりは少ない水準ですが、1〜4歳のお子さんが約4割を占めています。地域別では日向（27.00人）と小林（20.00人）が警報の目安（20人）に達し、宮崎市は4.60人です。冬の胃腸炎はノロウイルスなどが原因のことが多いのですが、この数字からは原因のウイルスごとの数は分かりません。",
+        "covid-19": "新型コロナは県全体で7人（1か所あたり0.26人）と、前の週の17人から減りました。宮崎市は5人（0.56人）です。インフルエンザとは届け出の方法が同じでも、検査の受け方などがちがうため、増え方・減り方の向きは並べて見られますが、数の大きさはそのまま比べられません。県の検査（11月30日〜12月6日に届いた15検体）では、インフルエンザ（A型）が7件見つかり、新型コロナウイルスは見つかっていません。ただし15検体と少ないため、いないという意味ではありません。",
+        "gastroenteritis": "県全体は118人（1か所あたり8.43人）で、前の週の約1.2倍です。例年の同じ時期（14.6人）よりは少ない水準ですが、1〜4歳のお子さんが約4割を占めています。地域別では日向（27.00人）と小林（20.00人）が県の週報に載っている警報の参考値（20人）に達し、宮崎市は4.60人です。冬の胃腸炎はノロウイルスなどが原因のことが多いのですが、この数字からは原因のウイルスごとの数は分かりません。また、小児科からの届け出だけなので、大人や高齢者施設での広がりは、この数字には表れません。",
         "mycoplasma": "県内7か所の基幹定点（比較的大きな病院）からの届け出で、この週は延岡から1人（10〜14歳）、1か所あたり0.14人でした。前の週は4人（0.57人）でした。"
       },
       "en": {
-        "summary": "Flu in Miyazaki City was 31.22 per reporting site, still above the warning level (30) and about the same as the week before. Prefecture-wide it is about 3.9 times the usual level for this time of year, and children under 15 make up about 60%. Infectious gastroenteritis, with vomiting and diarrhea, has started to rise, up about 1.2 times prefecture-wide.",
-        "signs": "- **Babies and young children**: one-year-olds make up about half of RSV cases, and children aged 1 to 4 about 40% of gastroenteritis cases. If breathing is fast or wheezy, fluids won't stay down, or there has been no urine for half a day or more, see a doctor promptly\n- **School-age children**: children under 15 make up about 60% of flu cases. If, after a fever, a child says things that don't make sense or is slow to respond, seek care right away\n- **Working-age adults**: if a cough lasts two weeks or more after the fever has gone, ask a doctor. Whooping cough reports in the prefecture have reached 61 this year\n- **Older adults**: even without a high fever, poor appetite, unusual drowsiness or difficulty breathing are reasons to ask a doctor early",
+        "summary": "Flu in Miyazaki City was 31.22 per reporting site, still above the warning reference value (30) listed in the prefecture's weekly report and about the same as the week before. Prefecture-wide it is about 3.9 times the usual level for this time of year, and children under 15 make up about 60% (many reporting sites are pediatric clinics, so the share of children tends to come out high). Infectious gastroenteritis, with vomiting and diarrhea, has started to rise, up about 1.2 times prefecture-wide.",
+        "signs": "- **Babies and young children**: one-year-olds make up about half of RSV cases, and children aged 1 to 4 about 40% of gastroenteritis cases. Seek care right away for fast breathing, the chest sinking in with each breath, drinking less than half the usual amount of milk, or any fever in a baby under 3 months old. See a doctor soon for wheezing or a runny nose that makes it hard to sleep. Also see a doctor if a diaper has stayed dry for 6 to 8 hours or more\n- **School-age children**: children under 15 make up about 60% of flu cases. If, after a fever, a child says things that don't make sense or is slow to respond, seek care right away. For at least two days after a fever starts, do not leave a child alone, whether or not they have taken medicine\n- **Working-age adults**: if a cough lasts two weeks or more after the fever has gone, ask a doctor. Whooping cough reports in the prefecture have reached 61 this year. If there is a baby at home, see a doctor early\n- **Older adults**: even without a high fever, unusual drowsiness or confusion, or difficulty breathing, are reasons to seek care right away. Poor appetite alone is a reason to ask a doctor soon",
         "influenza": "By area, Nobeoka (39.50) and Chuo (38.50) are the highest, while Hyuga, which was high the week before, fell to 23.50. The latest nationwide figures (week ending December 6) also rose about 1.4 times, and flu is still spreading in some areas. \"Holding steady\" does not mean \"going down.\" With more travel over the year-end holidays, this is not the time to let your guard down.",
-        "covid-19": "COVID-19 fell to 7 cases prefecture-wide (0.26 per site), down from 17 the week before. Miyazaki City had 5 (0.56). In the prefecture's lab testing (15 samples received November 30 to December 6), influenza A was found in 7 samples and the COVID-19 virus was not found.",
-        "gastroenteritis": "Prefecture-wide there were 118 cases (8.43 per site), about 1.2 times the week before. That is still below the usual level for this time of year (14.6), but children aged 1 to 4 make up about 40%. By area, Hyuga (27.00) and Kobayashi (20.00) have reached the warning level (20); Miyazaki City is at 4.60. Winter gastroenteritis is often caused by viruses such as norovirus, but these figures do not show the number for each virus.",
+        "covid-19": "COVID-19 fell to 7 cases prefecture-wide (0.26 per site), down from 17 the week before. Miyazaki City had 5 (0.56). Even though it is reported the same way as flu, testing habits differ, so you can compare the direction of change but not the size of the numbers. In the prefecture's lab testing (15 samples received November 30 to December 6), influenza A was found in 7 samples and the COVID-19 virus was not found. With only 15 samples, this does not mean the virus is absent.",
+        "gastroenteritis": "Prefecture-wide there were 118 cases (8.43 per site), about 1.2 times the week before. That is still below the usual level for this time of year (14.6), but children aged 1 to 4 make up about 40%. By area, Hyuga (27.00) and Kobayashi (20.00) have reached the warning reference value (20) listed in the prefecture's weekly report; Miyazaki City is at 4.60. Winter gastroenteritis is often caused by viruses such as norovirus, but these figures do not show the number for each virus. They come from pediatric clinics only, so spread among adults or in care facilities is not reflected.",
         "mycoplasma": "Reported by 7 larger \"core\" hospitals in the prefecture. This week there was 1 case, from Nobeoka (aged 10 to 14), or 0.14 per site, down from 4 cases (0.57) the week before."
       }
     }

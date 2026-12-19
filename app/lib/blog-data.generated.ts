@@ -12555,7 +12555,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "特に今シーズンの宮崎県では、インフルエンザが例年の同じ時期の約15倍という、かなり早いペースで広がっています（今週の数字は「[宮崎市のインフルエンザ流行状況](/kansen/influenza)」で毎週お知らせしています）。**今年は「遅らせる」より「早めに打つ」ほうが安心**です。"
+          "text": "特に今シーズンの宮崎県では、11月初めの時点で、インフルエンザが例年の同じ時期の約15倍という、かなり早いペースで広がっていました（今週の数字は「[宮崎市のインフルエンザ流行状況](/kansen/influenza)」で毎週お知らせしています）。**今年は「遅らせる」より「早めに打つ」ほうが安心**です。"
         },
         {
           "kind": "text",
@@ -12664,7 +12664,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "This season in Miyazaki in particular, flu is spreading quite early — about 15 times the usual level for this time of year (this week's figures are updated every week on “[Flu in Miyazaki City](/kansen/influenza)”). **This year, getting it early is safer than putting it off.**"
+          "text": "This season in Miyazaki in particular, flu was spreading quite early — as of early November, about 15 times the usual level for this time of year (this week's figures are updated every week on “[Flu in Miyazaki City](/kansen/influenza)”). **This year, getting it early is safer than putting it off.**"
         },
         {
           "kind": "text",

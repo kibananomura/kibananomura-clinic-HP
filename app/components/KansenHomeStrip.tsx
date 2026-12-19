@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useSite } from "../lib/site";
-import { dateLabel, latestWeek, topLine, updatedOf } from "../lib/kansen";
+import { dateLabel, latestWeek, periodLabel, topLine, updatedOf } from "../lib/kansen";
 
 /**
  * トップの「今週の宮崎市の感染症」への入口（/kansen）。毎週の数字から1行だけ出す。
@@ -26,8 +26,10 @@ export default function KansenHomeStrip() {
           <span className="min-w-0 flex-1">
             <span className="block text-sm font-bold text-ink sm:text-base">
               {lang === "en" ? "Infections in Miyazaki City this week" : "今週の宮崎市の感染症"}
-              <span className="ml-2 inline-block whitespace-nowrap text-xs font-normal text-ink/55">
-                {lang === "en" ? `(updated ${dateLabel(updatedOf(w), lang, false)})` : `（${dateLabel(updatedOf(w), lang, false)}更新）`}
+              <span className="block text-xs font-normal text-ink/55 sm:ml-2 sm:inline">
+                {lang === "en"
+                  ? `(figures for ${periodLabel(w, lang)}; updated ${dateLabel(updatedOf(w), lang, false)})`
+                  : `（${periodLabel(w, lang)}の数字・${dateLabel(updatedOf(w), lang, false)}更新）`}
               </span>
             </span>
             <span className="mt-0.5 block text-xs leading-relaxed text-ink/70 sm:text-sm">{line}</span>

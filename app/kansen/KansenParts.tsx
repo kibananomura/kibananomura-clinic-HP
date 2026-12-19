@@ -4,13 +4,15 @@ import Link from "next/link";
 import BlogRichText from "../components/BlogRichText";
 import {
   AREAS,
+  KANSEN_DISCLAIMER,
   KANSEN_SOURCE_INDEX,
+  LEVEL_ORIGIN,
   VISIT_GUIDE,
   cityPrev,
   dateLabel,
   fmt,
   issueLabel,
-  levelOf,
+  levelAt,
   periodLabel,
   recentWeeks,
   trendOf,
@@ -22,6 +24,7 @@ import {
   type KansenWeek,
   type Lang,
   type Level,
+  type Scope,
   type Trend,
 } from "../lib/kansen";
 
@@ -42,17 +45,18 @@ const T = {
     perSiteUnit: "人",
     cases: (n: number) => `${n}人`,
     prevWeek: "前の週",
-    warning: "警報レベル",
-    advisory: "注意報レベル",
+    warning: "警報の目安以上",
+    advisory: "注意報の目安以上",
     up: "前の週より増えた",
     down: "前の週より減った",
     flat: "前の週とほぼ同じ",
+    few: "数が少ないため増減は判断できません",
     yAxis: "1か所あたりの届け出の平均（人）",
     tableToggle: "グラフの数字を表で見る",
     weekCol: "週",
     noData: "数字なし",
-    warnLine: (v: number) => `警報の目安（${v}人）`,
-    advLine: (v: number) => `注意報の目安（${v}人）`,
+    warnLine: (v: number) => `警報の参考値（${v}人）`,
+    advLine: (v: number) => `注意報の参考値（${v}人）`,
     offChart: (label: string) => `${label}は、グラフの上の外にあります。`,
   },
   en: {
@@ -64,17 +68,18 @@ const T = {
     perSiteUnit: "",
     cases: (n: number) => `${n} cases`,
     prevWeek: "prev. week",
-    warning: "Warning level",
-    advisory: "Advisory level",
+    warning: "At/above warning level",
+    advisory: "At/above advisory level",
     up: "up from the previous week",
     down: "down from the previous week",
     flat: "about the same as the previous week",
+    few: "too few cases to tell whether it is rising or falling",
     yAxis: "Average reports per site",
     tableToggle: "See the chart figures as a table",
     weekCol: "Week",
     noData: "no data",
-    warnLine: (v: number) => `Warning level (${v})`,
-    advLine: (v: number) => `Advisory level (${v})`,
+    warnLine: (v: number) => `Warning reference value (${v})`,
+    advLine: (v: number) => `Advisory reference value (${v})`,
     offChart: (label: string) => `${label} is above the top of the chart.`,
   },
 };
@@ -97,24 +102,29 @@ export function TrendMark({ trend, lang }: { trend: Trend | null; lang: Lang }) 
 export function LevelBadge({ level, lang }: { level: Level; lang: Lang }) {
   if (!level) return null;
   const t = T[lang];
-  return level === "warning" ? (
-    <span className="mt-1 inline-block whitespace-nowrap rounded-full bg-[#FBE3DC] px-2 py-0.5 text-[10px] font-bold leading-tight text-[#A33A22] sm:text-[11px]">
-      {t.warning}
-    </span>
-  ) : (
-    <span className="mt-1 inline-block whitespace-nowrap rounded-full bg-[#FFF1D6] px-2 py-0.5 text-[10px] font-bold leading-tight text-[#8A5A00] sm:text-[11px]">
-      {t.advisory}
+  const text = level === "warning" ? t.warning : t.advisory;
+  // 狭い画面では「警報の目安／以上」の2行に折れるようにする（表が横にはみ出さないように）
+  const [head, tail] = lang === "ja" ? [text.replace(/以上$/, ""), "以上"] : [text, ""];
+  const color = level === "warning" ? "bg-[#FBE3DC] text-[#A33A22]" : "bg-[#FFF1D6] text-[#8A5A00]";
+  return (
+    <span className={`mt-1 inline-block rounded-lg px-2 py-0.5 text-[10px] font-bold leading-tight sm:rounded-full sm:text-[11px] ${color}`}>
+      <span className="whitespace-nowrap">{head}</span>
+      {tail && <span className="whitespace-nowrap">{tail}</span>}
     </span>
   );
 }
 
 function NumCell({
   info,
+  week,
+  scope,
   cur,
   prev,
   lang,
 }: {
   info: KansenDiseaseInfo;
+  week: KansenWeek;
+  scope: Scope;
   cur?: KansenNum;
   prev?: KansenNum;
   lang: Lang;
@@ -134,7 +144,7 @@ function NumCell({
           </>
         )}
       </span>
-      <LevelBadge level={levelOf(info, cur.perSite)} lang={lang} />
+      <LevelBadge level={levelAt(info, week, scope)} lang={lang} />
     </td>
   );
 }
@@ -196,8 +206,8 @@ export function KansenTable({
                 <th scope="row" className="min-w-[6rem] max-w-[9rem] px-2.5 py-3 align-top text-sm font-normal leading-snug">
                   {nameCell}
                 </th>
-                <NumCell info={info} cur={d?.city} prev={cityPrev(week, info.key)} lang={lang} />
-                <NumCell info={info} cur={d?.pref} prev={d?.prefPrev} lang={lang} />
+                <NumCell info={info} week={week} scope="city" cur={d?.city} prev={cityPrev(week, info.key)} lang={lang} />
+                <NumCell info={info} week={week} scope="pref" cur={d?.pref} prev={d?.prefPrev} lang={lang} />
               </tr>
             );
           })}
@@ -216,9 +226,9 @@ export function TableNotes({ week, lang }: { week: KansenWeek; lang: Lang }) {
   if (lang === "en") {
     return (
       <ul className="mt-3 space-y-1.5 text-xs leading-relaxed text-ink/65">
-        <li>・The large number is the average number of reports per site in one week; below it are the number of cases and the previous week&apos;s figure. Arrows compare with the previous week (↑↓ for a change of 10% or more, → for less).</li>
-        <li>・Flu and COVID-19 are reported by {s.ari ? `${s.ari} ` : ""}designated clinics; the other illnesses by {s.pediatric ? `${s.pediatric} ` : ""}pediatric clinics. Because the type of site differs, don&apos;t compare figures across these two groups.</li>
-        <li>・The &quot;Warning level&quot; / &quot;Advisory level&quot; marks show figures at or above the reference values listed in the prefecture&apos;s weekly report. They do not mean the prefecture has issued a warning.</li>
+        <li>・The large number is the average number of reports per site in one week; below it are the number of cases and the previous week&apos;s figure. Arrows compare with the previous week (↑↓ for a change of 10% or more, → for less). When both weeks have fewer than 10 cases, or a change of 10% or more comes from a difference of fewer than 5 cases, the arrow is → because there are too few cases to tell.</li>
+        <li>・Flu and COVID-19 are reported by {s.ari ? `${s.ari} ` : ""}designated clinics; the other illnesses by {s.pediatric ? `${s.pediatric} ` : ""}pediatric clinics. Because the type of site differs, don&apos;t compare figures across these two groups. Many of the sites reporting children&apos;s illnesses are pediatric clinics, so the share of children tends to come out high.</li>
+        <li>・The &quot;At/above warning level&quot; / &quot;At/above advisory level&quot; marks compare the figures with reference values. {LEVEL_ORIGIN.en} Once the warning level is passed, the mark stays until the figure falls below the level for ending it (flu 10, gastroenteritis 12, strep throat 4, pool fever 1). The marks do not mean the prefecture has issued a warning.</li>
         {myco && (
           <li>
             ・Mycoplasma pneumonia (a different type of site, so not in the table):{" "}
@@ -233,9 +243,9 @@ export function TableNotes({ week, lang }: { week: KansenWeek; lang: Lang }) {
   }
   return (
     <ul className="mt-3 space-y-1.5 text-xs leading-relaxed text-ink/65">
-      <li>・大きな数字は「1週間の、1か所あたりの届け出の平均（人）」、その下は届け出の人数と前の週の数字です。矢印は前の週との比べです（1割以上の増減を↑↓、それより小さいものを→）。</li>
-      <li>・インフルエンザと新型コロナは県内{s.ari ? `${s.ari}か所の` : "の決められた"}医療機関、ほかの病気は小児科{s.pediatric ? `の${s.pediatric}か所` : ""}からの届け出です。届け出る医療機関の種類がちがうため、この2つのグループの数字どうしは比べないでください。</li>
-      <li>・「警報レベル」「注意報レベル」の印は、宮崎県の週報に載っている参考の値（警報・注意報の目安）以上のときに付けています。県が警報や注意報を出したという意味ではありません。</li>
+      <li>・大きな数字は「1週間の、1か所あたりの届け出の平均（人）」、その下は届け出の人数と前の週の数字です。矢印は前の週との比べです（1割以上の増減を↑↓、それより小さいものを→）。両方の週とも10人未満のときや、差が5人未満で1割以上動いて見えるときは、数が少ないため増減は判断できないとして→にしています。</li>
+      <li>・インフルエンザと新型コロナは県内{s.ari ? `${s.ari}か所の` : "の決められた"}医療機関、ほかの病気は小児科{s.pediatric ? `の${s.pediatric}か所` : ""}からの届け出です。届け出る医療機関の種類がちがうため、この2つのグループの数字どうしは比べないでください。子どもに多い病気は小児科からの届け出が多いため、子どもの割合が高く出やすくなります。</li>
+      <li>・「警報の目安以上」「注意報の目安以上」の印は、目安の値と比べて付けています。{LEVEL_ORIGIN.ja}警報の目安を一度超えたあとは、終わりの目安（インフルエンザ10人、感染性胃腸炎12人、溶連菌4人、プール熱1人）を下回るまで印を残します。県が警報や注意報を出したという意味ではありません。</li>
       {myco && (
         <li>
           ・マイコプラズマ肺炎（定点の種類がちがうため、表には入れていません）：
@@ -276,7 +286,7 @@ export function AreaTable({ week, info, lang }: { week: KansenWeek; info: Kansen
                 <td className="px-3 py-2">
                   <span className="font-bold tabular-nums">{fmt(v)}</span>
                   <span className="ml-2 align-middle">
-                    <LevelBadge level={levelOf(info, v)} lang={lang} />
+                    <LevelBadge level={levelAt(info, week, { area: a.key })} lang={lang} />
                   </span>
                 </td>
               </tr>
@@ -284,6 +294,11 @@ export function AreaTable({ week, info, lang }: { week: KansenWeek; info: Kansen
           })}
         </tbody>
       </table>
+      <p className="border-t border-primary/10 px-3 py-2 text-xs leading-relaxed text-ink/60">
+        {lang === "en"
+          ? "In areas with only one reporting site, the figure can swing widely because it reflects a single clinic."
+          : "定点が1か所の地域は、1つの医療機関の数で大きく振れます。"}
+      </p>
     </div>
   );
 }
@@ -439,16 +454,27 @@ export function KansenChart({ info, lang, weeks = 12 }: { info: KansenDiseaseInf
 
 export function VisitGuide({ lang }: { lang: Lang }) {
   const g = VISIT_GUIDE[lang];
+  const tone = {
+    emergency: "bg-[#FBE3DC]/70 text-[#7A2A17]",
+    now: "bg-[#FFF1D6]/80 text-[#6B4500]",
+    soon: "bg-primary/5 text-ink/85",
+  } as const;
   return (
     <>
-      <p className="text-[15px] leading-relaxed text-ink/80">{g.soonLead}</p>
-      <ul className="mt-2 list-disc space-y-1 pl-5 text-[15px] leading-relaxed text-ink/80">
-        {g.soon.map((s) => (
-          <li key={s}>{s}</li>
+      <div className="space-y-3">
+        {g.tiers.map((tier) => (
+          <div key={tier.label} className={`rounded-2xl p-4 ${tone[tier.tone]}`}>
+            <p className="text-[15px] font-bold leading-relaxed">{tier.label}</p>
+            <ul className="mt-1.5 list-disc space-y-1 pl-5 text-[15px] leading-relaxed">
+              {tier.items.map((it) => (
+                <li key={it}>{it}</li>
+              ))}
+            </ul>
+          </div>
         ))}
-      </ul>
-      <p className="mt-3 rounded-2xl bg-[#FBE3DC]/60 p-4 text-[15px] font-bold leading-relaxed text-[#7A2A17]">{g.emergency}</p>
-      <p className="mt-3 text-sm leading-relaxed text-ink/75">{g.phone}</p>
+      </div>
+      <p className="mt-3 text-sm leading-relaxed text-ink/75">{g.night}</p>
+      <p className="mt-2 text-sm leading-relaxed text-ink/75">{g.child}</p>
       <p className="mt-2 text-sm leading-relaxed text-ink/75">{g.clinic}</p>
     </>
   );
@@ -553,6 +579,13 @@ export function Sources({ week, lang }: { week: KansenWeek; lang: Lang }) {
           </a>
         </li>
         <li>
+          <a href="https://id-info.jihs.go.jp/surveillance/idss/index.html" target="_blank" rel="noopener noreferrer" className="underline underline-offset-2 hover:text-primary-dark">
+            {lang === "en"
+              ? "Japan Institute for Health Security (JIHS), National Epidemiological Surveillance of Infectious Diseases (for national figures)"
+              : "国立健康危機管理研究機構（JIHS）「感染症発生動向調査」（全国の数字）"}
+          </a>
+        </li>
+        <li>
           <a href={KANSEN_SOURCE_INDEX} target="_blank" rel="noopener noreferrer" className="underline underline-offset-2 hover:text-primary-dark">
             {lang === "en" ? "Miyazaki Prefecture Infectious Disease Surveillance Center (list of weekly reports)" : "宮崎県感染症情報センター（週報の一覧）"}
           </a>
@@ -560,9 +593,11 @@ export function Sources({ week, lang }: { week: KansenWeek; lang: Lang }) {
       </ul>
       <p className="mt-2">
         {lang === "en"
-          ? 'Miyazaki City figures are taken from the "Miyazaki City" (Miyazaki City Public Health Center) column of the same weekly report. The advisory and warning levels are the reference values printed in the report (standards used up to fiscal 2024). Figures before this week come from the weekly report for each week.'
-          : "宮崎市の数字は、同じ週報の「宮崎市」（宮崎市保健所）の欄です。注意報・警報の目安は、週報に載っている参考の値（令和6年度まで運用していた基準値）です。前の週までの数字は、それぞれの週の週報からとっています。"}
+          ? 'Miyazaki City figures are taken from the "Miyazaki City" (Miyazaki City Public Health Center) column of the same weekly report. Figures before this week come from the weekly report for each week. National figures come from JIHS.'
+          : "宮崎市の数字は、同じ週報の「宮崎市」（宮崎市保健所）の欄です。前の週までの数字は、それぞれの週の週報からとっています。全国の数字は、国立健康危機管理研究機構（JIHS）の感染症発生動向調査からとっています。"}
       </p>
+      <p className="mt-1">{LEVEL_ORIGIN[lang]}</p>
+      <p className="mt-1">{KANSEN_DISCLAIMER[lang]}</p>
       <p className="mt-1">
         {lang === "en" ? `Last updated: ${dateLabel(updatedOf(week), lang)}` : `最終更新日：${dateLabel(updatedOf(week), lang)}`}
       </p>

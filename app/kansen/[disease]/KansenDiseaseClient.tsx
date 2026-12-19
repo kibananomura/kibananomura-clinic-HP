@@ -6,7 +6,9 @@ import { SoftBlob } from "../../components/Decor";
 import ShareButtons from "../../components/ShareButtons";
 import { useSite } from "../../lib/site";
 import {
+  KANSEN_DISCLAIMER,
   KANSEN_PAGES,
+  LEAD_NOTE,
   dateLabel,
   diseaseFaqs,
   getDiseaseInfo,
@@ -57,7 +59,7 @@ export default function KansenDiseaseClient({
         <div className="mx-auto max-w-3xl">
           <KansenBreadcrumbs lang={lang} current={info[lang].short} />
 
-          {/* 最初の2行で答える（流行していないときも「今は少ない」と書く） */}
+          {/* 最初の2行で答える（目安のない病気は「少ない」と言い切らず、数字と比べだけを書く） */}
           <div>
             <p className="flex flex-wrap items-center gap-2 text-xs font-bold text-primary-dark sm:text-sm">
               <time dateTime={updatedOf(w)} className="rounded-full bg-primary px-3 py-1 text-white">
@@ -68,6 +70,8 @@ export default function KansenDiseaseClient({
             <h1 className="mt-4 text-2xl font-bold leading-relaxed text-ink [text-wrap:balance] sm:text-3xl">{p.h1}</h1>
             <p className="mt-4 text-[17px] font-bold leading-relaxed text-ink">{l1}</p>
             <p className="mt-1 text-[15px] leading-relaxed text-ink/80">{l2}</p>
+            <p className="mt-1 text-[15px] leading-relaxed text-ink/80">{LEAD_NOTE[lang]}</p>
+            <p className="mt-3 text-xs leading-relaxed text-ink/60">{KANSEN_DISCLAIMER[lang]}</p>
             <p className="mt-3 text-sm leading-relaxed text-ink/65">
               {lang === "en"
                 ? `This page shows only the current figures and trend for ${p.aliases} in Miyazaki City. For what the illness is, see the condition page below.`
