@@ -17,7 +17,7 @@ related: [hair-loss-2-3-months-ago, female-hair-loss-systemic-signs, hair-loss-m
 sources:
   - label: "日本皮膚科学会「男性型および女性型脱毛症診療ガイドライン2017年版」"
     url: "https://www.dermatol.or.jp/uploads/uploads/files/AGA_GL2017.pdf"
-  - label: "Leavitt M, et al. Effects of finasteride (1 mg) on hair transplant. Dermatol Surg. 2005"
+  - label: "Leavitt M, et al.（植毛の前後に飲み薬を使った研究／a study of oral medicine before and after hair transplant）Dermatol Surg. 2005"
     url: "https://pubmed.ncbi.nlm.nih.gov/16188178/"
 ---
 
@@ -51,7 +51,7 @@ sources:
 
 日本皮膚科学会の「男性型および女性型脱毛症診療ガイドライン」では、治療法ごとに、科学的な根拠（エビデンス）にもとづいて、**どれくらい勧められるか**が評価されています。
 
-- **強く勧められる**：男性では、進行を抑える飲み薬と、発毛をうながす塗り薬（ミノキシジル）。女性では、塗り薬（ミノキシジル）
+- **強く勧められる**：男性では、進行を抑える飲み薬と、発毛をうながす塗り薬。女性では、発毛をうながす塗り薬
 - **勧められる**：男性の自毛植毛
 - **行ってもよい**：女性の自毛植毛など
 - **行うべきではない**：人工の毛を植える手術など
@@ -114,7 +114,7 @@ So when considering a transplant, it's important to also think about **whether t
 
 The Japanese Dermatological Association's guidelines for male and female pattern hair loss rate **how strongly each treatment is recommended**, based on scientific evidence:
 
-- **Strongly recommended**: for men, oral medicine to slow progression and topical minoxidil to promote growth; for women, topical minoxidil
+- **Strongly recommended**: for men, oral medicine to slow progression and a topical treatment to promote growth; for women, a topical treatment to promote growth
 - **Recommended**: hair transplantation for men
 - **May be considered**: hair transplantation for women, among others
 - **Should not be done**: implanting artificial hair, among others

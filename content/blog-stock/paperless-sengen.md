@@ -1,6 +1,6 @@
 ---
 date: 未定（所長が本文を確認してから日付を入れる）
-cover: /blog/kibana-landscape.jpg
+cover: /blog/paperless-sengen.jpg
 category_ja: 診療所づくり
 category_en: Building the clinic
 title_ja: 「紙を使わない診療所」を目指します。患者さんにお願いすることは増やさずに
