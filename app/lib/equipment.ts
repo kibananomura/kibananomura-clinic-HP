@@ -52,11 +52,11 @@ export const equipment: Equipment[] = [
   {
     image: "/equipment/feno.jpg",
     ja: {
-      name: "FENO（呼気NO検査・喘息診断）",
+      name: "FeNO（呼気NO検査・ぜんそくの検査）",
       body: "**息を吐くだけ**で、気道の炎症の程度を数値で調べられる検査です。せきが長引く方や、喘息が疑われる方の診断・経過の確認に役立ちます。痛みはなく、__数分で終わります__。",
     },
     en: {
-      name: "FeNO (exhaled NO test, asthma diagnosis)",
+      name: "FeNO (exhaled NO test for asthma)",
       body: "**By simply breathing out**, this test measures the degree of airway inflammation as a number. It helps diagnose and monitor those with a lingering cough or suspected asthma. It is painless and __takes just a few minutes__.",
     },
   },

@@ -479,7 +479,7 @@ const ja: SiteDict = {
       },
       {
         title: "CTから外科処置まで、診療所内で対応予定",
-        body: "16列CT・デジタルX線・エコー・経鼻内視鏡を診療所内に整備予定。まずは何でもご相談いただき、できる限り診療所内で検査・対応できる体制を目指します（内容によっては適切な専門医療機関をご紹介します）。",
+        body: "CT・デジタルX線・エコー・経鼻内視鏡・心電図、ぜんそくの検査（息を吐くだけで気道の炎症を調べる検査）を診療所内に整備予定。まずは何でもご相談いただき、できる限り診療所内で検査・対応できる体制を目指します（内容によっては適切な専門医療機関をご紹介します）。",
       },
       {
         title: "待ち時間を短くする工夫",
@@ -665,11 +665,12 @@ const ja: SiteDict = {
     insuranceBody:
       "CT・胃カメラ・エコーから外科小手術まで、必要な検査や処置を診療所内で行えます。気になる症状をその日のうちに調べられる場合があります。",
     insuranceTags: [
-      "16列CT",
+      "CT",
       "経鼻内視鏡（胃カメラ）",
       "エコー",
       "デジタルX線",
-      "FENO（喘息診断）",
+      "ぜんそくの検査（息を吐くだけ）",
+      "心電図",
       "外科小手術",
     ],
     selfpayBadge: "自費診療",
@@ -736,7 +737,7 @@ const ja: SiteDict = {
       {
         title: "診療所内の検査・設備",
         body: "CT・胃カメラ・エコーなどを診療所内にそろえ、気になる症状をその日のうちに調べられる場合があります。",
-        tags: ["16列CT", "胃カメラ", "エコー", "X線"],
+        tags: ["CT", "胃カメラ", "エコー", "X線", "ぜんそくの検査（息を吐くだけ）", "心電図"],
         href: "/equipment",
         link: "検査・設備を見る →",
       },
@@ -1451,7 +1452,7 @@ const en: SiteDict = {
       },
       {
         title: "From CT to surgery, all in one place",
-        body: "16-row CT, digital X-ray, ultrasound and transnasal endoscopy on-site. We aim to see you first for just about anything, testing and treating as much as possible in-house (and referring you to the right specialist when needed).",
+        body: "CT, digital X-ray, ultrasound, transnasal endoscopy, ECG and an asthma breath test (measuring airway inflammation just by breathing out) on-site. We aim to see you first for just about anything, testing and treating as much as possible in-house (and referring you to the right specialist when needed).",
       },
       {
         title: "Shorter waits, by design",
@@ -1642,11 +1643,12 @@ const en: SiteDict = {
     insuranceBody:
       "From CT, gastroscopy and ultrasound to minor surgery, the tests and procedures you need are handled in-house — often on the same day.",
     insuranceTags: [
-      "16-row CT",
+      "CT",
       "Transnasal endoscopy (gastroscopy)",
       "Ultrasound",
       "Digital X-ray",
-      "FeNO (asthma)",
+      "Asthma test (just breathe out)",
+      "ECG",
       "Minor surgery",
     ],
     selfpayBadge: "Self-pay",
@@ -1713,7 +1715,7 @@ const en: SiteDict = {
       {
         title: "Tests & equipment",
         body: "With CT, gastroscopy and ultrasound in-house, worrying symptoms can often be checked the same day.",
-        tags: ["16-row CT", "Gastroscopy", "Ultrasound", "X-ray"],
+        tags: ["CT", "Gastroscopy", "Ultrasound", "X-ray", "Asthma test (just breathe out)", "ECG"],
         href: "/equipment",
         link: "See tests & equipment →",
       },
