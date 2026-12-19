@@ -615,11 +615,11 @@ function levelFaq(lang: Lang): KansenFaq {
   return lang === "en"
     ? {
         q: "What are the advisory and warning levels?",
-        a: `When the number per reporting site passes a set level, it suggests a large outbreak is happening or may be coming. ${LEVEL_ORIGIN.en} Flu: advisory 10, warning 30; gastroenteritis: warning 20; strep throat: warning 8; pool fever: warning 3. Once the warning level is passed, this page treats the warning as continuing until the figure falls below the level for ending it (flu 10, gastroenteritis 12, strep throat 4, pool fever 1). The marks on this page compare the figures with those values; they do not mean the prefecture has issued a warning.`,
+        a: `When the number per reporting site passes a set level, it suggests a large outbreak is happening or may be coming. ${LEVEL_ORIGIN.en} Flu: advisory 10, warning 30; gastroenteritis: warning 20; strep throat: warning 8; pool fever: warning 3. Once the warning level is passed, this page marks it as “Warning continuing” until the figure falls below the level for ending it (flu 10, gastroenteritis 12, strep throat 4, pool fever 1). The marks on this page compare the figures with those values; they do not mean the prefecture has issued a warning.`,
       }
     : {
         q: "警報・注意報の目安とは何ですか？",
-        a: `1か所あたりの数が決められた目安を超えると、大きな流行が起きている、またはこれから起きるおそれがあるという目安です。${LEVEL_ORIGIN.ja}インフルエンザは注意報10人・警報30人、感染性胃腸炎は警報20人、溶連菌は警報8人、プール熱は警報3人です。警報の目安を一度超えたあとは、終わりの目安（インフルエンザ10人、感染性胃腸炎12人、溶連菌4人、プール熱1人）を下回るまで、警報が続いているものとして印を付けています。このページの印は、その値と比べたもので、県が警報や注意報を出したという意味ではありません。`,
+        a: `1か所あたりの数が決められた目安を超えると、大きな流行が起きている、またはこれから起きるおそれがあるという目安です。${LEVEL_ORIGIN.ja}インフルエンザは注意報10人・警報30人、感染性胃腸炎は警報20人、溶連菌は警報8人、プール熱は警報3人です。警報の目安を一度超えたあとは、終わりの目安（インフルエンザ10人、感染性胃腸炎12人、溶連菌4人、プール熱1人）を下回るまで、「警報が続いている」の印を付けています。このページの印は、その値と比べたもので、県が警報や注意報を出したという意味ではありません。`,
       };
 }
 
