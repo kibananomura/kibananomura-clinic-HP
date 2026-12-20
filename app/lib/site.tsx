@@ -482,8 +482,8 @@ const ja: SiteDict = {
         body: "CT・デジタルX線・エコー・経鼻内視鏡・心電図、ぜんそくの検査（息を吐くだけで気道の炎症を調べる検査）を診療所内に整備予定。まずは何でもご相談いただき、できる限り診療所内で検査・対応できる体制を目指します（内容によっては適切な専門医療機関をご紹介します）。",
       },
       {
-        title: "待ち時間を短くする工夫",
-        body: "受付や会計、記録などの裏側はデジタルの仕組みで効率化し、職員が患者さんと向き合う時間を増やして、できるだけ早くお帰りいただける体制を目指します。患者さんに新しい操作をお願いするためのものではありません。これまでどおり、そのままご来所いただいても、直接ご予約いただいても大丈夫です。スマホをお使いの方は、問診を前もって入力したり、お車の中で呼び出し番号を確かめたりすることもできるようにする予定です。テクノロジーは、人に寄り添うための道具です。",
+        title: "受付から診察までの流れ",
+        body: "受付や会計、記録などの裏側はデジタルの仕組みで効率化し、職員が患者さんと向き合う時間を増やすことを目指します。患者さんに新しい操作をお願いするためのものではありません。これまでどおり、そのままご来所いただいても、直接ご予約いただいても大丈夫です。スマホをお使いの方は、問診を前もって入力したり、お車の中で呼び出し番号を確かめたりすることもできるようにする予定です。テクノロジーは、人に寄り添うための道具です。",
       },
       {
         title: "地元の医師が、長く診続ける",
@@ -1455,8 +1455,8 @@ const en: SiteDict = {
         body: "CT, digital X-ray, ultrasound, transnasal endoscopy, ECG and an asthma breath test (measuring airway inflammation just by breathing out) on-site. We aim to see you first for just about anything, testing and treating as much as possible in-house (and referring you to the right specialist when needed).",
       },
       {
-        title: "Shorter waits, by design",
-        body: "Behind the scenes, we use digital systems to streamline reception, payment and record-keeping, so our staff have more time for patients and we can get you home as soon as possible. None of this is meant to ask you to learn something new. As always, you are welcome to simply walk in or book directly. If you use a smartphone, you will also be able to fill in your questionnaire ahead of time and check your call number from your car. Technology is simply a tool to stay close to people.",
+        title: "From reception to your consultation",
+        body: "Behind the scenes, we use digital systems to streamline reception, payment and record-keeping, so our staff can spend more time with patients. None of this is meant to ask you to learn something new. As always, you are welcome to simply walk in or book directly. If you use a smartphone, you will also be able to fill in your questionnaire ahead of time and check your call number from your car. Technology is simply a tool to stay close to people.",
       },
       {
         title: "A local doctor who keeps caring, long-term",
