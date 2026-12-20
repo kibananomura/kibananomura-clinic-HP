@@ -58,3 +58,19 @@ export function withWbr(text: string): ReactNode[] {
     </Fragment>
   ));
 }
+
+const HAS_JA = /[\u3040-\u30ff\u3400-\u9fff]/;
+
+/**
+ * 見出し用：日本語なら文節で折り返す（英語はそのまま）。改行文字「\n」は <br> にする。
+ * 1文字だけ次の行に落ちる改行を防ぐ（2026-12-21 所長指摘）。親に keep-all（見出しは既定、ほかは .jp-wrap）が要る。
+ */
+export function jpHeading(text: string): ReactNode {
+  if (!HAS_JA.test(text)) return text;
+  return text.split("\n").map((line, i) => (
+    <Fragment key={i}>
+      {i > 0 && <br />}
+      {withWbr(line)}
+    </Fragment>
+  ));
+}

@@ -1,3 +1,4 @@
+import { jpHeading } from "../lib/jp-break";
 type Props = {
   eyebrow: string;
   title?: string;
@@ -30,7 +31,7 @@ export default function SectionHeading({
     return (
       <div className={isCenter ? "text-center" : "text-left"}>
         <Heading className="text-2xl font-bold text-ink [text-wrap:balance] sm:text-3xl">
-          {eyebrow}
+          {jpHeading(eyebrow)}
         </Heading>
         <svg
           viewBox="0 0 180 22"
@@ -57,7 +58,7 @@ export default function SectionHeading({
   return (
     <div className={isCenter ? "text-center" : "text-left"}>
       <span className="eyebrow">{eyebrow}</span>
-      <Heading className="mt-5 text-2xl font-bold text-ink [text-wrap:balance] sm:text-3xl">{title}</Heading>
+      <Heading className="mt-5 text-2xl font-bold text-ink [text-wrap:balance] sm:text-3xl">{title ? jpHeading(title) : title}</Heading>
       <svg
         viewBox="0 0 180 22"
         className={`deco mt-3 h-4 w-36 text-primary ${isCenter ? "mx-auto" : ""}`}

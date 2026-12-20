@@ -30,9 +30,19 @@ export default function MobileTabBar() {
         <span className="text-[13px] font-bold leading-none">{t.blog.eyebrow}</span>
       </Link>
 
-      <LineLink place="tabbar" className="flex flex-col items-center justify-center gap-1.5 bg-line py-3.5 text-white transition-opacity active:opacity-80">
-        <svg viewBox="0 0 24 24" className="h-7 w-7" fill="currentColor" aria-hidden="true">
-          <path d="M12 2C6.48 2 2 5.69 2 10.23c0 4.07 3.58 7.48 8.41 8.12.33.07.78.22.89.5.1.26.07.66.03.92l-.14.86c-.04.26-.2 1.01.89.55 1.09-.46 5.86-3.45 8-5.91 1.47-1.62 2.18-3.27 2.18-5.04C22 5.69 17.52 2 12 2Z" />
+      <LineLink
+        place="tabbar"
+        aria-label="LINE公式アカウントで開所情報を受け取る"
+        className="flex flex-col items-center justify-center gap-1.5 bg-line py-3.5 text-white transition-opacity active:opacity-80"
+      >
+        {/* LINEのページへ移ると一目で分かるよう、吹き出しの中に「LINE」と入れる（2026-12-21 所長指摘） */}
+        <svg viewBox="0 0 40 28" className="h-7 w-10" aria-hidden="true">
+          <path
+            fill="#fff"
+            d="M20 1C9.5 1 1 7.4 1 15.2c0 7 6.7 12.8 15.8 13.6.6.1 1.4.4 1.6.9.2.5.1 1.2.1 1.6l-.3 1.5c-.1.5-.4 1.8 1.6 1 2-.8 10.6-6.2 14.4-10.6 2.6-2.9 3.8-5.8 3.8-8.9C38 7.4 30.5 1 20 1Z"
+            transform="scale(1 0.8)"
+          />
+          <text x="19.5" y="16" textAnchor="middle" fontSize="10.5" fontWeight="800" fill="#06C755" fontFamily="Arial, Helvetica, sans-serif">LINE</text>
         </svg>
         <span className="text-[13px] font-bold leading-none">{t.headerCta}</span>
       </LineLink>

@@ -5,6 +5,7 @@ import SectionHeading from "./SectionHeading";
 import { SoftBlob, Dots, LeafSprig } from "./Decor";
 import Link from "next/link";
 import { useSite } from "../lib/site";
+import { jpHeading } from "../lib/jp-break";
 
 const ICON_PROPS = {
   className: "h-7 w-7",
@@ -63,7 +64,7 @@ export default function Features() {
                     {String(i + 1).padStart(2, "0")}
                   </span>
                 </div>
-                <h3 className="mt-4 text-lg font-bold text-ink">{f.title}</h3>
+                <h3 className="mt-4 text-lg font-bold text-ink">{jpHeading(f.title)}</h3>
                 <p className="mt-2 text-[15px] leading-relaxed text-ink/75">
                   {f.body}
                 </p>

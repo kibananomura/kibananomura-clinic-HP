@@ -6,6 +6,7 @@ import FadeIn from "./FadeIn";
 import { SoftBlob, LeafSprig, Blossom } from "./Decor";
 import { useSite } from "../lib/site";
 import ResearchmapButton from "./ResearchmapButton";
+import { jpHeading } from "../lib/jp-break";
 
 /** withPortrait=false：所長紹介ページ（/director）用。ページ上部に写真があるので、ここでは写真を出さない */
 export default function Director({ withPortrait = true }: { withPortrait?: boolean } = {}) {
@@ -40,8 +41,8 @@ export default function Director({ withPortrait = true }: { withPortrait?: boole
 
           <FadeIn delay={0.15}>
             <span className="eyebrow">{t.director.eyebrow}</span>
-            <h2 className="mt-5 whitespace-pre-line text-xl font-bold leading-relaxed text-ink sm:text-2xl">
-              {t.director.greetingTitle}
+            <h2 className="mt-5 text-xl font-bold leading-relaxed text-ink sm:text-2xl">
+              {jpHeading(t.director.greetingTitle)}
             </h2>
 
             <div className="mt-6 space-y-4 text-[15px] leading-[1.9] text-ink/80">
