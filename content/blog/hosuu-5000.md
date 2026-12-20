@@ -10,9 +10,9 @@ title_en: "Do you really need 10,000 steps a day? — after 60, “start with 5,
 excerpt_ja: "「運動しなきゃ」と思うたびに、ちょっと気が重くなる。そんな方に、少し肩の力が抜けるお話です。"
 excerpt_en: "Every time you think “I should exercise,” you feel a bit weighed down? Here's something to help you relax a little."
 related: [tounyoubyou-kankai, herashitemo-yasenai, ashi-kutsu-erabi, hashiru-wakibara-itami]
-seo_title_ja: 1日何歩歩けばいい？ 60歳からは「まず5,000歩」で大丈夫な理由と、続けるコツ
-seo_description_ja: 1日1万歩でなくても大丈夫？ 歩数と健康の研究から、60歳以上は「まず5,000歩」を目安にしてよい理由、座りっぱなしを減らす工夫、スマホで楽しく続けるコツを医師が解説します。
-updated: 2026.11.27
+seo_title_ja: 1日5000歩でも効果はある？ 60歳からの歩数の目安と、続けるコツ
+seo_description_ja: 1日5000歩でも、健康によい影響があると考えられています。世界の研究では、60歳以上は6000〜8000歩あたりで、亡くなるリスクが下がる度合いがほぼ頭打ちになりました。まず5000歩から始めてよい理由と、5000歩が距離や時間でどのくらいか、無理なく続けるコツを医師が解説します。
+updated: 2026.12.20
 sources:
   - label: "Paluch AE, et al. Daily steps and all-cause mortality: a meta-analysis of 15 international cohorts. Lancet Public Health. 2022;7:e219-e228"
     url: "https://doi.org/10.1016/S2468-2667(21)00302-9"
@@ -46,6 +46,8 @@ sources:
 つまり、60歳以上の方にとって、1万歩を目指してがんばりすぎる必要はないのです。そして、今あまり歩いていない方ほど、少し歩数を増やすだけで得られる効果が大きいことも分かっています。
 
 厚生労働省の運動の指針でも、ご高齢の方は1日6,000歩程度がひとつの目安とされています。ですから、いま3,000歩くらいの方は、**まず5,000歩**を目標に。それができたら、6,000歩、7,000歩と、少しずつ伸ばしていけば十分です。
+
+**5,000歩って、どのくらい？** 歩幅を60〜70cmとすると約3〜3.5km、ふつうの速さ（1分に100歩ほど）で歩いて、およそ50分です。買い物や家の中の移動も歩数に入るので、まとめて50分歩かなくても大丈夫です（歩幅や速さには個人差があります）。
 
 ### 「座りっぱなし」を減らすだけでも、体は変わる
 
@@ -106,6 +108,8 @@ In recent years, several reports have pooled studies from around the world to lo
 In other words, people over 60 don't need to push themselves to reach 10,000. And it's also clear that the less you walk now, the bigger the benefit from adding just a few more steps.
 
 Japan's Ministry of Health exercise guidelines also suggest about 6,000 steps a day as one target for older adults. So if you're at around 3,000 steps now, aim for **5,000 first**. Once you manage that, gradually work up to 6,000, then 7,000 — that's plenty.
+
+**How much is 5,000 steps?** With a stride of 60–70 cm, it's about 3–3.5 km — roughly 50 minutes at a normal pace (around 100 steps a minute). Shopping and moving around the house count too, so you don't need to walk 50 minutes in one go (stride and pace vary from person to person).
 
 ### Just cutting down on sitting changes your body
 

@@ -5,14 +5,14 @@ category_ja: 健康・予防の話
 category_en: Health and prevention
 subcategory_ja: 胃腸・消化器
 subcategory_en: Stomach & digestion
-title_ja: その便秘薬、飲む量が増えていませんか？——センナを毎日続けないほうがよい理由
+title_ja: センナ茶・センナの便秘薬、毎日飲んでも大丈夫？——量が増えていく理由と見直し方
 title_en: Is your laxative dose creeping up? Why senna isn't meant for every day
 excerpt_ja: 「最初は1錠で出ていたのに、今は3錠飲まないと出ない」——それは、あなたのせいではありません。センナを長く毎日続けたときに、お腹の中で起きていることをお話しします。
-seo_title_ja: センナ茶は毎日飲んでも大丈夫？ 効きすぎるときと飲む頻度、量が増えたときの見直し方
-seo_description_ja: センナ茶やセンナ（センノシド）は、毎日続けると効きにくくなり、量が増えがちです。反対に、センナ茶が効きすぎておなかが痛い・下痢が続くときの対処、飲む頻度の目安、毎日の便秘のお薬の選び方と、急にやめない切り替え方を医師が解説します。
+seo_title_ja: センナ茶は毎日飲んでも大丈夫？ 続けないほうがよい理由と、効きすぎるときの対処
+seo_description_ja: センナ茶やセンナの便秘薬は、毎日続けると効きにくくなり、量が増えがちです。毎日飲まないほうがよい理由、効きすぎておなかが痛い・下痢が続くときの対処、急にやめずに切り替える方法を医師が解説します。
 seo_title_en: Is it okay to take senna or senna tea every day? What to do when your laxative dose keeps rising
 seo_description_en: Senna and senna tea tend to work less over time when taken daily, so the dose creeps up. Senna tea contains the same laxative ingredient. A doctor explains how to choose everyday constipation treatment and how to switch without stopping suddenly.
-updated: 2026.11.27
+updated: 2026.12.20
 excerpt_en: “One tablet used to work — now I need three.” That isn't your fault. Here's what happens inside your bowel when senna is taken every day for years.
 sources:
   - label: "日本消化管学会「便通異常症診療ガイドライン2023－慢性便秘症」"
@@ -25,7 +25,7 @@ sources:
 
 「便秘で、もう何年もセンナを飲んでいます」「センナ茶を毎晩飲まないと出なくて…」。診察室や問診で、こうしたお話を本当によくお聞きします。
 
-センナ（センノシド）は、手軽でしっかり効く、良いお薬です。出なくてつらいときに頼りたくなるのは、当然のことだと思います。ただ、**毎日、長い期間続けて使うこと**には、知っておいていただきたい落とし穴があります。
+センナ（センノシド）は、手軽でしっかり効く、良いお薬です。センナ茶にも同じ成分が入っています。出なくてつらいときに頼りたくなるのは、当然のことだと思います。ただ、**毎日、長い期間続けて使うこと**には、知っておいていただきたい落とし穴があります。
 
 この記事では、センナを長く続けたときにお腹の中で何が起きているのか、そして今からできるお薬の見直し方をお話しします。先にお答えすると、**センナのような「刺激性下剤」は、毎日飲むお薬ではなく、どうしても出ないときに使う「お助け役」です。毎日の便秘には別のタイプのお薬を中心にすえることで、今からでも腸との付き合い方をやり直せます。**
 

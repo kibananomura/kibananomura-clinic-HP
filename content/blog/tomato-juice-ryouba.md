@@ -5,14 +5,14 @@ category_ja: 健康・予防の話
 category_en: Health and prevention
 subcategory_ja: コレステロール・尿酸
 subcategory_en: Cholesterol & uric acid
-title_ja: 毎日のトマトジュース、実は逆効果かもしれません
+title_ja: 毎日のトマトジュース、悪玉コレステロールと中性脂肪にはどう働く？
 title_en: Your daily tomato juice might be working against you
 excerpt_ja: 「健康のために、毎朝トマトジュースで野菜をとっています」。とても素敵な習慣ですが、実はその一杯、コレステロールには◎でも中性脂肪には注意が必要かもしれません。
-seo_title_ja: トマトジュースを毎日飲むと悪玉コレステロール・中性脂肪は？ 血液検査の数値の見方と、選ぶなら無塩
-seo_description_ja: 毎日のトマトジュースは、悪玉コレステロールが高めの方には味方ですが、中性脂肪が高めの方には逆効果になることも。1日の適量（無塩で1杯200ml程度まで）、デメリット、血液検査の数値の見方を医師が解説します。
+seo_title_ja: トマトジュースを毎日飲むとどうなる？ 悪玉コレステロール・中性脂肪への影響と1日の適量
+seo_description_ja: トマトジュースを毎日飲むと、悪玉（LDL）コレステロールが高めの方には良い面があるとされる一方、中性脂肪が高めの方は量に注意が必要です。1日の適量の目安（無塩で200ml程度まで）、選び方、毎日飲んだときの血液検査の数値の見方を医師が解説します。
 seo_title_en: Does daily tomato juice raise triglycerides? Good for cholesterol — choose unsalted
 seo_description_en: Daily tomato juice can help if your cholesterol is high, but may backfire if your triglycerides are high. The keys are whether it's unsalted, and juice versus whole tomatoes. A doctor explains how to drink it for your type.
-updated: 2026.11.27
+updated: 2026.12.20
 excerpt_en: I drink tomato juice every morning instead of vegetables, for my health — a lovely habit, but that glass may be great for cholesterol while working against your triglycerides.
 sources:
   - label: "日本動脈硬化学会「動脈硬化性疾患予防ガイドライン2022年版」"
@@ -53,7 +53,7 @@ sources:
 
 また、トマトにはGABA（ギャバ）という成分が含まれていて、睡眠の質に関わるとも言われています。飲むなら、朝よりも夕方以降がおすすめです。
 
-### 血液検査の数値は、どう変わる？
+### 毎日飲んだら、血液検査の数値はどう変わる？
 
 「トマトジュースを続けたら、健診の数値はどれくらい下がりますか？」と聞かれることがあります。正直にお答えすると、**トマトジュースだけで、健診の数値が大きく変わるとは言えません。** 数値を左右するのは、1杯のジュースよりも、食事全体の量と中身、体重、体を動かす習慣のほうがずっと大きいからです。
 

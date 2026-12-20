@@ -53,6 +53,7 @@ export type DiseaseEntry = {
   category: DiseaseCategory;
   summary: string;
   seoTitle?: string; // 検索結果に出すタイトル（任意。無ければ title）
+  seoDescription?: string; // 検索結果に出す説明（任意。無ければ summary から自動で作る）
   pathology: string;
   tests: string;
   treatment: string;

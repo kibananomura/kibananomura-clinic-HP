@@ -22,7 +22,9 @@ export async function generateMetadata({
     return { title: `疾患について | ${BRAND.ja.titleSuffix}` };
   }
   const title = `${disease.seoTitle ?? disease.title} | 疾患について | ${BRAND.ja.titleSuffix}`;
-  const description = `${disease.summary} 病態・検査方法・治療法をご紹介します。このページは診断を行うものではなく、実際の診断・治療には受診が必要です。`;
+  const description =
+    disease.seoDescription ??
+    `${disease.summary} 病態・検査方法・治療法をご紹介します。このページは診断を行うものではなく、実際の診断・治療には受診が必要です。`;
   return {
     title,
     description,

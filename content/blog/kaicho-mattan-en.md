@@ -14,7 +14,7 @@ seo_title_ja: 回腸末端炎の原因と症状｜盲腸（虫垂炎）との違
 seo_description_ja: 回腸末端炎（末端回腸炎とも）とは何か。回腸末端とは、小腸の最後の部分で、大腸につながる手前の場所です。回腸末端炎（かいちょうまったんえん・小腸末端の炎症）の主な原因3つと、右下腹部の痛み・下痢などの症状を、消化器外科医が解説します。多くは細菌などによる一時的なもので、自然に、またはお薬で良くなります。盲腸（虫垂炎）や右側の大腸憩室炎との違い、治療と回復までの目安、詳しく調べたほうがよいサインも。
 seo_title_en: "Terminal ileitis: causes, symptoms, and how it differs from appendicitis"
 seo_description_en: Terminal ileitis is inflammation at the end of the small intestine. Most cases are temporary, often from bacteria, and get better on their own or with medicine. A gastrointestinal surgeon explains how it differs from appendicitis, its three main causes, and the signs that need a closer look.
-updated: 2026.11.27
+updated: 2026.12.20
 excerpt_en: “I came in because I thought it was my appendix” — and the tests showed terminal ileitis instead. If an unfamiliar diagnosis has you worried, this is for you.
 sources:
   - label: "日本腹部救急医学会ほか「急性腹症診療ガイドライン2015」"
@@ -25,7 +25,7 @@ sources:
 
 ## ja
 
-「右のお腹の下のほうが痛くて……盲腸だと思って来たんです」。医師として外来に立つなかで、そう心配して受診され、検査の結果「盲腸ではなく、回腸末端炎（かいちょうまったんえん。「末端回腸炎」とも呼ばれます）でした」と分かる方は、決して少なくありません。
+「右のお腹の下のほうが痛くて……盲腸だと思って来たんです」。医師として外来に立つなかで、そう心配して受診され、検査の結果「盲腸ではなく、回腸末端炎（かいちょうまったんえん。「末端回腸炎」「終末回腸炎」とも呼ばれます）でした」と分かる方は、決して少なくありません。
 
 「盲腸じゃなかったなら良かった」と思う一方で、初めて聞く病名に戸惑い、家に帰ってインターネットで調べてみたら「クローン病」「難病」といった言葉が出てきて、かえって不安になってしまった——そんなお気持ち、とてもよく分かります。
 
@@ -47,7 +47,7 @@ sources:
 
 小腸は、胃から続く長い腸で、最後の部分を「回腸（かいちょう）」と呼びます。その回腸の終わり、ちょうど**大腸につながる手前の部分が「回腸末端」**です（「小腸の末端」とも呼ばれます）。
 
-そして、この回腸末端がつながる大腸の入り口が「盲腸」で、いわゆる「盲腸（の病気）」と呼ばれている**虫垂（ちゅうすい）**は、その盲腸からぶら下がっている細い突起です。つまり、回腸末端と虫垂は、**右下腹部のほぼ同じ場所に、隣り合って並んでいる**のです。回腸と盲腸のつなぎ目のあたりは「回盲部（かいもうぶ）」と呼ばれ、この部分の炎症を「回盲部炎」と呼ぶこともあります。
+そして、この回腸末端がつながる大腸の入り口が「盲腸」で、いわゆる「盲腸（の病気）」と呼ばれている**虫垂（ちゅうすい）**は、その盲腸からぶら下がっている細い突起です。つまり、回腸末端と虫垂は、**右下腹部のほぼ同じ場所に、隣り合って並んでいる**のです。回腸と盲腸のつなぎ目のあたりは「回盲部（かいもうぶ）」と呼ばれ、この部分の炎症を「回盲部炎」と呼ぶこともあります（回腸のどこかに起きた炎症をまとめて「回腸炎」と呼ぶこともあり、回腸末端炎はその一部です）。
 
 そのため、どちらに炎症が起きても、痛む場所がとてもよく似てしまいます。「右下腹部が痛い＝盲腸」と考えるのは自然なことですが、実際には盲腸（虫垂炎）以外の原因で痛んでいることも多く、その代表が回腸末端炎です。
 
@@ -112,6 +112,8 @@ sources:
 - **腹部CT**：診療所内のCTで、虫垂と回腸末端の状態や、周りへの炎症の広がりを、その日のうちに詳しく確認できます。「虫垂が腫れているのか」「回腸末端の壁が厚くなっているのか」の見極めに、とても役立ちます
 
 検査の結果、炎症が長引いている場合や、慢性の病気が疑われる場合には、**大腸カメラ（大腸内視鏡）**で回腸末端まで直接観察し、必要に応じて組織を少し取って調べます（生検）。大腸カメラが必要な場合は、連携する医療機関にご紹介します。
+
+原因になる病気（エルシニア腸炎・クローン病など）と、検査・治療のくわしい解説は、[回腸末端炎（回盲部炎）の解説ページ](/diseases/terminal-ileitis)にまとめています。
 
 また、虫垂炎で手術が必要と判断される場合も、速やかに対応できる医療機関へご紹介します。
 
@@ -223,6 +225,8 @@ With lower right abdominal pain, the most important thing is to work out whether
 - **Abdominal CT**: With our in-house CT, we can examine the appendix, the terminal ileum and how far any inflammation has spread, in detail and on the same day. It's very helpful for telling "a swollen appendix" from "a thickened terminal ileum wall"
 
 If the inflammation persists, or a chronic condition is suspected, a **colonoscopy** allows the terminal ileum to be examined directly, with a small tissue sample taken for testing if needed (a biopsy). When a colonoscopy is needed, we'll refer you to a partner medical institution.
+
+For more on the conditions that can cause it (such as Yersinia enteritis and Crohn's disease) and how they are tested and treated, see our [terminal ileitis (ileocecal inflammation) page](/diseases/terminal-ileitis).
 
 And if appendicitis requiring surgery is diagnosed, we'll promptly refer you to a hospital that can provide it.
 

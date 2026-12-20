@@ -2395,7 +2395,7 @@ export const generatedPosts: BlogPost[] = [
   {
     "slug": "kaicho-mattan-en",
     "date": "2026.10.01",
-    "updated": "2026.11.27",
+    "updated": "2026.12.20",
     "cover": "/blog/kaicho-mattan-en.jpg",
     "coverVersion": "981d4a95",
     "coverWidth": 1600,
@@ -2422,7 +2422,7 @@ export const generatedPosts: BlogPost[] = [
       "body": [
         {
           "kind": "text",
-          "text": "「右のお腹の下のほうが痛くて……盲腸だと思って来たんです」。医師として外来に立つなかで、そう心配して受診され、検査の結果「盲腸ではなく、回腸末端炎（かいちょうまったんえん。「末端回腸炎」とも呼ばれます）でした」と分かる方は、決して少なくありません。"
+          "text": "「右のお腹の下のほうが痛くて……盲腸だと思って来たんです」。医師として外来に立つなかで、そう心配して受診され、検査の結果「盲腸ではなく、回腸末端炎（かいちょうまったんえん。「末端回腸炎」「終末回腸炎」とも呼ばれます）でした」と分かる方は、決して少なくありません。"
         },
         {
           "kind": "text",
@@ -2458,7 +2458,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "そして、この回腸末端がつながる大腸の入り口が「盲腸」で、いわゆる「盲腸（の病気）」と呼ばれている**虫垂（ちゅうすい）**は、その盲腸からぶら下がっている細い突起です。つまり、回腸末端と虫垂は、**右下腹部のほぼ同じ場所に、隣り合って並んでいる**のです。回腸と盲腸のつなぎ目のあたりは「回盲部（かいもうぶ）」と呼ばれ、この部分の炎症を「回盲部炎」と呼ぶこともあります。"
+          "text": "そして、この回腸末端がつながる大腸の入り口が「盲腸」で、いわゆる「盲腸（の病気）」と呼ばれている**虫垂（ちゅうすい）**は、その盲腸からぶら下がっている細い突起です。つまり、回腸末端と虫垂は、**右下腹部のほぼ同じ場所に、隣り合って並んでいる**のです。回腸と盲腸のつなぎ目のあたりは「回盲部（かいもうぶ）」と呼ばれ、この部分の炎症を「回盲部炎」と呼ぶこともあります（回腸のどこかに起きた炎症をまとめて「回腸炎」と呼ぶこともあり、回腸末端炎はその一部です）。"
         },
         {
           "kind": "text",
@@ -2575,6 +2575,10 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "検査の結果、炎症が長引いている場合や、慢性の病気が疑われる場合には、**大腸カメラ（大腸内視鏡）**で回腸末端まで直接観察し、必要に応じて組織を少し取って調べます（生検）。大腸カメラが必要な場合は、連携する医療機関にご紹介します。"
+        },
+        {
+          "kind": "text",
+          "text": "原因になる病気（エルシニア腸炎・クローン病など）と、検査・治療のくわしい解説は、[回腸末端炎（回盲部炎）の解説ページ](/diseases/terminal-ileitis)にまとめています。"
         },
         {
           "kind": "text",
@@ -2777,6 +2781,10 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "If the inflammation persists, or a chronic condition is suspected, a **colonoscopy** allows the terminal ileum to be examined directly, with a small tissue sample taken for testing if needed (a biopsy). When a colonoscopy is needed, we'll refer you to a partner medical institution."
+        },
+        {
+          "kind": "text",
+          "text": "For more on the conditions that can cause it (such as Yersinia enteritis and Crohn's disease) and how they are tested and treated, see our [terminal ileitis (ileocecal inflammation) page](/diseases/terminal-ileitis)."
         },
         {
           "kind": "text",
@@ -4127,7 +4135,7 @@ export const generatedPosts: BlogPost[] = [
   {
     "slug": "tomato-juice-ryouba",
     "date": "2026.10.06",
-    "updated": "2026.11.27",
+    "updated": "2026.12.20",
     "cover": "/blog/tomato-juice-ryouba.jpg",
     "coverVersion": "7ccde719",
     "coverWidth": 1600,
@@ -4145,10 +4153,10 @@ export const generatedPosts: BlogPost[] = [
     "ja": {
       "category": "健康・予防の話",
       "subcategory": "コレステロール・尿酸",
-      "title": "毎日のトマトジュース、実は逆効果かもしれません",
+      "title": "毎日のトマトジュース、悪玉コレステロールと中性脂肪にはどう働く？",
       "excerpt": "「健康のために、毎朝トマトジュースで野菜をとっています」。とても素敵な習慣ですが、実はその一杯、コレステロールには◎でも中性脂肪には注意が必要かもしれません。",
-      "seoTitle": "トマトジュースを毎日飲むと悪玉コレステロール・中性脂肪は？ 血液検査の数値の見方と、選ぶなら無塩",
-      "seoDescription": "毎日のトマトジュースは、悪玉コレステロールが高めの方には味方ですが、中性脂肪が高めの方には逆効果になることも。1日の適量（無塩で1杯200ml程度まで）、デメリット、血液検査の数値の見方を医師が解説します。",
+      "seoTitle": "トマトジュースを毎日飲むとどうなる？ 悪玉コレステロール・中性脂肪への影響と1日の適量",
+      "seoDescription": "トマトジュースを毎日飲むと、悪玉（LDL）コレステロールが高めの方には良い面があるとされる一方、中性脂肪が高めの方は量に注意が必要です。1日の適量の目安（無塩で200ml程度まで）、選び方、毎日飲んだときの血液検査の数値の見方を医師が解説します。",
       "body": [
         {
           "kind": "text",
@@ -4208,7 +4216,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "### 血液検査の数値は、どう変わる？"
+          "text": "### 毎日飲んだら、血液検査の数値はどう変わる？"
         },
         {
           "kind": "text",
@@ -8725,7 +8733,7 @@ export const generatedPosts: BlogPost[] = [
   {
     "slug": "ichinichi-isshoku-yasenai",
     "date": "2026.10.29",
-    "updated": "2026.11.27",
+    "updated": "2026.12.20",
     "cover": "/blog/ichinichi-isshoku-yasenai.jpg",
     "coverVersion": "3f5d0429",
     "coverWidth": 1600,
@@ -8745,8 +8753,8 @@ export const generatedPosts: BlogPost[] = [
       "subcategory": "食事・運動",
       "title": "1日一食しか食べてないのに痩せないあなたへ",
       "excerpt": "「1日1食しか食べていないのに、体重計の数字がびくともしない」——その原因は意志の弱さではなく、体が切り替えた「省エネモード」かもしれません。",
-      "seoTitle": "1日1食なのに痩せないのはなぜ？ 体の「省エネモード」と、医師がすすめる食べ方4つ",
-      "seoDescription": "1日1食しか食べていないのに痩せない原因は、意志の弱さではなく、体が切り替えた「省エネモード」かもしれません。筋肉が落ちて脂肪をため込みやすくなる仕組みと、夜だけの1食がさらに不利になりやすい理由と、2〜3食に分ける・タンパク質をとるなど、今日からできる4つの工夫を医師が解説します。",
+      "seoTitle": "1日1食なのに痩せないのはなぜ？ 夜だけの1食が不利な理由と、医師がすすめる食べ方",
+      "seoDescription": "1日1食しか食べていないのに痩せないのは、体が「省エネモード」に入るからかもしれません。1日1食、特に夜だけの1食が不利になりやすい理由と、2〜3食に分ける・タンパク質をとるなど今日からできる4つの工夫を医師が解説します。",
       "body": [
         {
           "kind": "text",
@@ -8830,7 +8838,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "## 夜だけの1食は、さらに不利になりやすい"
+          "text": "## 1日1食を夜だけにすると、さらに不利になりやすい"
         },
         {
           "kind": "text",
@@ -8843,6 +8851,10 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "夜だけ食べている方は、いきなり3食にしなくても大丈夫です。まずは**朝か昼に、ゆで卵やヨーグルトなど小さな1食を足し、そのぶん夜の量を少し減らす**ところから始めてみてください。夕食が遅くなる日は、夕方におにぎりなどの主食を少し食べておき、夜は野菜とタンパク質を中心にする方法もあります。"
+        },
+        {
+          "kind": "text",
+          "text": "では、朝だけ・昼だけの1食ならよいのでしょうか。夜だけよりは不利になりにくいと考えられます。ただ、1回の食事でとれるタンパク質には限りがあるため、筋肉が落ちやすく、省エネモードにつながりやすい点は同じです。どの時間帯でも、まずは1食を2食にするところから始めてみてください。"
         },
         {
           "kind": "text",
@@ -9009,6 +9021,10 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "If you eat only at night, you don't need to jump straight to three meals. Start by **adding a small meal in the morning or at lunch — a boiled egg or yogurt, for example — and eating a little less at night.** On days when dinner is late, another option is to eat a little rice or bread, such as a rice ball, in the early evening, and keep the late meal centred on vegetables and protein."
+        },
+        {
+          "kind": "text",
+          "text": "So is one meal in the morning or at lunch fine? It is likely less unfavorable than eating only at night. But because there's a limit to how much protein your body can use from one meal, you can still lose muscle and drift into energy-saving mode. Whatever the time of day, start by turning one meal into two."
         },
         {
           "kind": "text",
@@ -9683,7 +9699,7 @@ export const generatedPosts: BlogPost[] = [
   {
     "slug": "senna-choukirenyou",
     "date": "2026.11.01",
-    "updated": "2026.11.27",
+    "updated": "2026.12.20",
     "cover": "/blog/senna-choukirenyou.jpg",
     "coverVersion": "b98e29af",
     "coverWidth": 1600,
@@ -9701,10 +9717,10 @@ export const generatedPosts: BlogPost[] = [
     "ja": {
       "category": "健康・予防の話",
       "subcategory": "胃腸・消化器",
-      "title": "その便秘薬、飲む量が増えていませんか？——センナを毎日続けないほうがよい理由",
+      "title": "センナ茶・センナの便秘薬、毎日飲んでも大丈夫？——量が増えていく理由と見直し方",
       "excerpt": "「最初は1錠で出ていたのに、今は3錠飲まないと出ない」——それは、あなたのせいではありません。センナを長く毎日続けたときに、お腹の中で起きていることをお話しします。",
-      "seoTitle": "センナ茶は毎日飲んでも大丈夫？ 効きすぎるときと飲む頻度、量が増えたときの見直し方",
-      "seoDescription": "センナ茶やセンナ（センノシド）は、毎日続けると効きにくくなり、量が増えがちです。反対に、センナ茶が効きすぎておなかが痛い・下痢が続くときの対処、飲む頻度の目安、毎日の便秘のお薬の選び方と、急にやめない切り替え方を医師が解説します。",
+      "seoTitle": "センナ茶は毎日飲んでも大丈夫？ 続けないほうがよい理由と、効きすぎるときの対処",
+      "seoDescription": "センナ茶やセンナの便秘薬は、毎日続けると効きにくくなり、量が増えがちです。毎日飲まないほうがよい理由、効きすぎておなかが痛い・下痢が続くときの対処、急にやめずに切り替える方法を医師が解説します。",
       "body": [
         {
           "kind": "text",
@@ -9712,7 +9728,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "センナ（センノシド）は、手軽でしっかり効く、良いお薬です。出なくてつらいときに頼りたくなるのは、当然のことだと思います。ただ、**毎日、長い期間続けて使うこと**には、知っておいていただきたい落とし穴があります。"
+          "text": "センナ（センノシド）は、手軽でしっかり効く、良いお薬です。センナ茶にも同じ成分が入っています。出なくてつらいときに頼りたくなるのは、当然のことだと思います。ただ、**毎日、長い期間続けて使うこと**には、知っておいていただきたい落とし穴があります。"
         },
         {
           "kind": "text",
@@ -15457,7 +15473,7 @@ export const generatedPosts: BlogPost[] = [
   {
     "slug": "hosuu-5000",
     "date": "2026.11.20",
-    "updated": "2026.11.27",
+    "updated": "2026.12.20",
     "cover": "/blog/hosuu-5000.jpg",
     "coverVersion": "e4e338ea",
     "coverWidth": 1600,
@@ -15477,8 +15493,8 @@ export const generatedPosts: BlogPost[] = [
       "subcategory": "食事・運動",
       "title": "1日1万歩じゃなくても大丈夫？〜60歳からは「まず5,000歩」。スマホで楽しく続けるコツ〜",
       "excerpt": "「運動しなきゃ」と思うたびに、ちょっと気が重くなる。そんな方に、少し肩の力が抜けるお話です。",
-      "seoTitle": "1日何歩歩けばいい？ 60歳からは「まず5,000歩」で大丈夫な理由と、続けるコツ",
-      "seoDescription": "1日1万歩でなくても大丈夫？ 歩数と健康の研究から、60歳以上は「まず5,000歩」を目安にしてよい理由、座りっぱなしを減らす工夫、スマホで楽しく続けるコツを医師が解説します。",
+      "seoTitle": "1日5000歩でも効果はある？ 60歳からの歩数の目安と、続けるコツ",
+      "seoDescription": "1日5000歩でも、健康によい影響があると考えられています。世界の研究では、60歳以上は6000〜8000歩あたりで、亡くなるリスクが下がる度合いがほぼ頭打ちになりました。まず5000歩から始めてよい理由と、5000歩が距離や時間でどのくらいか、無理なく続けるコツを医師が解説します。",
       "body": [
         {
           "kind": "text",
@@ -15519,6 +15535,10 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "厚生労働省の運動の指針でも、ご高齢の方は1日6,000歩程度がひとつの目安とされています。ですから、いま3,000歩くらいの方は、**まず5,000歩**を目標に。それができたら、6,000歩、7,000歩と、少しずつ伸ばしていけば十分です。"
+        },
+        {
+          "kind": "text",
+          "text": "**5,000歩って、どのくらい？** 歩幅を60〜70cmとすると約3〜3.5km、ふつうの速さ（1分に100歩ほど）で歩いて、およそ50分です。買い物や家の中の移動も歩数に入るので、まとめて50分歩かなくても大丈夫です（歩幅や速さには個人差があります）。"
         },
         {
           "kind": "text",
@@ -15631,6 +15651,10 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "Japan's Ministry of Health exercise guidelines also suggest about 6,000 steps a day as one target for older adults. So if you're at around 3,000 steps now, aim for **5,000 first**. Once you manage that, gradually work up to 6,000, then 7,000 — that's plenty."
+        },
+        {
+          "kind": "text",
+          "text": "**How much is 5,000 steps?** With a stride of 60–70 cm, it's about 3–3.5 km — roughly 50 minutes at a normal pace (around 100 steps a minute). Shopping and moving around the house count too, so you don't need to walk 50 minutes in one go (stride and pace vary from person to person)."
         },
         {
           "kind": "text",
@@ -16589,7 +16613,7 @@ export const generatedPosts: BlogPost[] = [
   {
     "slug": "hashiru-wakibara-itami",
     "date": "2026.11.23",
-    "updated": "2026.11.27",
+    "updated": "2026.12.20",
     "cover": "/blog/hashiru-wakibara-itami.jpg",
     "coverVersion": "97590a06",
     "coverWidth": 1600,
@@ -16609,8 +16633,8 @@ export const generatedPosts: BlogPost[] = [
       "subcategory": "胃腸・消化器",
       "title": "走るとお腹が痛くなるのはなぜ？〜わき腹が痛む理由と、その場ですぐできる対処法〜",
       "excerpt": "持久走でわき腹が痛くなって、歩いてしまった——あれは根性が足りないせいではありません。",
-      "seoTitle": "走るとお腹（わき腹）が痛くなるのはなぜ？ 原因と、その場ですぐできる対処法・予防のコツ",
-      "seoDescription": "走るとお腹やわき腹が痛くなるのはなぜ？ 横隔膜や内臓の揺れ、食後すぐの運動などの理由と、痛くなったときにその場でできる対処、予防のコツ、受診を考えたいサインを医師が解説します。",
+      "seoTitle": "走ると脇腹が痛くなる理由は？ その場でできる対処法と、受診したほうがよいサイン",
+      "seoDescription": "走ると脇腹（横腹）が痛くなる仕組みははっきりしていませんが、お腹の内側の膜（腹膜）への刺激や内臓の揺れが関係すると考えられています。ペースを落とす・息を長くはく・痛む側を軽く押さえるなど、その場でできる対処と予防のコツ、休んでも痛みが引かない・右下の痛みが続くなど受診を考えたいサインを医師が解説します。",
       "body": [
         {
           "kind": "text",
@@ -16630,7 +16654,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "### なぜ走るとわき腹が痛くなるの？"
+          "text": "### なぜ走ると脇腹（横腹）が痛くなるの？"
         },
         {
           "kind": "text",
@@ -17632,7 +17656,7 @@ export const generatedPosts: BlogPost[] = [
       },
       {
         "slug": "senna-choukirenyou",
-        "ja": "その便秘薬、飲む量が増えていませんか？——センナを毎日続けないほうがよい理由",
+        "ja": "センナ茶・センナの便秘薬、毎日飲んでも大丈夫？——量が増えていく理由と見直し方",
         "en": "Is your laxative dose creeping up? Why senna isn't meant for every day"
       },
       {
@@ -18267,7 +18291,7 @@ export const generatedPosts: BlogPost[] = [
       },
       {
         "slug": "tomato-juice-ryouba",
-        "ja": "毎日のトマトジュース、実は逆効果かもしれません",
+        "ja": "毎日のトマトジュース、悪玉コレステロールと中性脂肪にはどう働く？",
         "en": "Your daily tomato juice might be working against you"
       },
       {
@@ -21167,7 +21191,7 @@ export const generatedPosts: BlogPost[] = [
       },
       {
         "slug": "senna-choukirenyou",
-        "ja": "その便秘薬、飲む量が増えていませんか？——センナを毎日続けないほうがよい理由",
+        "ja": "センナ茶・センナの便秘薬、毎日飲んでも大丈夫？——量が増えていく理由と見直し方",
         "en": "Is your laxative dose creeping up? Why senna isn't meant for every day"
       },
       {

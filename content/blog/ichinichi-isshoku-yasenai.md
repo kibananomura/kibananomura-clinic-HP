@@ -8,11 +8,11 @@ subcategory_en: Diet & exercise
 title_ja: 1日一食しか食べてないのに痩せないあなたへ
 title_en: To everyone who eats only one meal a day and still can't lose weight
 excerpt_ja: 「1日1食しか食べていないのに、体重計の数字がびくともしない」——その原因は意志の弱さではなく、体が切り替えた「省エネモード」かもしれません。
-seo_title_ja: 1日1食なのに痩せないのはなぜ？ 体の「省エネモード」と、医師がすすめる食べ方4つ
-seo_description_ja: 1日1食しか食べていないのに痩せない原因は、意志の弱さではなく、体が切り替えた「省エネモード」かもしれません。筋肉が落ちて脂肪をため込みやすくなる仕組みと、夜だけの1食がさらに不利になりやすい理由と、2〜3食に分ける・タンパク質をとるなど、今日からできる4つの工夫を医師が解説します。
+seo_title_ja: 1日1食なのに痩せないのはなぜ？ 夜だけの1食が不利な理由と、医師がすすめる食べ方
+seo_description_ja: 1日1食しか食べていないのに痩せないのは、体が「省エネモード」に入るからかもしれません。1日1食、特に夜だけの1食が不利になりやすい理由と、2〜3食に分ける・タンパク質をとるなど今日からできる4つの工夫を医師が解説します。
 seo_title_en: Eating one meal a day but not losing weight? Your body's energy-saving mode, and 4 ways to eat instead
 seo_description_en: If you eat only one meal a day and still can't lose weight, the cause may be your body's energy-saving mode, not weak willpower. A doctor explains why muscle drops and fat builds up, and four things you can start today.
-updated: 2026.11.27
+updated: 2026.12.20
 excerpt_en: “I only eat one meal a day, and the scale won't budge” — the cause may not be weak willpower, but the “energy-saving mode” your body has switched into.
 sources:
   - label: "厚生労働省「日本人の食事摂取基準（2025年版）」"
@@ -73,7 +73,7 @@ related: [herashitemo-yasenai, mainichi-chigau-mono]
 
 1日1食の食事は、空腹のあまり早食いになり、ご飯や麺などの糖質中心になりがちです。つまり、**せっかく食べているのに、食事で燃やせるはずのエネルギーを取りこぼしている**状態です。回数そのものよりも、「何を・どう食べるか」で差が出るところです。
 
-## 夜だけの1食は、さらに不利になりやすい
+## 1日1食を夜だけにすると、さらに不利になりやすい
 
 1日1食の方の多くは、朝と昼をぬいて「夜だけ」食べています。実は、**同じ量を食べるなら、夜に多く食べるほど不利になりやすい**ことが分かってきました。
 
@@ -82,6 +82,8 @@ related: [herashitemo-yasenai, mainichi-chigau-mono]
 - 夜の1食は、食べてすぐ寝ることになりやすく、とったエネルギーを日中の活動で使う時間がありません
 
 夜だけ食べている方は、いきなり3食にしなくても大丈夫です。まずは**朝か昼に、ゆで卵やヨーグルトなど小さな1食を足し、そのぶん夜の量を少し減らす**ところから始めてみてください。夕食が遅くなる日は、夕方におにぎりなどの主食を少し食べておき、夜は野菜とタンパク質を中心にする方法もあります。
+
+では、朝だけ・昼だけの1食ならよいのでしょうか。夜だけよりは不利になりにくいと考えられます。ただ、1回の食事でとれるタンパク質には限りがあるため、筋肉が落ちやすく、省エネモードにつながりやすい点は同じです。どの時間帯でも、まずは1食を2食にするところから始めてみてください。
 
 ## 所長からのアドバイス：今日からできること
 
@@ -171,6 +173,8 @@ Most people who eat one meal a day skip breakfast and lunch and eat only in the 
 - A single evening meal often means going to bed soon after eating, leaving no time to use that energy in daytime activity
 
 If you eat only at night, you don't need to jump straight to three meals. Start by **adding a small meal in the morning or at lunch — a boiled egg or yogurt, for example — and eating a little less at night.** On days when dinner is late, another option is to eat a little rice or bread, such as a rice ball, in the early evening, and keep the late meal centred on vegetables and protein.
+
+So is one meal in the morning or at lunch fine? It is likely less unfavorable than eating only at night. But because there's a limit to how much protein your body can use from one meal, you can still lose muscle and drift into energy-saving mode. Whatever the time of day, start by turning one meal into two.
 
 ## Advice from the director: what you can do from today
 
