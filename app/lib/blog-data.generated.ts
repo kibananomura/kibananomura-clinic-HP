@@ -591,14 +591,6 @@ export const generatedPosts: BlogPost[] = [
           "text": "### 精密検査は「大腸カメラ」"
         },
         {
-          "kind": "image",
-          "src": "/blog/figs/bensenketsu-yousei-1.jpg",
-          "caption": "大腸カメラでは、大腸全体を直接見て確認します（模式図）。",
-          "alt": "大腸と、大腸の内側を映す大腸カメラのモニターを示す模式図",
-          "width": 1600,
-          "height": 1067
-        },
-        {
           "kind": "text",
           "text": "精密検査では、ふつう**大腸カメラ（大腸内視鏡検査）**で、大腸全体を直接見ます。ポリープが見つかれば、その場で取れることも多い検査です。準備や当日の流れについては、[大腸カメラの準備の記事](/blog/daichou-camera-junbi)で詳しくお話ししています。"
         },
@@ -682,14 +674,6 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "### The detailed examination is a colonoscopy"
-        },
-        {
-          "kind": "image",
-          "src": "/blog/figs/bensenketsu-yousei-1.jpg",
-          "caption": "A colonoscopy lets the doctor look directly at the whole large intestine (schematic).",
-          "alt": "Schematic diagram of the large intestine and a colonoscopy monitor showing its inner lining",
-          "width": 1600,
-          "height": 1067
         },
         {
           "kind": "text",
@@ -1014,14 +998,6 @@ export const generatedPosts: BlogPost[] = [
           "text": "### ポリープは「粘膜のいぼ」"
         },
         {
-          "kind": "image",
-          "src": "/blog/figs/daichou-polyp-1.jpg",
-          "caption": "ポリープは、大腸の粘膜の一部が盛り上がったものです。",
-          "alt": "大腸の粘膜の一部が小さくいぼのように盛り上がったポリープのイラスト",
-          "width": 1600,
-          "height": 900
-        },
-        {
           "kind": "text",
           "text": "大腸の内側は、粘膜という薄い膜でおおわれています。その一部が、いぼのように盛り上がったものを大腸ポリープといいます。大きく分けると、次の2つがあります。"
         },
@@ -1101,14 +1077,6 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "### A polyp is a \"wart\" on the lining"
-        },
-        {
-          "kind": "image",
-          "src": "/blog/figs/daichou-polyp-1.jpg",
-          "caption": "A polyp is a raised bump on part of the lining of the large intestine.",
-          "alt": "Illustration of a polyp: a small wart-like bump on the lining of the large intestine",
-          "width": 1600,
-          "height": 900
         },
         {
           "kind": "text",
@@ -17412,14 +17380,6 @@ export const generatedPosts: BlogPost[] = [
           "text": "### 腸の壁は、数日ごとに生まれ変わっている"
         },
         {
-          "kind": "image",
-          "src": "/blog/figs/shukuben-1.jpg",
-          "caption": "腸の壁は数日ごとに生まれ変わっています。壁そのものが入れ替わり続けているので、便が何年も張りついたままになるしくみはありません。",
-          "alt": "大腸の粘膜は数日ごとに入れ替わるため、古い便が何年も腸の壁にこびりつくことはないことを示す図",
-          "width": 1600,
-          "height": 1067
-        },
-        {
           "kind": "text",
           "text": "大腸の内側をおおっている粘膜は、表面の細胞が数日ごとに入れ替わっています。古い細胞ははがれ落ち、便と一緒に出ていきます。壁そのものが入れ替わり続けているので、そこに便が何年も張りついたままになるしくみがありません。"
         },
@@ -17524,14 +17484,6 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "### The bowel lining renews itself every few days"
-        },
-        {
-          "kind": "image",
-          "src": "/blog/figs/shukuben-1.jpg",
-          "caption": "The gut wall renews itself every few days. Because the wall itself keeps being replaced, there is no way for stool to stay stuck to it for years.",
-          "alt": "Diagram showing that the surface cells of the colon lining are renewed every few days, so old stool cannot stick to the wall for years",
-          "width": 1600,
-          "height": 1067
         },
         {
           "kind": "text",
@@ -21219,14 +21171,6 @@ export const generatedPosts: BlogPost[] = [
           "text": "### はちみつ大根・はちみつレモン"
         },
         {
-          "kind": "image",
-          "src": "/blog/figs/obaachan-chie-kaze-1.jpg",
-          "caption": "はちみつはのどの表面をおおい、大根から出る汁ものどを潤してくれます。",
-          "alt": "はちみつ大根の温かい飲み物がのどを潤す図",
-          "width": 1600,
-          "height": 1067
-        },
-        {
           "kind": "text",
           "text": "★はちみつには、のどの表面をおおって、ひりひりした痛みやせきをやわらげる働きがあります。子どものせきについて多くの研究をまとめた報告でも、はちみつは「何もしないより、せきをやわらげるかもしれない」とされています。大根から出るとろりとした汁も、のどを潤してくれます。"
         },
@@ -21331,14 +21275,6 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "### Honey-soaked radish and honey lemon"
-        },
-        {
-          "kind": "image",
-          "src": "/blog/figs/obaachan-chie-kaze-1.jpg",
-          "caption": "Honey coats the surface of the throat, and the juice from daikon also moistens it.",
-          "alt": "Illustration of a warm honey and daikon drink soothing the throat",
-          "width": 1600,
-          "height": 1067
         },
         {
           "kind": "text",
