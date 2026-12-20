@@ -81,14 +81,12 @@ export default function BlogArticle({ relatedDiseases = [] }: { relatedDiseases?
 
           <p className="mt-3 text-xs leading-relaxed text-ink/55">
             {lang === "en" ? "Written and reviewed by " : "執筆・確認："}
-            <a
-              href="https://researchmap.jp/shinsuke_nomura"
-              target="_blank"
-              rel="noopener noreferrer"
+            <Link
+              href="/about#director"
               className="font-bold text-primary-dark underline decoration-primary/30 underline-offset-2"
             >
               {lang === "en" ? "Shinsuke Nomura, MD, Director" : "所長 野村信介（医師）"}
-            </a>
+            </Link>
             <span className="mx-1.5 text-ink/30">|</span>
             {lang === "en" ? "Last reviewed: " : "確認日："}
             <time dateTime={post.date.replace(/\./g, "-")}>{post.date}</time>

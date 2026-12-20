@@ -59,6 +59,51 @@ export default function AboutPageClient({ diseaseGroups }: { diseaseGroups: Abou
           />
         </div>
 
+        {/* 所長紹介（2026-12-20 所長承認。資格は site.tsx の director.qualifications と同じ。現在の勤務先名・期限切れの資格は出さない） */}
+        <div id="director" className="mx-auto mt-12 scroll-mt-28 max-w-3xl rounded-[1.75rem] bg-surface/90 p-6 shadow-card sm:p-8">
+          <h2 className="text-lg font-bold text-ink sm:text-xl">{lang === "en" ? "About the director" : "所長紹介"}</h2>
+          <p className="mt-3 text-[15px] font-bold text-ink">
+            {lang === "en" ? t.director.name : <>所長{"　"}野村 信介<span className="ml-2 text-sm font-normal text-ink/60">（のむら しんすけ）</span></>}
+          </p>
+          <ul className="mt-3 flex flex-wrap gap-2">
+            {t.director.qualifications.map((q) => (
+              <li key={q} className="rounded-full bg-accent px-3 py-1 text-xs font-medium text-primary-dark">{q}</li>
+            ))}
+          </ul>
+          <p className="mt-4 text-sm font-bold text-primary-dark">{lang === "en" ? "Past positions" : "これまでの主な経歴"}</p>
+          <ul className="mt-2 list-disc space-y-1.5 pl-5 text-[15px] leading-relaxed text-ink/80">
+            {(lang === "en"
+              ? [
+                  "2008: Graduated from the National Defense Medical College",
+                  "Chief of Surgery, JSDF Kumamoto Hospital",
+                  "Assistant Professor, University of Miyazaki",
+                  "Chief Surgeon, Miyazaki Prefectural Nichinan Hospital",
+                ]
+              : [
+                  "2008年 防衛医科大学校を卒業",
+                  "自衛隊熊本病院 外科部長",
+                  "宮崎大学 助教",
+                  "県立日南病院 外科医長",
+                ]
+            ).map((line) => (
+              <li key={line}>{line}</li>
+            ))}
+          </ul>
+          <div className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-2">
+            <Link href="/director" className="text-sm font-bold text-primary-dark underline underline-offset-2">
+              {lang === "en" ? "Full profile and greeting →" : "くわしい経歴とあいさつ →"}
+            </Link>
+            <a
+              href="https://researchmap.jp/shinsuke_nomura"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-xs text-ink/60 underline underline-offset-2"
+            >
+              {lang === "en" ? "Research achievements (researchmap) ↗" : "研究業績はこちら（researchmap）↗"}
+            </a>
+          </div>
+        </div>
+
         {/* 主な病気と症状（病気の解説ページを自動で並べる） */}
         <div className="mx-auto mt-12 max-w-3xl">
           <h2 className="text-lg font-bold text-ink sm:text-xl">{o.diseasesHeading}</h2>
