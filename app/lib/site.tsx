@@ -483,7 +483,7 @@ const ja: SiteDict = {
       },
       {
         title: "受付から診察までの流れ",
-        body: "受付や会計、記録などの裏側はデジタルの仕組みで効率化し、職員が患者さんと向き合う時間を増やすことを目指します。患者さんに新しい操作をお願いするためのものではありません。これまでどおり、そのままご来所いただいても、直接ご予約いただいても大丈夫です。スマホをお使いの方は、問診を前もって入力したり、お車の中で呼び出し番号を確かめたりすることもできるようにする予定です。テクノロジーは、人に寄り添うための道具です。",
+        body: "患者さんには先に診察室に入っていただき、医師が診察室を回ってうかがう形にする予定です。お名前を呼んで急いで入っていただくのではなく、座って落ち着いてから、伝えたいことを整理していただく時間をつくるためです。受付や会計、記録などの裏側はデジタルの仕組みで効率化し、職員が患者さんと向き合う時間を増やすことを目指します。患者さんに新しい操作をお願いするためのものではありません。これまでどおり、そのままご来所いただいても、直接ご予約いただいても大丈夫です。スマホをお使いの方は、問診を前もって入力したり、お車の中で呼び出し番号を確かめたりすることもできるようにする予定です。テクノロジーは、人に寄り添うための道具です。",
       },
       {
         title: "地元の医師が、長く診続ける",
@@ -1456,7 +1456,7 @@ const en: SiteDict = {
       },
       {
         title: "From reception to your consultation",
-        body: "Behind the scenes, we use digital systems to streamline reception, payment and record-keeping, so our staff can spend more time with patients. None of this is meant to ask you to learn something new. As always, you are welcome to simply walk in or book directly. If you use a smartphone, you will also be able to fill in your questionnaire ahead of time and check your call number from your car. Technology is simply a tool to stay close to people.",
+        body: "We plan to have you settle into an exam room first, with the doctor coming to you. Rather than calling your name and hurrying you in, we want to give you time to sit down and gather your thoughts about what you want to tell us. Behind the scenes, we use digital systems to streamline reception, payment and record-keeping, so our staff can spend more time with patients. None of this is meant to ask you to learn something new. As always, you are welcome to simply walk in or book directly. If you use a smartphone, you will also be able to fill in your questionnaire ahead of time and check your call number from your car. Technology is simply a tool to stay close to people.",
       },
       {
         title: "A local doctor who keeps caring, long-term",
