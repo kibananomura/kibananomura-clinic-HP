@@ -178,7 +178,7 @@ export default function Footer() {
                 onClick={() => trackSurveyClick("footer")}
                 className="inline-block py-1.5 font-bold text-white/80 transition-colors hover:text-white"
               >
-                診療時間アンケート（約1分）
+                診療時間アンケート（約1〜2分）
               </a>
             )}
             <Link href="/blog" className="inline-block py-1.5 text-white/60 transition-colors hover:text-white">

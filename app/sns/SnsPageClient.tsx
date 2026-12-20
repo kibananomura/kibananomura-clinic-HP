@@ -64,7 +64,7 @@ export default function SnsPageClient() {
           onClick={() => trackSurveyClick("sns_page")}
           className="mx-auto mt-6 block max-w-3xl rounded-2xl border-2 border-primary bg-surface px-4 py-4 text-center text-[15px] font-bold text-primary-dark shadow-soft transition-transform hover:-translate-y-0.5"
         >
-          {ja ? "開所準備アンケート：通いやすい曜日・時間を教えてください（約1分）" : "Opening survey: which days and times work for you? (about 1 min)"}
+          {ja ? "開所準備アンケート：通いやすい曜日・時間を教えてください（約1〜2分）" : "Opening survey: which days and times work for you? (1–2 min)"}
         </a>
 
         {/* 近日公開の記事の「早く読みたい」（2026-12-02 リールで案内するため） */}

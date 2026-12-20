@@ -20,7 +20,7 @@ export default function BlogSurveyCta({ className = "" }: { className?: string }
           診療時間を決めるアンケートを行っています
         </span>
         <span className="mt-0.5 block text-xs leading-relaxed text-ink/60">
-          押すだけ・約1分。お一人1回、ご家族の方もそれぞれお答えいただけます（2027年2月末まで）。
+          押すだけ・約1〜2分。お一人1回、ご家族の方もそれぞれお答えいただけます（2027年2月末まで）。
         </span>
       </span>
       <span className="shrink-0 font-bold text-primary-dark" aria-hidden="true">→</span>
