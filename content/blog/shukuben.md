@@ -29,6 +29,8 @@ sources:
 
 ### 腸の壁は、数日ごとに生まれ変わっている
 
+![大腸の全体図と、大腸の内側をおおう細胞の図。表面の細胞は数日ごとに入れ替わる](/blog/figs/shukuben-1.jpg "腸の壁は数日ごとに生まれ変わっています。壁そのものが入れ替わり続けているので、便が何年も張りついたままになるしくみはありません（模式図。Servier Medical Art の図を改変、CC BY 4.0）")
+
 大腸の内側をおおっている粘膜は、表面の細胞が数日ごとに入れ替わっています。古い細胞ははがれ落ち、便と一緒に出ていきます。壁そのものが入れ替わり続けているので、そこに便が何年も張りついたままになるしくみがありません。
 
 大腸カメラ（大腸の内視鏡検査）の写真を見ると、準備の下剤で中をきれいにした大腸の内側は、つるつるしたピンク色です。消化器外科の手術でも、腸の壁に古い便の層がこびりついている、ということはありません。
@@ -86,6 +88,8 @@ sources:
 Here's the short answer: **"impacted old stool" (called *shukuben* in Japanese) is not a medical term. Old stool does not normally stick to the bowel wall and build up over years.**
 
 ### The bowel lining renews itself every few days
+
+![The large intestine and the cells lining its inner surface, which are replaced every few days](/blog/figs/shukuben-1.jpg "The gut wall renews itself every few days. Because the wall itself keeps being replaced, there is no way for stool to stay stuck to it for years. (Schematic. Adapted from Servier Medical Art, CC BY 4.0)")
 
 The lining of the large intestine replaces its surface cells every few days. Old cells shed and leave the body with stool. Because the wall itself keeps renewing, there's no way for stool to stay stuck to it for years.
 

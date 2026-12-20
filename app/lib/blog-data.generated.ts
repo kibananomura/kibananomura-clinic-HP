@@ -591,6 +591,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "### 精密検査は「大腸カメラ」"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/bensenketsu-yousei-1.jpg",
+          "caption": "大腸カメラでは、大腸全体を直接見て確認します（模式図。Servier Medical Art の図を改変、CC BY 4.0）",
+          "alt": "大腸の全体図と、肛門から入れて大腸の内側を見る大腸カメラ（内視鏡）の図",
+          "width": 1600,
+          "height": 900
+        },
+        {
           "kind": "text",
           "text": "精密検査では、ふつう**大腸カメラ（大腸内視鏡検査）**で、大腸全体を直接見ます。ポリープが見つかれば、その場で取れることも多い検査です。準備や当日の流れについては、[大腸カメラの準備の記事](/blog/daichou-camera-junbi)で詳しくお話ししています。"
         },
@@ -674,6 +682,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "### The detailed examination is a colonoscopy"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/bensenketsu-yousei-1.jpg",
+          "caption": "A colonoscopy lets the doctor look directly at the whole large intestine. (Schematic. Adapted from Servier Medical Art, CC BY 4.0)",
+          "alt": "The large intestine and a colonoscope, which is inserted through the anus to view the inside of the colon",
+          "width": 1600,
+          "height": 900
         },
         {
           "kind": "text",
@@ -998,6 +1014,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "### ポリープは「粘膜のいぼ」"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/daichou-polyp-1.jpg",
+          "caption": "ポリープは、大腸の粘膜の一部が盛り上がったものです（模式図。Servier Medical Art の図を改変、CC BY 4.0）",
+          "alt": "大腸を開いて内側を見た図。粘膜の2か所がいぼのように盛り上がっている（ポリープ）",
+          "width": 1600,
+          "height": 900
+        },
+        {
           "kind": "text",
           "text": "大腸の内側は、粘膜という薄い膜でおおわれています。その一部が、いぼのように盛り上がったものを大腸ポリープといいます。大きく分けると、次の2つがあります。"
         },
@@ -1077,6 +1101,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "### A polyp is a \"wart\" on the lining"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/daichou-polyp-1.jpg",
+          "caption": "A polyp is a raised bump on part of the lining of the large intestine. (Schematic. Adapted from Servier Medical Art, CC BY 4.0)",
+          "alt": "The large intestine opened to show its lining, with two wart-like bumps (polyps)",
+          "width": 1600,
+          "height": 900
         },
         {
           "kind": "text",
@@ -17380,6 +17412,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "### 腸の壁は、数日ごとに生まれ変わっている"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/shukuben-1.jpg",
+          "caption": "腸の壁は数日ごとに生まれ変わっています。壁そのものが入れ替わり続けているので、便が何年も張りついたままになるしくみはありません（模式図。Servier Medical Art の図を改変、CC BY 4.0）",
+          "alt": "大腸の全体図と、大腸の内側をおおう細胞の図。表面の細胞は数日ごとに入れ替わる",
+          "width": 1600,
+          "height": 900
+        },
+        {
           "kind": "text",
           "text": "大腸の内側をおおっている粘膜は、表面の細胞が数日ごとに入れ替わっています。古い細胞ははがれ落ち、便と一緒に出ていきます。壁そのものが入れ替わり続けているので、そこに便が何年も張りついたままになるしくみがありません。"
         },
@@ -17484,6 +17524,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "### The bowel lining renews itself every few days"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/shukuben-1.jpg",
+          "caption": "The gut wall renews itself every few days. Because the wall itself keeps being replaced, there is no way for stool to stay stuck to it for years. (Schematic. Adapted from Servier Medical Art, CC BY 4.0)",
+          "alt": "The large intestine and the cells lining its inner surface, which are replaced every few days",
+          "width": 1600,
+          "height": 900
         },
         {
           "kind": "text",
@@ -21171,6 +21219,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "### はちみつ大根・はちみつレモン"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/obaachan-chie-kaze-1.jpg",
+          "caption": "はちみつはのど（咽頭）の表面をおおい、大根から出る汁ものどを潤してくれます（模式図。Servier Medical Art の図を改変、CC BY 4.0）",
+          "alt": "頭と首を縦に切った図で、のど（咽頭）の場所を示したもの",
+          "width": 1600,
+          "height": 900
+        },
+        {
           "kind": "text",
           "text": "★はちみつには、のどの表面をおおって、ひりひりした痛みやせきをやわらげる働きがあります。子どものせきについて多くの研究をまとめた報告でも、はちみつは「何もしないより、せきをやわらげるかもしれない」とされています。大根から出るとろりとした汁も、のどを潤してくれます。"
         },
@@ -21275,6 +21331,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "### Honey-soaked radish and honey lemon"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/obaachan-chie-kaze-1.jpg",
+          "caption": "Honey coats the surface of the throat (pharynx), and the juice from daikon also moistens it. (Schematic. Adapted from Servier Medical Art, CC BY 4.0)",
+          "alt": "Cross-section of the head and neck showing where the throat (pharynx) is",
+          "width": 1600,
+          "height": 900
         },
         {
           "kind": "text",
