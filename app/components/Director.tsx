@@ -5,6 +5,7 @@ import Link from "next/link";
 import FadeIn from "./FadeIn";
 import { SoftBlob, LeafSprig, Blossom } from "./Decor";
 import { useSite } from "../lib/site";
+import ResearchmapButton from "./ResearchmapButton";
 
 /** withPortrait=false：所長紹介ページ（/director）用。ページ上部に写真があるので、ここでは写真を出さない */
 export default function Director({ withPortrait = true }: { withPortrait?: boolean } = {}) {
@@ -101,13 +102,16 @@ export default function Director({ withPortrait = true }: { withPortrait?: boole
                 ))}
               </ul>
               <p className="mt-4 text-sm leading-[1.9] text-ink/75">{t.director.storyIntro}</p>
-              <Link
-                href={t.director.storyMoreHref}
-                className="mt-3 inline-flex items-center gap-1 text-sm font-medium text-primary-dark underline decoration-primary/40 underline-offset-4 transition-colors hover:text-primary"
-              >
-                {t.director.storyMore}
-                <span aria-hidden="true">→</span>
-              </Link>
+              <div className="mt-4 flex flex-wrap items-center gap-x-5 gap-y-3">
+                <Link
+                  href={t.director.storyMoreHref}
+                  className="inline-flex items-center gap-1 text-sm font-medium text-primary-dark underline decoration-primary/40 underline-offset-4 transition-colors hover:text-primary"
+                >
+                  {t.director.storyMore}
+                  <span aria-hidden="true">→</span>
+                </Link>
+                <ResearchmapButton />
+              </div>
             </div>
             )}
           </FadeIn>

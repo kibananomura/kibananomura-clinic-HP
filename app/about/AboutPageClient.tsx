@@ -7,6 +7,7 @@ import SectionHeading from "../components/SectionHeading";
 import { SoftBlob, Blossom } from "../components/Decor";
 import { useSite } from "../lib/site";
 import { ABOUT_OVERVIEW } from "./about-overview";
+import ResearchmapButton from "../components/ResearchmapButton";
 
 export type AboutDiseaseGroup = { ja: string; en: string; items: { slug: string; ja: string; en: string }[] };
 
@@ -89,18 +90,12 @@ export default function AboutPageClient({ diseaseGroups }: { diseaseGroups: Abou
               <li key={line}>{line}</li>
             ))}
           </ul>
-          <div className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-2">
-            <Link href="/director" className="text-sm font-bold text-primary-dark underline underline-offset-2">
-              {lang === "en" ? "Full profile and greeting →" : "くわしい経歴とあいさつ →"}
+          <div className="mt-5 flex flex-wrap items-center gap-3">
+            <Link href="/director" className="inline-flex items-center gap-1.5 rounded-full bg-primary px-4 py-2 text-sm font-bold text-white shadow-soft transition-transform hover:scale-105">
+              {lang === "en" ? "Full profile and greeting" : "くわしい経歴とあいさつ"}
+              <span aria-hidden="true">→</span>
             </Link>
-            <a
-              href="https://researchmap.jp/shinsuke_nomura"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-xs text-ink/60 underline underline-offset-2"
-            >
-              {lang === "en" ? "Research achievements (researchmap) ↗" : "研究業績はこちら（researchmap）↗"}
-            </a>
+            <ResearchmapButton />
           </div>
         </div>
 

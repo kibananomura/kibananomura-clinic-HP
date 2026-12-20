@@ -6,6 +6,7 @@ import FadeIn from "../components/FadeIn";
 import Director from "../components/Director";
 import { SoftBlob } from "../components/Decor";
 import { useSite } from "../lib/site";
+import ResearchmapButton from "../components/ResearchmapButton";
 
 /**
  * 所長紹介（/director）。見出しに「所長 野村 信介」を漢字で出し、検索で所長の名前から見つけてもらう。
@@ -63,6 +64,7 @@ export default function DirectorPageClient() {
                 ))}
               </ol>
               <p className="mt-4 text-sm text-ink/60">{p.careerNote}</p>
+              <ResearchmapButton className="mt-4" />
             </div>
           </FadeIn>
 
@@ -82,16 +84,6 @@ export default function DirectorPageClient() {
                   </li>
                 ))}
               </ul>
-              <p className="mt-4 text-sm">
-                <a
-                  href="https://researchmap.jp/shinsuke_nomura"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="font-bold text-primary-dark underline decoration-primary/40 underline-offset-4 hover:text-primary"
-                >
-                  {p.researchmap} ↗
-                </a>
-              </p>
             </div>
           </FadeIn>
 

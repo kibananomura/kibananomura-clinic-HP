@@ -23394,16 +23394,14 @@ export const generatedPosts: BlogPost[] = [
         "en": "Should you wait until age 1 to give eggs? — Child allergies: from protecting by delaying to protecting by eating"
       },
       {
-        "slug": "steroid-nurikata",
-        "ja": "ステロイドの塗り薬、「薄く・少しだけ・すぐやめる」になっていませんか？——きれいに見える肌の「隠れ炎症」",
-        "en": "Using steroid cream \"thinly, sparingly, and stopping fast\"? — The hidden inflammation under skin that looks clear"
-      }
-    ],
-    "upcoming": [
-      {
         "slug": "nyuji-shisshin-souki",
         "ja": "「ただの乳児湿しんだから、様子を見よう」の落とし穴——かゆい湿しんは、早めの治療が近道です",
         "en": "\"It's just baby eczema, let's wait and see\" — why itchy rashes are best treated early"
+      },
+      {
+        "slug": "steroid-nurikata",
+        "ja": "ステロイドの塗り薬、「薄く・少しだけ・すぐやめる」になっていませんか？——きれいに見える肌の「隠れ炎症」",
+        "en": "Using steroid cream \"thinly, sparingly, and stopping fast\"? — The hidden inflammation under skin that looks clear"
       }
     ]
   },
@@ -23647,14 +23645,14 @@ export const generatedPosts: BlogPost[] = [
         "en": "Should you wait until age 1 to give eggs? — Child allergies: from protecting by delaying to protecting by eating"
       },
       {
+        "slug": "nyuji-shisshin-souki",
+        "ja": "「ただの乳児湿しんだから、様子を見よう」の落とし穴——かゆい湿しんは、早めの治療が近道です",
+        "en": "\"It's just baby eczema, let's wait and see\" — why itchy rashes are best treated early"
+      },
+      {
         "slug": "steroid-nurikata",
         "ja": "ステロイドの塗り薬、「薄く・少しだけ・すぐやめる」になっていませんか？——きれいに見える肌の「隠れ炎症」",
         "en": "Using steroid cream \"thinly, sparingly, and stopping fast\"? — The hidden inflammation under skin that looks clear"
-      },
-      {
-        "slug": "hada-are-shokumotsu-allergy",
-        "ja": "食物アレルギーの入り口は「口」より「肌」だった？——離乳食の前に、まず肌をつるつるに",
-        "en": "Does food allergy start in the skin, not the mouth? — Before baby food, get the skin smooth"
       }
     ],
     "upcoming": [
@@ -23946,46 +23944,275 @@ export const generatedPosts: BlogPost[] = [
         "en": "Does food allergy start in the skin, not the mouth? — Before baby food, get the skin smooth"
       },
       {
-        "slug": "ige-yousei-taberu",
-        "ja": "アレルギーの血液検査で「陽性」、もう食べさせてはいけない？——検査の数字より大切なこと",
-        "en": "A \"positive\" allergy blood test: should my child stop eating that food? — What matters more than the number"
-      },
-      {
-        "slug": "rinyushoku-allergy-yobou",
-        "ja": "卵は1歳まで待ったほうがいい？——子どものアレルギー、「遅らせて守る」から「食べて守る」へ",
-        "en": "Should you wait until age 1 to give eggs? — Child allergies: from protecting by delaying to protecting by eating"
-      }
-    ],
-    "upcoming": [
-      {
         "slug": "nyuji-shisshin-souki",
         "ja": "「ただの乳児湿しんだから、様子を見よう」の落とし穴——かゆい湿しんは、早めの治療が近道です",
         "en": "\"It's just baby eczema, let's wait and see\" — why itchy rashes are best treated early"
-      },
+      }
+    ],
+    "upcoming": [
       {
         "slug": "allergy-chiryo-shinka",
         "ja": "重いぜんそくやアトピーも「体質だから」とあきらめないで——子どものアレルギー治療は、ここまで変わりました",
         "en": "Severe asthma or eczema? Don't give up because \"it's just their constitution\" — how far children's allergy care has come"
       }
     ]
+  },
+  {
+    "slug": "nyuji-shisshin-souki",
+    "date": "2026.12.20",
+    "cover": "/blog/nyuji-shisshin-souki.jpg",
+    "coverVersion": "ce70590e",
+    "coverWidth": 1600,
+    "coverHeight": 900,
+    "sources": [
+      {
+        "label": "Yamamoto-Hanada K, et al. Enhanced early skin treatment for atopic dermatitis in infants reduces food allergy. J Allergy Clin Immunol. 2023;152:126-135.",
+        "url": "https://doi.org/10.1016/j.jaci.2023.03.008"
+      },
+      {
+        "label": "日本皮膚科学会・日本アレルギー学会「アトピー性皮膚炎診療ガイドライン2024」",
+        "url": "https://www.dermatol.or.jp/modules/guideline/index.php?content_id=2"
+      },
+      {
+        "label": "食物アレルギー研究会「食物アレルギーの診療の手引き2023」",
+        "url": "https://www.foodallergy.jp/care-guide2023/"
+      }
+    ],
+    "ja": {
+      "category": "健康・予防の話",
+      "subcategory": "子どもの健康",
+      "title": "「ただの乳児湿しんだから、様子を見よう」の落とし穴——かゆい湿しんは、早めの治療が近道です",
+      "excerpt": "赤ちゃんの顔のぶつぶつ。「そのうち治るよ」と言われて、もう2か月。本当に待っていて大丈夫でしょうか。",
+      "seoTitle": "乳児湿しんは様子見でいい？ 赤ちゃんのかゆい湿しんを早く治す理由とアレルギーマーチ、受診の目安",
+      "seoDescription": "赤ちゃんの湿しんは保湿だけで様子を見る、という考え方は見直されています。かゆみのある湿しんを早めに治す理由、食物アレルギーやぜんそくへと続く「アレルギーマーチ」、受診を考えたいサインを医師が解説します。",
+      "body": [
+        {
+          "kind": "text",
+          "text": "「赤ちゃんの湿しんはよくあることだから、保湿して様子を見ましょう」"
+        },
+        {
+          "kind": "text",
+          "text": "そう言われて、毎日がんばって保湿を続けている。でも、顔の赤みがなかなか引かず、赤ちゃんは布団に顔をこすりつけて、夜もよく眠れない。そんなとき、「このまま待っていていいのかな」と不安になりますよね。"
+        },
+        {
+          "kind": "text",
+          "text": "### 昔といまの違い"
+        },
+        {
+          "kind": "text",
+          "text": "赤ちゃんの肌のトラブルはとても多く、以前は「乳児湿しんは自然に治るもの。しばらく様子を見て」というのが一般的でした。実際、皮脂が多い時期の一時的な湿しんなど、自然におさまるものもたくさんあります。"
+        },
+        {
+          "kind": "text",
+          "text": "一方で、いまは考え方が少し変わりました。**かゆみがあって、よくなったり悪くなったりをくり返す湿しんは、乳児期でもアトピー性皮膚炎の始まりとしてとらえ、早めに炎症をしずめる**ことが大切だと分かってきたのです。"
+        },
+        {
+          "kind": "text",
+          "text": "### なぜ「早めに」が大事なのか"
+        },
+        {
+          "kind": "text",
+          "text": "前の記事でお伝えしたように、湿しんで荒れた肌は、すき間のあいたレンガの壁のようなものです。そこから食べ物やほこり、ダニなどの成分が入り込み、体がそれを「敵」として覚えてしまうことがあります。"
+        },
+        {
+          "kind": "text",
+          "text": "こうして、**湿しん → 食物アレルギー → ぜんそく → アレルギー性鼻炎**と、年齢とともにアレルギーの病気が次々に現れることがあります。これを「**アレルギーマーチ**」と呼びます。行進（マーチ）のように、続いて出てくるからです。"
+        },
+        {
+          "kind": "text",
+          "text": "もちろん、湿しんのある子が必ずこうなるわけではなく、多くの子は途中で止まります。ただ、その入り口になりやすいのが、赤ちゃんの時期の荒れた肌なのです。"
+        },
+        {
+          "kind": "text",
+          "text": "日本で行われた研究では、湿しんのある赤ちゃんに、早い時期から肌の炎症をしっかり抑える治療をしたところ、**卵アレルギーになる子が減った**という結果が報告されています。肌を早く治すことが、アレルギーの連鎖を食い止める第一歩になる可能性があるのです。"
+        },
+        {
+          "kind": "text",
+          "text": "一方で、この研究では、強い治療をした赤ちゃんの一部で体重の増え方がゆるやかになったことも報告されています。治療の強さは、赤ちゃん一人ひとりの様子を見ながら、医師と決めることが大切です。"
+        },
+        {
+          "kind": "text",
+          "text": "### 受診を考えたいサイン"
+        },
+        {
+          "kind": "text",
+          "text": "次のような様子があれば、「様子見」を続けず、一度相談してください。"
+        },
+        {
+          "kind": "text",
+          "text": "- **かゆそうにしている**：顔を布団や親の服にこすりつける、手で引っかく\n- **2週間以上、保湿をしても赤みが引かない**\n- **ジュクジュクしている、皮がむける、黄色いかさぶたがある**\n- **眠りが浅い、きげんが悪い**\n- **顔だけでなく、首、ひじ、ひざの裏などにも広がってきた**\n- **体重の増え方がよくない**\n- **熱が出て、水ぶくれやジュクジュクが急に広がる**（ヘルペスの感染のことがあり、その日のうちに受診を）"
+        },
+        {
+          "kind": "text",
+          "text": "### ご家庭でできること"
+        },
+        {
+          "kind": "text",
+          "text": "- 毎日のお風呂で、泡でやさしく洗い、よく流す\n- お風呂のあと、すぐに全身を保湿する\n- 爪を短く切り、引っかき傷を防ぐ\n- 汗をかいたら、ぬれたタオルでやさしくふき取る"
+        },
+        {
+          "kind": "text",
+          "text": "そして、塗り薬が出たら、量と期間を守って使うことが大切です。"
+        },
+        {
+          "kind": "text",
+          "text": "### よくある質問：乳児湿しんとアトピー性皮膚炎は、何がちがうの？"
+        },
+        {
+          "kind": "text",
+          "text": "生まれて数か月の赤ちゃんは皮脂が多く、顔や頭に、かさぶたのような湿しんが出やすい時期があります。これは多くの場合、成長とともに自然におさまります。"
+        },
+        {
+          "kind": "text",
+          "text": "一方、**かゆみがあり、よくなったり悪くなったりを2か月以上くり返す**場合は、アトピー性皮膚炎と考えて治療を進めます。最初のうちは見分けが難しいことも多いので、「どちらだろう」と迷ったら、名前にこだわらず、かゆみがあるかどうかを目安に相談してください。"
+        },
+        {
+          "kind": "text",
+          "text": "### 所長からひと言"
+        },
+        {
+          "kind": "text",
+          "text": "「様子を見ましょう」と言われて待ってこられたのは、決して間違いではありません。赤ちゃんの肌は変わりやすく、見極めが難しいものです。"
+        },
+        {
+          "kind": "text",
+          "text": "ただ、かゆそうな様子が続くときは、待たなくていいんです。早めに治せば、赤ちゃんもぐっすり眠れて、ご家族も楽になります。気になったら、どうぞ気軽に相談してくださいね。"
+        },
+        {
+          "kind": "text",
+          "text": "※木花のむら診療所は2027年10月開所予定です。いまお困りの方は、かかりつけ医などにご相談ください（開所後は当診療所へ）。"
+        }
+      ]
+    },
+    "en": {
+      "category": "Health and prevention",
+      "subcategory": "Children's health",
+      "title": "\"It's just baby eczema, let's wait and see\" — why itchy rashes are best treated early",
+      "excerpt": "Bumps on your baby's face. \"It'll clear up,\" they said. That was two months ago.",
+      "seoTitle": "Is it okay to wait and see with baby eczema? Why early treatment matters, the allergic march, and when to see a doctor",
+      "seoDescription": "Waiting with moisturizer alone is no longer the default for itchy baby eczema. A doctor explains why early treatment helps, the allergic march toward food allergy and asthma, and signs that mean it's time to see a doctor.",
+      "body": [
+        {
+          "kind": "text",
+          "text": "\"Baby eczema is common. Just moisturize and wait.\""
+        },
+        {
+          "kind": "text",
+          "text": "You've been moisturizing faithfully every day. But the redness on your baby's face won't fade, they rub their face on the bedding, and they can't sleep well at night. It's natural to wonder whether waiting is really right."
+        },
+        {
+          "kind": "text",
+          "text": "### What has changed"
+        },
+        {
+          "kind": "text",
+          "text": "Skin problems in babies are very common, and it used to be standard to say, \"Baby eczema goes away on its own. Wait and see.\" Some rashes, like temporary ones during the oily-skin period, do settle by themselves."
+        },
+        {
+          "kind": "text",
+          "text": "But thinking has shifted. **An itchy rash that keeps coming and going is now seen, even in infancy, as possible early atopic dermatitis, and calming the inflammation early is important.**"
+        },
+        {
+          "kind": "text",
+          "text": "### Why early matters"
+        },
+        {
+          "kind": "text",
+          "text": "As we explained earlier, eczema-damaged skin is like a brick wall with gaps. Food, dust and dust-mite proteins can slip in, and the body may learn to treat them as enemies."
+        },
+        {
+          "kind": "text",
+          "text": "This can lead to a sequence over the years: **eczema, then food allergy, then asthma, then allergic rhinitis.** This is called the **allergic march**, because the conditions follow one after another like a parade."
+        },
+        {
+          "kind": "text",
+          "text": "Not every child with eczema goes down this path, and most stop partway. But irritated skin in infancy is a common starting point."
+        },
+        {
+          "kind": "text",
+          "text": "A study in Japan found that when babies with eczema received early, thorough treatment to calm skin inflammation, **fewer developed egg allergy**. Healing the skin early may be the first step in stopping the chain."
+        },
+        {
+          "kind": "text",
+          "text": "The same study also reported slower weight gain in some babies who received the stronger treatment. How strong the treatment should be needs to be decided with a doctor, based on each baby."
+        },
+        {
+          "kind": "text",
+          "text": "### Signs it's time to see a doctor"
+        },
+        {
+          "kind": "text",
+          "text": "Please don't keep waiting if:"
+        },
+        {
+          "kind": "text",
+          "text": "- **Your baby seems itchy**, rubbing their face on bedding or your clothes, or scratching\n- **Redness persists for two weeks or more** despite moisturizing\n- **The skin oozes, peels, or has yellow crusts**\n- **Your baby sleeps poorly or is fussy**\n- **The rash spreads beyond the face** to the neck, elbows or backs of the knees\n- **Your baby isn't gaining weight well**\n- **A fever appears and blisters or oozing spread quickly** (possible herpes infection; see a doctor the same day)"
+        },
+        {
+          "kind": "text",
+          "text": "### What you can do at home"
+        },
+        {
+          "kind": "text",
+          "text": "- Bathe daily, wash gently with foam, rinse well\n- Moisturize the whole body right after the bath\n- Keep nails short to prevent scratches\n- Gently wipe off sweat with a damp towel"
+        },
+        {
+          "kind": "text",
+          "text": "When a medicated cream is prescribed, use the amount and duration as directed."
+        },
+        {
+          "kind": "text",
+          "text": "### FAQ: What's the difference between baby eczema and atopic dermatitis?"
+        },
+        {
+          "kind": "text",
+          "text": "In the first few months, babies have oily skin and often get crusty rashes on the face and scalp. These usually settle with growth."
+        },
+        {
+          "kind": "text",
+          "text": "On the other hand, **an itchy rash that keeps getting better and worse for two months or more in a baby** is treated as atopic dermatitis. They can be hard to tell apart at first, so if you're unsure, don't worry about the label. Let itchiness be your guide and ask a doctor."
+        },
+        {
+          "kind": "text",
+          "text": "### A word from the director"
+        },
+        {
+          "kind": "text",
+          "text": "Waiting because you were told to wait was not a mistake. Babies' skin changes quickly, and it can be hard to judge."
+        },
+        {
+          "kind": "text",
+          "text": "But when your baby keeps looking itchy, you don't have to wait. Treating early helps your baby sleep soundly and makes life easier for the whole family. Please feel free to ask."
+        },
+        {
+          "kind": "text",
+          "text": "Kibana Nomura Clinic is scheduled to open in October 2027. Until then, please consult your regular doctor (and us once we open)."
+        }
+      ]
+    },
+    "related": [
+      {
+        "slug": "hada-are-shokumotsu-allergy",
+        "ja": "食物アレルギーの入り口は「口」より「肌」だった？——離乳食の前に、まず肌をつるつるに",
+        "en": "Does food allergy start in the skin, not the mouth? — Before baby food, get the skin smooth"
+      },
+      {
+        "slug": "steroid-nurikata",
+        "ja": "ステロイドの塗り薬、「薄く・少しだけ・すぐやめる」になっていませんか？——きれいに見える肌の「隠れ炎症」",
+        "en": "Using steroid cream \"thinly, sparingly, and stopping fast\"? — The hidden inflammation under skin that looks clear"
+      }
+    ],
+    "upcoming": [
+      {
+        "slug": "kodomo-zensoku-hai",
+        "ja": "子どものぜんそく、発作がなくなったら「卒業」？——本当のゴールは、肺がしっかり育つこと",
+        "en": "Is your child's asthma \"done\" once the attacks stop? — The real goal is healthy lung growth"
+      }
+    ]
   }
 ];
 
 export const generatedUpcoming: UpcomingPost[] = [
-  {
-    "slug": "nyuji-shisshin-souki",
-    "date": "2026.12.20",
-    "ja": {
-      "title": "「ただの乳児湿しんだから、様子を見よう」の落とし穴——かゆい湿しんは、早めの治療が近道です",
-      "excerpt": "赤ちゃんの顔のぶつぶつ。「そのうち治るよ」と言われて、もう2か月。本当に待っていて大丈夫でしょうか。",
-      "subcategory": "子どもの健康"
-    },
-    "en": {
-      "title": "\"It's just baby eczema, let's wait and see\" — why itchy rashes are best treated early",
-      "excerpt": "Bumps on your baby's face. \"It'll clear up,\" they said. That was two months ago.",
-      "subcategory": "Children's health"
-    }
-  },
   {
     "slug": "jokyo-goal",
     "date": "2026.12.21",
