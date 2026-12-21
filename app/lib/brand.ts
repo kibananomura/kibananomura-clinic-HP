@@ -3,8 +3,8 @@ export const BRAND = {
   ja: {
     primary: "木花のむら診療所",
     withSub: "木花のむら診療所",
-    /** 各ページの <title> 末尾に付与する、地域名・開所時期を含んだ表記 */
-    titleSuffix: "宮崎市熊野の木花のむら診療所（2027年10月開所予定）",
+    /** 各ページの <title> 末尾に付与する表記（検索結果で記事名が切れないよう短く。2026-12-21 所長決定。開所時期はトップの題と説明文で示す） */
+    titleSuffix: "木花のむら診療所（宮崎市熊野）",
     logoEmblemAlt: "木花のむら診療所 ロゴマーク",
     logoAlt: "木花のむら診療所 MIYAZAKI JAPAN",
     copyright: "木花のむら診療所",
@@ -15,7 +15,7 @@ export const BRAND = {
   en: {
     primary: "Kibana Nomura Clinic",
     withSub: "Kibana Nomura Clinic",
-    titleSuffix: "Kibana Nomura Clinic, Kumano, Miyazaki City (opening October 2027)",
+    titleSuffix: "Kibana Nomura Clinic (Kumano, Miyazaki)",
     logoEmblemAlt: "Kibana Nomura Clinic logo mark",
     logoAlt: "Kibana Nomura Clinic / MIYAZAKI, JAPAN",
     copyright: "Kibana Nomura Clinic",
