@@ -776,7 +776,7 @@ const ja: SiteDict = {
     parkingValue: PARKING_STATUS.ja_short,
     details: [
       { label: "駐輪場", value: "正面玄関の右横に設置予定（自転車・バイク）" },
-      { label: "駅・空港から（お車で）", value: "JR木花駅から約5分\nJR清武駅から約10分\nJR青島駅から約12分\n宮崎空港から約13分\nJR南宮崎駅から約16分\nJR田野駅から約20分" },
+      { label: "駅・空港から（お車で）", value: "JR木花駅から約5分\nJR清武駅から約11分\nJR青島駅から約13分\n宮崎空港から約14分\nJR南宮崎駅から約16分\nJR田野駅から約20分" },
       { label: "高速道路のICから（お車で）", value: "清武南ICから約10分\n清武ICから約11分\n日南東郷ICから約30分" },
       { label: "近くの主な施設から（お車で）", value: "宮崎大学（木花キャンパス）から約2分\n宮崎県総合運動公園から約5分\n宮崎大学医学部附属病院から約5分" },
       { label: "近くの学校から（お車で）", value: "約2〜5分：木花中学校・木花小学校・学園木花台小学校\n約7〜8分：清武小学校・清武中学校・国富小学校・鏡洲小学校\n約11〜13分：本郷小学校・本郷中学校・赤江中学校・青島小学校・青島中学校\n約14〜15分：宮崎南小学校・加納小学校・加納中学校・赤江東中学校\n約20〜21分：田野小学校・田野中学校\n（所要時間はいずれも目安です）" },
@@ -996,22 +996,22 @@ const ja: SiteDict = {
         title: "自費診療",
         items: [
           {
-            name: "AGA治療（フィナステリド）",
-            price: "6,200円（税込・30日分・初診料と再診料を含む・予定）",
-            overview: "男性型脱毛症（AGA）に対する、国内承認薬の内服治療です。3か月ごとに受診して効果と副作用を確かめます。",
-            risks: "性機能への影響（性欲の低下・勃起しにくくなる等）、まれに肝機能障害が報告されています。前立腺がんの検査（PSA）の値が低く出る、服用中と中止後一定期間は献血ができない、女性・子どもは薬に触れない、などの注意があります。やめると、時間とともに治療前の状態に戻っていくとされています。",
-            approval: "国内で承認されている医薬品を、保険適用外の自由診療として処方します（未承認医薬品ではありません）。",
-          },
-          {
             name: "AGA治療（デュタステリド）",
-            price: "10,000円（税込・30日分・初診料と再診料を含む・予定）",
+            price: "10,000（税込・30日分・初診料と再診料を含む・予定）",
             overview: "男性型脱毛症（AGA）に対する、国内承認薬の内服治療です。3か月ごとに受診して効果と副作用を確かめます。",
             risks: "性機能への影響（性欲の低下・勃起しにくくなる等）、まれに肝機能障害が報告されています。前立腺がんの検査（PSA）の値が低く出る、服用中と中止後一定期間は献血ができない、女性・子どもは薬に触れない、などの注意があります。やめると、時間とともに治療前の状態に戻っていくとされています。乳房の張りや痛みが出ることがあります。",
             approval: "国内で承認されている医薬品を、保険適用外の自由診療として処方します（未承認医薬品ではありません）。",
           },
           {
+            name: "AGA治療（フィナステリド）",
+            price: "6,200（税込・30日分・初診料と再診料を含む・予定）",
+            overview: "男性型脱毛症（AGA）に対する、国内承認薬の内服治療です。3か月ごとに受診して効果と副作用を確かめます。",
+            risks: "性機能への影響（性欲の低下・勃起しにくくなる等）、まれに肝機能障害が報告されています。前立腺がんの検査（PSA）の値が低く出る、服用中と中止後一定期間は献血ができない、女性・子どもは薬に触れない、などの注意があります。やめると、時間とともに治療前の状態に戻っていくとされています。",
+            approval: "国内で承認されている医薬品を、保険適用外の自由診療として処方します（未承認医薬品ではありません）。",
+          },
+          {
             name: "AGA治療の血液検査",
-            price: "3,000円（税込・1回・予定）",
+            price: "3,000（税込・1回・予定）",
             overview: "AGAの薬を始める前と、その後は医師が必要と判断したときに、肝臓の働きなどを確かめます。",
             risks: "採血に伴う内出血・痛み等が起こることがあります。",
             approval: "保険適用外の自由診療として行います。",
@@ -1089,7 +1089,7 @@ const ja: SiteDict = {
           },
           {
             name: "診断書（当診療所書式）",
-            price: "2,500円（税込・予定）",
+            price: "2,500（税込・予定）",
             overview: "当診療所の書式で作成する診断書です（保険適用外）。",
           },
           {
@@ -1113,6 +1113,12 @@ const ja: SiteDict = {
       {
         title: "健診（自費診療・保険診療とは異なります）",
         items: [
+          {
+            name: "法定健診（雇入時の健康診断 等）",
+            price: "10,000（税込・予定）",
+            overview: "事業所の皆さまを対象とした、労働安全衛生法に基づく雇入時の健康診断です。既往歴（これまでにかかった病気）・自覚症状の確認、身体計測、血圧測定、胸部X線、血液・尿検査、心電図等を含みます。保険診療ではなく、事業所・ご本人による自費のお支払いとなります。",
+            risks: "採血に伴う内出血・痛み等が起こることがあります。胸部X線検査では、わずかな放射線を受けます。",
+          },
           {
             name: "半日人間ドック",
             price: "準備中（今後掲載予定）",
@@ -1153,7 +1159,7 @@ const ja: SiteDict = {
           },
           {
             name: "血液型検査（ABO式・Rh式）",
-            price: "2,200円（税込・予定）",
+            price: "2,200（税込・予定）",
             overview: "ご希望の方に、自費で行う血液型の検査です（保険診療の対象外です）。",
             risks: "採血に伴う内出血・痛み等が起こることがあります。",
           },
@@ -1162,12 +1168,6 @@ const ja: SiteDict = {
             price: "準備中（今後掲載予定）",
             overview: "前立腺がんのスクリーニングを目的とした、採血による腫瘍マーカー検査です。",
             risks: "採血に伴う内出血・痛み等が起こることがあります。数値が高い場合でも、がん以外の原因（前立腺肥大・炎症等）のこともあります。",
-          },
-          {
-            name: "法定健診（雇入時の健康診断 等）",
-            price: "10,000円（税込・予定）",
-            overview: "事業所の皆さまを対象とした、労働安全衛生法に基づく雇入時の健康診断です。既往歴（これまでにかかった病気）・自覚症状の確認、身体計測、血圧測定、胸部X線、血液・尿検査、心電図等を含みます。保険診療ではなく、事業所・ご本人による自費のお支払いとなります。",
-            risks: "採血に伴う内出血・痛み等が起こることがあります。胸部X線検査では、わずかな放射線を受けます。",
           },
         ],
       },
@@ -1755,7 +1755,7 @@ const en: SiteDict = {
     parkingValue: PARKING_STATUS.en_short,
     details: [
       { label: "Bicycle parking", value: "Planned to the right of the main entrance (bicycles and motorbikes)" },
-      { label: "From stations & the airport (by car)", value: "About 5 min from JR Kibana Station\n10 min from JR Kiyotake Station\n12 min from JR Aoshima Station\n13 min from Miyazaki Airport\n16 min from JR Minami-Miyazaki Station\n20 min from JR Tano Station" },
+      { label: "From stations & the airport (by car)", value: "About 5 min from JR Kibana Station\n11 min from JR Kiyotake Station\n13 min from JR Aoshima Station\n14 min from Miyazaki Airport\n16 min from JR Minami-Miyazaki Station\n20 min from JR Tano Station" },
       { label: "From expressway interchanges (by car)", value: "About 10 min from Kiyotake-minami IC\n11 min from Kiyotake IC\n30 min from Nichinan-Togo IC" },
       { label: "From nearby landmarks (by car)", value: "About 2 min from University of Miyazaki (Kibana Campus)\n5 min from Miyazaki Prefectural Sports Park\n5 min from University of Miyazaki Hospital" },
       { label: "From nearby schools (by car)", value: "About 2–5 min: 木花中学校, 木花小学校, 学園木花台小学校\n7–8 min: 清武小学校, 清武中学校, 国富小学校, 鏡洲小学校\n11–13 min: 本郷小学校, 本郷中学校, 赤江中学校, 青島小学校, 青島中学校\n14–15 min: 宮崎南小学校, 加納小学校, 加納中学校, 赤江東中学校\n20–21 min: 田野小学校, 田野中学校\n(All times are approximate.)" },
@@ -1987,7 +1987,7 @@ const en: SiteDict = {
         items: [
           {
             name: "AGA (male pattern hair loss)",
-            price: "Finasteride ¥6,200 / dutasteride ¥10,000 (incl. tax, 30 days, consultation fees included, planned). Blood test ¥3,000 per test (planned)",
+            price: "Dutasteride 10,000 / finasteride 6,200 (incl. tax, 30 days, consultation fees included, planned). Blood test 3,000 per test (incl. tax, planned)",
             overview: "Oral finasteride or dutasteride (both approved in Japan). We do not prescribe topical or oral minoxidil. Results and side effects are checked every 3 months.",
             risks: "Effects on sexual function and, rarely, liver problems; PSA readings come out lower; no blood donation during and for a period after treatment; women and children must not touch the medicine.",
             approval: "Uses medicines approved in Japan for AGA, prescribed as self-pay care (not unapproved or off-label use).",
@@ -2050,7 +2050,7 @@ const en: SiteDict = {
           },
           {
             name: "Medical certificate (clinic format)",
-            price: "¥2,500 (incl. tax, planned)",
+            price: "2,500 (incl. tax, planned)",
             overview: "A medical certificate issued in our clinic's own format (not covered by insurance).",
           },
           {
@@ -2073,6 +2073,12 @@ const en: SiteDict = {
       {
         title: "Health screening (self-pay — separate from insured care)",
         items: [
+          {
+            name: "Statutory health checkup (pre-employment checkup, etc.)",
+            price: "10,000 (incl. tax, planned)",
+            overview: "A pre-employment health checkup for local businesses, as required under Japan's Industrial Safety and Health Act. Includes a history review, physical measurements, blood pressure, chest X-ray, blood and urine tests, and an ECG. This is self-pay, billed to the employer or individual rather than through insurance.",
+            risks: "Blood sampling may cause bruising or pain. The chest X-ray involves a very small dose of radiation.",
+          },
           {
             name: "Half-day comprehensive health checkup",
             price: "Coming soon",
@@ -2113,7 +2119,7 @@ const en: SiteDict = {
           },
           {
             name: "Blood type test (ABO and Rh)",
-            price: "¥2,200 (incl. tax, planned)",
+            price: "2,200 (incl. tax, planned)",
             overview: "A self-pay blood type test for those who wish to know their blood type (not covered by health insurance).",
             risks: "Blood draws can cause bruising or pain.",
           },
@@ -2122,12 +2128,6 @@ const en: SiteDict = {
             price: "Coming soon",
             overview: "A blood tumor-marker test for prostate cancer screening.",
             risks: "Blood draws can cause bruising or pain. An elevated result can also have causes other than cancer, such as prostate enlargement or inflammation.",
-          },
-          {
-            name: "Statutory health checkup (pre-employment checkup, etc.)",
-            price: "¥10,000 (incl. tax, planned)",
-            overview: "A pre-employment health checkup for local businesses, as required under Japan's Industrial Safety and Health Act. Includes a history review, physical measurements, blood pressure, chest X-ray, blood and urine tests, and an ECG. This is self-pay, billed to the employer or individual rather than through insurance.",
-            risks: "Blood sampling may cause bruising or pain. The chest X-ray involves a very small dose of radiation.",
           },
         ],
       },

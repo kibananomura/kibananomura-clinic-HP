@@ -1348,9 +1348,9 @@ const ALL_SYMPTOMS: SymptomEntry[] = [
       isSelfPayNote:
         "AGA治療は自由診療（公的医療保険の適用外・全額自己負担）であり、標準治療として保険診療に代わるものではありません。継続的な処方が前提となり、効果には個人差があります。",
       priceItems: [
-        { name: "AGA治療（フィナステリド）", price: "6,200円（税込・30日分・初診料と再診料を含む・予定）" },
-        { name: "AGA治療（デュタステリド）", price: "10,000円（税込・30日分・初診料と再診料を含む・予定）" },
-        { name: "AGA治療の血液検査", price: "3,000円（税込・1回・予定）" },
+        { name: "AGA治療（デュタステリド）", price: "10,000（税込・30日分・初診料と再診料を含む・予定）" },
+        { name: "AGA治療（フィナステリド）", price: "6,200（税込・30日分・初診料と再診料を含む・予定）" },
+        { name: "AGA治療の血液検査", price: "3,000（税込・1回・予定）" },
       ],
       risks:
         "性欲の低下・勃起しにくくなるなど性機能への影響、まれに肝機能障害が報告されています。前立腺がんの検査（PSA）の値が低く出る、服用中と中止後一定期間は献血ができない、女性・子どもは薬に触れない、などの注意があります。やめると、時間とともに治療前の状態に戻っていくとされています。ミノキシジルは、塗り薬・飲み薬とも処方しません。",
@@ -1374,9 +1374,9 @@ const ALL_SYMPTOMS: SymptomEntry[] = [
         isSelfPayNote:
           "AGA treatment is self-pay care (not covered by public health insurance — paid entirely out of pocket) and is not a substitute for standard insurance-covered treatment. It requires ongoing prescriptions, and results vary from person to person.",
         priceItems: [
-          { name: "AGA treatment (finasteride)", price: "6,200 yen (30 days, planned)" },
-          { name: "AGA treatment (dutasteride)", price: "10,000 yen (30 days, planned)" },
-          { name: "Blood test for AGA treatment", price: "3,000 yen (per test, planned)" },
+          { name: "AGA treatment (dutasteride)", price: "10,000 (incl. tax, 30 days, planned)" },
+          { name: "AGA treatment (finasteride)", price: "6,200 (incl. tax, 30 days, planned)" },
+          { name: "Blood test for AGA treatment", price: "3,000 (incl. tax, per test, planned)" },
         ],
         risks:
           "Effects on sexual function (lower libido, erectile difficulty) and, rarely, liver problems have been reported. PSA (prostate cancer test) readings come out lower, blood donation is not allowed while taking it and for a period after stopping, and women and children should not touch the medicine. After stopping, hair is said to gradually return to its pre-treatment state. We do not prescribe topical or oral minoxidil.",

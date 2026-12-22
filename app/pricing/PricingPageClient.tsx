@@ -10,7 +10,7 @@ import { INSURANCE_COPAY } from "../lib/insurance-copay";import { SELFPAY_MENU_O
 
 const LABELS = {
   ja: { overview: "治療の内容", price: "標準的な費用", risks: "主なリスク・副作用", approval: "未承認医薬品等・適応外使用について" },
-  en: { overview: "Treatment overview", price: "Standard cost", risks: "Main risks & side effects", approval: "Unapproved drugs / off-label use" },
+  en: { overview: "Treatment overview", price: "Standard cost (Japanese yen)", risks: "Main risks & side effects", approval: "Unapproved drugs / off-label use" },
 } as const;
 
 

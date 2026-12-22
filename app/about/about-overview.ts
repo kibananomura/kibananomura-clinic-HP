@@ -146,7 +146,7 @@ export const ABOUT_OVERVIEW = {
 /**
  * 地区ごとの車での所要時間（/about。2026-12-22 依頼）。
  * 「清武 内科」などで調べた方に地区の名前が届くように、6地区を公平に並べる（清武だけを特別扱いしない）。
- * 分数はここ1か所だけで持つ。トップのアクセス欄（site.tsx の「駅・空港から」）と同じ数字にする。
+ * 分数はここ1か所だけで持つ。トップのアクセス欄（site.tsx の「駅・空港から」）と同じ数字にする。地図の時間が既存表記より長いときは長いほうにそろえる（2026-12-22 所長「安全をとって」）。
  * minutes が null（TODO）の行が1つでも残っている間は、表そのものを出さない（AREA_ACCESS_READY）。
  * 数字は地図アプリで確かめてから入れる。既存表記にない地区の分数は作らない。
  */
@@ -154,13 +154,13 @@ export const AREA_ACCESS: { ja: string; en: string; pointJa: string; pointEn: st
   // 既存表記：site.tsx「JR木花駅から約5分」。Googleマップ 5分・2.2km（2026-12-22 確認）
   { ja: "木花", en: "Kibana", pointJa: "JR木花駅", pointEn: "JR Kibana Station", minutes: 5 },
   // 既存表記：site.tsx「JR清武駅から約10分」。Googleマップ 11分・5.1km（2026-12-22 昼の交通量で確認）
-  { ja: "清武", en: "Kiyotake", pointJa: "JR清武駅", pointEn: "JR Kiyotake Station", minutes: 10 },
+  { ja: "清武", en: "Kiyotake", pointJa: "JR清武駅", pointEn: "JR Kiyotake Station", minutes: 11 },
   // 既存表記：site.tsx「JR青島駅から約12分」。Googleマップ 13分・7.5km（2026-12-22 昼の交通量で確認）
-  { ja: "青島", en: "Aoshima", pointJa: "JR青島駅", pointEn: "JR Aoshima Station", minutes: 12 },
+  { ja: "青島", en: "Aoshima", pointJa: "JR青島駅", pointEn: "JR Aoshima Station", minutes: 13 },
   // 本郷小学校から Googleマップ 11分・5.7km（2026-12-22 確認）。学校の欄「約11〜13分」とも合う
   { ja: "本郷", en: "Hongo", pointJa: "本郷小学校", pointEn: "Hongo Elementary School", minutes: 11 },
   // 既存表記：site.tsx「宮崎空港から約13分」。Googleマップ 14分・8.1km（2026-12-22 昼の交通量で確認）
-  { ja: "赤江", en: "Akae", pointJa: "宮崎空港", pointEn: "Miyazaki Airport", minutes: 13 },
+  { ja: "赤江", en: "Akae", pointJa: "宮崎空港", pointEn: "Miyazaki Airport", minutes: 14 },
   // 既存表記：site.tsx「JR田野駅から約20分」。Googleマップ 20分・13.0km（2026-12-22 確認）
   { ja: "田野", en: "Tano", pointJa: "JR田野駅", pointEn: "JR Tano Station", minutes: 20 },
 ];
