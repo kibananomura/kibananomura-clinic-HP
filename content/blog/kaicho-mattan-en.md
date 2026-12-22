@@ -43,7 +43,7 @@ sources:
 
 ### 「回腸末端」は、盲腸のすぐ隣にあります
 
-![大腸を正面から見た図。右下腹部に盲腸があり、その内側に小腸の終わり（回腸末端）がつながり、すぐ下に虫垂がある](/blog/figs/kaicho-mattan-en-1-servier.jpg "大腸を正面から見た図です（図の左側が体の右側）。右下腹部の盲腸に、小腸の終わりである回腸末端がつながり、そのすぐそばに虫垂があります。図：Servier Medical Art（CC BY 4.0）をもとに作成")
+![大腸を正面から見た図。右下腹部に盲腸があり、その内側に小腸の終わり（回腸末端）がつながり、すぐ下に虫垂がある](/blog/figs/kaicho-mattan-en-1-servier-v2.jpg "大腸を正面から見た図です（図の左側が体の右側）。右下腹部の盲腸に、小腸の終わりである回腸末端がつながり、そのすぐそばに虫垂があります。図：Servier Medical Art（CC BY 4.0）をもとに作成")
 
 小腸は、胃から続く長い腸で、最後の部分を「回腸（かいちょう）」と呼びます。その回腸の終わり、ちょうど**大腸につながる手前の部分が「回腸末端」**です（「小腸の末端」とも呼ばれます）。
 
@@ -156,7 +156,7 @@ Here's what I'll cover:
 
 ### The terminal ileum sits right next to the appendix
 
-![The large intestine seen from the front: the cecum in the lower right abdomen, where the end of the small intestine (terminal ileum) joins, with the appendix just below](/blog/figs/kaicho-mattan-en-1-servier-en.jpg "The large intestine seen from the front (the left side of the picture is the right side of the body). The terminal ileum joins the cecum in the lower right abdomen, right next to the appendix. Adapted from Servier Medical Art (CC BY 4.0).")
+![The large intestine seen from the front: the cecum in the lower right abdomen, where the end of the small intestine (terminal ileum) joins, with the appendix just below](/blog/figs/kaicho-mattan-en-1-servier-en-v2.jpg "The large intestine seen from the front (the left side of the picture is the right side of the body). The terminal ileum joins the cecum in the lower right abdomen, right next to the appendix. Adapted from Servier Medical Art (CC BY 4.0).")
 
 The small intestine is the long stretch of bowel that follows the stomach, and its last section is called the ileum. The very end of the ileum — **just before it joins the large intestine — is the "terminal ileum."**
 
