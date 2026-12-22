@@ -151,17 +151,17 @@ export const ABOUT_OVERVIEW = {
  * 数字は地図アプリで確かめてから入れる。既存表記にない地区の分数は作らない。
  */
 export const AREA_ACCESS: { ja: string; en: string; pointJa: string; pointEn: string; minutes: number | null }[] = [
-  // 既存表記：site.tsx「JR木花駅から約5分」（地図で未確認）
+  // 既存表記：site.tsx「JR木花駅から約5分」。Googleマップ 5分・2.2km（2026-12-22 確認）
   { ja: "木花", en: "Kibana", pointJa: "JR木花駅", pointEn: "JR Kibana Station", minutes: 5 },
-  // 既存表記：site.tsx「JR清武駅から約10分」（地図で未確認）
+  // 既存表記：site.tsx「JR清武駅から約10分」。Googleマップ 11分・5.1km（2026-12-22 昼の交通量で確認）
   { ja: "清武", en: "Kiyotake", pointJa: "JR清武駅", pointEn: "JR Kiyotake Station", minutes: 10 },
-  // 既存表記：site.tsx「JR青島駅から約12分」（地図で未確認）
+  // 既存表記：site.tsx「JR青島駅から約12分」。Googleマップ 13分・7.5km（2026-12-22 昼の交通量で確認）
   { ja: "青島", en: "Aoshima", pointJa: "JR青島駅", pointEn: "JR Aoshima Station", minutes: 12 },
-  // TODO：本郷は既存表記に1地点だけの分数がない（学校の欄の「約11〜13分」はほかの学校とまとめた幅）。地図で確かめて入れる
-  { ja: "本郷", en: "Hongo", pointJa: "本郷小学校", pointEn: "Hongo Elementary School", minutes: null },
-  // 既存表記：site.tsx「宮崎空港から約13分」（地図で未確認）
+  // 本郷小学校から Googleマップ 11分・5.7km（2026-12-22 確認）。学校の欄「約11〜13分」とも合う
+  { ja: "本郷", en: "Hongo", pointJa: "本郷小学校", pointEn: "Hongo Elementary School", minutes: 11 },
+  // 既存表記：site.tsx「宮崎空港から約13分」。Googleマップ 14分・8.1km（2026-12-22 昼の交通量で確認）
   { ja: "赤江", en: "Akae", pointJa: "宮崎空港", pointEn: "Miyazaki Airport", minutes: 13 },
-  // 既存表記：site.tsx「JR田野駅から約20分」（地図で未確認）
+  // 既存表記：site.tsx「JR田野駅から約20分」。Googleマップ 20分・13.0km（2026-12-22 確認）
   { ja: "田野", en: "Tano", pointJa: "JR田野駅", pointEn: "JR Tano Station", minutes: 20 },
 ];
 
@@ -171,22 +171,22 @@ export const AREA_ACCESS_READY = AREA_ACCESS.every((r) => typeof r.minutes === "
 export const AREA_ACCESS_TEXT = {
   ja: {
     heading: "各地区からの車での所要時間（目安）",
-    intro: "木花・清武・青島・本郷・赤江・田野の各地区から、当診療所（宮崎市熊野5233-2）までの、お車での目安です。",
+    intro: "木花・清武・青島・本郷・赤江・田野の各地区から、当診療所の開所予定地（宮崎市熊野5233-2）までの、お車での目安です（2027年10月1日 開所予定）。",
     colArea: "地区",
     colPoint: "目安の地点",
     colTime: "お車で",
     minutes: (n: number) => `約${n}分`,
-    note: "交通状況により前後します。",
+    note: "昼間の交通量での目安です。交通状況により前後します。",
     accessLink: "駐車場・バスなど、くわしいアクセス",
   },
   en: {
     heading: "Approximate driving times from each area",
-    intro: "Approximate driving times to our clinic (5233-2 Kumano, Miyazaki City) from the Kibana, Kiyotake, Aoshima, Hongo, Akae and Tano areas.",
+    intro: "Approximate driving times from the Kibana, Kiyotake, Aoshima, Hongo, Akae and Tano areas to our clinic's planned site (5233-2 Kumano, Miyazaki City; opening planned for October 1, 2027).",
     colArea: "Area",
     colPoint: "From",
     colTime: "By car",
     minutes: (n: number) => `About ${n} min`,
-    note: "Times may vary with traffic.",
+    note: "Estimates based on daytime traffic. Times may vary with traffic.",
     accessLink: "Full access details (parking, buses)",
   },
 } as const;
