@@ -142,3 +142,51 @@ export const ABOUT_OVERVIEW = {
     diseasesLink: "All condition pages",
   },
 } as const;
+
+/**
+ * 地区ごとの車での所要時間（/about。2026-12-22 依頼）。
+ * 「清武 内科」などで調べた方に地区の名前が届くように、6地区を公平に並べる（清武だけを特別扱いしない）。
+ * 分数はここ1か所だけで持つ。トップのアクセス欄（site.tsx の「駅・空港から」）と同じ数字にする。
+ * minutes が null（TODO）の行が1つでも残っている間は、表そのものを出さない（AREA_ACCESS_READY）。
+ * 数字は地図アプリで確かめてから入れる。既存表記にない地区の分数は作らない。
+ */
+export const AREA_ACCESS: { ja: string; en: string; pointJa: string; pointEn: string; minutes: number | null }[] = [
+  // 既存表記：site.tsx「JR木花駅から約5分」（地図で未確認）
+  { ja: "木花", en: "Kibana", pointJa: "JR木花駅", pointEn: "JR Kibana Station", minutes: 5 },
+  // 既存表記：site.tsx「JR清武駅から約10分」（地図で未確認）
+  { ja: "清武", en: "Kiyotake", pointJa: "JR清武駅", pointEn: "JR Kiyotake Station", minutes: 10 },
+  // 既存表記：site.tsx「JR青島駅から約12分」（地図で未確認）
+  { ja: "青島", en: "Aoshima", pointJa: "JR青島駅", pointEn: "JR Aoshima Station", minutes: 12 },
+  // TODO：本郷は既存表記に1地点だけの分数がない（学校の欄の「約11〜13分」はほかの学校とまとめた幅）。地図で確かめて入れる
+  { ja: "本郷", en: "Hongo", pointJa: "本郷小学校", pointEn: "Hongo Elementary School", minutes: null },
+  // 既存表記：site.tsx「宮崎空港から約13分」（地図で未確認）
+  { ja: "赤江", en: "Akae", pointJa: "宮崎空港", pointEn: "Miyazaki Airport", minutes: 13 },
+  // 既存表記：site.tsx「JR田野駅から約20分」（地図で未確認）
+  { ja: "田野", en: "Tano", pointJa: "JR田野駅", pointEn: "JR Tano Station", minutes: 20 },
+];
+
+/** すべての地区に分数が入ったときだけ表を出す */
+export const AREA_ACCESS_READY = AREA_ACCESS.every((r) => typeof r.minutes === "number");
+
+export const AREA_ACCESS_TEXT = {
+  ja: {
+    heading: "各地区からの車での所要時間（目安）",
+    intro: "木花・清武・青島・本郷・赤江・田野の各地区から、当診療所（宮崎市熊野5233-2）までの、お車での目安です。",
+    colArea: "地区",
+    colPoint: "目安の地点",
+    colTime: "お車で",
+    minutes: (n: number) => `約${n}分`,
+    note: "交通状況により前後します。",
+    accessLink: "駐車場・バスなど、くわしいアクセス",
+  },
+  en: {
+    heading: "Approximate driving times from each area",
+    intro: "Approximate driving times to our clinic (5233-2 Kumano, Miyazaki City) from the Kibana, Kiyotake, Aoshima, Hongo, Akae and Tano areas.",
+    colArea: "Area",
+    colPoint: "From",
+    colTime: "By car",
+    minutes: (n: number) => `About ${n} min`,
+    note: "Times may vary with traffic.",
+    accessLink: "Full access details (parking, buses)",
+  },
+} as const;

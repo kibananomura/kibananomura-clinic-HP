@@ -6,8 +6,9 @@ import LineButton from "../components/LineButton";
 import SectionHeading from "../components/SectionHeading";
 import { SoftBlob, Blossom } from "../components/Decor";
 import { useSite } from "../lib/site";
-import { ABOUT_OVERVIEW } from "./about-overview";
+import { ABOUT_OVERVIEW, AREA_ACCESS, AREA_ACCESS_READY, AREA_ACCESS_TEXT } from "./about-overview";
 import ResearchmapButton from "../components/ResearchmapButton";
+import { jpHeading } from "../lib/jp-break";
 
 export type AboutDiseaseGroup = { ja: string; en: string; items: { slug: string; ja: string; en: string }[] };
 
@@ -21,6 +22,7 @@ export default function AboutPageClient({ diseaseGroups }: { diseaseGroups: Abou
   const o = ABOUT_OVERVIEW[lang === "en" ? "en" : "ja"];
   const m = t.mission;
   const a = t.about;
+  const area = AREA_ACCESS_TEXT[lang === "en" ? "en" : "ja"];
 
   return (
     <section className="section-pad relative overflow-hidden bg-cream page-top">
@@ -59,6 +61,36 @@ export default function AboutPageClient({ diseaseGroups }: { diseaseGroups: Abou
             className="shrink-0 self-start sm:self-auto"
           />
         </div>
+
+        {/* 各地区からの車での所要時間（2026-12-22。分数がすべてそろうまでは出さない＝AREA_ACCESS_READY） */}
+        {AREA_ACCESS_READY && (
+          <div id="area-access" className="mx-auto mt-12 scroll-mt-28 max-w-3xl rounded-[1.75rem] bg-surface/90 p-6 shadow-card sm:p-8">
+            <h2 className="jp-wrap text-lg font-bold text-ink sm:text-xl">{jpHeading(area.heading)}</h2>
+            <p className="mt-3 text-[15px] leading-relaxed text-ink/80">{area.intro}</p>
+            <table className="mt-4 w-full text-left text-[15px]">
+              <thead>
+                <tr className="border-b border-primary/20 text-sm text-primary-dark">
+                  <th scope="col" className="py-2 pr-3 font-bold">{area.colArea}</th>
+                  <th scope="col" className="py-2 pr-3 font-bold">{area.colPoint}</th>
+                  <th scope="col" className="whitespace-nowrap py-2 text-right font-bold">{area.colTime}</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-primary/10">
+                {AREA_ACCESS.map((r) => (
+                  <tr key={r.ja}>
+                    <th scope="row" className="whitespace-nowrap py-3 pr-3 font-bold text-ink">{lang === "en" ? r.en : r.ja}</th>
+                    <td className="py-3 pr-3 text-ink/80">{lang === "en" ? r.pointEn : r.pointJa}</td>
+                    <td className="whitespace-nowrap py-3 text-right text-ink/80">{area.minutes(r.minutes as number)}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+            <p className="mt-4 text-sm leading-relaxed text-ink/65">{area.note}</p>
+            <p className="mt-2 text-sm">
+              <Link href="/#access" className="text-primary-dark underline underline-offset-2">{area.accessLink}</Link>
+            </p>
+          </div>
+        )}
 
         {/* 所長紹介（2026-12-20 所長承認。資格は site.tsx の director.qualifications と同じ。現在の勤務先名・期限切れの資格は出さない） */}
         <div id="director" className="mx-auto mt-12 scroll-mt-28 max-w-3xl rounded-[1.75rem] bg-surface/90 p-6 shadow-card sm:p-8">
