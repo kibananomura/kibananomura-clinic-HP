@@ -108,8 +108,29 @@ export default function CheckupsPageClient() {
 
         {lang === "ja" ? (
           <FadeIn delay={0.07}>
-            <div className="mx-auto mt-8 max-w-4xl overflow-x-auto rounded-2xl border border-primary/10">
-              <table className="w-full min-w-[560px] border-collapse text-left text-sm">
+            {/* スマホ：表だと説明の列が細くなり縦長になるので、検診ごとのカードで見せる（2026-12-24 所長指摘） */}
+            <ul className="mx-auto mt-8 max-w-xl space-y-3 sm:hidden" aria-label="対応予定の健康診断・各種検診の一覧">
+              {CHECKUPS_JA.map((row) => (
+                <li key={row.name} className="rounded-2xl border border-primary/10 bg-surface p-4 shadow-soft">
+                  <p className="text-base font-bold text-ink">{row.name}</p>
+                  {row.age ? (
+                    <p className="mt-1 text-sm">
+                      <span className="text-ink/60">対象年齢：</span>
+                      <strong className="font-bold text-primary-dark">{row.age}</strong>
+                    </p>
+                  ) : null}
+                  <p className="mt-2 text-[15px] leading-relaxed text-ink/80">
+                    <InlineRichText text={row.feature} />
+                  </p>
+                  <p className="mt-2 text-sm leading-relaxed text-ink/70">
+                    <span className="font-bold text-ink/60">こんな方に：</span>
+                    {row.use}
+                  </p>
+                </li>
+              ))}
+            </ul>
+            <div className="mx-auto mt-8 hidden max-w-4xl overflow-x-auto rounded-2xl border border-primary/10 sm:block">
+              <table className="w-full border-collapse text-left text-sm">
                 <caption className="sr-only">対応予定の健康診断・各種検診の一覧</caption>
                 <thead>
                   <tr className="bg-primary/10 text-primary-dark">
@@ -122,13 +143,13 @@ export default function CheckupsPageClient() {
                 <tbody>
                   {CHECKUPS_JA.map((row) => (
                     <tr key={row.name} className="odd:bg-surface even:bg-cream/60">
-                      <th scope="row" className="whitespace-nowrap px-4 py-3 align-top font-bold text-ink">
+                      <th scope="row" className="min-w-[8rem] px-4 py-3 align-top font-bold text-ink">
                         {row.name}
                       </th>
                       <td className="px-4 py-3 align-top leading-relaxed text-ink/80">
                         <InlineRichText text={row.feature} />
                       </td>
-                      <td className="whitespace-nowrap px-4 py-3 align-top">
+                      <td className="min-w-[7rem] px-4 py-3 align-top">
                         {row.age ? (
                           <strong className="font-bold text-primary-dark underline decoration-primary/40 underline-offset-2">
                             {row.age}
