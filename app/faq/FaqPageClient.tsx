@@ -138,39 +138,6 @@ export default function FaqPageClient() {
           ))}
         </div>
 
-        {/* 施設担当者向け導線 */}
-        <FadeIn delay={0.15} className="mx-auto mt-12 max-w-3xl">
-          <div className="rounded-[1.75rem] border-2 border-primary/30 bg-surface/90 p-7 shadow-card sm:p-8">
-            <div className="flex items-start gap-4">
-              <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-2xl bg-primary/10 text-2xl">
-                🏥
-              </span>
-              <div>
-                <h3 className="text-lg font-bold text-primary-dark">
-                  介護施設・グループホームのご担当者様へ
-                </h3>
-                <p className="mt-2 text-[15px] leading-relaxed text-ink/80">
-                  昼休みを活用した施設への訪問診療を予定しています。入居者の方の定期的な医療管理・急変時対応などについて、まずはお気軽にLINEまたはお問い合わせフォームよりご連絡ください。
-                </p>
-                <div className="mt-5 flex flex-wrap gap-3">
-                  <LineLink className="inline-flex items-center gap-2 rounded-full bg-line px-5 py-2.5 text-sm font-bold text-white shadow-soft transition-transform hover:scale-105">
-                    <svg viewBox="0 0 24 24" className="h-4 w-4" fill="currentColor" aria-hidden="true">
-                      <path d="M12 2C6.48 2 2 5.69 2 10.23c0 4.07 3.58 7.48 8.41 8.12.33.07.78.22.89.5.1.26.07.66.03.92l-.14.86c-.04.26-.2 1.01.89.55 1.09-.46 5.86-3.45 8-5.91 1.47-1.62 2.18-3.27 2.18-5.04C22 5.69 17.52 2 12 2Z" />
-                    </svg>
-                    LINEで相談する
-                  </LineLink>
-                  <Link
-                    href="/contact"
-                    className="inline-flex items-center gap-2 rounded-full border-2 border-primary/30 px-5 py-2.5 text-sm font-bold text-primary transition-colors hover:border-primary hover:bg-accent"
-                  >
-                    お問い合わせフォームへ
-                  </Link>
-                </div>
-              </div>
-            </div>
-          </div>
-        </FadeIn>
-
         {/* 一般患者向け LINE CTA */}
         <FadeIn delay={0.18} className="mt-8 text-center">
           <p className="mb-4 text-[15px] text-ink/75">その他ご不明な点はLINEでお気軽にお問い合わせください</p>
