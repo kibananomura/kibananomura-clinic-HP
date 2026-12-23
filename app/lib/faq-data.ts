@@ -42,12 +42,15 @@ export const FAQ_CATEGORIES_JA: FaqCategory[] = [
       { id: "colonoscopy", q: "大腸カメラはできますか？", a: "開所当初は行う予定はありませんが、体制が整い次第、ホームページや診療所の公式LINEでお知らせします。なお、胃カメラ（経鼻内視鏡）は開所当初から行う予定です。" },
       { id: "infant-checkup", q: "乳児健診はやっていますか？", a: "開所当初は行う予定はありませんが、体制が整い次第、ホームページや診療所の公式LINEでお知らせします。" },
       { id: "smoking-cessation", q: "禁煙外来はありますか？", a: "開所当初は行う予定はありませんが、体制が整い次第、ホームページや診療所の公式LINEでお知らせします。" },
+      { id: "garlic-injection", q: "にんにく注射はありますか？", a: "いわゆる「にんにく注射」（ビタミンB1などを含む注射です。にんにくの成分は入っていません）は、開所後に**自費診療**（公的医療保険の適用外・全額自己負担）で行う予定です。内容・主なリスク・料金は、ほかの自費診療のメニューとあわせて**2027年8月ごろ**にホームページでご案内します。" },
+      { id: "emergency-contraception", q: "アフターピル（緊急避妊薬）は出してもらえますか？", a: "開所後に**自費診療**（公的医療保険の適用外・全額自己負担）で処方する予定です。内容・主なリスク・料金は、ほかの自費診療のメニューとあわせて**2027年8月ごろ**にホームページでご案内します。__緊急避妊薬は、性交のあとできるだけ早く飲むことが大切__です（一般的なお薬は72時間以内に飲みます。72時間を過ぎていても、産婦人科などで相談できる場合があります）。100%妊娠を防げるものではありません。当診療所はまだ診療を行っていないため、いま必要な方は、産婦人科などの医療機関か、緊急避妊薬を扱う薬局に、すぐご相談ください。扱っていない薬局もあるため、事前に電話でご確認ください（取り扱っている医療機関・薬局は、厚生労働省のホームページで探せます）。望まない性交や性暴力の被害にあわれた方は、**性犯罪・性暴力被害者のためのワンストップ支援センター（#8891）**にもご相談ください。" },
     ],
   },
   {
     id: "other",
     title: "診療所内の設備・その他",
     items: [
+      { id: "car-dropoff", q: "玄関の前で車の乗り降りはできますか？", a: "はい。**正面玄関の前に屋根のある車寄せ**を設け、雨の日でも玄関の前で車の乗り降りができるようにする予定です（設計中のため、形は変わることがあります）。車いすの方などの**優先駐車スペース（1台）**も設ける予定です（診療所の横のひさしの下、発熱の方の区画の入口側です）。お体の不自由な方の付き添いで気になることがあれば、ご来所の際に受付へお声がけください。" },
       { id: "nursing-room", q: "授乳室やおむつ替えの場所はありますか？", a: "専用の授乳室はありませんが、**空いている診察室**または**車いす用トイレ**をご案内いたします。お気軽にスタッフにお声がけください。" },
       { id: "phone-number", q: "電話番号を教えてください", a: "電話番号は**開所前に決まり次第**、ホームページと診療所の公式LINEでお知らせします。それまでのお問い合わせは、**公式LINE**またはメール（contact@kibananomura.jp）でお受けしています。" },
       { id: "open-house", q: "内覧会はありますか？", a: "開所前に内覧会を予定しています。時期が近づきましたら、**ホームページと診療所の公式LINE**でお知らせいたします。" },
@@ -82,12 +85,15 @@ export const FAQ_CATEGORIES_EN: FaqCategory[] = [
       { id: "colonoscopy", q: "Can I have a colonoscopy?", a: "This is not planned at opening, but we will announce it on this website and our official LINE account once we are ready. Upper gastroscopy (transnasal endoscopy) will be available from opening." },
       { id: "infant-checkup", q: "Do you offer infant health check-ups?", a: "This is not planned at opening, but we will announce it on this website and our official LINE account once we are ready." },
       { id: "smoking-cessation", q: "Do you have a smoking cessation clinic?", a: "This is not planned at opening, but we will announce it on this website and our official LINE account once we are ready." },
+      { id: "garlic-injection", q: "Do you offer vitamin B1 (\"garlic\") injections?", a: "We plan to offer so-called \"garlic injections\" (injections containing vitamin B1 and other vitamins; they contain no garlic) after opening as **self-pay** treatment (not covered by public health insurance; paid in full by the patient). Details, main risks and prices will be posted on this website with the rest of our self-pay menu **around August 2027**." },
+      { id: "emergency-contraception", q: "Can I get the morning-after pill (emergency contraception)?", a: "We plan to prescribe it after opening as **self-pay** treatment (not covered by public health insurance; paid in full by the patient). Details, main risks and the price will be posted with the rest of our self-pay menu **around August 2027**. __Emergency contraception should be taken as soon as possible after intercourse__ (the commonly used pill is taken within 72 hours; even after 72 hours, a gynecologist may still be able to help). It does not prevent pregnancy 100%. As we are not seeing patients yet, if you need it now, please contact a gynecology clinic or another medical facility, or a pharmacy that handles emergency contraception, right away. Not all pharmacies carry it, so please call ahead (lists of facilities and pharmacies are available on the Ministry of Health, Labour and Welfare website, in Japanese). If you have experienced unwanted intercourse or sexual violence, you can also contact the **One-Stop Support Center for Victims of Sexual Crimes and Sexual Violence (#8891)**." },
     ],
   },
   {
     id: "other",
     title: "Facilities & other",
     items: [
+      { id: "car-dropoff", q: "Can I drop off or pick up a passenger at the entrance?", a: "Yes. We plan to have a **covered drop-off area in front of the main entrance**, so passengers can get in and out of the car right at the door, even on rainy days (the design is still being finalised and may change). There will also be **one priority parking space** for wheelchair users and others who need it (under the eaves at the side of the building, at the entrance end of the fever-patient bays). If you are accompanying someone with limited mobility and have any concerns, please let reception know when you arrive." },
       { id: "nursing-room", q: "Is there a nursing room or a place to change diapers?", a: "We do not have a dedicated nursing room, but we can show you to **an available consultation room** or our **wheelchair-accessible restroom**. Please just ask our staff." },
       { id: "phone-number", q: "What is your phone number?", a: "Our phone number will be announced on this website and our official LINE account **as soon as it is set, before opening**. Until then, please contact us via our **official LINE account** or by email (contact@kibananomura.jp)." },
       { id: "open-house", q: "Will there be an open house?", a: "We plan to hold an open house before opening. We will announce the date on **this website and our official LINE account** as it approaches." },
