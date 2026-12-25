@@ -3140,5 +3140,270 @@ export const KANSEN_WEEKS: KansenWeek[] = [
         "mycoplasma": "Reported by 7 larger \"core\" hospitals in the prefecture. This week there was 1 case, from Nobeoka (aged 10 to 14), or 0.14 per site, down from 4 cases (0.57) the week before."
       }
     }
+  },
+  {
+    "id": "2026-51",
+    "year": 2026,
+    "week": 51,
+    "period": {
+      "start": "2026-12-14",
+      "end": "2026-12-20"
+    },
+    "published": "2026-12-24",
+    "updated": "2026-12-25",
+    "source": "https://www.pref.miyazaki.lg.jp/contents/org/fukushi/eikanken/center/infectious/pdf/202651.pdf",
+    "sentinels": {
+      "ari": 27,
+      "pediatric": 14,
+      "base": 7
+    },
+    "diseases": {
+      "influenza": {
+        "pref": {
+          "count": 721,
+          "perSite": 26.7
+        },
+        "prefPrev": {
+          "count": 692,
+          "perSite": 25.63
+        },
+        "city": {
+          "count": 260,
+          "perSite": 28.89
+        },
+        "areas": {
+          "miyazakiCity": 28.89,
+          "miyakonojo": 16.75,
+          "nobeoka": 45.5,
+          "nichinan": 28,
+          "kobayashi": 13,
+          "takanabe": 23.5,
+          "takachiho": 16.5,
+          "hyuga": 38.5,
+          "chuo": 32
+        },
+        "usual": 11.1
+      },
+      "covid-19": {
+        "pref": {
+          "count": 5,
+          "perSite": 0.19
+        },
+        "prefPrev": {
+          "count": 7,
+          "perSite": 0.26
+        },
+        "city": {
+          "count": 1,
+          "perSite": 0.11
+        },
+        "areas": {
+          "miyazakiCity": 0.11,
+          "miyakonojo": 0,
+          "nobeoka": 0,
+          "nichinan": 0,
+          "kobayashi": 0.5,
+          "takanabe": 0.5,
+          "takachiho": 0.5,
+          "hyuga": 0.5,
+          "chuo": 0
+        }
+      },
+      "rsv": {
+        "pref": {
+          "count": 23,
+          "perSite": 1.64
+        },
+        "prefPrev": {
+          "count": 19,
+          "perSite": 1.36
+        },
+        "city": {
+          "count": 4,
+          "perSite": 0.8
+        },
+        "areas": {
+          "miyazakiCity": 0.8,
+          "miyakonojo": 5,
+          "nobeoka": 0,
+          "nichinan": 0,
+          "kobayashi": 8,
+          "takanabe": 0,
+          "takachiho": 0,
+          "hyuga": 1,
+          "chuo": 0
+        },
+        "usual": 0.86
+      },
+      "pcf": {
+        "pref": {
+          "count": 23,
+          "perSite": 1.64
+        },
+        "prefPrev": {
+          "count": 17,
+          "perSite": 1.21
+        },
+        "city": {
+          "count": 19,
+          "perSite": 3.8
+        },
+        "areas": {
+          "miyazakiCity": 3.8,
+          "miyakonojo": 1,
+          "nobeoka": 0,
+          "nichinan": 1,
+          "kobayashi": 0,
+          "takanabe": 0,
+          "takachiho": 0,
+          "hyuga": 1,
+          "chuo": 0
+        }
+      },
+      "strep-a": {
+        "pref": {
+          "count": 23,
+          "perSite": 1.64
+        },
+        "prefPrev": {
+          "count": 28,
+          "perSite": 2
+        },
+        "city": {
+          "count": 7,
+          "perSite": 1.4
+        },
+        "areas": {
+          "miyazakiCity": 1.4,
+          "miyakonojo": 2,
+          "nobeoka": 1,
+          "nichinan": 3,
+          "kobayashi": 1,
+          "takanabe": 2,
+          "takachiho": 0,
+          "hyuga": 2,
+          "chuo": 3
+        }
+      },
+      "gastroenteritis": {
+        "pref": {
+          "count": 93,
+          "perSite": 6.64
+        },
+        "prefPrev": {
+          "count": 118,
+          "perSite": 8.43
+        },
+        "city": {
+          "count": 15,
+          "perSite": 3
+        },
+        "areas": {
+          "miyazakiCity": 3,
+          "miyakonojo": 8,
+          "nobeoka": 5,
+          "nichinan": 4,
+          "kobayashi": 17,
+          "takanabe": 2,
+          "takachiho": 0,
+          "hyuga": 30,
+          "chuo": 4
+        },
+        "usual": 14
+      },
+      "varicella": {
+        "pref": {
+          "count": 3,
+          "perSite": 0.21
+        },
+        "prefPrev": {
+          "count": 2,
+          "perSite": 0.14
+        },
+        "city": {
+          "count": 3,
+          "perSite": 0.6
+        },
+        "areas": {
+          "miyazakiCity": 0.6,
+          "miyakonojo": 0,
+          "nobeoka": 0,
+          "nichinan": 0,
+          "kobayashi": 0,
+          "takanabe": 0,
+          "takachiho": 0,
+          "hyuga": 0,
+          "chuo": 0
+        }
+      },
+      "hfmd": {
+        "pref": {
+          "count": 11,
+          "perSite": 0.79
+        },
+        "prefPrev": {
+          "count": 6,
+          "perSite": 0.43
+        },
+        "city": {
+          "count": 2,
+          "perSite": 0.4
+        },
+        "areas": {
+          "miyazakiCity": 0.4,
+          "miyakonojo": 2,
+          "nobeoka": 0,
+          "nichinan": 0,
+          "kobayashi": 0,
+          "takanabe": 1,
+          "takachiho": 0,
+          "hyuga": 3,
+          "chuo": 1
+        }
+      }
+    },
+    "mycoplasma": {
+      "pref": {
+        "count": 2,
+        "perSite": 0.29
+      },
+      "prefPrev": {
+        "count": 1,
+        "perSite": 0.14
+      }
+    },
+    "ari": {
+      "week": 50,
+      "pref": {
+        "count": 1888,
+        "perSite": 69.93
+      },
+      "prefPrev": {
+        "count": 1995,
+        "perSite": 73.89
+      },
+      "city": {
+        "count": 559,
+        "perSite": 62.11
+      }
+    },
+    "text": {
+      "ja": {
+        "summary": "宮崎市のインフルエンザは1か所あたり28.89人で、前の週（31.22人）より少し下がりました。県全体では例年の同じ時期の約2.4倍と、多い状態が続いています。宮崎市では、のどの痛み・高い熱・目の充血が出るプール熱（咽頭結膜熱）が3.80人に増え、県の週報に載っている警報の参考値（3人）を超えました。年末年始のため、次の週報は1月7日に出ます。",
+        "signs": "- **赤ちゃん・小さなお子さん**：RSウイルスは1〜2歳が約半数、感染性胃腸炎は6か月〜1歳が約2割です。息が速い、胸がペコペコへこむ、ミルクが普段の半分も飲めない、生後3か月未満で熱がある、のどれかがあれば急いで受診してください。6〜8時間以上おむつがぬれないときも受診してください\n- **保育園・幼稚園のお子さん**：プール熱は、高い熱が数日続き、のどの痛みや目の充血が出ます。目やにやつばからもうつるので、タオルは一人ずつ別のものを使ってください。熱が下がらない、水分がとれない、ぐったりしているときは受診してください\n- **小学生・中学生**：インフルエンザは15歳未満が約6割です。熱が出たあと、意味の通らないことを言う、呼びかけへの反応がにぶいときは、急いで受診してください。熱が出てから少なくとも2日間は、薬を飲んだかどうかに関係なく、お子さんを一人にしないでください\n- **働く世代**：熱が下がったあとも、せきが2週間以上続くときは相談を。県内では今年、百日せきの届け出が61人です。家に赤ちゃんがいる方は、早めに受診してください\n- **ご高齢の方**：熱があまり上がらなくても、ぼんやりしている、息が苦しいときは、急いで受診してください。食欲がないだけのときも、早めにご相談ください",
+        "influenza": "県全体は721人（1か所あたり26.70人）で、前の週とほぼ同じでした。地域別では延岡（45.50人）、日向（38.50人）、中央（32.00人）が多く、宮崎市は28.89人です。宮崎市は警報の参考値（30人）を少し下回りましたが、国の目安では、いったん30人を超えたあとは10人を下回るまで「警報の水準が続いている」と考えます（県が警報を出したという意味ではありません）。全国の最新の数字（12月13日までの週）も、例年の約3.3倍で横ばいです。年末年始は人が集まり、次の週報まで2週間あきます。「減り始めた」とは言えないので、手洗いや、具合の悪いときに無理をしないことを続けてください。お子さんの急な病気で迷ったときは、子ども医療電話相談（#8000）も使えます（受付時間は県のページでご確認ください）。",
+        "covid-19": "新型コロナは県全体で5人（1か所あたり0.19人）と、前の週の7人から減りました。宮崎市は1人（0.11人）です。インフルエンザとは届け出の方法が同じでも、検査の受け方などがちがうため、増え方・減り方の向きは並べて見られますが、数の大きさはそのまま比べられません。県の検査（12月7日〜12月13日に届いた15検体）では、インフルエンザ（A型）が6件（うち1件はライノウイルスも同時に）見つかり、新型コロナウイルスは見つかっていません。ただし15検体と少ないため、いないという意味ではありません。",
+        "gastroenteritis": "県全体は93人（1か所あたり6.64人）で、前の週の約8割に減り、例年の同じ時期（14.0人）の約半分です。宮崎市は3.00人です。地域別では日向（30.00人）が県の週報に載っている警報の参考値（20人）を超え、小林（17.00人）も多めです（どちらも定点1か所の数字です）。冬の胃腸炎はノロウイルスなどが原因のことが多いのですが、この数字からは原因のウイルスごとの数は分かりません。また、小児科からの届け出だけなので、大人や高齢者施設での広がりは、この数字には表れません。",
+        "mycoplasma": "県内7か所の基幹定点（比較的大きな病院）からの届け出で、この週は延岡と高鍋から1人ずつ（10〜14歳と20歳代）、1か所あたり0.29人でした。前の週は1人（0.14人）でした。"
+      },
+      "en": {
+        "summary": "Flu in Miyazaki City was 28.89 per reporting site, slightly down from the week before (31.22). Prefecture-wide it remains high at about 2.4 times the usual level for this time of year. In Miyazaki City, pool fever (pharyngoconjunctival fever), which causes a sore throat, high fever and red eyes, rose to 3.80, above the warning reference value (3) listed in the prefecture's weekly report. Because of the year-end holidays, the next weekly report will come out on January 7.",
+        "signs": "- **Babies and young children**: children aged 1 to 2 make up about half of RSV cases, and children aged 6 months to 1 year about 20% of gastroenteritis cases. Seek care right away for fast breathing, the chest sinking in with each breath, drinking less than half the usual amount of milk, or any fever in a baby under 3 months old. Also see a doctor if a diaper has stayed dry for 6 to 8 hours or more\n- **Children at nursery school or kindergarten**: pool fever brings a high fever lasting several days, with a sore throat and red eyes. It also spreads through eye discharge and saliva, so give each family member their own towel. See a doctor if the fever doesn't come down, your child can't drink, or seems listless\n- **School-age children**: children under 15 make up about 60% of flu cases. If, after a fever, a child says things that don't make sense or is slow to respond, seek care right away. For at least two days after a fever starts, do not leave a child alone, whether or not they have taken medicine\n- **Working-age adults**: if a cough lasts two weeks or more after the fever has gone, ask a doctor. Whooping cough reports in the prefecture stand at 61 this year. If there is a baby at home, see a doctor early\n- **Older adults**: even without a high fever, unusual drowsiness or confusion, or difficulty breathing, are reasons to seek care right away. Poor appetite alone is a reason to ask a doctor soon",
+        "influenza": "Prefecture-wide there were 721 cases (26.70 per site), about the same as the week before. By area, Nobeoka (45.50), Hyuga (38.50) and Chuo (32.00) are the highest; Miyazaki City is at 28.89. Miyazaki City dipped just below the warning reference value (30), but under the national guideline, once 30 has been passed, the level is treated as still at the warning stage until it falls below 10 (this does not mean the prefecture has issued a warning). The latest nationwide figures (week ending December 13) are flat at about 3.3 times the usual level. People gather over the holidays, and there will be a two-week gap before the next report. It is too early to say flu is going down, so keep washing your hands and don't push yourself when you feel unwell. If your child suddenly falls ill and you're unsure what to do, you can also call the children's medical phone line (#8000; please check the prefecture's website for its hours).",
+        "covid-19": "COVID-19 fell to 5 cases prefecture-wide (0.19 per site), down from 7 the week before. Miyazaki City had 1 (0.11). Even though it is reported the same way as flu, testing habits differ, so you can compare the direction of change but not the size of the numbers. In the prefecture's lab testing (15 samples received December 7 to 13), influenza A was found in 6 samples (one of them together with rhinovirus), and the COVID-19 virus was not found. With only 15 samples, this does not mean the virus is absent.",
+        "gastroenteritis": "Prefecture-wide there were 93 cases (6.64 per site), down to about 80% of the week before and about half the usual level for this time of year (14.0). Miyazaki City is at 3.00. By area, Hyuga (30.00) is above the warning reference value (20) listed in the prefecture's weekly report, and Kobayashi (17.00) is also on the high side (both figures come from a single reporting site). Winter gastroenteritis is often caused by viruses such as norovirus, but these figures do not show the number for each virus. They come from pediatric clinics only, so spread among adults or in care facilities is not reflected.",
+        "mycoplasma": "Reported by 7 larger \"core\" hospitals in the prefecture. This week there was 1 case each from Nobeoka and Takanabe (aged 10 to 14 and in their 20s), or 0.29 per site, up from 1 case (0.14) the week before."
+      }
+    }
   }
 ];
