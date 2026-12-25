@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState, type FormEvent } from "react";
+import { useEffect, useRef, useState, useSyncExternalStore, type FormEvent } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { useSite } from "../lib/site";
@@ -128,15 +128,18 @@ export default function ChatWidget() {
   return (
     <>
       {!open && (
-        <button
-          type="button"
-          onClick={() => setOpen(true)}
-          className="fixed bottom-[6.5rem] right-4 z-[65] inline-flex items-center gap-2 rounded-full bg-primary py-1.5 pl-1.5 pr-4 text-sm font-bold text-white shadow-soft transition-transform hover:scale-105 sm:bottom-6 sm:right-6"
-          aria-label={t.open}
-        >
-          <Image src="/kibanavi/kibanavi-face.png" alt="" width={40} height={40} className="h-10 w-10 rounded-full ring-2 ring-white" />
-          {t.open}
-        </button>
+        <div className="fixed bottom-[6.5rem] right-4 z-[65] flex items-end gap-2 sm:bottom-6 sm:right-6">
+          {lang === "ja" && <MiniVideo />}
+          <button
+            type="button"
+            onClick={() => setOpen(true)}
+            className="inline-flex items-center gap-2 rounded-full bg-primary py-1.5 pl-1.5 pr-4 text-sm font-bold text-white shadow-soft transition-transform hover:scale-105"
+            aria-label={t.open}
+          >
+            <Image src="/kibanavi/kibanavi-face.png" alt="" width={40} height={40} className="h-10 w-10 rounded-full ring-2 ring-white" />
+            {t.open}
+          </button>
+        </div>
       )}
 
       {open && (
@@ -254,5 +257,88 @@ export default function ChatWidget() {
         </div>
       )}
     </>
+  );
+}
+
+/**
+ * 「キバナビに質問する」の左隣に置く小さな縦長の動画（所長のあいさつ、2026-12-25 所長指示）。
+ * - ボタンと一緒に画面の右下に固定（スクロールしても動かない）。邪魔にならないよう小さく
+ * - 音なしで自動でくり返し再生。タップで音のオン・オフ。×で、このタブを閉じるまで隠す
+ * - 動きを減らす設定の方には自動で再生しない（タップで再生）
+ * - 動画は public/videos/（元は Drive「SNS下書き」の ClaudeCode版。開業支援チーム/scripts/make-face-short.py で作成）
+ */
+const MINI_VIDEO_HIDE_KEY = "kibana-mini-video-hidden";
+
+function MiniVideo() {
+  const ref = useRef<HTMLVideoElement>(null);
+  const [closed, setClosed] = useState(false);
+  const [muted, setMuted] = useState(true);
+  const [playing, setPlaying] = useState(false);
+  // サーバーでは出さず、ブラウザで「このタブで閉じていない」ときだけ出す
+  const hiddenBefore = useSyncExternalStore(
+    () => () => {},
+    () => sessionStorage.getItem(MINI_VIDEO_HIDE_KEY) === "1",
+    () => true
+  );
+  const hidden = closed || hiddenBefore;
+
+  useEffect(() => {
+    const v = ref.current;
+    if (hidden || !v) return;
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    v.play().then(() => setPlaying(true)).catch(() => setPlaying(false));
+  }, [hidden]);
+
+  if (hidden) return null;
+
+  function onTap() {
+    const v = ref.current;
+    if (!v) return;
+    if (!playing) {
+      v.muted = false;
+      setMuted(false);
+      v.play().then(() => setPlaying(true)).catch(() => {});
+      return;
+    }
+    v.muted = !v.muted;
+    setMuted(v.muted);
+    if (!v.muted) v.currentTime = 0;
+  }
+
+  function onClose() {
+    ref.current?.pause();
+    sessionStorage.setItem(MINI_VIDEO_HIDE_KEY, "1");
+    setClosed(true);
+  }
+
+  return (
+    <div className="relative h-[100px] w-14 shrink-0 overflow-hidden rounded-xl bg-ink/10 shadow-soft ring-2 ring-white sm:h-[142px] sm:w-20">
+      <video
+        ref={ref}
+        src="/videos/shocho-yobikata.mp4"
+        poster="/videos/shocho-yobikata-poster.jpg"
+        muted
+        loop
+        playsInline
+        preload="metadata"
+        onClick={onTap}
+        className="h-full w-full cursor-pointer object-cover"
+        aria-label={muted ? "所長のあいさつの動画（タップで音が出ます）" : "所長のあいさつの動画（タップで音を消します）"}
+      />
+      <span
+        aria-hidden
+        className="pointer-events-none absolute bottom-1 left-1 rounded-full bg-black/55 px-1 text-[10px] leading-4 text-white"
+      >
+        {!playing ? "▶" : muted ? "🔇" : "🔊"}
+      </span>
+      <button
+        type="button"
+        onClick={onClose}
+        aria-label="動画を閉じる"
+        className="absolute right-0.5 top-0.5 flex h-5 w-5 items-center justify-center rounded-full bg-black/55 text-xs leading-none text-white"
+      >
+        ×
+      </button>
+    </div>
   );
 }
