@@ -73,7 +73,7 @@ sources:
 
 いまは、「肌を治すこと」と「口から少しずつ食べること」を両方そろえるのが、アレルギーを防ぐ近道だと分かっています。赤ちゃんの肌のことで気になることがあれば、気軽に相談してくださいね。
 
-※木花のむら診療所は2027年10月開所予定です。いまお困りの方は、かかりつけ医などにご相談ください（開所後は当診療所へ）。
+※木花のむら診療所は2027年10月1日 開所予定です。いまお困りの方は、かかりつけ医などにご相談ください（開所後は当診療所へ）。
 
 ## en
 
@@ -123,4 +123,4 @@ Some of you carefully kept foods away from a child with eczema because you were 
 
 Now we know that treating the skin and eating small amounts by mouth, together, is the shortcut to preventing allergy. If anything about your baby's skin worries you, please ask.
 
-Kibana Nomura Clinic is scheduled to open in October 2027. Until then, please consult your regular doctor (and us once we open).
+Kibana Nomura Clinic is scheduled to open on October 1, 2027. Until then, please consult your regular doctor (and us once we open).

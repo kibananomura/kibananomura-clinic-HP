@@ -104,7 +104,7 @@ sources:
 
 ### 検査と診断の進め方
 
-右下腹部の痛みでは、「虫垂炎なのか、回腸末端炎なのか、それ以外なのか」を見極めることが何より重要です。当診療所（2027年10月開所予定）では、開所後、次のような検査を組み合わせて診断します。
+右下腹部の痛みでは、「虫垂炎なのか、回腸末端炎なのか、それ以外なのか」を見極めることが何より重要です。当診療所（2027年10月1日 開所予定）では、開所後、次のような検査を組み合わせて診断します。
 
 - **血液検査**：白血球や炎症反応（CRP）の数値から、体の中でどのくらい炎症が起きているかを確認します
 - **便の検査**：下痢がある場合は、必要に応じて便を調べ、原因となる細菌を確認します
@@ -217,7 +217,7 @@ Even as a gastrointestinal surgeon, I sometimes find it hard to decide between t
 
 ### How it's tested and diagnosed
 
-With lower right abdominal pain, the most important thing is to work out whether it's appendicitis, terminal ileitis, or something else. After we open (October 2027), our clinic will combine the following tests:
+With lower right abdominal pain, the most important thing is to work out whether it's appendicitis, terminal ileitis, or something else. After we open (October 1, 2027), our clinic will combine the following tests:
 
 - **Blood tests**: White blood cell counts and inflammation markers (CRP) show how much inflammation is going on in the body
 - **Stool tests**: If you have diarrhea, we may test a stool sample to identify the bacteria responsible

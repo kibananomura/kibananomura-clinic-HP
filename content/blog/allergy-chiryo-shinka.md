@@ -82,7 +82,7 @@ sources:
 
 アレルギーの治療は、この十数年で本当に大きく進みました。「うちの子にも、何かできることはある？」と思ったら、一人で抱えずに相談してくださいね。必要な専門の先生へ、しっかりつないでいきます。
 
-※木花のむら診療所は2027年10月開所予定です。いまお困りの方は、かかりつけ医などにご相談ください（開所後は当診療所へ）。
+※木花のむら診療所は2027年10月1日 開所予定です。いまお困りの方は、かかりつけ医などにご相談ください（開所後は当診療所へ）。
 
 ## en
 
@@ -145,4 +145,4 @@ The effort your family has put in, believing it was "just their constitution," w
 
 Allergy care has advanced enormously in the past decade or so. If you wonder whether something more can be done for your child, please don't carry it alone. We'll connect you with the right specialist.
 
-Kibana Nomura Clinic is scheduled to open in October 2027. Until then, please consult your regular doctor (and us once we open).
+Kibana Nomura Clinic is scheduled to open on October 1, 2027. Until then, please consult your regular doctor (and us once we open).

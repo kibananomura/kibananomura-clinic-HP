@@ -42,7 +42,7 @@ related: [kibana-no-namae, isseisan-daikangei]
 
 当診療所の名前に込めた思いは「[名前に込めた、ふたつの想い](/blog/kibana-no-namae)」に書いています。開所までの様子は、InstagramとFacebookでもお届けしていきます。
 
-※木花のむら診療所は2027年10月開所予定です。いまお困りの方は、かかりつけ医にご相談ください。
+※木花のむら診療所は2027年10月1日 開所予定です。いまお困りの方は、かかりつけ医にご相談ください。
 
 ## en
 
@@ -74,4 +74,4 @@ After we open in October 2027, I hope we can take part in local events like this
 
 You can read about the thinking behind our name in "[Two hopes behind our name](/blog/kibana-no-namae)." We'll keep sharing our progress toward opening on Instagram and Facebook.
 
-*Kibana Nomura Clinic is scheduled to open in October 2027. If you need care now, please see your regular doctor.*
+*Kibana Nomura Clinic is scheduled to open on October 1, 2027. If you need care now, please see your regular doctor.*

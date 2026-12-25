@@ -87,7 +87,7 @@ sources:
 
 離乳食の進め方で迷ったら、ひとりで抱えずに相談してくださいね。
 
-※木花のむら診療所は2027年10月開所予定です。いまお困りの方は、かかりつけ医などにご相談ください（開所後は当診療所へ）。
+※木花のむら診療所は2027年10月1日 開所予定です。いまお困りの方は、かかりつけ医などにご相談ください（開所後は当診療所へ）。
 
 ## en
 
@@ -149,4 +149,4 @@ There's no need to worry that you delayed eggs with an older child. Medicine mov
 
 If you are unsure how to move ahead with baby food, please don't carry it alone. Ask us.
 
-Kibana Nomura Clinic is scheduled to open in October 2027. Until then, please consult your regular doctor (and us once we open).
+Kibana Nomura Clinic is scheduled to open on October 1, 2027. Until then, please consult your regular doctor (and us once we open).

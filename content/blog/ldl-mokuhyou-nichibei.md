@@ -89,7 +89,7 @@ sources:
 
 健診で「要受診」「要精密検査」と書かれていた方は、ニュースの数字にかかわらず、一度受診して、ご自身の目標を確かめてください。すでにお薬を飲んでいる方は、自己判断で増やしたり、やめたりしないでください。
 
-「自分の目標はいくつなのか」。次の受診のときに、ぜひ主治医の先生に聞いてみてください（当診療所は2027年10月の開所予定です。開所後は、当診療所でもご相談いただけます）。数字の意味が分かると、毎日の食事や運動の工夫にも、きっと納得が生まれます。
+「自分の目標はいくつなのか」。次の受診のときに、ぜひ主治医の先生に聞いてみてください（当診療所は2027年10月1日の開所予定です。開所後は、当診療所でもご相談いただけます）。数字の意味が分かると、毎日の食事や運動の工夫にも、きっと納得が生まれます。
 
 ※この記事は一般的な情報で、個別の診断・治療ではありません。
 
@@ -161,6 +161,6 @@ I explain how to think about the "reference range" on checkups in "[How should y
 
 If your checkup report said "see a doctor" or "further testing needed," please see a doctor once to confirm your own goal, regardless of the numbers in the news. If you already take medication, please don't increase or stop it on your own.
 
-"What's my goal?" — next time you see your doctor, please ask (our clinic is scheduled to open in October 2027; after we open, you're welcome to ask us too). Once you understand what the number means, your daily food and exercise choices will make a lot more sense.
+"What's my goal?" — next time you see your doctor, please ask (our clinic is scheduled to open on October 1, 2027; after we open, you're welcome to ask us too). Once you understand what the number means, your daily food and exercise choices will make a lot more sense.
 
 *This article provides general information and is not an individual diagnosis or treatment.

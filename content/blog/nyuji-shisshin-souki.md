@@ -80,7 +80,7 @@ sources:
 
 ただ、かゆそうな様子が続くときは、待たなくていいんです。早めに治せば、赤ちゃんもぐっすり眠れて、ご家族も楽になります。気になったら、どうぞ気軽に相談してくださいね。
 
-※木花のむら診療所は2027年10月開所予定です。いまお困りの方は、かかりつけ医などにご相談ください（開所後は当診療所へ）。
+※木花のむら診療所は2027年10月1日 開所予定です。いまお困りの方は、かかりつけ医などにご相談ください（開所後は当診療所へ）。
 
 ## en
 
@@ -139,4 +139,4 @@ Waiting because you were told to wait was not a mistake. Babies' skin changes qu
 
 But when your baby keeps looking itchy, you don't have to wait. Treating early helps your baby sleep soundly and makes life easier for the whole family. Please feel free to ask.
 
-Kibana Nomura Clinic is scheduled to open in October 2027. Until then, please consult your regular doctor (and us once we open).
+Kibana Nomura Clinic is scheduled to open on October 1, 2027. Until then, please consult your regular doctor (and us once we open).

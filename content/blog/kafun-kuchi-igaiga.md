@@ -82,7 +82,7 @@ PFASを起こす成分の多くは、熱や消化に弱い性質があります�
 
 口のイガイガが気になったら、メモを持って相談してくださいね。花粉症とあわせて、一緒に考えていきましょう。
 
-※木花のむら診療所は2027年10月開所予定です。いまお困りの方は、かかりつけ医などにご相談ください（開所後は当診療所へ）。
+※木花のむら診療所は2027年10月1日 開所予定です。いまお困りの方は、かかりつけ医などにご相談ください（開所後は当診療所へ）。
 
 ## en
 
@@ -143,4 +143,4 @@ Suddenly not being able to eat a favorite fruit is sad for children and parents 
 
 If mouth itching worries you, bring your notes and ask us. We'll think it through together with the hay fever.
 
-Kibana Nomura Clinic is scheduled to open in October 2027. Until then, please consult your regular doctor (and us once we open).
+Kibana Nomura Clinic is scheduled to open on October 1, 2027. Until then, please consult your regular doctor (and us once we open).

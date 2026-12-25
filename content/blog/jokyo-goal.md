@@ -75,7 +75,7 @@ sources:
 
 これからは、「食べられる量を見つけて、少しずつ広げていく」という道もあります。「うちの子は、今どれくらい食べられるんだろう」と思ったら、一度相談してみてくださいね。
 
-※木花のむら診療所は2027年10月開所予定です。いまお困りの方は、かかりつけ医などにご相談ください（開所後は当診療所へ）。
+※木花のむら診療所は2027年10月1日 開所予定です。いまお困りの方は、かかりつけ医などにご相談ください（開所後は当診療所へ）。
 
 ## en
 
@@ -129,4 +129,4 @@ Families who kept up complete avoidance for years put in a great deal of daily e
 
 Now there's another path: find a safe amount and widen it step by step. If you wonder how much your child can eat now, please talk to us.
 
-Kibana Nomura Clinic is scheduled to open in October 2027. Until then, please consult your regular doctor (and us once we open).
+Kibana Nomura Clinic is scheduled to open on October 1, 2027. Until then, please consult your regular doctor (and us once we open).

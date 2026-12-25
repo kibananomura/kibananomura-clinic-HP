@@ -64,7 +64,7 @@ related: [hontou-no-chiryou, kouatsu-kusuri-tsuzukeru, kusuri-yamerarenai, nagak
 
 病院のことを、ふだんは忘れていてほしい。そして、困ったときには思い出してほしい。そんな診療所を、木花の皆さんと一緒に創っていきます。
 
-※木花のむら診療所は2027年10月開所予定です。いまお困りの方は、かかりつけ医にご相談ください。
+※木花のむら診療所は2027年10月1日 開所予定です。いまお困りの方は、かかりつけ医にご相談ください。
 
 ## en
 
@@ -118,4 +118,4 @@ As we prepare to open in October 2027, the building and our team are gradually t
 
 We hope you can forget about hospitals most of the time — and remember us when you need us. Together with everyone in Kibana, we'll create that kind of clinic.
 
-*Kibana Nomura Clinic is scheduled to open in October 2027. If you need care now, please see your regular doctor.*
+*Kibana Nomura Clinic is scheduled to open on October 1, 2027. If you need care now, please see your regular doctor.*

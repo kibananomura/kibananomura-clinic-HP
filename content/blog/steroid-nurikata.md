@@ -87,7 +87,7 @@ sources:
 
 塗り薬は、量と塗り方しだいで、効き方が大きく変わります。「どのくらい塗ればいいか分からない」ときは、遠慮なく聞いてください。一緒に、実際の量を確かめましょう。
 
-※木花のむら診療所は2027年10月開所予定です。いまお困りの方は、かかりつけ医などにご相談ください（開所後は当診療所へ）。
+※木花のむら診療所は2027年10月1日 開所予定です。いまお困りの方は、かかりつけ医などにご相談ください（開所後は当診療所へ）。
 
 ## en
 
@@ -155,4 +155,4 @@ Applying "thinly and sparingly" came from caring about your child's skin. There'
 
 How well a cream works depends greatly on the amount and the method. If you're unsure how much to use, please ask, and we'll check the actual amount together.
 
-Kibana Nomura Clinic is scheduled to open in October 2027. Until then, please consult your regular doctor (and us once we open).
+Kibana Nomura Clinic is scheduled to open on October 1, 2027. Until then, please consult your regular doctor (and us once we open).
