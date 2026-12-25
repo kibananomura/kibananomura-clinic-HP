@@ -128,7 +128,7 @@ export default function ChatWidget() {
   return (
     <>
       {!open && (
-        <div className="fixed bottom-[6.5rem] right-4 z-[65] flex items-end gap-2 sm:bottom-6 sm:right-6">
+        <div className="fixed bottom-[6.5rem] right-4 z-[65] flex flex-col items-end gap-2 sm:bottom-6 sm:right-6">
           {lang === "ja" && <MiniVideo />}
           <button
             type="button"
@@ -261,7 +261,7 @@ export default function ChatWidget() {
 }
 
 /**
- * 「キバナビに質問する」の左隣に置く小さな縦長の動画（所長のあいさつ、2026-12-25 所長指示）。
+ * 「キバナビに質問する」の右端（「する」）の上に置く小さな縦長の動画（所長のあいさつ、2026-12-25 所長指示。はじめは左隣、同日に「する」の上へ移した）。
  * - ボタンと一緒に画面の右下に固定（スクロールしても動かない）。邪魔にならないよう小さく
  * - 音なしで自動でくり返し再生。タップで音のオン・オフ。×で、このタブを閉じるまで隠す
  * - 動きを減らす設定の方には自動で再生しない（タップで再生）
