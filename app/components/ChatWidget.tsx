@@ -263,7 +263,8 @@ export default function ChatWidget() {
 /**
  * 「キバナビに質問する」の右端（「する」）の上に置く小さな縦長の動画（所長のあいさつ、2026-12-25 所長指示。はじめは左隣、同日に「する」の上へ移した）。
  * - ボタンと一緒に画面の右下に固定（スクロールしても動かない）。邪魔にならないよう小さく
- * - 音なしで自動でくり返し再生。タップで音のオン・オフ。×で、このタブを閉じるまで隠す
+ * - 音なしで自動でくり返し再生。タップすると画面のまん中に、端末に合う大きさで広げて音つきで再生（×・外側・Escで戻る）
+ * - 小窓の×で、このタブを閉じるまで隠す
  * - 動きを減らす設定の方には自動で再生しない（タップで再生）
  * - 動画は public/videos/（元は Drive「SNS下書き」の ClaudeCode版。開業支援チーム/scripts/make-face-short.py で作成）
  */
@@ -271,9 +272,9 @@ const MINI_VIDEO_HIDE_KEY = "kibana-mini-video-hidden";
 
 function MiniVideo() {
   const ref = useRef<HTMLVideoElement>(null);
+  const bigRef = useRef<HTMLVideoElement>(null);
   const [closed, setClosed] = useState(false);
-  const [muted, setMuted] = useState(true);
-  const [playing, setPlaying] = useState(false);
+  const [expanded, setExpanded] = useState(false);
   // サーバーでは出さず、ブラウザで「このタブで閉じていない」ときだけ出す
   const hiddenBefore = useSyncExternalStore(
     () => () => {},
@@ -282,28 +283,37 @@ function MiniVideo() {
   );
   const hidden = closed || hiddenBefore;
 
+  // 小窓：音なしでくり返し（動きを減らす設定の方には自動で再生しない）
   useEffect(() => {
     const v = ref.current;
     if (hidden || !v) return;
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    v.play().then(() => setPlaying(true)).catch(() => setPlaying(false));
-  }, [hidden]);
-
-  if (hidden) return null;
-
-  function onTap() {
-    const v = ref.current;
-    if (!v) return;
-    if (!playing) {
-      v.muted = false;
-      setMuted(false);
-      v.play().then(() => setPlaying(true)).catch(() => {});
+    if (expanded) {
+      v.pause();
       return;
     }
-    v.muted = !v.muted;
-    setMuted(v.muted);
-    if (!v.muted) v.currentTime = 0;
-  }
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    v.play().catch(() => {});
+  }, [hidden, expanded]);
+
+  // 拡大中：音つきで最初から。Esc で戻る。うしろのページは動かさない
+  useEffect(() => {
+    if (!expanded) return;
+    const v = bigRef.current;
+    if (v) {
+      v.currentTime = 0;
+      v.play().catch(() => {});
+    }
+    const onKey = (e: KeyboardEvent) => e.key === "Escape" && setExpanded(false);
+    const prev = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    window.addEventListener("keydown", onKey);
+    return () => {
+      document.body.style.overflow = prev;
+      window.removeEventListener("keydown", onKey);
+    };
+  }, [expanded]);
+
+  if (hidden) return null;
 
   function onClose() {
     ref.current?.pause();
@@ -312,46 +322,71 @@ function MiniVideo() {
   }
 
   return (
-    <div className="relative h-[100px] w-14 shrink-0 overflow-hidden rounded-xl bg-ink/10 shadow-soft ring-2 ring-white sm:h-[142px] sm:w-20">
-      <video
-        ref={ref}
-        src="/videos/shocho-yobikata.mp4"
-        poster="/videos/shocho-yobikata-poster.jpg"
-        muted
-        loop
-        playsInline
-        preload="metadata"
-        onClick={onTap}
-        className="h-full w-full cursor-pointer object-cover"
-        aria-label={muted ? "所長のあいさつの動画（タップで音が出ます）" : "所長のあいさつの動画（タップで音を消します）"}
-      />
-      <span
-        aria-hidden
-        className="pointer-events-none absolute bottom-1 left-1 flex h-5 w-5 items-center justify-center rounded-full bg-black/55 text-white"
-      >
-        <svg viewBox="0 0 16 16" className="h-3 w-3" fill="currentColor">
-          {!playing ? (
+    <>
+      <div className="relative h-[100px] w-14 shrink-0 overflow-hidden rounded-xl bg-ink/10 shadow-soft ring-2 ring-white sm:h-[142px] sm:w-20">
+        <video
+          ref={ref}
+          src="/videos/shocho-yobikata.mp4"
+          poster="/videos/shocho-yobikata-poster.jpg"
+          muted
+          loop
+          playsInline
+          preload="metadata"
+          onClick={() => setExpanded(true)}
+          className="h-full w-full cursor-pointer object-cover"
+          aria-label="所長のあいさつの動画（タップで大きくして音つきで再生します）"
+        />
+        <span
+          aria-hidden
+          className="pointer-events-none absolute bottom-1 left-1 flex h-5 w-5 items-center justify-center rounded-full bg-black/55 text-white"
+        >
+          <svg viewBox="0 0 16 16" className="h-3 w-3" fill="currentColor">
             <path d="M4 2.5v11l9-5.5z" />
-          ) : (
-            <>
-              <path d="M2 6h3l4-3v10l-4-3H2z" />
-              {muted ? (
-                <path d="M11 6l4 4M15 6l-4 4" stroke="currentColor" strokeWidth="1.5" fill="none" />
-              ) : (
-                <path d="M11 5.5a3.5 3.5 0 0 1 0 5M12.5 3.5a6 6 0 0 1 0 9" stroke="currentColor" strokeWidth="1.3" fill="none" />
-              )}
-            </>
-          )}
-        </svg>
-      </span>
-      <button
-        type="button"
-        onClick={onClose}
-        aria-label="動画を閉じる"
-        className="absolute right-0.5 top-0.5 flex h-5 w-5 items-center justify-center rounded-full bg-black/55 text-xs leading-none text-white"
-      >
-        ×
-      </button>
-    </div>
+          </svg>
+        </span>
+        <button
+          type="button"
+          onClick={onClose}
+          aria-label="動画を閉じる"
+          className="absolute right-0.5 top-0.5 flex h-5 w-5 items-center justify-center rounded-full bg-black/55 text-xs leading-none text-white"
+        >
+          ×
+        </button>
+      </div>
+
+      {expanded && (
+        <div
+          role="dialog"
+          aria-modal="true"
+          aria-label="所長のあいさつの動画"
+          onClick={() => setExpanded(false)}
+          className="fixed inset-0 z-[80] flex items-center justify-center bg-black/75 p-3"
+        >
+          {/* 画面に合わせて大きく：高さは画面の88%まで、幅は画面の92%まで（縦長9:16を保つ） */}
+          <div
+            onClick={(e) => e.stopPropagation()}
+            className="relative aspect-[9/16] overflow-hidden rounded-2xl bg-black shadow-soft"
+            style={{ height: "min(88svh, calc(92vw * 16 / 9))" }}
+          >
+            <video
+              ref={bigRef}
+              src="/videos/shocho-yobikata.mp4"
+              poster="/videos/shocho-yobikata-poster.jpg"
+              playsInline
+              controls
+              className="h-full w-full object-contain"
+            />
+            <button
+              type="button"
+              onClick={() => setExpanded(false)}
+              aria-label="小さく戻す"
+              className="absolute right-2 top-2 flex h-9 w-9 items-center justify-center rounded-full bg-black/60 text-xl leading-none text-white"
+            >
+              ×
+            </button>
+          </div>
+        </div>
+      )}
+    </>
   );
 }
