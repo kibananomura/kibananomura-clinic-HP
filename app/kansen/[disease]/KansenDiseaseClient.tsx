@@ -74,8 +74,8 @@ export default function KansenDiseaseClient({
             <p className="mt-3 text-xs leading-relaxed text-ink/60">{KANSEN_DISCLAIMER[lang]}</p>
             <p className="mt-3 text-sm leading-relaxed text-ink/65">
               {lang === "en"
-                ? `This page shows only the current figures and trend for ${p.aliases} in Miyazaki City. For what the illness is, see the condition page below.`
-                : `このページは、宮崎市の${p.aliases}の「今週の数字と推移」だけをまとめています。どんな病気かは、下の「病気の解説」のページをご覧ください。`}
+                ? `This page shows only the current figures and trend for ${p.aliases} in Miyazaki City.${diseasePages.length > 0 ? " For what the illness is, see the condition page below." : ""}`
+                : `このページは、宮崎市の${p.aliases}の「今週の数字と推移」だけをまとめています。${diseasePages.length > 0 ? "どんな病気かは、下の「病気の解説」のページをご覧ください。" : ""}`}
             </p>
           </div>
 

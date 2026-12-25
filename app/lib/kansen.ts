@@ -118,6 +118,7 @@ export const KANSEN_DISEASES: KansenDiseaseInfo[] = [
     warning: 3,
     warningEnd: 1,
     diseaseSlugs: [],
+    page: "pcf",
   },
 ];
 
@@ -191,6 +192,23 @@ export const KANSEN_PAGES: KansenPage[] = [
       h1: "Infectious gastroenteritis (stomach bugs, norovirus, etc.) in Miyazaki City: weekly update",
       aliases: "infectious gastroenteritis (stomach bugs, norovirus, etc.)",
       description: "A weekly summary of infectious gastroenteritis in Miyazaki City and Miyazaki Prefecture, based on the prefecture's infectious disease weekly report.",
+    },
+  },
+  // 2026-12-25 所長：宮崎市で警報の目安（3）を超えたので追加
+  {
+    slug: "pcf",
+    disease: "pcf",
+    ja: {
+      title: "宮崎市のプール熱（咽頭結膜熱）流行状況【毎週更新】今週の患者数と警報の目安",
+      h1: "宮崎市のプール熱（咽頭結膜熱）流行状況【毎週更新】",
+      aliases: "プール熱（咽頭結膜熱・アデノウイルス）",
+      description: "宮崎市と宮崎県全体のプール熱（咽頭結膜熱）の発生状況を、宮崎県感染症週報の数字で毎週まとめています。",
+    },
+    en: {
+      title: "Pool fever (pharyngoconjunctival fever) in Miyazaki City: weekly update on cases and alert levels",
+      h1: "Pool fever (pharyngoconjunctival fever) in Miyazaki City: weekly update",
+      aliases: "pool fever (pharyngoconjunctival fever, adenovirus)",
+      description: "A weekly summary of pool fever (pharyngoconjunctival fever) in Miyazaki City and Miyazaki Prefecture, based on the prefecture's infectious disease weekly report.",
     },
   },
 ];
@@ -631,7 +649,7 @@ function schoolFaq(lang: Lang, key?: KansenDiseaseKey): KansenFaq {
     const third =
       "Infectious gastroenteritis and strep throat have no fixed number of days; children return once a doctor judges there is no longer a risk of spreading it. For strep throat, returning is generally considered fine once 24 hours have passed after starting antibiotics and the child feels well overall (guidance from the Japan Society of School Health).";
     const days =
-      key === "influenza" ? `For ${flu}.` : key === "covid-19" ? `For ${covid}.` : key === "gastroenteritis" ? "" : `For ${flu}; for ${covid}; for ${pcf}.`;
+      key === "influenza" ? `For ${flu}.` : key === "covid-19" ? `For ${covid}.` : key === "pcf" ? `For ${pcf}.` : key === "gastroenteritis" ? "" : `For ${flu}; for ${covid}; for ${pcf}.`;
     return {
       q: "How many days should a child stay home from school or nursery?",
       a: `Schools follow the School Health and Safety Act Enforcement Regulations, and nurseries follow the government's infection control guidelines for nursery schools. ${days ? `${days} The day symptoms began, the day the fever went down and the day symptoms went away all count as day 0. ` : ""}${key === "gastroenteritis" ? "Infectious gastroenteritis has no fixed number of days; children return once a doctor judges there is no longer a risk of spreading it." : key ? "" : third} The final decision follows your school or nursery's rules.`,
@@ -645,7 +663,7 @@ function schoolFaq(lang: Lang, key?: KansenDiseaseKey): KansenFaq {
   const third =
     "感染性胃腸炎や溶連菌は、日数が決まっておらず、「医師が感染のおそれがないと認めるまで」が目安です。溶連菌は、抗菌薬を飲み始めて24時間たち、全身の具合がよければ登校の目安とされています（学校保健会の指針）。";
   const days =
-    key === "influenza" ? `${flu}が` : key === "covid-19" ? `${covid}が` : key === "gastroenteritis" ? "" : `${flu}、${covid}、${pcf}が`;
+    key === "influenza" ? `${flu}が` : key === "covid-19" ? `${covid}が` : key === "pcf" ? `${pcf}が` : key === "gastroenteritis" ? "" : `${flu}、${covid}、${pcf}が`;
   return {
     q: "学校や保育園は何日休みますか？",
     a: `学校は学校保健安全法施行規則、保育園は「保育所における感染症対策ガイドライン」によります。${days ? `${days}出席停止の目安で、発症した日・熱が下がった日・症状が消えた日は、いずれも0日目と数えます。` : ""}${key === "gastroenteritis" ? "感染性胃腸炎は日数が決まっておらず、「医師が感染のおそれがないと認めるまで」が目安です。" : key ? "" : third}最終的には、学校・園の決まりに従ってください。`,

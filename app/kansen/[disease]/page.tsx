@@ -23,6 +23,7 @@ const POSTS_BY_PAGE: Record<string, string[]> = {
   influenza: ["flu-vaccine-timing", "influenza-vaccine-mayoi", "kodomo-netsu-jushin", "touen-toukou-itsukara"],
   "covid-19": ["touen-toukou-itsukara", "kodomo-netsu-jushin", "kansen-dousen-bunri"],
   gastroenteritis: ["kodomo-outo-geri-suibun", "fuyu-shokuchudoku"],
+  pcf: ["touen-toukou-itsukara", "kodomo-netsu-jushin"],
 };
 
 export const dynamicParams = false;
