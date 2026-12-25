@@ -327,9 +327,22 @@ function MiniVideo() {
       />
       <span
         aria-hidden
-        className="pointer-events-none absolute bottom-1 left-1 rounded-full bg-black/55 px-1 text-[10px] leading-4 text-white"
+        className="pointer-events-none absolute bottom-1 left-1 flex h-5 w-5 items-center justify-center rounded-full bg-black/55 text-white"
       >
-        {!playing ? "▶" : muted ? "🔇" : "🔊"}
+        <svg viewBox="0 0 16 16" className="h-3 w-3" fill="currentColor">
+          {!playing ? (
+            <path d="M4 2.5v11l9-5.5z" />
+          ) : (
+            <>
+              <path d="M2 6h3l4-3v10l-4-3H2z" />
+              {muted ? (
+                <path d="M11 6l4 4M15 6l-4 4" stroke="currentColor" strokeWidth="1.5" fill="none" />
+              ) : (
+                <path d="M11 5.5a3.5 3.5 0 0 1 0 5M12.5 3.5a6 6 0 0 1 0 9" stroke="currentColor" strokeWidth="1.3" fill="none" />
+              )}
+            </>
+          )}
+        </svg>
       </span>
       <button
         type="button"
