@@ -79,7 +79,7 @@ sources:
 
 「いつまで続けるの？」と思ったら、遠慮なく聞いてください。減らす道すじを、一緒に考えていきましょう。
 
-※木花のむら診療所は2027年10月開所予定です。いまお困りの方は、かかりつけ医などにご相談ください（開所後は当診療所へ）。
+※木花のむら診療所は2027年10月1日 開所予定です。いまお困りの方は、かかりつけ医などにご相談ください（開所後は当診療所へ）。
 
 ## en
 
@@ -137,4 +137,4 @@ Attack-free days are the result of your family's and your child's hard work. The
 
 If you're wondering how long this has to continue, please ask. Let's plan the path to reducing medicine together.
 
-Kibana Nomura Clinic is scheduled to open in October 2027. Until then, please consult your regular doctor (and us once we open).
+Kibana Nomura Clinic is scheduled to open on October 1, 2027. Until then, please consult your regular doctor (and us once we open).
