@@ -2446,11 +2446,11 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "image",
-          "src": "/blog/figs/kaicho-mattan-en-1.jpg",
-          "caption": "回腸末端は小腸の終わりで、大腸につながる手前の部分です。虫垂とは右下腹部のほぼ同じ場所に隣り合っています。",
-          "alt": "小腸の終わりである回腸末端が大腸につながり、すぐそばに虫垂があることを示す模式図",
+          "src": "/blog/figs/kaicho-mattan-en-1-servier-v2.jpg",
+          "caption": "大腸を正面から見た図です（図の左側が体の右側）。右下腹部の盲腸に、小腸の終わりである回腸末端がつながり、そのすぐそばに虫垂があります。図：Servier Medical Art（CC BY 4.0）をもとに作成",
+          "alt": "大腸を正面から見た図。右下腹部に盲腸があり、その内側に小腸の終わり（回腸末端）がつながり、すぐ下に虫垂がある",
           "width": 1600,
-          "height": 1067
+          "height": 1100
         },
         {
           "kind": "text",
@@ -2566,7 +2566,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "右下腹部の痛みでは、「虫垂炎なのか、回腸末端炎なのか、それ以外なのか」を見極めることが何より重要です。当診療所（2027年10月開所予定）では、開所後、次のような検査を組み合わせて診断します。"
+          "text": "右下腹部の痛みでは、「虫垂炎なのか、回腸末端炎なのか、それ以外なのか」を見極めることが何より重要です。当診療所（2027年10月1日 開所予定）では、開所後、次のような検査を組み合わせて診断します。"
         },
         {
           "kind": "text",
@@ -2652,11 +2652,11 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "image",
-          "src": "/blog/figs/kaicho-mattan-en-1.jpg",
-          "caption": "The terminal ileum is the last part of the small intestine before it joins the large intestine, and it lies right next to the appendix in the lower right abdomen.",
-          "alt": "Schematic diagram of the terminal ileum joining the large intestine, right next to the appendix",
+          "src": "/blog/figs/kaicho-mattan-en-1-servier-en-v2.jpg",
+          "caption": "The large intestine seen from the front (the left side of the picture is the right side of the body). The terminal ileum joins the cecum in the lower right abdomen, right next to the appendix. Adapted from Servier Medical Art (CC BY 4.0).",
+          "alt": "The large intestine seen from the front: the cecum in the lower right abdomen, where the end of the small intestine (terminal ileum) joins, with the appendix just below",
           "width": 1600,
-          "height": 1067
+          "height": 1100
         },
         {
           "kind": "text",
@@ -2772,7 +2772,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "With lower right abdominal pain, the most important thing is to work out whether it's appendicitis, terminal ileitis, or something else. After we open (October 2027), our clinic will combine the following tests:"
+          "text": "With lower right abdominal pain, the most important thing is to work out whether it's appendicitis, terminal ileitis, or something else. After we open (October 1, 2027), our clinic will combine the following tests:"
         },
         {
           "kind": "text",
@@ -5957,6 +5957,11 @@ export const generatedPosts: BlogPost[] = [
     },
     "related": [
       {
+        "slug": "kodomo-zensoku-hai",
+        "ja": "子どものぜんそく、発作がなくなったら「卒業」？——本当のゴールは、肺がしっかり育つこと",
+        "en": "Is your child's asthma \"done\" once the attacks stop? — The real goal is healthy lung growth"
+      },
+      {
         "slug": "samui-hanamizu",
         "ja": "寒いと血管は縮むはずなのに、なぜ鼻水が出るの？〜鼻の中の「エアコン」と「結露」のお話〜",
         "en": "If cold makes blood vessels narrow, why does your nose run in the cold? — The “air conditioner” and the “condensation” inside your nose"
@@ -5965,18 +5970,6 @@ export const generatedPosts: BlogPost[] = [
         "slug": "kyonen-no-allergy-kusuri",
         "ja": "去年の残りの薬でしのいでいませんか？——抗アレルギー薬の組み合わせと、自己判断の落とし穴",
         "en": "Getting by on last year's leftover pills? How allergy medicines work together — and the pitfalls of choosing your own"
-      },
-      {
-        "slug": "hai-ntm-sho",
-        "ja": "せきが長引く・健診で「影」——結核菌の仲間による肺の病気「肺NTM症」とは？原因・症状と「人にうつるの？」にお答えします",
-        "en": "A lingering cough or a “shadow” on your checkup — what is pulmonary NTM (MAC) disease? Causes, symptoms, and “Is it contagious?”"
-      }
-    ],
-    "upcoming": [
-      {
-        "slug": "kodomo-zensoku-hai",
-        "ja": "子どものぜんそく、発作がなくなったら「卒業」？——本当のゴールは、肺がしっかり育つこと",
-        "en": "Is your child's asthma \"done\" once the attacks stop? — The real goal is healthy lung growth"
       }
     ]
   },
@@ -10507,27 +10500,17 @@ export const generatedPosts: BlogPost[] = [
     },
     "related": [
       {
-        "slug": "sougou-kanyaku-nemuke",
-        "ja": "残っていた風邪薬を飲んだら、猛烈に眠くなった？〜「総合感冒薬」の中身と、眠気の本当の理由〜",
-        "en": "Took some leftover cold medicine and got overwhelmingly sleepy? — what's inside a combination cold medicine, and the real reason for the drowsiness"
-      },
-      {
-        "slug": "samui-hanamizu",
-        "ja": "寒いと血管は縮むはずなのに、なぜ鼻水が出るの？〜鼻の中の「エアコン」と「結露」のお話〜",
-        "en": "If cold makes blood vessels narrow, why does your nose run in the cold? — The “air conditioner” and the “condensation” inside your nose"
-      },
-      {
-        "slug": "zensoku-chiryo",
-        "ja": "「調子がいいから薬やめました」でぜんそくが怖い理由",
-        "en": "Why stopping asthma medicine when you feel fine can be risky"
-      }
-    ],
-    "upcoming": [
-      {
         "slug": "kafun-kuchi-igaiga",
         "ja": "リンゴやモモ、豆乳で口がイガイガ。花粉症の子に増えている、食べ物と花粉の「そっくりさん」問題",
         "en": "Itchy mouth from apples, peaches or soy milk? Why children with hay fever react to pollen look-alikes in food"
       },
+      {
+        "slug": "sougou-kanyaku-nemuke",
+        "ja": "残っていた風邪薬を飲んだら、猛烈に眠くなった？〜「総合感冒薬」の中身と、眠気の本当の理由〜",
+        "en": "Took some leftover cold medicine and got overwhelmingly sleepy? — what's inside a combination cold medicine, and the real reason for the drowsiness"
+      }
+    ],
+    "upcoming": [
       {
         "slug": "hanamizu-tankiri",
         "ja": "鼻水なのに「たんを切る薬」？——止めるより、治して出し切るための薬です",
@@ -14107,7 +14090,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "※木花のむら診療所は2027年10月開所予定です。いまお困りの方は、かかりつけ医にご相談ください。"
+          "text": "※木花のむら診療所は2027年10月1日 開所予定です。いまお困りの方は、かかりつけ医にご相談ください。"
         }
       ]
     },
@@ -14181,7 +14164,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "*Kibana Nomura Clinic is scheduled to open in October 2027. If you need care now, please see your regular doctor.*"
+          "text": "*Kibana Nomura Clinic is scheduled to open on October 1, 2027. If you need care now, please see your regular doctor.*"
         }
       ]
     },
@@ -14310,7 +14293,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "※木花のむら診療所は2027年10月開所予定です。いまお困りの方は、かかりつけ医や薬剤師にご相談ください。"
+          "text": "※木花のむら診療所は2027年10月1日 開所予定です。いまお困りの方は、かかりつけ医や薬剤師にご相談ください。"
         }
       ]
     },
@@ -14406,7 +14389,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "*Kibana Nomura Clinic is scheduled to open in October 2027. If you need help now, please talk to your regular doctor or pharmacist.*"
+          "text": "*Kibana Nomura Clinic is scheduled to open on October 1, 2027. If you need help now, please talk to your regular doctor or pharmacist.*"
         }
       ]
     },
@@ -16142,7 +16125,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "「自分の目標はいくつなのか」。次の受診のときに、ぜひ主治医の先生に聞いてみてください（当診療所は2027年10月の開所予定です。開所後は、当診療所でもご相談いただけます）。数字の意味が分かると、毎日の食事や運動の工夫にも、きっと納得が生まれます。"
+          "text": "「自分の目標はいくつなのか」。次の受診のときに、ぜひ主治医の先生に聞いてみてください（当診療所は2027年10月1日の開所予定です。開所後は、当診療所でもご相談いただけます）。数字の意味が分かると、毎日の食事や運動の工夫にも、きっと納得が生まれます。"
         },
         {
           "kind": "text",
@@ -16283,7 +16266,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "\"What's my goal?\" — next time you see your doctor, please ask (our clinic is scheduled to open in October 2027; after we open, you're welcome to ask us too). Once you understand what the number means, your daily food and exercise choices will make a lot more sense."
+          "text": "\"What's my goal?\" — next time you see your doctor, please ask (our clinic is scheduled to open on October 1, 2027; after we open, you're welcome to ask us too). Once you understand what the number means, your daily food and exercise choices will make a lot more sense."
         },
         {
           "kind": "text",
@@ -16939,7 +16922,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "※木花のむら診療所は2027年10月開所予定です。いまお困りの方は、かかりつけ医にご相談ください。"
+          "text": "※木花のむら診療所は2027年10月1日 開所予定です。いまお困りの方は、かかりつけ医にご相談ください。"
         }
       ]
     },
@@ -17051,7 +17034,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "*Kibana Nomura Clinic is scheduled to open in October 2027. If you need care now, please see your regular doctor.*"
+          "text": "*Kibana Nomura Clinic is scheduled to open on October 1, 2027. If you need care now, please see your regular doctor.*"
         }
       ]
     },
@@ -19654,7 +19637,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "木花のむら診療所は2027年10月開所予定です。それまでは、かかりつけ医などにご相談ください（開所後は当診療所へ）。"
+          "text": "木花のむら診療所は2027年10月1日 開所予定です。それまでは、かかりつけ医などにご相談ください（開所後は当診療所へ）。"
         }
       ]
     },
@@ -19760,7 +19743,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "Kibana Nomura Clinic is scheduled to open in October 2027. Until then, please talk to your regular doctor (and to us once we open)."
+          "text": "Kibana Nomura Clinic is scheduled to open on October 1, 2027. Until then, please talk to your regular doctor (and to us once we open)."
         }
       ]
     },
@@ -23047,7 +23030,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "※木花のむら診療所は2027年10月開所予定です。いまお困りの方は、かかりつけ医などにご相談ください（開所後は当診療所へ）。"
+          "text": "※木花のむら診療所は2027年10月1日 開所予定です。いまお困りの方は、かかりつけ医などにご相談ください（開所後は当診療所へ）。"
         }
       ]
     },
@@ -23161,7 +23144,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "Kibana Nomura Clinic is scheduled to open in October 2027. Until then, please consult your regular doctor (and us once we open)."
+          "text": "Kibana Nomura Clinic is scheduled to open on October 1, 2027. Until then, please consult your regular doctor (and us once we open)."
         }
       ]
     },
@@ -23175,9 +23158,7 @@ export const generatedPosts: BlogPost[] = [
         "slug": "ige-yousei-taberu",
         "ja": "アレルギーの血液検査で「陽性」、もう食べさせてはいけない？——検査の数字より大切なこと",
         "en": "A \"positive\" allergy blood test: should my child stop eating that food? — What matters more than the number"
-      }
-    ],
-    "upcoming": [
+      },
       {
         "slug": "jokyo-goal",
         "ja": "食物アレルギーのゴールは「完全に食べない」ではありません——「食べられる量」を見つけて、少しずつ",
@@ -23309,7 +23290,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "※木花のむら診療所は2027年10月開所予定です。いまお困りの方は、かかりつけ医などにご相談ください（開所後は当診療所へ）。"
+          "text": "※木花のむら診療所は2027年10月1日 開所予定です。いまお困りの方は、かかりつけ医などにご相談ください（開所後は当診療所へ）。"
         }
       ]
     },
@@ -23407,7 +23388,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "Kibana Nomura Clinic is scheduled to open in October 2027. Until then, please consult your regular doctor (and us once we open)."
+          "text": "Kibana Nomura Clinic is scheduled to open on October 1, 2027. Until then, please consult your regular doctor (and us once we open)."
         }
       ]
     },
@@ -23552,7 +23533,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "※木花のむら診療所は2027年10月開所予定です。いまお困りの方は、かかりつけ医などにご相談ください（開所後は当診療所へ）。"
+          "text": "※木花のむら診療所は2027年10月1日 開所予定です。いまお困りの方は、かかりつけ医などにご相談ください（開所後は当診療所へ）。"
         }
       ]
     },
@@ -23658,32 +23639,25 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "Kibana Nomura Clinic is scheduled to open in October 2027. Until then, please consult your regular doctor (and us once we open)."
+          "text": "Kibana Nomura Clinic is scheduled to open on October 1, 2027. Until then, please consult your regular doctor (and us once we open)."
         }
       ]
     },
     "related": [
       {
-        "slug": "rinyushoku-allergy-yobou",
-        "ja": "卵は1歳まで待ったほうがいい？——子どものアレルギー、「遅らせて守る」から「食べて守る」へ",
-        "en": "Should you wait until age 1 to give eggs? — Child allergies: from protecting by delaying to protecting by eating"
-      },
-      {
-        "slug": "nyuji-shisshin-souki",
-        "ja": "「ただの乳児湿しんだから、様子を見よう」の落とし穴——かゆい湿しんは、早めの治療が近道です",
-        "en": "\"It's just baby eczema, let's wait and see\" — why itchy rashes are best treated early"
-      },
-      {
-        "slug": "steroid-nurikata",
-        "ja": "ステロイドの塗り薬、「薄く・少しだけ・すぐやめる」になっていませんか？——きれいに見える肌の「隠れ炎症」",
-        "en": "Using steroid cream \"thinly, sparingly, and stopping fast\"? — The hidden inflammation under skin that looks clear"
-      }
-    ],
-    "upcoming": [
-      {
         "slug": "jokyo-goal",
         "ja": "食物アレルギーのゴールは「完全に食べない」ではありません——「食べられる量」を見つけて、少しずつ",
         "en": "The goal for food allergy isn't \"never eat it\" — find a safe amount and build up little by little"
+      },
+      {
+        "slug": "tamago-kanetsu",
+        "ja": "卵アレルギーでも、固ゆで卵やクッキーなら食べられることがある？——生と加熱で変わる「原因のたんぱく質」",
+        "en": "Egg allergy, yet hard-boiled egg or cookies may be okay? — How cooking changes the proteins behind the allergy"
+      },
+      {
+        "slug": "rinyushoku-allergy-yobou",
+        "ja": "卵は1歳まで待ったほうがいい？——子どものアレルギー、「遅らせて守る」から「食べて守る」へ",
+        "en": "Should you wait until age 1 to give eggs? — Child allergies: from protecting by delaying to protecting by eating"
       },
       {
         "slug": "kafun-kuchi-igaiga",
@@ -23831,7 +23805,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "※木花のむら診療所は2027年10月開所予定です。いまお困りの方は、かかりつけ医などにご相談ください（開所後は当診療所へ）。"
+          "text": "※木花のむら診療所は2027年10月1日 開所予定です。いまお困りの方は、かかりつけ医などにご相談ください（開所後は当診療所へ）。"
         }
       ]
     },
@@ -23957,11 +23931,16 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "Kibana Nomura Clinic is scheduled to open in October 2027. Until then, please consult your regular doctor (and us once we open)."
+          "text": "Kibana Nomura Clinic is scheduled to open on October 1, 2027. Until then, please consult your regular doctor (and us once we open)."
         }
       ]
     },
     "related": [
+      {
+        "slug": "allergy-chiryo-shinka",
+        "ja": "重いぜんそくやアトピーも「体質だから」とあきらめないで——子どものアレルギー治療は、ここまで変わりました",
+        "en": "Severe asthma or eczema? Don't give up because \"it's just their constitution\" — how far children's allergy care has come"
+      },
       {
         "slug": "hada-are-shokumotsu-allergy",
         "ja": "食物アレルギーの入り口は「口」より「肌」だった？——離乳食の前に、まず肌をつるつるに",
@@ -23971,13 +23950,6 @@ export const generatedPosts: BlogPost[] = [
         "slug": "nyuji-shisshin-souki",
         "ja": "「ただの乳児湿しんだから、様子を見よう」の落とし穴——かゆい湿しんは、早めの治療が近道です",
         "en": "\"It's just baby eczema, let's wait and see\" — why itchy rashes are best treated early"
-      }
-    ],
-    "upcoming": [
-      {
-        "slug": "allergy-chiryo-shinka",
-        "ja": "重いぜんそくやアトピーも「体質だから」とあきらめないで——子どものアレルギー治療は、ここまで変わりました",
-        "en": "Severe asthma or eczema? Don't give up because \"it's just their constitution\" — how far children's allergy care has come"
       }
     ]
   },
@@ -24104,7 +24076,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "※木花のむら診療所は2027年10月開所予定です。いまお困りの方は、かかりつけ医などにご相談ください（開所後は当診療所へ）。"
+          "text": "※木花のむら診療所は2027年10月1日 開所予定です。いまお困りの方は、かかりつけ医などにご相談ください（開所後は当診療所へ）。"
         }
       ]
     },
@@ -24210,7 +24182,7 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "Kibana Nomura Clinic is scheduled to open in October 2027. Until then, please consult your regular doctor (and us once we open)."
+          "text": "Kibana Nomura Clinic is scheduled to open on October 1, 2027. Until then, please consult your regular doctor (and us once we open)."
         }
       ]
     },
@@ -24221,92 +24193,1347 @@ export const generatedPosts: BlogPost[] = [
         "en": "Does food allergy start in the skin, not the mouth? — Before baby food, get the skin smooth"
       },
       {
+        "slug": "kodomo-zensoku-hai",
+        "ja": "子どものぜんそく、発作がなくなったら「卒業」？——本当のゴールは、肺がしっかり育つこと",
+        "en": "Is your child's asthma \"done\" once the attacks stop? — The real goal is healthy lung growth"
+      },
+      {
         "slug": "steroid-nurikata",
         "ja": "ステロイドの塗り薬、「薄く・少しだけ・すぐやめる」になっていませんか？——きれいに見える肌の「隠れ炎症」",
         "en": "Using steroid cream \"thinly, sparingly, and stopping fast\"? — The hidden inflammation under skin that looks clear"
       }
+    ]
+  },
+  {
+    "slug": "jokyo-goal",
+    "date": "2026.12.21",
+    "cover": "/blog/jokyo-goal.jpg",
+    "coverVersion": "70cc7070",
+    "coverWidth": 1600,
+    "coverHeight": 900,
+    "sources": [
+      {
+        "label": "食物アレルギー研究会「食物アレルギーの診療の手引き2023」",
+        "url": "https://www.foodallergy.jp/care-guide2023/"
+      },
+      {
+        "label": "アレルギーポータル（日本アレルギー学会・厚生労働省補助事業）",
+        "url": "https://allergyportal.jp/"
+      }
     ],
-    "upcoming": [
+    "ja": {
+      "category": "健康・予防の話",
+      "subcategory": "子どもの健康",
+      "title": "食物アレルギーのゴールは「完全に食べない」ではありません——「食べられる量」を見つけて、少しずつ",
+      "excerpt": "「小学校に上がるまでは、卵は一切だめ」。そう決めて、何年もがんばってきたご家族へ。",
+      "seoTitle": "食物アレルギーは完全除去しなくていい？ 必要最小限の除去と「食べられる量」、食物経口負荷試験の役割",
+      "seoDescription": "食物アレルギーは、何年も完全除去を続けるより、症状が出ない量を医師と決めて食べ続けたほうが治りやすいと分かってきました。必要最小限の除去の考え方、食物経口負荷試験で量を見直す意味、自己判断の危険を医師が解説します。",
+      "body": [
+        {
+          "kind": "text",
+          "text": "「一度アレルギーが出たので、小学校に上がるまでは卵を一切食べさせないつもりです。そのほうが安全ですよね？」"
+        },
+        {
+          "kind": "text",
+          "text": "アレルギーの症状を一度でも目の前で見ると、もう二度とあんな思いをさせたくない、と思いますよね。食品の表示を一つひとつ確かめ、外食やお祝いの席でも気を配る。その毎日は、本当に大変なことだと思います。"
+        },
+        {
+          "kind": "text",
+          "text": "### 結論：「必要最小限の除去」と「食べられる量を食べる」"
+        },
+        {
+          "kind": "text",
+          "text": "いまの考え方では、食物アレルギーの治療のゴールは「完全に食べないこと」ではなく、**「安全に食べられる範囲を、少しずつ広げていくこと」**です。"
+        },
+        {
+          "kind": "text",
+          "text": "食物アレルギーの診療の手引きでも、除去は「**必要最小限**」にすることがすすめられています。たとえば卵アレルギーでも、"
+        },
+        {
+          "kind": "text",
+          "text": "- 生卵や半熟卵はだめでも、**よく加熱した卵や、卵が少し入った焼き菓子なら食べられる**\n- 負荷試験で、**加熱した卵1/8個までなら症状が出ない**と分かる"
+        },
+        {
+          "kind": "text",
+          "text": "といったように、食べられる形や量がある子はたくさんいます。"
+        },
+        {
+          "kind": "text",
+          "text": "### なぜ「食べられる量を食べる」がいいのか"
+        },
+        {
+          "kind": "text",
+          "text": "これまでの記事でお伝えしてきたように、口から少しずつ食べ続けることで、体は「これは味方だ」と覚えていきます。"
+        },
+        {
+          "kind": "text",
+          "text": "完全に除去していると、この学習の機会がなくなってしまいます。一方、**症状が出ない量を、毎日または定期的に食べ続ける**と、体が少しずつ慣れて、食べられる量が増えたり、自然に治りやすくなったりすることが分かってきました。"
+        },
+        {
+          "kind": "text",
+          "text": "また、除去する物が少なければ、それだけ栄養のかたよりが減り、保育園や学校の給食、友だちとの食事、ご家族の負担も軽くなります。"
+        },
+        {
+          "kind": "text",
+          "text": "### 「どれくらい食べられるか」を確かめる方法"
+        },
+        {
+          "kind": "text",
+          "text": "ここで大切なのが「**食物経口負荷試験（ふかしけん）**」です。医療機関で、医師が見守るなか、原因となる食べ物を少しずつ食べて、"
+        },
+        {
+          "kind": "text",
+          "text": "- どのくらいの量なら症状が出ないか\n- どんな形（加熱の程度など）なら食べられるか"
+        },
+        {
+          "kind": "text",
+          "text": "を確かめる検査です。万が一症状が出ても、すぐに対応できる体制で行います。アレルギーを専門にみる医療機関で行われることが多い検査です。"
+        },
+        {
+          "kind": "text",
+          "text": "子どもの食物アレルギーは、成長とともに治っていくことが多い病気です。だからこそ、**定期的に負荷試験で「今の量」を見直す**ことが大切です。「去年はだめだった」が、「今年は食べられる」に変わっていることも珍しくありません。"
+        },
+        {
+          "kind": "text",
+          "text": "### 気をつけてほしいこと"
+        },
+        {
+          "kind": "text",
+          "text": "- **自己判断で量を増やしたり、食べさせたりしない**：食べる量は、必ず医師と決めてください。思わぬ強い症状が出ることがあります\n- **体調の悪い日や、解熱鎮痛薬を飲んでいるときは避ける。食べたあと2時間ほどは、激しい運動や長いお風呂を避ける**：決めた量でも、これらの条件で症状が出やすくなることがあります\n- **症状が出たときの対応を決めておく**：処方された薬の使い方、どんな症状なら救急車を呼ぶか（ゼーゼーする、くり返し吐く、ぐったりする、など）を家族で共有しておきましょう。エピペン（自己注射薬）を処方されていれば、迷わず使います"
+        },
+        {
+          "kind": "text",
+          "text": "### よくある質問：保育園や学校には、どう伝えればいい？"
+        },
+        {
+          "kind": "text",
+          "text": "保育園や学校で除去を続けるときは、医師が書く「**生活管理指導表**」という書類を使うのが基本です。何を、どの程度除去するか、症状が出たときにどうするかを、園や学校と共有するためのものです。"
+        },
+        {
+          "kind": "text",
+          "text": "園や学校の給食は、安全のため「完全除去か、解除か」のどちらかで対応するのが原則です。家で少し食べられるようになっても、園や学校では除去が続くことがあります。解除できる段階になったら、医師が生活管理指導表を書き直します。"
+        },
+        {
+          "kind": "text",
+          "text": "### 所長からひと言"
+        },
+        {
+          "kind": "text",
+          "text": "何年も完全除去をがんばってこられたご家族は、お子さんを守るために、毎日たくさんの手間をかけてこられたと思います。それは、当時の考え方に沿った、大切な取り組みでした。"
+        },
+        {
+          "kind": "text",
+          "text": "これからは、「食べられる量を見つけて、少しずつ広げていく」という道もあります。「うちの子は、今どれくらい食べられるんだろう」と思ったら、一度相談してみてくださいね。"
+        },
+        {
+          "kind": "text",
+          "text": "※木花のむら診療所は2027年10月1日 開所予定です。いまお困りの方は、かかりつけ医などにご相談ください（開所後は当診療所へ）。"
+        }
+      ]
+    },
+    "en": {
+      "category": "Health and prevention",
+      "subcategory": "Children's health",
+      "title": "The goal for food allergy isn't \"never eat it\" — find a safe amount and build up little by little",
+      "excerpt": "\"No egg at all until elementary school.\" For families who have held to that for years.",
+      "seoTitle": "Does food allergy require complete avoidance? Minimal avoidance, safe amounts and oral food challenges",
+      "seoDescription": "Rather than years of total avoidance, eating an amount that causes no symptoms, set with a doctor, helps many food allergies resolve. A doctor explains minimal avoidance, why oral food challenges matter, and the dangers of trying it alone.",
+      "body": [
+        {
+          "kind": "text",
+          "text": "\"My child reacted once, so I plan to avoid egg completely until elementary school. That's safer, isn't it?\""
+        },
+        {
+          "kind": "text",
+          "text": "After seeing an allergic reaction even once, you never want your child to go through that again. Checking every label, being careful at restaurants and celebrations: that daily effort is truly hard."
+        },
+        {
+          "kind": "text",
+          "text": "### Bottom line: minimal avoidance, and eat what's safe"
+        },
+        {
+          "kind": "text",
+          "text": "Today, the goal of food allergy treatment is not \"never eat it\" but **gradually widening the range your child can eat safely**."
+        },
+        {
+          "kind": "text",
+          "text": "Japanese guidance recommends keeping avoidance to **the minimum necessary**. Many children with egg allergy, for example:"
+        },
+        {
+          "kind": "text",
+          "text": "- Can't eat raw or soft-boiled egg, but **can eat well-cooked egg or baked goods with a little egg**\n- Are found, through a food challenge, **to have no symptoms with up to one-eighth of a cooked egg**"
+        },
+        {
+          "kind": "text",
+          "text": "### Why eating a safe amount helps"
+        },
+        {
+          "kind": "text",
+          "text": "As we've explained, eating small amounts regularly teaches the body that a food is a friend."
+        },
+        {
+          "kind": "text",
+          "text": "Complete avoidance removes that chance to learn. On the other hand, **eating an amount that causes no symptoms, daily or regularly**, can help the body get used to the food, increase the amount tolerated, and make natural recovery more likely."
+        },
+        {
+          "kind": "text",
+          "text": "Fewer restrictions also mean better-balanced nutrition and less burden at school lunches, meals with friends, and at home."
+        },
+        {
+          "kind": "text",
+          "text": "### How to find out how much is safe"
+        },
+        {
+          "kind": "text",
+          "text": "This is where the **oral food challenge** comes in. At a medical facility, under a doctor's supervision, your child eats increasing amounts of the food to see:"
+        },
+        {
+          "kind": "text",
+          "text": "- How much can be eaten without symptoms\n- In what form (for example, how well cooked) it can be eaten"
+        },
+        {
+          "kind": "text",
+          "text": "It's done where any reaction can be treated immediately, often at facilities that specialize in allergy."
+        },
+        {
+          "kind": "text",
+          "text": "Childhood food allergies often fade with growth. That's why **checking the current safe amount with regular food challenges** matters. \"Not last year\" often becomes \"yes this year.\""
+        },
+        {
+          "kind": "text",
+          "text": "### Please be careful"
+        },
+        {
+          "kind": "text",
+          "text": "- **Never increase amounts or try foods on your own**: Always set the amount with a doctor. Unexpectedly strong reactions can happen\n- **Avoid days when your child is unwell or taking fever or pain medicine, and avoid hard exercise or long baths for about 2 hours after eating**: Reactions are more likely under these conditions, even with the usual amount\n- **Have a plan for reactions**: Know how to use prescribed medicine and when to call an ambulance (wheezing, repeated vomiting, limpness), and share it with the family. If an EpiPen (auto-injector) has been prescribed, use it without hesitation"
+        },
+        {
+          "kind": "text",
+          "text": "### FAQ: How should we tell daycare or school?"
+        },
+        {
+          "kind": "text",
+          "text": "When avoidance continues at daycare or school, the standard is a form written by a doctor, the **allergy care guidance form** (seikatsu kanri shidōhyō). It tells staff what to avoid, how strictly, and what to do if a reaction occurs."
+        },
+        {
+          "kind": "text",
+          "text": "As a rule, daycare and school meals handle allergy as either full avoidance or no restriction, for safety. Even if your child can eat a little at home, avoidance may continue there. When your child is ready for the restriction to be lifted, the doctor rewrites the form."
+        },
+        {
+          "kind": "text",
+          "text": "### A word from the director"
+        },
+        {
+          "kind": "text",
+          "text": "Families who kept up complete avoidance for years put in a great deal of daily effort to protect their child. It was an important effort, in line with the thinking of the time."
+        },
+        {
+          "kind": "text",
+          "text": "Now there's another path: find a safe amount and widen it step by step. If you wonder how much your child can eat now, please talk to us."
+        },
+        {
+          "kind": "text",
+          "text": "Kibana Nomura Clinic is scheduled to open on October 1, 2027. Until then, please consult your regular doctor (and us once we open)."
+        }
+      ]
+    },
+    "related": [
+      {
+        "slug": "ige-yousei-taberu",
+        "ja": "アレルギーの血液検査で「陽性」、もう食べさせてはいけない？——検査の数字より大切なこと",
+        "en": "A \"positive\" allergy blood test: should my child stop eating that food? — What matters more than the number"
+      },
+      {
+        "slug": "tamago-kanetsu",
+        "ja": "卵アレルギーでも、固ゆで卵やクッキーなら食べられることがある？——生と加熱で変わる「原因のたんぱく質」",
+        "en": "Egg allergy, yet hard-boiled egg or cookies may be okay? — How cooking changes the proteins behind the allergy"
+      },
+      {
+        "slug": "rinyushoku-allergy-yobou",
+        "ja": "卵は1歳まで待ったほうがいい？——子どものアレルギー、「遅らせて守る」から「食べて守る」へ",
+        "en": "Should you wait until age 1 to give eggs? — Child allergies: from protecting by delaying to protecting by eating"
+      }
+    ]
+  },
+  {
+    "slug": "kafun-kuchi-igaiga",
+    "date": "2026.12.22",
+    "cover": "/blog/kafun-kuchi-igaiga.jpg",
+    "coverVersion": "6d9bd9c3",
+    "coverWidth": 1600,
+    "coverHeight": 900,
+    "sources": [
+      {
+        "label": "食物アレルギー研究会「食物アレルギーの診療の手引き2023」",
+        "url": "https://www.foodallergy.jp/care-guide2023/"
+      },
+      {
+        "label": "アレルギーポータル（日本アレルギー学会・厚生労働省補助事業）",
+        "url": "https://allergyportal.jp/"
+      }
+    ],
+    "ja": {
+      "category": "健康・予防の話",
+      "subcategory": "子どもの健康",
+      "title": "リンゴやモモ、豆乳で口がイガイガ。花粉症の子に増えている、食べ物と花粉の「そっくりさん」問題",
+      "excerpt": "ずっと好きだったリンゴを食べたら、「口の中がかゆい」。急に重いアレルギーになったのでしょうか。",
+      "seoTitle": "リンゴやモモで口がかゆい子ども｜花粉-食物アレルギー症候群（PFAS）の仕組みと、豆乳で注意したいこと",
+      "seoDescription": "花粉症の子が、リンゴやモモ、豆乳を食べて口の中がイガイガするのは、花粉と食べ物の成分が似ているために起こる「花粉-食物アレルギー症候群（PFAS）」かもしれません。仕組み、加熱で変わること、豆乳の注意点、受診の目安を医師が解説します。",
+      "body": [
+        {
+          "kind": "text",
+          "text": "「赤ちゃんのころから大好きだったリンゴを食べたら、『口の中がかゆい、のどがイガイガする』と言うんです。急に重い食物アレルギーになったんでしょうか？」"
+        },
+        {
+          "kind": "text",
+          "text": "これまで何ともなかった食べ物で急に症状が出ると、驚きますし、心配になりますよね。"
+        },
+        {
+          "kind": "text",
+          "text": "### 結論：花粉症とつながっている「口のアレルギー」かもしれません"
+        },
+        {
+          "kind": "text",
+          "text": "以前は、こうした症状も「突然、その食べ物のアレルギーになった」と考えられがちでした。"
+        },
+        {
+          "kind": "text",
+          "text": "いまは、**花粉症のある子が、花粉と成分がよく似た果物や野菜、豆乳を食べたときに、口の中を中心に症状が出る**ことがあると分かっています。これを「**花粉-食物アレルギー症候群（PFAS：ピーファス）**」といいます。そして、この病気は以前より低い年齢、小学生や幼児でも見られるようになっています。"
+        },
+        {
+          "kind": "text",
+          "text": "### なぜ、花粉症で果物に反応するのか"
+        },
+        {
+          "kind": "text",
+          "text": "花粉症になると、体は花粉の成分を「敵」として覚えます。ところが、果物や野菜の中には、**花粉の成分と形がそっくりなたんぱく質**を持つものがあります。"
+        },
+        {
+          "kind": "text",
+          "text": "体の見張り役（IgE抗体）は、このそっくりさんを花粉と見まちがえて、反応してしまいます。これを「**交差反応（こうさはんのう）**」といいます。"
+        },
+        {
+          "kind": "text",
+          "text": "組み合わせの例です。"
+        },
+        {
+          "kind": "text",
+          "text": "- **ハンノキ・シラカンバ（カバノキの仲間）の花粉** → リンゴ、モモ、サクランボ、ナシなどのバラ科の果物、キウイ、大豆（豆乳）\n- **イネ科の花粉** → メロン、スイカ、トマトなど\n- **ブタクサの花粉** → メロン、スイカ、バナナなど\n- **ヨモギの花粉** → セロリ、ニンジンなど"
+        },
+        {
+          "kind": "text",
+          "text": "### 「生」だと出て、「加熱」だと出にくい"
+        },
+        {
+          "kind": "text",
+          "text": "PFASを起こす成分の多くは、熱や消化に弱い性質があります。そのため、"
+        },
+        {
+          "kind": "text",
+          "text": "- 生のリンゴで口がかゆくなっても、**焼きリンゴやジャム、缶詰では平気**なことが多い\n- 症状は、**唇や口の中、のどのかゆみ・イガイガ**が中心で、食べてすぐに出て、短時間でおさまることが多い"
+        },
+        {
+          "kind": "text",
+          "text": "という特徴があります。"
+        },
+        {
+          "kind": "text",
+          "text": "ただし、モモなどでは、熱に強い別の成分が原因になることもあり、まぶたや顔がはれる、運動のあとに全身の症状が出る、といったことが起こります。**口以外の症状が一度でも出たら、加熱した物も含めて、医師に相談してください。**"
+        },
+        {
+          "kind": "text",
+          "text": "### 豆乳だけは、特に注意を"
+        },
+        {
+          "kind": "text",
+          "text": "ただし、**豆乳は例外的に注意が必要**です。豆乳は、加工のあとも原因の成分が残りやすく、一度にたくさん飲めるため、口の中だけでなく、じんましん、息苦しさなど、**全身の強い症状**が出ることがあります。"
+        },
+        {
+          "kind": "text",
+          "text": "カバノキの仲間の花粉症があって、豆乳で口がイガイガしたことがある場合は、それ以上飲まず、医師に相談してください。豆腐や納豆など、加工された大豆製品は食べられることが多いですが、自己判断はせずに確かめましょう。"
+        },
+        {
+          "kind": "text",
+          "text": "### 今日からできること"
+        },
+        {
+          "kind": "text",
+          "text": "- **どの食べ物で、どんな症状が出たかをメモする**：生か加熱か、量、症状が出るまでの時間\n- **症状が出た食べ物は、生では避ける**：加熱したものが食べられるかは、医師と相談を\n- **花粉症の治療もいっしょに**：花粉症の検査や治療が、PFASの見通しにも関わってきます\n- **すぐ受診したい症状**：口以外にも、じんましんが広がる、声がかすれる、息苦しい、くり返し吐く、ぐったりする、といった症状があれば、すぐに医療機関へ。息苦しさがあれば救急車を呼んでください"
+        },
+        {
+          "kind": "text",
+          "text": "### よくある質問：宮崎でも、このアレルギーはあるの？"
+        },
+        {
+          "kind": "text",
+          "text": "シラカンバは北海道など寒い地域の木ですが、同じ仲間のハンノキは、九州でも川沿いや湿地などに見られ、春先に花粉を飛ばします。また、イネ科やブタクサの花粉は、宮崎でも春から秋にかけて飛んでいます。"
+        },
+        {
+          "kind": "text",
+          "text": "「スギ花粉症だけだと思っていたら、ほかの花粉にも反応していた」ということもあります。どの花粉に反応しているかは血液検査で調べられるので、口の症状とあわせて相談してみてください。"
+        },
+        {
+          "kind": "text",
+          "text": "### 所長からひと言"
+        },
+        {
+          "kind": "text",
+          "text": "「好きな果物が急に食べられなくなった」というのは、子どもにとっても、親にとってもさみしいことですよね。でも、仕組みが分かれば、「加熱すれば食べられる」など、上手な付き合い方が見つかることも多いです。"
+        },
+        {
+          "kind": "text",
+          "text": "口のイガイガが気になったら、メモを持って相談してくださいね。花粉症とあわせて、一緒に考えていきましょう。"
+        },
+        {
+          "kind": "text",
+          "text": "※木花のむら診療所は2027年10月1日 開所予定です。いまお困りの方は、かかりつけ医などにご相談ください（開所後は当診療所へ）。"
+        }
+      ]
+    },
+    "en": {
+      "category": "Health and prevention",
+      "subcategory": "Children's health",
+      "title": "Itchy mouth from apples, peaches or soy milk? Why children with hay fever react to pollen look-alikes in food",
+      "excerpt": "Your child bit into a favorite apple and said, \"My mouth itches.\" Is this a sudden serious allergy?",
+      "seoTitle": "Child's mouth itches after apples or peaches? Pollen-food allergy syndrome (PFAS) and a caution about soy milk",
+      "seoDescription": "When a child with hay fever gets an itchy mouth from apples, peaches or soy milk, it may be pollen-food allergy syndrome, caused by food proteins that resemble pollen. A doctor explains how it works, why cooking helps, the soy milk caution, and when to see a doctor.",
+      "body": [
+        {
+          "kind": "text",
+          "text": "\"My child has loved apples since babyhood, but now says, 'My mouth itches and my throat feels scratchy.' Did they suddenly develop a serious food allergy?\""
+        },
+        {
+          "kind": "text",
+          "text": "A sudden reaction to a food that was always fine is surprising and worrying."
+        },
+        {
+          "kind": "text",
+          "text": "### Bottom line: it may be a mouth allergy linked to hay fever"
+        },
+        {
+          "kind": "text",
+          "text": "Such symptoms used to be seen as a sudden allergy to that food."
+        },
+        {
+          "kind": "text",
+          "text": "Now we know that **children with hay fever can get symptoms, mainly in the mouth, when they eat fruits, vegetables or soy milk containing proteins very similar to pollen.** This is called **pollen-food allergy syndrome (PFAS)**. It is now seen at younger ages than before, in schoolchildren and even preschoolers."
+        },
+        {
+          "kind": "text",
+          "text": "### Why hay fever leads to reactions to fruit"
+        },
+        {
+          "kind": "text",
+          "text": "With hay fever, the body learns pollen proteins as enemies. Some fruits and vegetables contain **proteins shaped almost exactly like those pollen proteins**."
+        },
+        {
+          "kind": "text",
+          "text": "The body's lookouts (IgE antibodies) mistake these look-alikes for pollen and react. This is called **cross-reactivity**."
+        },
+        {
+          "kind": "text",
+          "text": "Examples:"
+        },
+        {
+          "kind": "text",
+          "text": "- **Alder and birch pollen** → apples, peaches, cherries, pears and other rose-family fruits, kiwi, soy (soy milk)\n- **Grass pollen** → melon, watermelon, tomato\n- **Ragweed pollen** → melon, watermelon, banana\n- **Mugwort pollen** → celery, carrot"
+        },
+        {
+          "kind": "text",
+          "text": "### Raw causes it, cooked often doesn't"
+        },
+        {
+          "kind": "text",
+          "text": "Most proteins behind PFAS break down easily with heat or digestion, so:"
+        },
+        {
+          "kind": "text",
+          "text": "- A child whose mouth itches with raw apple is **often fine with baked apple, jam or canned fruit**\n- Symptoms are mostly **itching or tingling of the lips, mouth and throat**, start right after eating, and usually settle quickly"
+        },
+        {
+          "kind": "text",
+          "text": "With peaches and some other foods, a different heat-stable protein can be the cause, leading to swollen eyelids or face, or whole-body symptoms after exercise. **If symptoms beyond the mouth ever appear, ask a doctor before eating the food, even cooked.**"
+        },
+        {
+          "kind": "text",
+          "text": "### Soy milk needs special caution"
+        },
+        {
+          "kind": "text",
+          "text": "**Soy milk is an exception.** The trigger proteins tend to survive processing, and it is easy to drink in large amounts, so it can cause **strong whole-body reactions** such as hives and breathing difficulty, not just mouth symptoms."
+        },
+        {
+          "kind": "text",
+          "text": "If your child has birch-family pollen allergy and has had an itchy mouth from soy milk, stop and talk to a doctor. Tofu, natto and other processed soy foods are often tolerated, but confirm with a doctor first."
+        },
+        {
+          "kind": "text",
+          "text": "### What you can do starting today"
+        },
+        {
+          "kind": "text",
+          "text": "- **Note which foods cause which symptoms**: raw or cooked, how much, how quickly\n- **Avoid triggering foods in raw form**: ask a doctor whether cooked versions are okay\n- **Treat hay fever too**: pollen testing and treatment affect the outlook for PFAS\n- **Seek care right away** if hives spread, the voice becomes hoarse, breathing is difficult, your child vomits repeatedly or becomes limp. Call an ambulance for breathing trouble"
+        },
+        {
+          "kind": "text",
+          "text": "### FAQ: Does this happen in Miyazaki too?"
+        },
+        {
+          "kind": "text",
+          "text": "Birch grows in cold regions such as Hokkaido, but its relative the alder grows in Kyushu along rivers and in wetlands and releases pollen in early spring. Grass and ragweed pollen also fly in Miyazaki from spring to autumn."
+        },
+        {
+          "kind": "text",
+          "text": "Some children who seem to have only cedar pollen allergy turn out to react to other pollens too. A blood test can show which pollens are involved, so ask about it along with the mouth symptoms."
+        },
+        {
+          "kind": "text",
+          "text": "### A word from the director"
+        },
+        {
+          "kind": "text",
+          "text": "Suddenly not being able to eat a favorite fruit is sad for children and parents alike. But once you understand the cause, there are often good workarounds, like eating it cooked."
+        },
+        {
+          "kind": "text",
+          "text": "If mouth itching worries you, bring your notes and ask us. We'll think it through together with the hay fever."
+        },
+        {
+          "kind": "text",
+          "text": "Kibana Nomura Clinic is scheduled to open on October 1, 2027. Until then, please consult your regular doctor (and us once we open)."
+        }
+      ]
+    },
+    "related": [
+      {
+        "slug": "allergy-chiryo-shinka",
+        "ja": "重いぜんそくやアトピーも「体質だから」とあきらめないで——子どものアレルギー治療は、ここまで変わりました",
+        "en": "Severe asthma or eczema? Don't give up because \"it's just their constitution\" — how far children's allergy care has come"
+      },
+      {
+        "slug": "kyonen-no-allergy-kusuri",
+        "ja": "去年の残りの薬でしのいでいませんか？——抗アレルギー薬の組み合わせと、自己判断の落とし穴",
+        "en": "Getting by on last year's leftover pills? How allergy medicines work together — and the pitfalls of choosing your own"
+      },
+      {
+        "slug": "ige-yousei-taberu",
+        "ja": "アレルギーの血液検査で「陽性」、もう食べさせてはいけない？——検査の数字より大切なこと",
+        "en": "A \"positive\" allergy blood test: should my child stop eating that food? — What matters more than the number"
+      }
+    ]
+  },
+  {
+    "slug": "kodomo-zensoku-hai",
+    "date": "2026.12.23",
+    "cover": "/blog/kodomo-zensoku-hai.jpg",
+    "coverVersion": "d12cccef",
+    "coverWidth": 1600,
+    "coverHeight": 900,
+    "sources": [
+      {
+        "label": "日本小児アレルギー学会「小児気管支喘息治療・管理ガイドライン2023（web版）」",
+        "url": "https://www.jspaci.jp/journal/asthma2023/"
+      },
+      {
+        "label": "McGeachie MJ, et al. Patterns of Growth and Decline in Lung Function in Persistent Childhood Asthma. N Engl J Med. 2016;374:1842-1852.",
+        "url": "https://doi.org/10.1056/NEJMoa1513737"
+      },
+      {
+        "label": "日本小児アレルギー学会「患者さん向け 小児ぜん息治療ガイドライン」",
+        "url": "https://www.jspaci.jp/gcontents/childhood-asthma-guideline/"
+      }
+    ],
+    "ja": {
+      "category": "健康・予防の話",
+      "subcategory": "子どもの健康",
+      "title": "子どものぜんそく、発作がなくなったら「卒業」？——本当のゴールは、肺がしっかり育つこと",
+      "excerpt": "もう1年、発作は出ていません。吸入をやめて、通院も卒業していいですよね？",
+      "seoTitle": "子どものぜんそく、症状がなくなったら薬をやめていい？ 肺の成長と大人のCOPDの関係、呼吸機能検査の大切さ",
+      "seoDescription": "子どものぜんそくは、発作がなくなっても気道の炎症が残っていることがあります。子どものうちの肺の成長と、大人になってからのCOPD（慢性閉塞性肺疾患）の関係、呼吸機能を確かめながら薬を減らす考え方を医師が解説します。",
+      "body": [
+        {
+          "kind": "text",
+          "text": "「もう1年以上、発作は出ていません。毎日の吸入も、そろそろやめていいですよね？ 通院も卒業できたらうれしいです」"
+        },
+        {
+          "kind": "text",
+          "text": "夜中の発作に何度も付き添ってきたご家族にとって、発作のない毎日は、本当にうれしいものですよね。毎日の吸入をがんばってきたお子さんも、よくがんばりました。"
+        },
+        {
+          "kind": "text",
+          "text": "ここで、ひとつだけ知っておいてほしいことがあります。"
+        },
+        {
+          "kind": "text",
+          "text": "### 昔の考え方と、いまの考え方"
+        },
+        {
+          "kind": "text",
+          "text": "以前は、「発作が起きなくなったら、薬をやめて通院も卒業してよい」と考えられることが多くありました。また、COPD（慢性閉塞性肺疾患：肺が傷んで息切れが続く病気）は「長年たばこを吸ってきた高齢の方の病気」と思われてきました。"
+        },
+        {
+          "kind": "text",
+          "text": "いまは、**症状がゼロになることに加えて、「肺の働き（呼吸機能）が正常に保たれていること」が、子どものぜんそく治療の本当のゴール**だと考えられています。"
+        },
+        {
+          "kind": "text",
+          "text": "### なぜ、肺の働きまで見るのか"
+        },
+        {
+          "kind": "text",
+          "text": "肺は、子どものあいだに大きく育ち、20歳前後で働きがいちばん高くなります。その後は、年齢とともにゆっくり下がっていきます。"
+        },
+        {
+          "kind": "text",
+          "text": "アメリカで、ぜんそくのある子ども約700人を大人になるまで見守った研究があります。すると、"
+        },
+        {
+          "kind": "text",
+          "text": "- 多くの子で、**肺の育ち方が平均より小さい、または早く下がり始める**傾向が見られました\n- 20代のうちに、**COPDと同じような肺の働きの低下が見られた人が、約1割**いました"
+        },
+        {
+          "kind": "text",
+          "text": "つまり、子どものころのぜんそくが、大人になってからの肺の健康にもつながっている可能性があるのです。"
+        },
+        {
+          "kind": "text",
+          "text": "発作がなくても、気道（空気の通り道）の奥で炎症が続いていると、肺が十分に育つ機会をのがしてしまうことがあります。「発作がない」と「炎症がない」は、同じではないのです。"
+        },
+        {
+          "kind": "text",
+          "text": "### お薬は「急にやめる」より「確かめながら減らす」"
+        },
+        {
+          "kind": "text",
+          "text": "いまのガイドラインでは、症状が落ち着いたら、いきなりやめるのではなく、"
+        },
+        {
+          "kind": "text",
+          "text": "1. 数か月単位で、症状が安定しているかを確かめる\n2. **呼吸機能検査**（息を思い切り吐いて、肺の働きを測る検査）などで、肺の状態を確認する\n3. 問題がなければ、**少しずつお薬を減らす**"
+        },
+        {
+          "kind": "text",
+          "text": "という流れがすすめられています。減らしたあとも、季節の変わり目やかぜのあとなど、悪くなりやすい時期を一緒に見ていきます。"
+        },
+        {
+          "kind": "text",
+          "text": "### ご家庭で気をつけたいこと"
+        },
+        {
+          "kind": "text",
+          "text": "- **自己判断で吸入をやめない**：やめたいと思ったら、次の受診で相談してください\n- **夜や朝方のせき、運動したときのせき・息切れ**がないかを見てあげてください。これは、炎症が残っているサインのことがあります\n- **たばこの煙を避ける**：家族の喫煙は、子どもの肺の成長に影響します\n- **すぐ受診したい症状**：ゼーゼーして横になれない、話すのが苦しい、息をするたびにのどやろっ骨の間がへこむ、唇の色が悪い、ぼんやりしている、吸入しても楽にならない。こうしたときは、すぐに医療機関へ。救急車を呼ぶことも迷わないでください"
+        },
+        {
+          "kind": "text",
+          "text": "### よくある質問：吸入ステロイドを長く使っても、背が伸びなくならない？"
+        },
+        {
+          "kind": "text",
+          "text": "吸入ステロイドは、肺に直接届くため、飲み薬にくらべて使う量がずっと少なくてすみます。ただ、子どものころに使った人で、大人になったときの身長が平均1cmほど低かったという報告もあります。一方で、ぜんそくが悪い状態が続くことのほうが、成長への影響は大きいと考えられています。"
+        },
+        {
+          "kind": "text",
+          "text": "お薬の量は、症状と肺の働きを見ながら、必要最小限に調整していきます。心配なことがあれば、受診のたびに遠慮なく聞いてください。"
+        },
+        {
+          "kind": "text",
+          "text": "### 所長からひと言"
+        },
+        {
+          "kind": "text",
+          "text": "発作のない毎日は、ご家族とお子さんががんばってきた成果です。それを、大人になってからの元気な肺につなげていくのが、これからの治療の目標です。"
+        },
+        {
+          "kind": "text",
+          "text": "「いつまで続けるの？」と思ったら、遠慮なく聞いてください。減らす道すじを、一緒に考えていきましょう。"
+        },
+        {
+          "kind": "text",
+          "text": "※木花のむら診療所は2027年10月1日 開所予定です。いまお困りの方は、かかりつけ医などにご相談ください（開所後は当診療所へ）。"
+        }
+      ]
+    },
+    "en": {
+      "category": "Health and prevention",
+      "subcategory": "Children's health",
+      "title": "Is your child's asthma \"done\" once the attacks stop? — The real goal is healthy lung growth",
+      "excerpt": "No attacks for a whole year. Surely we can stop the inhaler and stop coming in?",
+      "seoTitle": "Can children stop asthma medicine once symptoms are gone? Lung growth, adult COPD, and why lung function tests matter",
+      "seoDescription": "Airway inflammation can remain even after a child's asthma attacks stop. A doctor explains how lung growth in childhood relates to COPD in adulthood, and why medicine should be reduced while checking lung function.",
+      "body": [
+        {
+          "kind": "text",
+          "text": "\"No attacks for over a year. Can we stop the daily inhaler now? It would be great to stop the visits, too.\""
+        },
+        {
+          "kind": "text",
+          "text": "For families who sat up through night-time attacks, attack-free days are a real joy. And your child has worked hard with the daily inhaler."
+        },
+        {
+          "kind": "text",
+          "text": "There's one thing we'd like you to know."
+        },
+        {
+          "kind": "text",
+          "text": "### The old view and the new view"
+        },
+        {
+          "kind": "text",
+          "text": "It used to be common to think that once attacks stopped, medicine and visits could stop too. COPD (chronic obstructive pulmonary disease, a lung condition with lasting breathlessness) was seen as a disease of older people who had smoked for years."
+        },
+        {
+          "kind": "text",
+          "text": "Today, the real goal of childhood asthma treatment is **not only zero symptoms but also normal lung function**."
+        },
+        {
+          "kind": "text",
+          "text": "### Why we look at lung function"
+        },
+        {
+          "kind": "text",
+          "text": "The lungs grow a great deal during childhood and reach peak function around age 20. After that, function slowly declines with age."
+        },
+        {
+          "kind": "text",
+          "text": "A US study followed about 700 children with asthma into adulthood. It found that:"
+        },
+        {
+          "kind": "text",
+          "text": "- Many showed **reduced lung growth, or an early start to decline**\n- By their twenties, **about 1 in 10 had lung function similar to COPD**"
+        },
+        {
+          "kind": "text",
+          "text": "So childhood asthma may be linked to lung health in adulthood."
+        },
+        {
+          "kind": "text",
+          "text": "Even without attacks, ongoing inflammation deep in the airways can cost the lungs a chance to grow fully. No attacks does not always mean no inflammation."
+        },
+        {
+          "kind": "text",
+          "text": "### Reduce medicine step by step, not all at once"
+        },
+        {
+          "kind": "text",
+          "text": "Current guidelines recommend that, once symptoms settle, you:"
+        },
+        {
+          "kind": "text",
+          "text": "1. Confirm that symptoms stay stable over several months\n2. Check the lungs, for example with a **lung function test** (blowing out as hard as possible)\n3. If all is well, **reduce medicine gradually**"
+        },
+        {
+          "kind": "text",
+          "text": "After reducing, we keep watching through risky times such as changes of season or after colds."
+        },
+        {
+          "kind": "text",
+          "text": "### At home"
+        },
+        {
+          "kind": "text",
+          "text": "- **Don't stop the inhaler on your own**: if you want to stop, discuss it at the next visit\n- **Watch for coughing at night or early morning, or coughing and breathlessness with exercise**: these may be signs of remaining inflammation\n- **Avoid tobacco smoke**: smoking at home affects children's lung growth\n- **Seek care right away** if your child wheezes too much to lie down, struggles to speak, the skin at the throat or between the ribs sinks in with each breath, has bluish lips, seems dazed, or doesn't improve with the inhaler. Don't hesitate to call an ambulance"
+        },
+        {
+          "kind": "text",
+          "text": "### FAQ: Will long-term inhaled steroids stunt my child's growth?"
+        },
+        {
+          "kind": "text",
+          "text": "Inhaled steroids go straight to the lungs, so the dose is far smaller than with pills. Still, one study found that people who used them as children were on average about 1 cm shorter as adults. Poorly controlled asthma, however, is thought to affect growth more."
+        },
+        {
+          "kind": "text",
+          "text": "We adjust the dose to the minimum needed while watching symptoms and lung function. Please ask about any concerns at each visit."
+        },
+        {
+          "kind": "text",
+          "text": "### A word from the director"
+        },
+        {
+          "kind": "text",
+          "text": "Attack-free days are the result of your family's and your child's hard work. The next goal is to carry that into healthy lungs in adulthood."
+        },
+        {
+          "kind": "text",
+          "text": "If you're wondering how long this has to continue, please ask. Let's plan the path to reducing medicine together."
+        },
+        {
+          "kind": "text",
+          "text": "Kibana Nomura Clinic is scheduled to open on October 1, 2027. Until then, please consult your regular doctor (and us once we open)."
+        }
+      ]
+    },
+    "related": [
+      {
+        "slug": "allergy-chiryo-shinka",
+        "ja": "重いぜんそくやアトピーも「体質だから」とあきらめないで——子どものアレルギー治療は、ここまで変わりました",
+        "en": "Severe asthma or eczema? Don't give up because \"it's just their constitution\" — how far children's allergy care has come"
+      },
+      {
+        "slug": "zensoku-chiryo",
+        "ja": "「調子がいいから薬やめました」でぜんそくが怖い理由",
+        "en": "Why stopping asthma medicine when you feel fine can be risky"
+      },
+      {
+        "slug": "nyuji-shisshin-souki",
+        "ja": "「ただの乳児湿しんだから、様子を見よう」の落とし穴——かゆい湿しんは、早めの治療が近道です",
+        "en": "\"It's just baby eczema, let's wait and see\" — why itchy rashes are best treated early"
+      }
+    ]
+  },
+  {
+    "slug": "tamago-kanetsu",
+    "date": "2026.12.24",
+    "cover": "/blog/tamago-kanetsu.jpg",
+    "coverVersion": "0d6047a9",
+    "coverWidth": 1600,
+    "coverHeight": 900,
+    "sources": [
+      {
+        "label": "食物アレルギー研究会「食物アレルギーの診療の手引き2023」",
+        "url": "https://www.foodallergy.jp/care-guide2023/"
+      },
+      {
+        "label": "Ando H, et al. Utility of ovomucoid-specific IgE concentrations in predicting symptomatic egg allergy. J Allergy Clin Immunol. 2008;122:583-588.",
+        "url": "https://doi.org/10.1016/j.jaci.2008.06.016"
+      },
+      {
+        "label": "アレルギーポータル（日本アレルギー学会・厚生労働省補助事業）",
+        "url": "https://allergyportal.jp/"
+      }
+    ],
+    "ja": {
+      "category": "健康・予防の話",
+      "subcategory": "子どもの健康",
+      "title": "卵アレルギーでも、固ゆで卵やクッキーなら食べられることがある？——生と加熱で変わる「原因のたんぱく質」",
+      "excerpt": "卵アレルギーと言われた日から、卵の入った物は全部だめ。でも、本当に「全部」でしょうか。",
+      "seoTitle": "卵アレルギーでも加熱卵は食べられる？ オボムコイドとコンポーネント検査、固ゆで卵・焼き菓子の考え方",
+      "seoDescription": "卵アレルギーでも、よく加熱した卵や焼き菓子なら食べられる子は少なくありません。生と加熱で変わるアレルギーの原因のたんぱく質、オボムコイドを調べるコンポーネント検査の意味、食物経口負荷試験で確かめる大切さを医師が解説します。",
+      "body": [
+        {
+          "kind": "text",
+          "text": "「卵アレルギーと言われてから、卵が入っている物は、パンもお菓子も全部やめています。誕生日のケーキも、みんなと同じ物が食べられなくて……」"
+        },
+        {
+          "kind": "text",
+          "text": "食品の表示を見るたびに「卵」の文字を探す毎日。お子さんがみんなと同じ物を食べられない姿を見るのは、親としてつらいものですよね。"
+        },
+        {
+          "kind": "text",
+          "text": "### 結論：卵は「生」と「加熱」で別の顔を持っています"
+        },
+        {
+          "kind": "text",
+          "text": "以前は、「卵アレルギーと診断されたら、卵の製品はすべて除去」が基本でした。"
+        },
+        {
+          "kind": "text",
+          "text": "いまは、**卵アレルギーの子でも、よく加熱した卵や、卵が入った焼き菓子なら食べられる子が少なくない**ことが分かっています。それは、卵のアレルギーを起こす「たんぱく質」が一種類ではなく、**加熱に弱いものと、加熱に強いものがある**からです。"
+        },
+        {
+          "kind": "text",
+          "text": "### 卵の白身には、性格のちがうたんぱく質がある"
+        },
+        {
+          "kind": "text",
+          "text": "卵の白身（卵白）には、アレルギーの原因になりやすいたんぱく質がいくつか含まれています。代表的なのが次の2つです。"
+        },
+        {
+          "kind": "text",
+          "text": "- **オボアルブミン**：卵白にいちばん多いたんぱく質。**熱に弱く**、しっかり加熱すると形が変わって、アレルギーを起こしにくくなります\n- **オボムコイド**：**熱に強い**たんぱく質。加熱しても形が変わりにくく、アレルギーを起こす力が残りやすい"
+        },
+        {
+          "kind": "text",
+          "text": "つまり、"
+        },
+        {
+          "kind": "text",
+          "text": "- 反応しているのが主に**オボアルブミン**（熱に弱い方）だけなら、**よく加熱した卵は食べられる**可能性が高い\n- **オボムコイド**（熱に強い方）にも強く反応しているなら、加熱した卵でも症状が出やすい"
+        },
+        {
+          "kind": "text",
+          "text": "ということになります。"
+        },
+        {
+          "kind": "text",
+          "text": "### 「コンポーネント検査」で分かること"
+        },
+        {
+          "kind": "text",
+          "text": "これまでの血液検査は、「卵白」をまるごと調べるものでした。最近は、卵白の中の**どのたんぱく質（コンポーネント＝部品）に反応しているか**を調べられるようになりました。これが「**コンポーネント検査**」です。"
+        },
+        {
+          "kind": "text",
+          "text": "日本の研究でも、**オボムコイドへの反応が低い（陰性に近い）子は、加熱した卵を食べられることが多い**と報告されています。"
+        },
+        {
+          "kind": "text",
+          "text": "ただし、ここでも大切なのは、前の記事でお伝えしたとおり「**検査だけで決めない**」ことです。検査はあくまで見通しを立てるためのもので、実際に食べられるかどうかは、**医師のもとでの食物経口負荷試験**で確かめます。"
+        },
+        {
+          "kind": "text",
+          "text": "### 固ゆで卵、クッキー、そして次の段階へ"
+        },
+        {
+          "kind": "text",
+          "text": "負荷試験で食べられる量が分かると、たとえば次のように、少しずつ範囲を広げていくことができます。"
+        },
+        {
+          "kind": "text",
+          "text": "1. 卵が少し入った**焼き菓子**（クッキーなど、高温で長く焼いた物）\n2. **よく加熱した卵**（沸とうしてから20分ゆでた固ゆで卵など）を少量から\n3. いり卵、卵焼きなど、加熱の程度がちがう物へ"
+        },
+        {
+          "kind": "text",
+          "text": "どこまで進めるか、どのくらいの量にするかは、お子さん一人ひとりでちがいます。"
+        },
+        {
+          "kind": "text",
+          "text": "### 気をつけてほしいこと"
+        },
+        {
+          "kind": "text",
+          "text": "- **自己判断で試さない**：「加熱すれば大丈夫」とは限りません。必ず医師と相談してから。特に、以前に強い症状（アナフィラキシー）が出た子は、必ず専門の医療機関で\n- **同じ「クッキー」でも、卵の量や焼き方はさまざま**：決めた商品・決めた量を守りましょう\n- **体調の悪い日や運動の前後は避ける**：決めた量でも症状が出やすくなります\n- **すぐ受診したい症状**：じんましんが広がる、せき込む、ゼーゼーする、くり返し吐く、ぐったりする。息苦しさがあれば、救急車を呼んでください"
+        },
+        {
+          "kind": "text",
+          "text": "### よくある質問：卵黄なら大丈夫？ 鶏肉は？"
+        },
+        {
+          "kind": "text",
+          "text": "卵のアレルギーの原因は、主に白身（卵白）にあります。そのため、よく加熱した卵黄なら食べられる子が多いのですが、生や半熟の卵黄には白身の成分が混ざりやすいので注意が必要です。固ゆでにしても、白身と一緒に置いておくと白身の成分が卵黄に移るので、ゆで上がったらすぐに分けましょう。"
+        },
+        {
+          "kind": "text",
+          "text": "また、鶏肉や魚卵（イクラ、タラコなど）は、鶏卵とは別の食べ物です。卵アレルギーがあっても、多くの場合は除去する必要はありません。「念のため」と、食べられる物まで除かないようにしましょう。"
+        },
+        {
+          "kind": "text",
+          "text": "### 所長からひと言"
+        },
+        {
+          "kind": "text",
+          "text": "「卵は全部だめ」と思っていた食卓に、クッキーが一枚、ゆで卵がひとかけら加わる。それは、お子さんにとっても、ご家族にとっても、大きな一歩です。"
+        },
+        {
+          "kind": "text",
+          "text": "「うちの子は、加熱した卵なら食べられるかな？」と思ったら、これまでの検査結果を持って、相談してくださいね。"
+        },
+        {
+          "kind": "text",
+          "text": "※木花のむら診療所は2027年10月1日 開所予定です。いまお困りの方は、かかりつけ医などにご相談ください（開所後は当診療所へ）。"
+        }
+      ]
+    },
+    "en": {
+      "category": "Health and prevention",
+      "subcategory": "Children's health",
+      "title": "Egg allergy, yet hard-boiled egg or cookies may be okay? — How cooking changes the proteins behind the allergy",
+      "excerpt": "Since the egg allergy diagnosis, anything with egg has been off-limits. But does it really have to be everything?",
+      "seoTitle": "Can children with egg allergy eat cooked egg? Ovomucoid, component testing, and hard-boiled eggs and baked goods",
+      "seoDescription": "Many children with egg allergy can eat well-cooked egg or baked goods. A doctor explains how cooking changes the proteins that trigger allergy, what ovomucoid component testing tells you, and why an oral food challenge is needed to confirm.",
+      "body": [
+        {
+          "kind": "text",
+          "text": "\"Since the egg allergy diagnosis, we've cut out everything with egg, even bread and sweets. At birthday parties my child can't eat the same cake as everyone else...\""
+        },
+        {
+          "kind": "text",
+          "text": "Scanning every label for \"egg,\" and watching your child miss out on what others eat, is hard for any parent."
+        },
+        {
+          "kind": "text",
+          "text": "### Bottom line: egg behaves differently raw and cooked"
+        },
+        {
+          "kind": "text",
+          "text": "The old rule was that an egg allergy diagnosis meant removing every egg product."
+        },
+        {
+          "kind": "text",
+          "text": "Now we know that **many children with egg allergy can eat well-cooked egg or baked goods containing egg**. That's because the proteins that trigger egg allergy are not all alike: **some are weakened by heat and some are not**."
+        },
+        {
+          "kind": "text",
+          "text": "### Egg white contains proteins with different personalities"
+        },
+        {
+          "kind": "text",
+          "text": "Egg white contains several proteins that commonly cause allergy. Two key ones:"
+        },
+        {
+          "kind": "text",
+          "text": "- **Ovalbumin**: the most abundant egg white protein. It is **sensitive to heat**; thorough cooking changes its shape so it is less likely to cause allergy\n- **Ovomucoid**: **resistant to heat**. It keeps its shape even when cooked, so its allergy-causing power tends to remain"
+        },
+        {
+          "kind": "text",
+          "text": "So:"
+        },
+        {
+          "kind": "text",
+          "text": "- If a child reacts mainly to **ovalbumin** (heat-sensitive), **well-cooked egg is likely to be tolerated**\n- If a child also reacts strongly to **ovomucoid** (heat-resistant), cooked egg is more likely to cause symptoms"
+        },
+        {
+          "kind": "text",
+          "text": "### What component testing shows"
+        },
+        {
+          "kind": "text",
+          "text": "Older blood tests measured egg white as a whole. Now we can test **which specific protein (component) a child reacts to**. This is **component testing**."
+        },
+        {
+          "kind": "text",
+          "text": "A Japanese study reported that **children with low ovomucoid reactivity can often eat cooked egg**."
+        },
+        {
+          "kind": "text",
+          "text": "But as we said earlier, **don't decide by testing alone**. Testing helps predict, but whether a child can actually eat egg is confirmed by an **oral food challenge under a doctor's supervision**."
+        },
+        {
+          "kind": "text",
+          "text": "### Hard-boiled egg, cookies, and the next step"
+        },
+        {
+          "kind": "text",
+          "text": "Once a safe amount is known, the range can widen step by step, for example:"
+        },
+        {
+          "kind": "text",
+          "text": "1. **Baked goods** with a little egg (cookies baked at high heat for a long time)\n2. **Well-cooked egg** (such as an egg boiled for 20 minutes after the water boils) in small amounts\n3. Scrambled egg, rolled omelet and other less-cooked forms"
+        },
+        {
+          "kind": "text",
+          "text": "How far to go, and how much, differs for each child."
+        },
+        {
+          "kind": "text",
+          "text": "### Please be careful"
+        },
+        {
+          "kind": "text",
+          "text": "- **Don't try it on your own**: cooking doesn't make egg safe for everyone. Always consult a doctor first. Children who have had a severe reaction (anaphylaxis) should always be tested at a specialist facility\n- **Not all cookies are the same**: egg content and baking vary. Stick to the agreed product and amount\n- **Avoid days when your child is unwell and times around exercise**: reactions are more likely even with the usual amount\n- **Seek care right away** if hives spread, your child coughs hard, wheezes, vomits repeatedly or becomes limp. Call an ambulance for breathing trouble"
+        },
+        {
+          "kind": "text",
+          "text": "### FAQ: What about egg yolk, or chicken?"
+        },
+        {
+          "kind": "text",
+          "text": "Egg allergy is mainly caused by the white. Many children can eat well-cooked yolk, but raw or soft yolk can carry traces of white, so take care. Even when hard-boiled, white proteins move into the yolk if left together, so separate them right after boiling."
+        },
+        {
+          "kind": "text",
+          "text": "Chicken and fish roe (salmon roe, cod roe) are different foods from hen's egg. Children with egg allergy usually don't need to avoid them. Don't remove foods your child can eat \"just in case.\""
+        },
+        {
+          "kind": "text",
+          "text": "### A word from the director"
+        },
+        {
+          "kind": "text",
+          "text": "One cookie, one piece of boiled egg, added to a table where \"no egg at all\" was the rule. That's a big step for your child and your family."
+        },
+        {
+          "kind": "text",
+          "text": "If you wonder whether your child could eat cooked egg, bring past test results and talk to us."
+        },
+        {
+          "kind": "text",
+          "text": "Kibana Nomura Clinic is scheduled to open on October 1, 2027. Until then, please consult your regular doctor (and us once we open)."
+        }
+      ]
+    },
+    "related": [
+      {
+        "slug": "ige-yousei-taberu",
+        "ja": "アレルギーの血液検査で「陽性」、もう食べさせてはいけない？——検査の数字より大切なこと",
+        "en": "A \"positive\" allergy blood test: should my child stop eating that food? — What matters more than the number"
+      },
+      {
+        "slug": "jokyo-goal",
+        "ja": "食物アレルギーのゴールは「完全に食べない」ではありません——「食べられる量」を見つけて、少しずつ",
+        "en": "The goal for food allergy isn't \"never eat it\" — find a safe amount and build up little by little"
+      },
+      {
+        "slug": "rinyushoku-allergy-yobou",
+        "ja": "卵は1歳まで待ったほうがいい？——子どものアレルギー、「遅らせて守る」から「食べて守る」へ",
+        "en": "Should you wait until age 1 to give eggs? — Child allergies: from protecting by delaying to protecting by eating"
+      }
+    ]
+  },
+  {
+    "slug": "allergy-chiryo-shinka",
+    "date": "2026.12.25",
+    "cover": "/blog/allergy-chiryo-shinka.jpg",
+    "coverVersion": "7d3713b8",
+    "coverWidth": 1600,
+    "coverHeight": 900,
+    "sources": [
+      {
+        "label": "日本小児アレルギー学会「小児気管支喘息治療・管理ガイドライン2023（web版）」",
+        "url": "https://www.jspaci.jp/journal/asthma2023/"
+      },
+      {
+        "label": "日本皮膚科学会・日本アレルギー学会「アトピー性皮膚炎診療ガイドライン2024」（生物学的製剤・JAK阻害内服薬の使用ガイダンスを含む）",
+        "url": "https://www.dermatol.or.jp/modules/guideline/index.php?content_id=2"
+      },
+      {
+        "label": "アレルギーポータル（日本アレルギー学会・厚生労働省補助事業）",
+        "url": "https://allergyportal.jp/"
+      }
+    ],
+    "ja": {
+      "category": "健康・予防の話",
+      "subcategory": "子どもの健康",
+      "title": "重いぜんそくやアトピーも「体質だから」とあきらめないで——子どものアレルギー治療は、ここまで変わりました",
+      "excerpt": "「この子の体質だから、一生付き合うしかない」。そう思ってきたご家族に、知ってほしい変化があります。",
+      "seoTitle": "子どもの重いぜんそく・アトピーの新しい治療｜生物学的製剤（注射薬）・JAK阻害薬・舌下免疫療法とは",
+      "seoDescription": "子どものぜんそくで亡くなる方は大きく減り、重いぜんそくやアトピー性皮膚炎にも、炎症の原因だけを狙う注射薬（生物学的製剤）や飲み薬（JAK阻害薬）、体質に働きかける舌下免疫療法が使えるようになりました。それぞれの特徴を医師が解説します。",
+      "body": [
+        {
+          "kind": "text",
+          "text": "「重いぜんそくで、何度も入院しました。この子の体質だから、一生付き合っていくしかないと思っています」"
+        },
+        {
+          "kind": "text",
+          "text": "長いあいだ、夜中の発作や入院、かゆみで眠れない夜を、お子さんと一緒に乗りこえてこられたご家族もいらっしゃると思います。「体質だから」と言い聞かせながら、がんばってこられたのですよね。"
+        },
+        {
+          "kind": "text",
+          "text": "このシリーズの最後に、ぜひ知っていただきたい変化をお伝えします。"
+        },
+        {
+          "kind": "text",
+          "text": "### 昔と今の、いちばん大きな違い"
+        },
+        {
+          "kind": "text",
+          "text": "以前は、重いぜんそくやアトピー性皮膚炎は「体質だから仕方がない」とされ、強い飲み薬や入院が当たり前の時代もありました。"
+        },
+        {
+          "kind": "text",
+          "text": "いまは、**炎症の原因になっている物質だけを、ピンポイントで止めるお薬**や、**体質そのものに働きかける治療**が使えるようになっています。"
+        },
+        {
+          "kind": "text",
+          "text": "その成果は、数字にも表れています。日本では、吸入ステロイドを中心にした治療が広がったことで、**子どものぜんそくで亡くなる方は、この数十年で大きく減りました**。ぜんそくの子どもの入院も、以前よりずっと少なくなっています。"
+        },
+        {
+          "kind": "text",
+          "text": "### ① 注射のお薬（生物学的製剤）"
+        },
+        {
+          "kind": "text",
+          "text": "アレルギーの炎症は、体の中のいくつかの「伝令役」の物質が、次々に合図を出すことで起こります。**生物学的製剤**は、その伝令役のうち、**特定の物質だけを狙って止める**注射のお薬です。"
+        },
+        {
+          "kind": "text",
+          "text": "- 重いぜんそくで、ふつうの吸入薬では発作をおさえきれない場合\n- 重いアトピー性皮膚炎で、塗り薬だけでは良くならない場合"
+        },
+        {
+          "kind": "text",
+          "text": "などに使われます。病気や薬の種類によって、使える年齢が決まっていて、なかには乳幼児から使えるものもあります。"
+        },
+        {
+          "kind": "text",
+          "text": "### ② 飲み薬（JAK阻害薬）"
+        },
+        {
+          "kind": "text",
+          "text": "**JAK（ジャック）阻害薬**は、炎症の合図を細胞の中で伝える通り道を止めるお薬です。ここでお話しするのは飲み薬で、乳幼児から使える塗り薬のJAK阻害薬（デルゴシチニブ）とは別のものです。かゆみを早くおさえる力が強く、重いアトピー性皮膚炎で、主に12歳以上の方に使われています。使う前と使っている間に、血液検査などで安全を確かめながら使うお薬です。"
+        },
+        {
+          "kind": "text",
+          "text": "### ③ 体質に働きかける治療（舌下免疫療法）"
+        },
+        {
+          "kind": "text",
+          "text": "**舌下免疫療法（ぜっかめんえきりょうほう）**は、アレルギーの原因（スギ花粉やダニ）を、ごく少量から毎日、舌の下に置いて体を慣らしていく治療です。日本では、アレルギー性鼻炎（花粉症など）の治療として使われています。"
+        },
+        {
+          "kind": "text",
+          "text": "- 子どもでは、**5歳ごろから**始められることが多い\n- 3〜5年ほど続けることで、鼻炎の症状が軽くなったり、お薬が減らせたりすることが期待できます\n- 毎日続けることが大切で、お子さんとご家族の協力が欠かせません\n- 口の中のかゆみやはれがよく出ます。まれに強いアレルギー反応が起こるため、初回は医療機関で行い、30分ほど様子を見ます\n- 重いぜんそくや、ぜんそくのコントロールが悪い子には使えません"
+        },
+        {
+          "kind": "text",
+          "text": "ただし、どの治療も、すべてのお子さんに合うわけではありません。病気の重さ、年齢、ほかの治療の効き方などを見て、専門の医師と相談しながら選びます。"
+        },
+        {
+          "kind": "text",
+          "text": "### 今日からできること"
+        },
+        {
+          "kind": "text",
+          "text": "- **今の治療で「困っていること」を書き出す**：発作の回数、夜眠れているか、学校を休んだ日数、塗り薬や吸入の負担など\n- **「もう手がない」と思う前に相談する**：新しい治療が合うかどうかは、専門の医療機関で判断します。必要なら紹介を受けましょう\n- **基本の治療も大切に**：新しいお薬を使う場合でも、毎日の保湿や吸入、環境の工夫は治療の土台です"
+        },
+        {
+          "kind": "text",
+          "text": "### よくある質問：新しいお薬は、どこで受けられるの？"
+        },
+        {
+          "kind": "text",
+          "text": "生物学的製剤やJAK阻害薬は、使う前の検査や、使っている間の確認が必要なため、アレルギーや皮膚の病気をくわしくみる医療機関で始めることが多いお薬です。"
+        },
+        {
+          "kind": "text",
+          "text": "一方で、舌下免疫療法は、条件を満たした身近な医療機関でも行われています。どの治療が合いそうか、どこで受けるのがよいかは、まずはかかりつけ医に相談し、必要に応じて専門の医療機関へ紹介を受ける、という流れが安心です。"
+        },
+        {
+          "kind": "text",
+          "text": "### 所長からひと言"
+        },
+        {
+          "kind": "text",
+          "text": "「体質だから」とがんばってこられたご家族の努力は、決してむだではありません。その積み重ねがあるからこそ、新しい治療が生きてきます。"
+        },
+        {
+          "kind": "text",
+          "text": "アレルギーの治療は、この十数年で本当に大きく進みました。「うちの子にも、何かできることはある？」と思ったら、一人で抱えずに相談してくださいね。必要な専門の先生へ、しっかりつないでいきます。"
+        },
+        {
+          "kind": "text",
+          "text": "※木花のむら診療所は2027年10月1日 開所予定です。いまお困りの方は、かかりつけ医などにご相談ください（開所後は当診療所へ）。"
+        }
+      ]
+    },
+    "en": {
+      "category": "Health and prevention",
+      "subcategory": "Children's health",
+      "title": "Severe asthma or eczema? Don't give up because \"it's just their constitution\" — how far children's allergy care has come",
+      "excerpt": "\"It's just how my child is. We'll live with it forever.\" If you've thought that, here's what has changed.",
+      "seoTitle": "New treatments for severe childhood asthma and eczema: biologics, JAK inhibitors and sublingual immunotherapy",
+      "seoDescription": "Childhood asthma deaths have fallen sharply, and severe asthma and atopic dermatitis can now be treated with targeted injections (biologics), oral JAK inhibitors, and sublingual immunotherapy. A doctor explains what each offers.",
+      "body": [
+        {
+          "kind": "text",
+          "text": "\"My child has been hospitalized many times for severe asthma. It's just their constitution, so I think we have to live with it forever.\""
+        },
+        {
+          "kind": "text",
+          "text": "Some families have spent years getting through night-time attacks, hospital stays and sleepless nights of itching alongside their child, telling themselves \"it's just how they are.\""
+        },
+        {
+          "kind": "text",
+          "text": "To close this series, we'd like to share how much has changed."
+        },
+        {
+          "kind": "text",
+          "text": "### The biggest difference between then and now"
+        },
+        {
+          "kind": "text",
+          "text": "Severe asthma and atopic dermatitis used to be seen as unavoidable, and strong oral medicines and hospital stays were once routine."
+        },
+        {
+          "kind": "text",
+          "text": "Now we have **medicines that block only the specific substances driving inflammation**, and **treatments that work on the allergic tendency itself**."
+        },
+        {
+          "kind": "text",
+          "text": "The results show in the numbers. In Japan, as treatment centered on inhaled steroids spread, **deaths from childhood asthma fell sharply over the past few decades**, and hospital stays for asthma have become much less common."
+        },
+        {
+          "kind": "text",
+          "text": "### 1. Injections (biologics)"
+        },
+        {
+          "kind": "text",
+          "text": "Allergic inflammation happens when several messenger substances in the body pass signals along. **Biologics** are injected medicines that **target and block a specific messenger**."
+        },
+        {
+          "kind": "text",
+          "text": "They are used, for example:"
+        },
+        {
+          "kind": "text",
+          "text": "- In severe asthma that standard inhalers can't control\n- In severe atopic dermatitis that doesn't improve with creams alone"
+        },
+        {
+          "kind": "text",
+          "text": "Each medicine has an approved age range depending on the condition, and some can be used from infancy."
+        },
+        {
+          "kind": "text",
+          "text": "### 2. Oral medicines (JAK inhibitors)"
+        },
+        {
+          "kind": "text",
+          "text": "**JAK inhibitors** block the pathway carrying inflammation signals inside cells. Here we mean the oral form, which is different from the JAK inhibitor ointment (delgocitinib) that can be used from infancy. They relieve itching quickly and are used mainly for severe atopic dermatitis in people aged 12 and over, with blood tests and other safety checks before and during treatment."
+        },
+        {
+          "kind": "text",
+          "text": "### 3. Treating the allergic tendency (sublingual immunotherapy)"
+        },
+        {
+          "kind": "text",
+          "text": "**Sublingual immunotherapy** places a tiny daily dose of an allergen (cedar pollen or dust mite) under the tongue so the body gradually gets used to it. In Japan, it is a treatment for allergic rhinitis (such as hay fever)."
+        },
+        {
+          "kind": "text",
+          "text": "- Children can often **start around age 5**\n- Continued for about 3 to 5 years, it can be expected to ease rhinitis symptoms and reduce the need for medicine\n- Daily consistency is key, so teamwork between child and family is essential\n- Itching or swelling in the mouth is common. Because severe allergic reactions can rarely occur, the first dose is given at a clinic with about 30 minutes of observation\n- It can't be used in children with severe or poorly controlled asthma"
+        },
+        {
+          "kind": "text",
+          "text": "No treatment suits every child. The choice depends on severity, age and how other treatments have worked, and is made with a specialist."
+        },
+        {
+          "kind": "text",
+          "text": "### What you can do starting today"
+        },
+        {
+          "kind": "text",
+          "text": "- **Write down what's hard now**: number of attacks, sleep, missed school days, the burden of creams or inhalers\n- **Ask before deciding nothing more can be done**: whether a new treatment fits is judged at a specialist facility. Get a referral if needed\n- **Keep up the basics**: even with new medicines, daily moisturizing, inhalers and home environment care remain the foundation"
+        },
+        {
+          "kind": "text",
+          "text": "### FAQ: Where can my child get these new treatments?"
+        },
+        {
+          "kind": "text",
+          "text": "Biologics and JAK inhibitors need testing before and checks during treatment, so they are usually started at facilities that specialize in allergy or skin conditions."
+        },
+        {
+          "kind": "text",
+          "text": "Sublingual immunotherapy, on the other hand, is also offered at qualified local clinics. Start by talking with your regular doctor about which treatment might fit, and get a referral to a specialist if needed."
+        },
+        {
+          "kind": "text",
+          "text": "### A word from the director"
+        },
+        {
+          "kind": "text",
+          "text": "The effort your family has put in, believing it was \"just their constitution,\" was never wasted. It's exactly that foundation that lets new treatments work."
+        },
+        {
+          "kind": "text",
+          "text": "Allergy care has advanced enormously in the past decade or so. If you wonder whether something more can be done for your child, please don't carry it alone. We'll connect you with the right specialist."
+        },
+        {
+          "kind": "text",
+          "text": "Kibana Nomura Clinic is scheduled to open on October 1, 2027. Until then, please consult your regular doctor (and us once we open)."
+        }
+      ]
+    },
+    "related": [
       {
         "slug": "kodomo-zensoku-hai",
         "ja": "子どものぜんそく、発作がなくなったら「卒業」？——本当のゴールは、肺がしっかり育つこと",
         "en": "Is your child's asthma \"done\" once the attacks stop? — The real goal is healthy lung growth"
+      },
+      {
+        "slug": "steroid-nurikata",
+        "ja": "ステロイドの塗り薬、「薄く・少しだけ・すぐやめる」になっていませんか？——きれいに見える肌の「隠れ炎症」",
+        "en": "Using steroid cream \"thinly, sparingly, and stopping fast\"? — The hidden inflammation under skin that looks clear"
+      },
+      {
+        "slug": "kafun-kuchi-igaiga",
+        "ja": "リンゴやモモ、豆乳で口がイガイガ。花粉症の子に増えている、食べ物と花粉の「そっくりさん」問題",
+        "en": "Itchy mouth from apples, peaches or soy milk? Why children with hay fever react to pollen look-alikes in food"
       }
     ]
   }
 ];
 
 export const generatedUpcoming: UpcomingPost[] = [
-  {
-    "slug": "jokyo-goal",
-    "date": "2026.12.21",
-    "ja": {
-      "title": "食物アレルギーのゴールは「完全に食べない」ではありません——「食べられる量」を見つけて、少しずつ",
-      "excerpt": "「小学校に上がるまでは、卵は一切だめ」。そう決めて、何年もがんばってきたご家族へ。",
-      "subcategory": "子どもの健康"
-    },
-    "en": {
-      "title": "The goal for food allergy isn't \"never eat it\" — find a safe amount and build up little by little",
-      "excerpt": "\"No egg at all until elementary school.\" For families who have held to that for years.",
-      "subcategory": "Children's health"
-    }
-  },
-  {
-    "slug": "kafun-kuchi-igaiga",
-    "date": "2026.12.22",
-    "ja": {
-      "title": "リンゴやモモ、豆乳で口がイガイガ。花粉症の子に増えている、食べ物と花粉の「そっくりさん」問題",
-      "excerpt": "ずっと好きだったリンゴを食べたら、「口の中がかゆい」。急に重いアレルギーになったのでしょうか。",
-      "subcategory": "子どもの健康"
-    },
-    "en": {
-      "title": "Itchy mouth from apples, peaches or soy milk? Why children with hay fever react to pollen look-alikes in food",
-      "excerpt": "Your child bit into a favorite apple and said, \"My mouth itches.\" Is this a sudden serious allergy?",
-      "subcategory": "Children's health"
-    }
-  },
-  {
-    "slug": "kodomo-zensoku-hai",
-    "date": "2026.12.23",
-    "ja": {
-      "title": "子どものぜんそく、発作がなくなったら「卒業」？——本当のゴールは、肺がしっかり育つこと",
-      "excerpt": "もう1年、発作は出ていません。吸入をやめて、通院も卒業していいですよね？",
-      "subcategory": "子どもの健康"
-    },
-    "en": {
-      "title": "Is your child's asthma \"done\" once the attacks stop? — The real goal is healthy lung growth",
-      "excerpt": "No attacks for a whole year. Surely we can stop the inhaler and stop coming in?",
-      "subcategory": "Children's health"
-    }
-  },
-  {
-    "slug": "tamago-kanetsu",
-    "date": "2026.12.24",
-    "ja": {
-      "title": "卵アレルギーでも、固ゆで卵やクッキーなら食べられることがある？——生と加熱で変わる「原因のたんぱく質」",
-      "excerpt": "卵アレルギーと言われた日から、卵の入った物は全部だめ。でも、本当に「全部」でしょうか。",
-      "subcategory": "子どもの健康"
-    },
-    "en": {
-      "title": "Egg allergy, yet hard-boiled egg or cookies may be okay? — How cooking changes the proteins behind the allergy",
-      "excerpt": "Since the egg allergy diagnosis, anything with egg has been off-limits. But does it really have to be everything?",
-      "subcategory": "Children's health"
-    }
-  },
-  {
-    "slug": "allergy-chiryo-shinka",
-    "date": "2026.12.25",
-    "ja": {
-      "title": "重いぜんそくやアトピーも「体質だから」とあきらめないで——子どものアレルギー治療は、ここまで変わりました",
-      "excerpt": "「この子の体質だから、一生付き合うしかない」。そう思ってきたご家族に、知ってほしい変化があります。",
-      "subcategory": "子どもの健康"
-    },
-    "en": {
-      "title": "Severe asthma or eczema? Don't give up because \"it's just their constitution\" — how far children's allergy care has come",
-      "excerpt": "\"It's just how my child is. We'll live with it forever.\" If you've thought that, here's what has changed.",
-      "subcategory": "Children's health"
-    }
-  },
   {
     "slug": "benpi-nannichi-kiken",
     "date": "2026.12.26",
