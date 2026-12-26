@@ -129,7 +129,7 @@ export default function ChatWidget() {
     <>
       {!open && (
         <div className="fixed bottom-[6.5rem] right-4 z-[65] flex flex-col items-end gap-2 sm:bottom-6 sm:right-6">
-          {lang === "ja" && <MiniVideo />}
+          <MiniVideo lang={lang} />
           <button
             type="button"
             onClick={() => setOpen(true)}
@@ -270,7 +270,28 @@ export default function ChatWidget() {
  */
 const MINI_VIDEO_HIDE_KEY = "kibana-mini-video-hidden";
 
-function MiniVideo() {
+// 日本語のページは日本語版、英語のページは英語版（2026-12-26 所長指示）
+const MINI_VIDEO = {
+  ja: {
+    src: "/videos/shocho-aisatsu.mp4",
+    poster: "/videos/shocho-aisatsu-poster.jpg",
+    open: "所長のあいさつの動画（タップで大きくして音つきで再生します）",
+    close: "動画を閉じる",
+    dialog: "所長のあいさつの動画",
+    shrink: "小さく戻す",
+  },
+  en: {
+    src: "/videos/shocho-aisatsu-en.mp4",
+    poster: "/videos/shocho-aisatsu-en-poster.jpg",
+    open: "Greeting video from the Director (tap to enlarge and play with sound)",
+    close: "Close the video",
+    dialog: "Greeting video from the Director",
+    shrink: "Make it small again",
+  },
+} as const;
+
+function MiniVideo({ lang }: { lang: keyof typeof MINI_VIDEO }) {
+  const mv = MINI_VIDEO[lang] ?? MINI_VIDEO.ja;
   const ref = useRef<HTMLVideoElement>(null);
   const bigRef = useRef<HTMLVideoElement>(null);
   const [closed, setClosed] = useState(false);
@@ -326,15 +347,15 @@ function MiniVideo() {
       <div className="relative h-[100px] w-14 shrink-0 overflow-hidden rounded-xl bg-ink/10 shadow-soft ring-2 ring-white sm:h-[142px] sm:w-20">
         <video
           ref={ref}
-          src="/videos/shocho-aisatsu.mp4"
-          poster="/videos/shocho-aisatsu-poster.jpg"
+          src={mv.src}
+          poster={mv.poster}
           muted
           loop
           playsInline
           preload="metadata"
           onClick={() => setExpanded(true)}
           className="h-full w-full cursor-pointer object-cover"
-          aria-label="所長のあいさつの動画（タップで大きくして音つきで再生します）"
+          aria-label={mv.open}
         />
         <span
           aria-hidden
@@ -347,7 +368,7 @@ function MiniVideo() {
         <button
           type="button"
           onClick={onClose}
-          aria-label="動画を閉じる"
+          aria-label={mv.close}
           className="absolute right-0.5 top-0.5 flex h-5 w-5 items-center justify-center rounded-full bg-black/55 text-xs leading-none text-white"
         >
           ×
@@ -358,7 +379,7 @@ function MiniVideo() {
         <div
           role="dialog"
           aria-modal="true"
-          aria-label="所長のあいさつの動画"
+          aria-label={mv.dialog}
           onClick={() => setExpanded(false)}
           className="fixed inset-0 z-[80] flex items-center justify-center bg-black/75 p-3"
         >
@@ -370,8 +391,8 @@ function MiniVideo() {
           >
             <video
               ref={bigRef}
-              src="/videos/shocho-aisatsu.mp4"
-              poster="/videos/shocho-aisatsu-poster.jpg"
+              src={mv.src}
+              poster={mv.poster}
               playsInline
               controls
               className="h-full w-full object-contain"
@@ -379,7 +400,7 @@ function MiniVideo() {
             <button
               type="button"
               onClick={() => setExpanded(false)}
-              aria-label="小さく戻す"
+              aria-label={mv.shrink}
               className="absolute right-2 top-2 flex h-9 w-9 items-center justify-center rounded-full bg-black/60 text-xl leading-none text-white"
             >
               ×
