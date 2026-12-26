@@ -45,6 +45,11 @@ export interface SiteDict {
     subDept: string;
     subOpen: string;
     ctaLine: string;
+    /** スマホの写真の上のボタン（アンケートは期間限定） */
+    quickSurvey: string;
+    quickSurveyNote: string;
+    quickLine: string;
+    quickLineNote: string;
     ctaGuide: string;
     guide: Titled[];
     guideLink: string;
@@ -400,6 +405,10 @@ const ja: SiteDict = {
     subDept: "内科・外科・小児科",
     subOpen: "2027年10月1日 開所予定",
     ctaLine: "開所情報を受け取る（LINE登録）",
+    quickSurvey: "開所準備アンケート",
+    quickSurveyNote: "期間限定・2月28日まで",
+    quickLine: "開所情報を受け取る",
+    quickLineNote: "LINE登録",
     ctaGuide: "診療のご案内",
     guide: [
       {
@@ -1372,6 +1381,10 @@ const en: SiteDict = {
     subDept: "Internal Medicine, Surgery, Pediatrics",
     subOpen: "Opening October 1, 2027",
     ctaLine: "Get opening updates (LINE)",
+    quickSurvey: "Pre-opening survey",
+    quickSurveyNote: "Limited time · until Feb 28",
+    quickLine: "Get opening updates",
+    quickLineNote: "Add us on LINE",
     ctaGuide: "Our Services",
     guide: [
       {

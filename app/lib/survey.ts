@@ -15,6 +15,12 @@ export const SURVEY_FORM_URL =
  * Googleフォームは URL の utm を回答に残さないため、HP側でどの入口から進んだかを数える。
  * 記録先は公式LINEボタンと同じ line_clicks（場所の記号に survey_ を付けて区別する。名前・連絡先は送らない）。
  */
-export function trackSurveyClick(place: "top_banner" | "blog_end" | "footer" | "sns_page") {
+export function trackSurveyClick(place: "top_banner" | "blog_end" | "footer" | "sns_page" | "hero_mobile") {
   trackLineClick(`survey_${place}`);
+}
+
+/** アンケートの締め切り（2027年2月28日まで。2026-12-14 所長決定）。過ぎたら期間限定の入口を出さない */
+export const SURVEY_DEADLINE = new Date("2027-03-01T00:00:00+09:00");
+export function isSurveyOpen(now: Date = new Date()) {
+  return now < SURVEY_DEADLINE;
 }
