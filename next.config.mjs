@@ -1,5 +1,4 @@
 /** @type {import('next').NextConfig} */
-const SURVEY_FORM_URL = "https://forms.gle/i5YCRkvWt2quXaxU7";
 
 const nextConfig = {
   turbopack: {
@@ -25,11 +24,7 @@ const nextConfig = {
   },
   async redirects() {
     return [
-      {
-        source: "/survey",
-        destination: SURVEY_FORM_URL,
-        permanent: false,
-      },
+      // /survey は app/survey/route.ts（媒体ごとに数えてからフォームへ転送。2026-12-26）
       // GLP-1のページは載せない（2026-12-09 決定、12-13 所長判断で削除）。来た人は一覧へ
       { source: "/self-pay/glp1", destination: "/symptoms", permanent: true },
       { source: "/symptoms/weight-glp1", destination: "/symptoms", permanent: true },

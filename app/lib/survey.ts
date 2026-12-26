@@ -6,9 +6,23 @@ import { trackLineClick } from "./line-track";
  * 「ホームページ・所長ブログ」が選ばれた状態で開く（事前入力リンク）。答える人は選び直せる。
  * 短いURL（forms.gle）だと事前入力が付かないので、長いURLを使う。
  */
-export const SURVEY_FORM_URL =
-  "https://docs.google.com/forms/d/e/1FAIpQLSd4mOtR0iXcNq8WzEuyQXsDyy4fQgQ8aX-kFhDC9X51peFijA/viewform?usp=pp_url&entry.1744693976=" +
-  encodeURIComponent("ホームページ・所長ブログ");
+export const SURVEY_FORM_BASE =
+  "https://docs.google.com/forms/d/e/1FAIpQLSd4mOtR0iXcNq8WzEuyQXsDyy4fQgQ8aX-kFhDC9X51peFijA/viewform?usp=pp_url";
+export const SURVEY_FORM_URL = SURVEY_FORM_BASE + "&entry.1744693976=" + encodeURIComponent("ホームページ・所長ブログ");
+
+/**
+ * 外（SNS・LINE・紙）で配るリンク https://www.kibananomura.jp/survey?from=〇〇 の「〇〇」と、
+ * フォームで最初から選ぶ選択肢（フォームの選択肢の文字と完全に同じにする）。app/survey/route.ts で使う
+ */
+export const SURVEY_SOURCES = {
+  line: "公式LINE",
+  instagram: "Instagram",
+  facebook: "Facebook",
+  hp: "ホームページ・所長ブログ",
+  family: "家族・知人などから人づてに",
+  poster: "建設地のポスター",
+  dental: "歯科医院のポスター",
+} as const;
 
 /**
  * HP上のアンケートの入口が押されたことを数える（2026-12-17 Muse提案・所長承認）。
