@@ -326,8 +326,8 @@ function MiniVideo() {
       <div className="relative h-[100px] w-14 shrink-0 overflow-hidden rounded-xl bg-ink/10 shadow-soft ring-2 ring-white sm:h-[142px] sm:w-20">
         <video
           ref={ref}
-          src="/videos/shocho-yobikata.mp4"
-          poster="/videos/shocho-yobikata-poster.jpg"
+          src="/videos/shocho-aisatsu.mp4"
+          poster="/videos/shocho-aisatsu-poster.jpg"
           muted
           loop
           playsInline
@@ -370,8 +370,8 @@ function MiniVideo() {
           >
             <video
               ref={bigRef}
-              src="/videos/shocho-yobikata.mp4"
-              poster="/videos/shocho-yobikata-poster.jpg"
+              src="/videos/shocho-aisatsu.mp4"
+              poster="/videos/shocho-aisatsu-poster.jpg"
               playsInline
               controls
               className="h-full w-full object-contain"
