@@ -108,6 +108,7 @@ export const BLOG_TAGS: Record<string, BlogTags> = {
   "chokatsu-asa-tanpaku": { ja: ["朝食", "腸活", "たんぱく質"], en: ["Breakfast", "Gut health", "Protein"] },
   "fuyu-bate-suibun-tanpaku": { ja: ["冬のだるさ", "水分補給", "たんぱく質"], en: ["Winter fatigue", "Hydration", "Protein"] },
   "obaachan-chie-hirou": { ja: ["疲れ", "二日酔い", "民間療法"], en: ["Fatigue", "Hangovers", "Home remedies"] },
+  "protein-omote-ura": { ja: ["プロテイン", "たんぱく質", "サプリメント", "スポーツ"], en: ["Protein powder", "Protein", "Supplements", "Sports"] },
   "supplement-mae-kihon": { ja: ["サプリメント", "睡眠", "食事"], en: ["Supplements", "Sleep", "Diet"] },
   "taiju-yori-condition": { ja: ["体重", "筋力", "姿勢"], en: ["Body weight", "Muscle strength", "Posture"] },
 

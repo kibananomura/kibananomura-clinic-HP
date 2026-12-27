@@ -15969,6 +15969,13 @@ export const generatedPosts: BlogPost[] = [
         "ja": "サプリを飲む前に、見直したい3つの土台——「睡眠・食事・軽い動き」",
         "en": "Before you reach for supplements: three foundations to check first — sleep, meals and light movement"
       }
+    ],
+    "upcoming": [
+      {
+        "slug": "protein-omote-ura",
+        "ja": "アスリートが飲むプロテインの表と裏〜量・リスク・値上がりの今、知っておきたいこと〜",
+        "en": "The two sides of protein powder for athletes: how much, the risks, and what rising prices mean"
+      }
     ]
   },
   {
@@ -19194,6 +19201,13 @@ export const generatedPosts: BlogPost[] = [
         "ja": "サプリを飲む前に、見直したい3つの土台——「睡眠・食事・軽い動き」",
         "en": "Before you reach for supplements: three foundations to check first — sleep, meals and light movement"
       }
+    ],
+    "upcoming": [
+      {
+        "slug": "protein-omote-ura",
+        "ja": "アスリートが飲むプロテインの表と裏〜量・リスク・値上がりの今、知っておきたいこと〜",
+        "en": "The two sides of protein powder for athletes: how much, the risks, and what rising prices mean"
+      }
     ]
   },
   {
@@ -20874,6 +20888,13 @@ export const generatedPosts: BlogPost[] = [
         "slug": "chokatsu-asa-tanpaku",
         "ja": "朝から体が重いのは、朝ごはんのせい？——「腸活」と「たんぱく質」を一緒にとる朝の習慣",
         "en": "Feeling heavy every morning? Pair gut-friendly foods with protein at breakfast"
+      }
+    ],
+    "upcoming": [
+      {
+        "slug": "protein-omote-ura",
+        "ja": "アスリートが飲むプロテインの表と裏〜量・リスク・値上がりの今、知っておきたいこと〜",
+        "en": "The two sides of protein powder for athletes: how much, the risks, and what rising prices mean"
       }
     ]
   },
@@ -26356,6 +26377,20 @@ export const generatedUpcoming: UpcomingPost[] = [
       "title": "Kampo for dizziness on standing: what to know before you choose — Six formulas, and cautions with over-the-counter Kampo",
       "excerpt": "Have you ever stood in a pharmacy looking for “Kampo for dizziness,” unsure which one to pick?",
       "subcategory": "Sleep & rest"
+    }
+  },
+  {
+    "slug": "protein-omote-ura",
+    "date": "2027.01.19",
+    "ja": {
+      "title": "アスリートが飲むプロテインの表と裏〜量・リスク・値上がりの今、知っておきたいこと〜",
+      "excerpt": "プロテイン、最近ずいぶん高くなったと感じていませんか。",
+      "subcategory": "食事・運動"
+    },
+    "en": {
+      "title": "The two sides of protein powder for athletes: how much, the risks, and what rising prices mean",
+      "excerpt": "Have you noticed protein powder getting much more expensive lately?",
+      "subcategory": "Diet & exercise"
     }
   }
 ];
