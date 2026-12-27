@@ -135,6 +135,10 @@ export const BLOG_TAGS: Record<string, BlogTags> = {
   "suimin-checklist-7": { ja: ["睡眠", "不眠"], en: ["Sleep", "Insomnia"] },
   "obaachan-chie-yojo": { ja: ["養生", "鼻血", "冷え", "民間療法"], en: ["Self-care", "Nosebleeds", "Feeling cold", "Home remedies"] },
 
+  // めまい・立ちくらみ（2027年1月）
+  "tachikurami-jushin-meyasu": { ja: ["立ちくらみ", "めまい", "起立性調節障害", "失神"], en: ["Dizziness on standing", "Dizziness", "Orthostatic dysregulation", "Fainting"] },
+  "tachikurami-kampo": { ja: ["立ちくらみ", "めまい", "漢方", "自律神経"], en: ["Dizziness on standing", "Dizziness", "Kampo", "Autonomic nerves"] },
+
   // 男性の健康（日付未定）
   "loh-chiryo": { ja: ["男性更年期", "LOH症候群"], en: ["Male menopause", "LOH syndrome"] },
   "loh-kizuki": { ja: ["男性更年期", "LOH症候群", "疲れ"], en: ["Male menopause", "LOH syndrome", "Fatigue"] },

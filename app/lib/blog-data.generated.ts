@@ -2382,9 +2382,7 @@ export const generatedPosts: BlogPost[] = [
         "slug": "tumor-marker-checkup",
         "ja": "健診のオプションで「腫瘍マーカー」が高かった方へ",
         "en": "If your optional tumor marker test came back high"
-      }
-    ],
-    "upcoming": [
+      },
       {
         "slug": "tannouen-gimon",
         "ja": "胆のう炎は自然に治る？ 手術しないとだめ？——よく調べられている7つの疑問に、医師が答えます",
@@ -2826,26 +2824,14 @@ export const generatedPosts: BlogPost[] = [
     },
     "related": [
       {
-        "slug": "hashiru-wakibara-itami",
-        "ja": "走るとお腹が痛くなるのはなぜ？〜わき腹が痛む理由と、その場ですぐできる対処法〜",
-        "en": "Why does your side hurt when you run? — what causes that stitch, and what you can do right there on the spot"
-      },
-      {
-        "slug": "obaachan-chie-ichou",
-        "ja": "梅干し、大根おろし、すりおろしりんご——お腹の不調の「おばあちゃんの知恵」を医師が確かめました",
-        "en": "Pickled plums, grated radish, grated apple — a doctor checks grandma's tummy remedies"
-      },
-      {
-        "slug": "shippu-i-arenai",
-        "ja": "「貼り薬だから安心」は本当？——湿布で胃が悪くなる理由と、正しい使い方",
-        "en": "Is a pain patch always safe? Why patches can upset your stomach, and how to use them properly"
-      }
-    ],
-    "upcoming": [
-      {
         "slug": "benpi-nannichi-kiken",
         "ja": "便が何日出なかったら危ない？——日数よりも大切な、腸閉塞のサイン",
         "en": "How many days without a bowel movement is dangerous? The signs of bowel obstruction matter more than the count"
+      },
+      {
+        "slug": "hashiru-wakibara-itami",
+        "ja": "走るとお腹が痛くなるのはなぜ？〜わき腹が痛む理由と、その場ですぐできる対処法〜",
+        "en": "Why does your side hurt when you run? — what causes that stitch, and what you can do right there on the spot"
       },
       {
         "slug": "tannouen-gimon",
@@ -4802,6 +4788,13 @@ export const generatedPosts: BlogPost[] = [
         "ja": "「もうやれることはやったのに」——その言葉、診察室で言っていいんです",
         "en": "“I've already done everything I can” — it's okay to say that in the exam room"
       }
+    ],
+    "upcoming": [
+      {
+        "slug": "tachikurami-kampo",
+        "ja": "検査は異常なし、でも立ちくらみがつらい〜漢方から見た「3つの背景」〜",
+        "en": "Tests came back normal, but the dizziness is still hard — the \"three backgrounds\" seen through Kampo"
+      }
     ]
   },
   {
@@ -6531,19 +6524,19 @@ export const generatedPosts: BlogPost[] = [
     },
     "related": [
       {
+        "slug": "tannouen-gimon",
+        "ja": "胆のう炎は自然に治る？ 手術しないとだめ？——よく調べられている7つの疑問に、医師が答えます",
+        "en": "Does cholecystitis heal on its own? Do I need surgery? A doctor answers 7 common questions"
+      },
+      {
+        "slug": "benpi-nannichi-kiken",
+        "ja": "便が何日出なかったら危ない？——日数よりも大切な、腸閉塞のサイン",
+        "en": "How many days without a bowel movement is dangerous? The signs of bowel obstruction matter more than the count"
+      },
+      {
         "slug": "obaachan-chie-ichou",
         "ja": "梅干し、大根おろし、すりおろしりんご——お腹の不調の「おばあちゃんの知恵」を医師が確かめました",
         "en": "Pickled plums, grated radish, grated apple — a doctor checks grandma's tummy remedies"
-      },
-      {
-        "slug": "shippu-i-arenai",
-        "ja": "「貼り薬だから安心」は本当？——湿布で胃が悪くなる理由と、正しい使い方",
-        "en": "Is a pain patch always safe? Why patches can upset your stomach, and how to use them properly"
-      },
-      {
-        "slug": "shukuben",
-        "ja": "「宿便がたまっている」って本当？——腸の中で、実際に起きていること",
-        "en": "Is \"old stool stuck in your gut\" real? What's actually happening inside your bowel"
       }
     ]
   },
@@ -8484,6 +8477,13 @@ export const generatedPosts: BlogPost[] = [
         "ja": "吐いたあと、すぐに水を飲ませていませんか？〜子どものおう吐・下痢のときの水分のとり方〜",
         "en": "Giving water right after your child vomits? — How to give fluids when children have vomiting and diarrhea"
       }
+    ],
+    "upcoming": [
+      {
+        "slug": "tachikurami-jushin-meyasu",
+        "ja": "「ただの立ちくらみ」と放っておいていい？〜受診の目安と、診察室で伝えてほしい3つのこと〜",
+        "en": "Is it \"just a head rush,\" or should you get it checked? — When to see a doctor, and three things to tell us"
+      }
     ]
   },
   {
@@ -10081,6 +10081,11 @@ export const generatedPosts: BlogPost[] = [
     },
     "related": [
       {
+        "slug": "benpi-nannichi-kiken",
+        "ja": "便が何日出なかったら危ない？——日数よりも大切な、腸閉塞のサイン",
+        "en": "How many days without a bowel movement is dangerous? The signs of bowel obstruction matter more than the count"
+      },
+      {
         "slug": "shukuben",
         "ja": "「宿便がたまっている」って本当？——腸の中で、実際に起きていること",
         "en": "Is \"old stool stuck in your gut\" real? What's actually happening inside your bowel"
@@ -10089,13 +10094,6 @@ export const generatedPosts: BlogPost[] = [
         "slug": "shippu-i-arenai",
         "ja": "「貼り薬だから安心」は本当？——湿布で胃が悪くなる理由と、正しい使い方",
         "en": "Is a pain patch always safe? Why patches can upset your stomach, and how to use them properly"
-      }
-    ],
-    "upcoming": [
-      {
-        "slug": "benpi-nannichi-kiken",
-        "ja": "便が何日出なかったら危ない？——日数よりも大切な、腸閉塞のサイン",
-        "en": "How many days without a bowel movement is dangerous? The signs of bowel obstruction matter more than the count"
       }
     ]
   },
@@ -14976,6 +14974,11 @@ export const generatedPosts: BlogPost[] = [
         "slug": "female-hair-loss-systemic-signs",
         "ja": "女性の薄毛は「髪だけの問題」じゃない？——生理や貧血との、意外な関係",
         "en": "Is women's hair thinning just about hair? — The surprising links to periods and anemia"
+      },
+      {
+        "slug": "tachikurami-jushin-meyasu",
+        "ja": "「ただの立ちくらみ」と放っておいていい？〜受診の目安と、診察室で伝えてほしい3つのこと〜",
+        "en": "Is it \"just a head rush,\" or should you get it checked? — When to see a doctor, and three things to tell us"
       }
     ]
   },
@@ -17628,6 +17631,11 @@ export const generatedPosts: BlogPost[] = [
     },
     "related": [
       {
+        "slug": "benpi-nannichi-kiken",
+        "ja": "便が何日出なかったら危ない？——日数よりも大切な、腸閉塞のサイン",
+        "en": "How many days without a bowel movement is dangerous? The signs of bowel obstruction matter more than the count"
+      },
+      {
         "slug": "chokatsu-asa-tanpaku",
         "ja": "朝から体が重いのは、朝ごはんのせい？——「腸活」と「たんぱく質」を一緒にとる朝の習慣",
         "en": "Feeling heavy every morning? Pair gut-friendly foods with protein at breakfast"
@@ -17646,18 +17654,6 @@ export const generatedPosts: BlogPost[] = [
         "slug": "bensenketsu-yousei",
         "ja": "便の検査で「要精密検査」。でも「じのせいだろう」と思っていませんか？",
         "en": "Your stool test came back \"further testing needed\" — but are you telling yourself it's just hemorrhoids?"
-      },
-      {
-        "slug": "daichou-camera-junbi",
-        "ja": "大腸カメラ、いちばん大変なのは「前の日」でした〜準備から検査後までの流れ〜",
-        "en": "The hardest part of a colonoscopy is the day before — What to expect from preparation to aftercare"
-      }
-    ],
-    "upcoming": [
-      {
-        "slug": "benpi-nannichi-kiken",
-        "ja": "便が何日出なかったら危ない？——日数よりも大切な、腸閉塞のサイン",
-        "en": "How many days without a bowel movement is dangerous? The signs of bowel obstruction matter more than the count"
       }
     ]
   },
@@ -20290,6 +20286,13 @@ export const generatedPosts: BlogPost[] = [
         "slug": "me-kata-kubi-reset",
         "ja": "スマホを見ていると、目も首も肩も重い——完璧じゃなくていい、1日5分のリセット習慣",
         "en": "Eyes, neck and shoulders heavy from screens? A 5-minute daily reset — no need to be perfect"
+      }
+    ],
+    "upcoming": [
+      {
+        "slug": "tachikurami-kampo",
+        "ja": "検査は異常なし、でも立ちくらみがつらい〜漢方から見た「3つの背景」〜",
+        "en": "Tests came back normal, but the dizziness is still hard — the \"three backgrounds\" seen through Kampo"
       }
     ]
   },
@@ -25530,38 +25533,525 @@ export const generatedPosts: BlogPost[] = [
         "en": "Itchy mouth from apples, peaches or soy milk? Why children with hay fever react to pollen look-alikes in food"
       }
     ]
-  }
-];
-
-export const generatedUpcoming: UpcomingPost[] = [
+  },
   {
     "slug": "benpi-nannichi-kiken",
     "date": "2026.12.26",
+    "cover": "/blog/benpi-nannichi-kiken.jpg",
+    "coverVersion": "bffb1b3c",
+    "coverWidth": 1600,
+    "coverHeight": 900,
+    "sources": [
+      {
+        "label": "Connell AM, et al. Variation of bowel habit in two population samples. BMJ. 1965",
+        "url": "https://doi.org/10.1136/bmj.2.5470.1095"
+      },
+      {
+        "label": "日本消化管学会「便通異常症診療ガイドライン2023－慢性便秘症」",
+        "url": "https://minds.jcqhc.or.jp/summary/c00812/"
+      },
+      {
+        "label": "Browning KN, Travagli RA. Central nervous system control of gastrointestinal motility and secretion and modulation of gastrointestinal functions. Compr Physiol. 2014",
+        "url": "https://doi.org/10.1002/cphy.c130055"
+      }
+    ],
     "ja": {
+      "category": "健康・予防の話",
+      "subcategory": "胃腸・消化器",
       "title": "便が何日出なかったら危ない？——日数よりも大切な、腸閉塞のサイン",
       "excerpt": "「もう4日も出ていない」。その不安、日数だけで決めなくて大丈夫です。",
-      "subcategory": "胃腸・消化器"
+      "seoTitle": "便が何日出ないと危険？｜排便の間隔は人それぞれ。腸閉塞を疑うサインとなりやすい人を医師が解説",
+      "seoDescription": "便が3日、4日出ないと危ないの？ 排便の間隔は1日3回から週3回まで人それぞれです。日数よりも大切な腸閉塞のサイン（おならも出ない・お腹が張る・吐く・波のような腹痛）、腸閉塞になりやすい人、気にしすぎが腸の動きに与える影響と、受診の目安を医師が解説します。",
+      "body": [
+        {
+          "kind": "text",
+          "text": "「もう4日も出ていない。このままだと腸がつまってしまうのでは」。便が出ない日が続くと、そんな不安が頭から離れなくなりますよね。"
+        },
+        {
+          "kind": "text",
+          "text": "先にお伝えすると、**何日出なかったら危ない、という決まった日数はありません。**大切なのは日数よりも、「便が出ない」のほかに、どんな様子があるかです。"
+        },
+        {
+          "kind": "text",
+          "text": "### 排便の間隔は、人それぞれ"
+        },
+        {
+          "kind": "text",
+          "text": "イギリスで一般の人の便通を調べた研究では、**1日3回から週3回まで**の人が大多数でした。毎日出る人もいれば、2〜3日に1回の人もいて、どちらもふつうの範囲です。食べる量や水分、仕事のリズムによって、同じ人でも間隔は変わります。「毎日出さなければ」と思いこむ必要はありません。"
+        },
+        {
+          "kind": "text",
+          "text": "日本の便秘のガイドラインでも、便秘は回数だけで決めるものではなく、出しにくさやお腹の張り、すっきりしない感じで困っているかどうかで考えます。**2〜3日に1回でも、苦しくなく出ていれば、心配はいりません。**"
+        },
+        {
+          "kind": "text",
+          "text": "### 日数より大切な、腸閉塞のサイン"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/benpi-nannichi-kiken-1.jpg",
+          "caption": "便が出ないときは、日数よりも、おならが出ない・お腹の張り・吐き気・強い腹痛といったサインが大切です。",
+          "alt": "便が出ない日数より大切な、腸閉塞の4つのサイン（おならが出ない・お腹の張り・吐き気・強い腹痛）の図",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "kind": "text",
+          "text": "腸閉塞（腸の中身が先に進めなくなる状態）では、便だけでなく**ガスも止まります。**次のような様子があるときは、日数にかかわらず、その日のうちに受診してください。"
+        },
+        {
+          "kind": "text",
+          "text": "- **おならも出なくなった**\n- お腹がぱんぱんに張って、だんだん大きくなる\n- 吐き気がある、吐いてしまう\n- 波のように強くなったり弱くなったりする腹痛が続く\n- 痛みが急に強くなり、お腹を押すととても痛い"
+        },
+        {
+          "kind": "text",
+          "text": "反対に、便は出ていなくても、おならが出て、食欲があり、お腹も痛くないなら、急ぐ必要はないことがほとんどです。"
+        },
+        {
+          "kind": "text",
+          "text": "### 腸閉塞になりやすいのは、こんな方"
+        },
+        {
+          "kind": "text",
+          "text": "- **お腹の手術を受けたことがある方**：手術のあとにできる腸のくっつき（癒着）が、いちばん多い原因です。手術から何年もたって起こることもあります\n- 脚のつけ根やおへそに、ふくらみ（ヘルニア）がある方\n- 便通が最近変わった、便に血が混じる、体重が減ってきた方：大腸の病気が隠れていないか、一度調べておきましょう\n- 寝ている時間が長いご高齢の方や、強い便秘をくり返している方\n- 腸の動きをおさえる作用のあるお薬（一部の痛み止めなど）を飲んでいる方：自己判断でやめず、処方した医師に相談を"
+        },
+        {
+          "kind": "text",
+          "text": "### 「出ない」と気にしすぎることも、腸の負担に"
+        },
+        {
+          "kind": "text",
+          "text": "腸の動きは、自律神経（自分の意思と関係なく体の働きを整える神経）がかじ取りをしています。緊張しているときに働く**交感神経は、腸の動きをおさえる方向**に、くつろいでいるときに働く**副交感神経は、腸を動かす方向**に働きます。"
+        },
+        {
+          "kind": "text",
+          "text": "ですから、「今日も出なかった」と毎日気にして、緊張した状態が続くと、それ自体が腸の動きを鈍らせる一因になると考えられています。旅行先や大事な行事の前に便秘になりやすいのも、同じしくみです。トイレの前で「早く出さなければ」と強くいきみ続けるのも、かえって出にくくなることがあります。"
+        },
+        {
+          "kind": "text",
+          "text": "なお、心配しすぎたからといって腸閉塞になるわけではありません。だからこそ、次のように、少し肩の力を抜いて付き合ってみてください。"
+        },
+        {
+          "kind": "text",
+          "text": "- 朝食のあと、出なくてもよいので、トイレに座る時間を作る\n- 出なかった日を責めない。数えるのは日数より、お腹の調子\n- 水分と、野菜・海藻・豆などの食物繊維をいつもの食事で\n- 下剤の量が増え続けているときは、自分だけで増やさない（[センナを毎日続けないほうがよい理由](/blog/senna-choukirenyou)も参考に）"
+        },
+        {
+          "kind": "text",
+          "text": "### 上手に付き合うために"
+        },
+        {
+          "kind": "text",
+          "text": "腸閉塞のサインがあるときは、様子を見ずに受診してください（夜間や休日でも）。サインはなくても、次のようなときは、かかりつけ医などにご相談ください（開所後は当診療所へ）。"
+        },
+        {
+          "kind": "text",
+          "text": "- 便秘が続いて、お薬が手放せない、量が増えている\n- 便通の変化が数週間続く、便に血が混じる、体重が減る"
+        },
+        {
+          "kind": "text",
+          "text": "腸閉塞について詳しくは、[腸閉塞（イレウス）の解説ページ](/diseases/bowel-obstruction)と[便秘の解説ページ](/diseases/constipation)もご覧ください。"
+        }
+      ]
     },
     "en": {
+      "category": "Health and prevention",
+      "subcategory": "Stomach & digestion",
       "title": "How many days without a bowel movement is dangerous? The signs of bowel obstruction matter more than the count",
       "excerpt": "\"It's been four days.\" You don't need to judge the danger by the number of days alone.",
-      "subcategory": "Stomach & digestion"
-    }
+      "seoTitle": "How many days without a bowel movement is dangerous? Bowel obstruction warning signs explained by a doctor",
+      "seoDescription": "Normal bowel habits range from three times a day to three times a week. A doctor explains the warning signs of bowel obstruction that matter more than the number of days, who is at higher risk, how worry can affect the gut, and when to seek care.",
+      "body": [
+        {
+          "kind": "text",
+          "text": "\"It's been four days. What if my bowels are getting blocked?\" When days go by without a bowel movement, that worry can be hard to shake."
+        },
+        {
+          "kind": "text",
+          "text": "Here's the short answer: **there is no fixed number of days after which it becomes dangerous.** What matters more than the count is what else is going on besides \"nothing coming out.\""
+        },
+        {
+          "kind": "text",
+          "text": "### Bowel habits differ from person to person"
+        },
+        {
+          "kind": "text",
+          "text": "In a British study of bowel habits in the general population, the large majority of people went **anywhere from three times a day to three times a week**. Some people go every day, others every two or three days, and both are within the normal range. Even for the same person, the interval changes with how much you eat and drink and with your daily routine. There's no need to believe you must go every day."
+        },
+        {
+          "kind": "text",
+          "text": "Japan's constipation guideline also says constipation isn't defined by frequency alone, but by whether you're bothered by difficulty passing stool, bloating or a feeling of not being finished. **If you go every two or three days without discomfort, there's no need to worry.**"
+        },
+        {
+          "kind": "text",
+          "text": "### Signs of bowel obstruction matter more than the number of days"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/benpi-nannichi-kiken-1.jpg",
+          "caption": "When you can't pass stool, signs such as no gas, bloating, nausea, and severe abdominal pain matter more than the number of days.",
+          "alt": "Four warning signs of bowel obstruction that matter more than the number of days without a bowel movement: no gas, bloating, nausea, severe abdominal pain",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "kind": "text",
+          "text": "In bowel obstruction (when the contents of the intestine can't move forward), **gas stops too**, not just stool. If you notice any of the following, see a doctor the same day, however many days it has been:"
+        },
+        {
+          "kind": "text",
+          "text": "- **You can no longer pass gas**\n- Your belly is tight and swollen, and keeps getting bigger\n- You feel sick or are vomiting\n- Belly pain that comes and goes in waves keeps on\n- The pain suddenly gets much worse, and pressing on your belly is very painful"
+        },
+        {
+          "kind": "text",
+          "text": "On the other hand, if you haven't had a bowel movement but are still passing gas, have an appetite and have no belly pain, there's usually no need to rush."
+        },
+        {
+          "kind": "text",
+          "text": "### Who is more likely to get a bowel obstruction"
+        },
+        {
+          "kind": "text",
+          "text": "- **People who have had abdominal surgery**: bands of tissue that form after surgery (adhesions) are the most common cause, and obstruction can happen many years later\n- People with a bulge in the groin or at the belly button (a hernia)\n- People whose bowel habits have recently changed, who see blood in their stool, or who are losing weight: it's worth getting checked for bowel disease\n- Older people who spend a lot of time lying down, and people with repeated severe constipation\n- People taking medicines that slow the gut (such as some painkillers): don't stop them on your own; talk to the doctor who prescribed them"
+        },
+        {
+          "kind": "text",
+          "text": "### Worrying too much can also burden the gut"
+        },
+        {
+          "kind": "text",
+          "text": "Gut movement is regulated by the autonomic nervous system (the nerves that control the body without your conscious effort). The **sympathetic nerves, active when you're tense, tend to slow the gut down**, while the **parasympathetic nerves, active when you're relaxed, tend to get it moving**."
+        },
+        {
+          "kind": "text",
+          "text": "So if you worry every day that \"nothing came out again\" and stay tense, that tension itself is thought to be one factor that can make the gut sluggish. It's the same mechanism behind constipation when traveling or before a big event. Straining hard on the toilet thinking \"I have to get it out\" can also make it harder to go."
+        },
+        {
+          "kind": "text",
+          "text": "That said, worrying too much won't cause a bowel obstruction. That's exactly why it helps to relax a little and try the following:"
+        },
+        {
+          "kind": "text",
+          "text": "- After breakfast, sit on the toilet for a while, even if nothing comes\n- Don't blame yourself on days with no bowel movement. Pay attention to how your belly feels rather than counting days\n- Get fluids and fiber from vegetables, seaweed and beans in your usual meals\n- If your laxative dose keeps rising, don't keep increasing it on your own (see [why senna shouldn't be taken every day](/blog/senna-choukirenyou))"
+        },
+        {
+          "kind": "text",
+          "text": "### Getting along well with your gut"
+        },
+        {
+          "kind": "text",
+          "text": "If you have signs of bowel obstruction, don't wait and see: get medical care, even at night or on a holiday. Even without those signs, please talk to your family doctor (or to us, once we open) if:"
+        },
+        {
+          "kind": "text",
+          "text": "- Constipation continues and you can't do without medicine, or the dose is increasing\n- A change in bowel habits lasts for several weeks, there is blood in your stool, or you're losing weight"
+        },
+        {
+          "kind": "text",
+          "text": "For more on bowel obstruction, see our [bowel obstruction (ileus) page](/diseases/bowel-obstruction) and [constipation page](/diseases/constipation)."
+        }
+      ]
+    },
+    "related": [
+      {
+        "slug": "senna-choukirenyou",
+        "ja": "センナ茶・センナの便秘薬、毎日飲んでも大丈夫？——量が増えていく理由と見直し方",
+        "en": "Is your laxative dose creeping up? Why senna isn't meant for every day"
+      },
+      {
+        "slug": "shukuben",
+        "ja": "「宿便がたまっている」って本当？——腸の中で、実際に起きていること",
+        "en": "Is \"old stool stuck in your gut\" real? What's actually happening inside your bowel"
+      },
+      {
+        "slug": "kaicho-mattan-en",
+        "ja": "右下腹部が痛い、もしかして盲腸？——実は多い「回腸末端炎（小腸の出口の炎症）」のこと",
+        "en": "Pain in your lower right belly — is it appendicitis? Meet the often-overlooked “terminal ileitis”"
+      },
+      {
+        "slug": "tannouen-gimon",
+        "ja": "胆のう炎は自然に治る？ 手術しないとだめ？——よく調べられている7つの疑問に、医師が答えます",
+        "en": "Does cholecystitis heal on its own? Do I need surgery? A doctor answers 7 common questions"
+      }
+    ]
   },
   {
     "slug": "tannouen-gimon",
     "date": "2026.12.27",
+    "cover": "/blog/tannouen-gimon.jpg",
+    "coverVersion": "182b394e",
+    "coverWidth": 1600,
+    "coverHeight": 900,
+    "sources": [
+      {
+        "label": "Okamoto K, et al. Tokyo Guidelines 2018: flowchart for the management of acute cholecystitis. J Hepatobiliary Pancreat Sci. 2018",
+        "url": "https://doi.org/10.1002/jhbp.516"
+      },
+      {
+        "label": "Tazuma S, et al. Evidence-based clinical practice guidelines for cholelithiasis 2016. J Gastroenterol. 2017",
+        "url": "https://doi.org/10.1007/s00535-016-1289-7"
+      },
+      {
+        "label": "MSDマニュアル家庭版「胆嚢炎」",
+        "url": "https://www.msdmanuals.com/ja-jp/home/04-肝臓と胆嚢の病気/胆嚢と胆管の病気/胆嚢炎"
+      }
+    ],
     "ja": {
+      "category": "健康・予防の話",
+      "subcategory": "胃腸・消化器",
       "title": "胆のう炎は自然に治る？ 手術しないとだめ？——よく調べられている7つの疑問に、医師が答えます",
       "excerpt": "痛みが引いたから、もう大丈夫。実はそこが、胆のう炎でいちばん多い勘違いです。",
-      "subcategory": "胃腸・消化器"
+      "seoTitle": "胆のう炎（胆嚢炎）は自然に治る？｜症状・痛む場所、手術が必要な理由、胆のうを取ったあとの生活と食事を医師が解説",
+      "seoDescription": "胆のう炎はどこが痛む？ 胃痛との違いは？ 自然に治るのか、手術しないとだめなのか、胆のうを取っても大丈夫か、食べてはいけないもの、健診で胆石と言われたときの考え方まで、よく調べられている7つの疑問に医師が答えます。",
+      "body": [
+        {
+          "kind": "text",
+          "text": "食事のあと、みぞおちのあたりがずっと痛む。胃が悪いのかと思って様子を見ていたら、熱まで出てきた。そんなとき、スマホで「胆のう炎」と調べた方もいるかもしれません。"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/tannouen-gimon-1.jpg",
+          "caption": "胆のうは、肝臓の下にある小さな袋状の臓器です。",
+          "alt": "肝臓の下にある胆のうと、胆汁が十二指腸へ流れる管の場所を示す図",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "kind": "text",
+          "text": "胆のう（肝臓の下にある、消化を助ける胆汁をためておく袋）の炎症について、ネットでよく調べられている疑問に、順にお答えします。"
+        },
+        {
+          "kind": "text",
+          "text": "### 疑問1　どこが、どんなふうに痛むの？ 胃の痛みとの違いは？"
+        },
+        {
+          "kind": "text",
+          "text": "痛むのは**右のあばら骨の下から、みぞおち**のあたりです。右の肩や背中に痛みが響くこともあります。"
+        },
+        {
+          "kind": "text",
+          "text": "胃の痛みとまぎらわしいのですが、胆のう炎では、**脂っこい食事のあとに始まり、何時間も続く**こと、**熱が出る**こと、右のあばら骨の下を押すと痛むことが手がかりになります。"
+        },
+        {
+          "kind": "text",
+          "text": "### 疑問2　「胆石の発作」と「胆のう炎」は違うの？"
+        },
+        {
+          "kind": "text",
+          "text": "胆のうの中の石（胆石）が出口に一時的にはまると、強い痛みが出ます。これが胆石の発作で、石が外れれば数時間で治まることが多いものです。"
+        },
+        {
+          "kind": "text",
+          "text": "石がはまったまま外れず、胆のうに炎症が起きたのが胆のう炎です。**痛みが半日以上続く、熱が出る**ときは、発作ではなく胆のう炎になっている可能性があります。"
+        },
+        {
+          "kind": "text",
+          "text": "### 疑問3　自然に治る？ 様子を見ていてもいい？"
+        },
+        {
+          "kind": "text",
+          "text": "軽いうちは、痛みがいったん引くこともあります。ただ、**原因の胆石はそのまま残るので、くり返しやすい**のが胆のう炎の特徴です。"
+        },
+        {
+          "kind": "text",
+          "text": "また、放っておくと、胆のうの壁が傷んで破れたり、おなかの中にうみが広がったりすることがあります。ご高齢の方は痛みを感じにくく、気づいたときには重くなっていることもあります。**痛みと熱があるときは、自己判断で様子を見ず、その日のうちに受診**してください。"
+        },
+        {
+          "kind": "text",
+          "text": "### 疑問4　手術しないとだめ？ 薬で治らないの？"
+        },
+        {
+          "kind": "text",
+          "text": "まずは入院して、食事を止め、点滴と抗菌薬（細菌をおさえる薬）で炎症をしずめます。そのうえで、**くり返さないために胆のうを取る手術**をすすめるのが、国際的な診療の指針の考え方です。多くは、おなかに小さな穴をあけ、カメラを入れて行う手術（腹くう鏡手術）で、体の状態がよければ、早めに行うほうがよいとされています。"
+        },
+        {
+          "kind": "text",
+          "text": "体力的に手術が難しい場合は、管を入れて胆汁を外に出すなど、別の方法で治療します。"
+        },
+        {
+          "kind": "text",
+          "text": "### 疑問5　胆のうを取っても大丈夫？"
+        },
+        {
+          "kind": "text",
+          "text": "**胆のうを取っても、ふつうの生活を送れます。**胆汁は肝臓で作られ続け、胆のうにためられずに、少しずつ腸へ流れるようになるだけです。"
+        },
+        {
+          "kind": "text",
+          "text": "手術のあと、しばらくお腹がゆるくなる方もいますが、多くは時間とともに落ち着きます。手術のあとしばらくは、脂っこい食事を少し控えめにして、お腹の様子を見ながら、いつもの食事に戻していきましょう。"
+        },
+        {
+          "kind": "text",
+          "text": "### 疑問6　何を食べてはいけないの？"
+        },
+        {
+          "kind": "text",
+          "text": "炎症がある間は、食事を止めて腸と胆のうを休ませます。落ち着いてからは、**一度にたくさんの脂っこい食事**（揚げ物、脂の多い肉など）を控えめにしましょう。脂は胆のうを強く縮ませるので、発作のきっかけになりやすいからです。"
+        },
+        {
+          "kind": "text",
+          "text": "まったく脂をとってはいけない、というわけではありません。食事を抜いたあとのドカ食いを避け、規則正しく食べることも大切です。"
+        },
+        {
+          "kind": "text",
+          "text": "### 疑問7　健診で「胆石がある」と言われた。痛くないけど手術が必要？"
+        },
+        {
+          "kind": "text",
+          "text": "**症状のない胆石は、多くの場合、手術をせずに定期的な検査で様子を見ます。**一度でも発作や胆のう炎を起こした方や、胆のうの壁が厚いなど気になる所見がある方は、手術を考えることがあります。"
+        },
+        {
+          "kind": "text",
+          "text": "### こんなときは、急いで受診を"
+        },
+        {
+          "kind": "text",
+          "text": "- 右のあばら骨の下やみぞおちの痛みが、何時間も続く\n- 痛みに加えて、熱がある、ふるえるほどの寒気がある\n- 皮ふや白目が黄色い、おしっこが濃い茶色になる"
+        },
+        {
+          "kind": "text",
+          "text": "最後の2つは、胆汁の通り道（胆管）にまで炎症が広がったサインのことがあり、特に急ぎます。気になる症状があるときは、かかりつけ医などにご相談ください（開所後は当診療所へ）。詳しくは[胆のう炎の解説ページ](/diseases/cholecystitis)と[胆石症の解説ページ](/diseases/gallstones)もご覧ください。"
+        }
+      ]
     },
     "en": {
+      "category": "Health and prevention",
+      "subcategory": "Stomach & digestion",
       "title": "Does cholecystitis heal on its own? Do I need surgery? A doctor answers 7 common questions",
       "excerpt": "\"The pain is gone, so I'm fine.\" That's actually the most common misunderstanding about cholecystitis.",
-      "subcategory": "Stomach & digestion"
-    }
-  },
+      "seoTitle": "Does cholecystitis heal on its own? Symptoms, why surgery is recommended, and life after gallbladder removal",
+      "seoDescription": "Where does cholecystitis hurt, and how is it different from stomach pain? Does it heal on its own, is surgery necessary, is it safe to remove the gallbladder, what should you avoid eating, and what if a checkup finds gallstones? A doctor answers 7 common questions.",
+      "body": [
+        {
+          "kind": "text",
+          "text": "After a meal, the pain around the pit of your stomach just won't go away. You thought it was your stomach and waited, and then a fever started. Some of you may have searched \"cholecystitis\" on your phone at a moment like that."
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/tannouen-gimon-1.jpg",
+          "caption": "The gallbladder is a small pouch-shaped organ below the liver.",
+          "alt": "Location of the gallbladder under the liver and the duct that carries bile to the duodenum",
+          "width": 1600,
+          "height": 1067
+        },
+        {
+          "kind": "text",
+          "text": "Here are answers, one by one, to the questions people often search about inflammation of the gallbladder (the small sac under the liver that stores bile, which helps digestion)."
+        },
+        {
+          "kind": "text",
+          "text": "### Question 1: Where and how does it hurt? How is it different from stomach pain?"
+        },
+        {
+          "kind": "text",
+          "text": "The pain is **under the right ribs and around the pit of the stomach**, and it can spread to the right shoulder or back."
+        },
+        {
+          "kind": "text",
+          "text": "It's easy to mistake for stomach pain, but clues for cholecystitis are that it **starts after a fatty meal and lasts for hours**, that **a fever develops**, and that pressing under the right ribs hurts."
+        },
+        {
+          "kind": "text",
+          "text": "### Question 2: Is a \"gallstone attack\" different from cholecystitis?"
+        },
+        {
+          "kind": "text",
+          "text": "When a stone in the gallbladder (a gallstone) temporarily gets stuck at the outlet, it causes severe pain. That's a gallstone attack, and it often settles within a few hours once the stone moves."
+        },
+        {
+          "kind": "text",
+          "text": "When the stone stays stuck and the gallbladder becomes inflamed, that's cholecystitis. **Pain lasting more than half a day, or a fever,** suggests it may be cholecystitis rather than an attack."
+        },
+        {
+          "kind": "text",
+          "text": "### Question 3: Does it heal on its own? Can I wait and see?"
+        },
+        {
+          "kind": "text",
+          "text": "In mild cases the pain may ease for a while. But **the gallstone that caused it is still there, so it tends to come back**."
+        },
+        {
+          "kind": "text",
+          "text": "Left untreated, the gallbladder wall can be damaged and burst, or pus can spread inside the abdomen. Older people may feel less pain and be quite ill by the time they notice. **If you have pain and fever, don't wait and see: get medical care the same day.**"
+        },
+        {
+          "kind": "text",
+          "text": "### Question 4: Do I need surgery? Can't medicine cure it?"
+        },
+        {
+          "kind": "text",
+          "text": "First, you're admitted to hospital, eating is paused, and the inflammation is calmed with an IV drip and antibiotics (medicines that fight bacteria). International treatment guidelines then recommend **surgery to remove the gallbladder so it doesn't come back**. This is usually done through small holes in the abdomen (laparoscopic surgery), and if your condition allows, doing it early is considered better."
+        },
+        {
+          "kind": "text",
+          "text": "If surgery would be too hard on the body, other treatments are used, such as placing a tube to drain bile."
+        },
+        {
+          "kind": "text",
+          "text": "### Question 5: Is it safe to have my gallbladder removed?"
+        },
+        {
+          "kind": "text",
+          "text": "**You can live a normal life without a gallbladder.** The liver keeps making bile; it just flows into the intestine little by little instead of being stored."
+        },
+        {
+          "kind": "text",
+          "text": "Some people have looser stools for a while after surgery, but this usually settles with time."
+        },
+        {
+          "kind": "text",
+          "text": "### Question 6: What shouldn't I eat?"
+        },
+        {
+          "kind": "text",
+          "text": "While there's inflammation, eating is paused to rest the gut and gallbladder. Once it settles, go easy on **large amounts of fatty food at once** (fried food, fatty meat). Fat makes the gallbladder contract strongly, which can trigger an attack."
+        },
+        {
+          "kind": "text",
+          "text": "You don't have to avoid fat entirely. Avoiding big binges after skipping meals and eating regularly also matter."
+        },
+        {
+          "kind": "text",
+          "text": "### Question 7: A checkup found gallstones. They don't hurt — do I need surgery?"
+        },
+        {
+          "kind": "text",
+          "text": "**Gallstones without symptoms are usually watched with regular checkups rather than operated on.** Surgery may be considered if you've had even one attack or bout of cholecystitis, or if there are concerning findings such as a thickened gallbladder wall."
+        },
+        {
+          "kind": "text",
+          "text": "### Seek care urgently if"
+        },
+        {
+          "kind": "text",
+          "text": "- Pain under the right ribs or around the pit of the stomach lasts for hours\n- Along with the pain, you have a fever or shaking chills\n- Your skin or the whites of your eyes turn yellow, or your urine turns dark brown"
+        },
+        {
+          "kind": "text",
+          "text": "The last two can be signs that the inflammation has spread to the bile duct, which is especially urgent. If you're worried about symptoms, please talk to your family doctor (or to us, once we open). For more, see our [cholecystitis page](/diseases/cholecystitis) and [gallstones page](/diseases/gallstones)."
+        }
+      ]
+    },
+    "related": [
+      {
+        "slug": "benpi-nannichi-kiken",
+        "ja": "便が何日出なかったら危ない？——日数よりも大切な、腸閉塞のサイン",
+        "en": "How many days without a bowel movement is dangerous? The signs of bowel obstruction matter more than the count"
+      },
+      {
+        "slug": "kaicho-mattan-en",
+        "ja": "右下腹部が痛い、もしかして盲腸？——実は多い「回腸末端炎（小腸の出口の炎症）」のこと",
+        "en": "Pain in your lower right belly — is it appendicitis? Meet the often-overlooked “terminal ileitis”"
+      },
+      {
+        "slug": "ikamera-nansai-kara",
+        "ja": "胃カメラは何歳から？どのくらいの間隔で受ければいい？",
+        "en": "When should you start getting gastroscopies — and how often?"
+      }
+    ]
+  }
+];
+
+export const generatedUpcoming: UpcomingPost[] = [
   {
     "slug": "koureisha-ketsuatsu-mokuhyou",
     "date": "2026.12.28",
@@ -25812,6 +26302,34 @@ export const generatedUpcoming: UpcomingPost[] = [
       "title": "\"Going to the doctor over hair loss?\" — What you can do to ease the emotional burden",
       "excerpt": "\"It's only hair,\" they say. But you're not the only one who dreads the mirror each morning.",
       "subcategory": "Hair & skin"
+    }
+  },
+  {
+    "slug": "tachikurami-jushin-meyasu",
+    "date": "2027.01.15",
+    "ja": {
+      "title": "「ただの立ちくらみ」と放っておいていい？〜受診の目安と、診察室で伝えてほしい3つのこと〜",
+      "excerpt": "立ち上がった瞬間、目の前がすっと暗くなる。「貧血かな」で済ませていませんか。",
+      "subcategory": "子どもの健康"
+    },
+    "en": {
+      "title": "Is it \"just a head rush,\" or should you get it checked? — When to see a doctor, and three things to tell us",
+      "excerpt": "You stand up, and for a moment everything goes dark. Have you been brushing it off as \"just anemia\"?",
+      "subcategory": "Children's health"
+    }
+  },
+  {
+    "slug": "tachikurami-kampo",
+    "date": "2027.01.16",
+    "ja": {
+      "title": "検査は異常なし、でも立ちくらみがつらい〜漢方から見た「3つの背景」〜",
+      "excerpt": "「検査では何もないと言われたんです。でも、朝がつらくて」——その声に、漢方の見方が役に立つことがあります。",
+      "subcategory": "睡眠・休養"
+    },
+    "en": {
+      "title": "Tests came back normal, but the dizziness is still hard — the \"three backgrounds\" seen through Kampo",
+      "excerpt": "“The tests showed nothing. But my mornings are still so hard.” — for that, the Kampo way of seeing things may help.",
+      "subcategory": "Sleep and rest"
     }
   }
 ];
