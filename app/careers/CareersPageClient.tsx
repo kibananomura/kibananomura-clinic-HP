@@ -14,6 +14,7 @@ import {
   OBSERVER_PROGRAM,
   WORK_HIGHLIGHTS,
   SALARY_MODELS,
+  WORK_PATTERNS,
   COMMON_EMPLOYMENT_TERMS,
 } from "../lib/careers";
 
@@ -65,12 +66,57 @@ const POSITION_ICONS: Record<string, ReactNode> = {
   ),
 };
 
+/** 8:00〜19:30 の1日の帯。勤務・昼休み・勤務なしを色で分ける */
+const BAR_START = 8;
+const BAR_END = 19.5;
+const BAR_TICKS = [8, 12.5, 15, 18.5];
+function fmt(h: number) {
+  return `${Math.floor(h)}:${h % 1 ? "30" : "00"}`;
+}
+function DayBar({
+  segments,
+  legend,
+}: {
+  segments: readonly (readonly [number, number, string])[];
+  legend: { work: string; rest: string; off: string };
+}) {
+  const span = BAR_END - BAR_START;
+  const label = segments
+    .map(([a, b, k]) => `${fmt(a)}〜${fmt(b)} ${k === "rest" ? legend.rest : legend.work}`)
+    .join("、");
+  return (
+    <div className="mt-4" role="img" aria-label={label}>
+      <div className="relative h-5 overflow-hidden rounded-full bg-ink/10">
+        {segments.map(([a, b, k]) => (
+          <span
+            key={`${a}-${b}`}
+            className={`absolute inset-y-0 ${k === "rest" ? "bg-sun/60" : "bg-primary/80"}`}
+            style={{ left: `${((a - BAR_START) / span) * 100}%`, width: `${((b - a) / span) * 100}%` }}
+          />
+        ))}
+      </div>
+      <div className="relative mt-1 h-4 text-[10px] text-ink/50" aria-hidden="true">
+        {BAR_TICKS.map((t) => (
+          <span
+            key={t}
+            className={`absolute ${t === BAR_START ? "" : "-translate-x-1/2"}`}
+            style={{ left: `${((t - BAR_START) / span) * 100}%` }}
+          >
+            {fmt(t)}
+          </span>
+        ))}
+      </div>
+    </div>
+  );
+}
+
 export default function CareersPageClient() {
   const { lang, t } = useSite();
   const copy = CAREERS_PAGE[lang];
   const observer = OBSERVER_PROGRAM[lang];
   const workHighlights = WORK_HIGHLIGHTS[lang];
   const salaryModels = SALARY_MODELS[lang];
+  const workPatterns = WORK_PATTERNS[lang];
   const employmentTerms = COMMON_EMPLOYMENT_TERMS[lang];
 
   return (
@@ -264,6 +310,42 @@ export default function CareersPageClient() {
             );
           })}
         </div>
+
+        <FadeIn delay={0.18}>
+          <div className="mx-auto mt-10 max-w-5xl">
+            <h2 className="text-center text-lg font-bold text-ink">{workPatterns.heading}</h2>
+            <p className="mx-auto mt-3 max-w-2xl text-center text-sm leading-relaxed text-ink/70">
+              {workPatterns.intro}
+            </p>
+            <div className="mt-6 grid gap-5 sm:grid-cols-3">
+              {workPatterns.items.map((item) => (
+                <div key={item.title} className="rounded-3xl border border-white bg-surface/90 p-5 shadow-card">
+                  <h3 className="text-sm font-bold text-ink">{item.title}</h3>
+                  <p className="mt-1 text-xs text-ink/55">{item.days}</p>
+                  <DayBar segments={item.segments} legend={workPatterns.legend} />
+                  <ul className="mt-3 space-y-1.5 text-xs leading-relaxed text-ink/75">
+                    {item.points.map((line) => (
+                      <li key={line} className="flex gap-2">
+                        <span className="text-primary" aria-hidden="true">·</span>
+                        <span>{line}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
+            </div>
+            <div className="mt-4 flex flex-wrap justify-center gap-4 text-xs text-ink/60">
+              <span className="flex items-center gap-1.5"><span className="h-3 w-5 rounded-sm bg-primary/80" aria-hidden="true" />{workPatterns.legend.work}</span>
+              <span className="flex items-center gap-1.5"><span className="h-3 w-5 rounded-sm bg-sun/60" aria-hidden="true" />{workPatterns.legend.rest}</span>
+              <span className="flex items-center gap-1.5"><span className="h-3 w-5 rounded-sm bg-ink/10" aria-hidden="true" />{workPatterns.legend.off}</span>
+            </div>
+            <ul className="mx-auto mt-4 max-w-3xl space-y-1 text-xs leading-relaxed text-ink/60">
+              {workPatterns.notes.map((n) => (
+                <li key={n}>※ {n}</li>
+              ))}
+            </ul>
+          </div>
+        </FadeIn>
 
         <FadeIn delay={0.2}>
           <div className="mx-auto mt-10 max-w-5xl">

@@ -45,7 +45,7 @@ export const CAREERS_PAGE = {
       { label: "所在地", value: "〒889-2151 宮崎県宮崎市熊野5233-2" },
       { label: "診療科", value: "内科・外科・小児科" },
       { label: "外来規模", value: "1日 50〜100名程度 を想定" },
-      { label: "勤務時間", value: "月〜金 8:00〜18:30（休憩12:30〜15:00・実働8時間）（案）。土日祝休み。パートは午前のみの勤務も可" },
+      { label: "勤務時間", value: "月〜金 8:00〜18:30（休憩12:30〜15:00・実働8時間）（案）。土日祝休み。パートは午前のみ・夕方のみの勤務も可" },
     ],
     directorMessageLabel: "所長からのメッセージ",
     directorMessageName: "所長　野村信介",
@@ -127,7 +127,7 @@ export const CAREERS_PAGE = {
       { label: "Location", value: "5233-2 Kumano, Miyazaki City, Miyazaki 889-2151, Japan" },
       { label: "Departments", value: "Internal medicine, gastroenterology, allergy, respiratory medicine, surgery, pediatrics" },
       { label: "Outpatient volume", value: "Approx. 50–100 patients per day" },
-      { label: "Working hours", value: "Mon–Fri 8:00–18:30 (break 12:30–15:00; 8 hours of work) (tentative). Closed Sat, Sun & holidays. Part-time morning-only shifts are possible" },
+      { label: "Working hours", value: "Mon–Fri 8:00–18:30 (break 12:30–15:00; 8 hours of work) (tentative). Closed Sat, Sun & holidays. Part-time morning-only or evening-only shifts are possible" },
     ],
     directorMessageLabel: "A message from our director",
     directorMessageName: "Director Shinsuke Nomura",
@@ -642,6 +642,96 @@ export const CAREER_POSITIONS: CareerPosition[] = [
   },
 ];
 
+/**
+ * 勤務パターンの例（2026-12-27 所長指示：金額は出さず、働く姿を想像できるように）。
+ * 時間は今の勤務時間・診療時間（予定）にそろえる。給与は SALARY_MODELS と求人票・面談で。
+ * segments は 8:00〜19:30 の帯の上の [開始, 終了, 種類]（時は小数。8.5=8:30）。
+ */
+export const WORK_PATTERNS = {
+  ja: {
+    heading: "勤務パターンの例",
+    intro: "「どんな1日になるのか」を思い浮かべていただけるように、代表的な3つの働き方を図にしました。",
+    legend: { work: "勤務", rest: "昼休み（休憩）", off: "勤務なし" },
+    items: [
+      {
+        title: "常勤",
+        days: "月〜金",
+        segments: [[8, 12.5, "work"], [12.5, 15, "rest"], [15, 18.5, "work"]],
+        points: [
+          "8:00〜18:30（休憩 12:30〜15:00）",
+          "週に1日、午後を休みにする形もご相談いただけます",
+          "水曜日の夜の時間（19:30まで）は、シフトで受け持つ予定です",
+        ],
+      },
+      {
+        title: "午前だけ（パート）",
+        days: "週2〜5日など",
+        segments: [[8, 13, "work"]],
+        points: [
+          "8:00〜13:00ごろ。お昼で仕事を終えられます",
+          "お子さんの送り迎えや、扶養の範囲で働きたい方に",
+        ],
+      },
+      {
+        title: "夕方だけ（パート）",
+        days: "週2〜5日など",
+        segments: [[15, 18.5, "work"]],
+        points: [
+          "15:00〜18:30ごろ（水曜日は 16:00〜19:30 の予定）",
+          "午前は別のご予定がある方、子育てが一段落した方に",
+        ],
+      },
+    ],
+    notes: [
+      "昼休みは休憩の時間です。ご自宅に帰って過ごしていただくこともできます。",
+      "どれも勤務の例です。曜日・時間は、ご希望に合わせてご相談に応じます。",
+      "水曜日の夕方の診療時間は予定の段階です。決まりしだい、このページでお知らせします。",
+      "給与などの条件は、下の「働き方・収入モデル例」と、求人票（2027年4月ごろ）・面談でお伝えします。",
+    ],
+  },
+  en: {
+    heading: "Example work patterns",
+    intro: "To help you picture a typical day, here are three representative ways of working.",
+    legend: { work: "Working", rest: "Lunch break", off: "Off" },
+    items: [
+      {
+        title: "Full-time",
+        days: "Mon–Fri",
+        segments: [[8, 12.5, "work"], [12.5, 15, "rest"], [15, 18.5, "work"]],
+        points: [
+          "8:00–18:30 (break 12:30–15:00)",
+          "Taking one afternoon off each week can be discussed",
+          "The Wednesday evening hours (until 19:30) are planned to be covered by shifts",
+        ],
+      },
+      {
+        title: "Mornings only (part-time)",
+        days: "e.g. 2–5 days a week",
+        segments: [[8, 13, "work"]],
+        points: [
+          "About 8:00–13:00 — finish by lunchtime",
+          "Suits those doing school runs or working within dependent limits",
+        ],
+      },
+      {
+        title: "Evenings only (part-time)",
+        days: "e.g. 2–5 days a week",
+        segments: [[15, 18.5, "work"]],
+        points: [
+          "About 15:00–18:30 (Wednesdays planned 16:00–19:30)",
+          "Suits those with other plans in the morning, or whose children have grown",
+        ],
+      },
+    ],
+    notes: [
+      "The lunch break is your own time. You are welcome to go home during it.",
+      "These are examples only. Days and hours can be discussed to suit you.",
+      "Wednesday evening clinic hours are still at the planning stage. We will update this page once they are decided.",
+      "Pay and other terms are shown in the pay models below, and in the job listing (around April 2027) and interviews.",
+    ],
+  },
+} as const;
+
 /** 求職者が働き方・収入を具体的にイメージできるようにするモデル例。実在の個人を示すものではない。 */
 export const SALARY_MODELS = {
   ja: {
@@ -700,7 +790,7 @@ export const COMMON_EMPLOYMENT_TERMS = {
     heading: "共通の労働条件について",
     note: "※ 各職種の募集要項に別の記載がある場合は、そちらが優先されます。",
     items: [
-      { label: "勤務日数・時間帯", value: "常勤は月〜金 8:00〜18:30（休憩12:30〜15:00・実働8時間、週40時間）（案）。パートは午前のみの勤務も可能です。勤務日数などは、ご希望やライフスタイルに合わせてご相談に応じます" },
+      { label: "勤務日数・時間帯", value: "常勤は月〜金 8:00〜18:30（休憩12:30〜15:00・実働8時間、週40時間）（案）。パートは午前のみ・夕方のみの勤務も可能です。勤務日数などは、ご希望やライフスタイルに合わせてご相談に応じます" },
       { label: "休日", value: "年間休日120日（土曜・日曜・祝日、年末年始〈12/29〜1/3〉）。土日に所長が行うことがある「けが外来」は所長1人で行い、スタッフの出勤はありません" },
       { label: "昇給", value: "年1回（診療所の業績および個人の評価による ※開所初年度は規定による）" },
       { label: "賞与（予定）", value: "常勤：年2回、基本給の年間計3.0か月分（案）（開所初年度は計2.0か月分（案）から始め、2年目以降に引き上げます。一度決めた水準は下げない方針です。診療所の業績および個人の評価により決定）／パート：寸志あり（勤務状況による）" },
@@ -719,7 +809,7 @@ export const COMMON_EMPLOYMENT_TERMS = {
     heading: "Common employment terms",
     note: "* Where a role's listing states different terms, those take precedence.",
     items: [
-      { label: "Work days & hours", value: "Full-time: Mon–Fri 8:00–18:30 (break 12:30–15:00; 8 hours of work, 40 hours a week) (tentative). Part-time morning-only shifts are possible. We will discuss working days to suit your wishes and lifestyle" },
+      { label: "Work days & hours", value: "Full-time: Mon–Fri 8:00–18:30 (break 12:30–15:00; 8 hours of work, 40 hours a week) (tentative). Part-time morning-only or evening-only shifts are possible. We will discuss working days to suit your wishes and lifestyle" },
       { label: "Holidays", value: "120 days off per year (Saturdays, Sundays, public holidays, and the New Year break, 29 Dec – 3 Jan). The director's occasional weekend injury clinic is run by the director alone, and staff do not work" },
       { label: "Pay raises", value: "Once a year (based on clinic performance and individual evaluation; per internal rules in our first year)" },
       { label: "Bonus (planned)", value: "Full-time: twice a year, totaling 3.0 months of base salary per year (tentative) (starting at 2.0 months in our first year and raised from the second year; once set, we do not intend to lower the level. Decided based on clinic performance and individual evaluation) / Part-time: a small bonus, depending on work record" },
