@@ -33,6 +33,8 @@ sources:
 
 立ち上がると、血液は重力で足のほうへ下がります。ふだんは自律神経（血圧や脈を、意識しなくても調整してくれる神経）がすぐに血管をしめて、頭へ血を送り返します。この調整が追いつかないと、頭への血が足りなくなり、立ちくらみやだるさが出ます。
 
+![起立性調節障害で、立つと血液が足へ下がり、自律神経の調整が追いつかないと頭への血が足りなくなるしくみと、家庭でできる工夫の図](/blog/figs/kodomo-asa-okirarenai-1.jpg "立つと血液は足のほうへ下がります。調整が追いつかないと頭への血が足りなくなり、立ちくらみやだるさが出ます。家庭では、ゆっくり立つ、水分をこまめにとる、毎日歩くなどの工夫が中心になります。")
+
 起立性調節障害は、小学校の高学年ごろから増え、日本小児心身医学会によると、軽いものも含めて**中学生の約1割**にみられます。体が大きく育つ時期に、自律神経の調整が追いつかないことが関係すると考えられています。
 
 ### こんな様子はありませんか
@@ -116,6 +118,8 @@ Today I want to talk about something that can lie behind "can't get up": **ortho
 ### A physical condition common in adolescence
 
 When you stand, gravity pulls blood toward your legs. Normally the autonomic nerves — the nerves that adjust blood pressure and heart rate without you thinking about it — quickly tighten the blood vessels and send blood back up to the head. When that adjustment can't keep up, the brain gets too little blood, causing dizziness and tiredness.
+
+![How orthostatic dysregulation happens: blood pooling in the legs when standing, and home tips](/blog/figs/kodomo-asa-okirarenai-1.jpg "When you stand, blood moves toward the legs. If the autonomic adjustment cannot keep up, too little blood reaches the head, causing dizziness and tiredness. At home, standing up slowly, drinking fluids regularly and walking daily are the mainstays.")
 
 Orthostatic dysregulation becomes more common from the upper years of elementary school. According to the Japanese Society of Psychosomatic Pediatrics, including mild cases it affects **about one in ten junior high school students**. It's thought to be related to the autonomic nerves not keeping up while the body is growing fast.
 

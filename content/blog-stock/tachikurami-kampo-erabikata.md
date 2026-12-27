@@ -31,6 +31,8 @@ sources:
 
 あくまでイメージですが、立ちくらみやふらつきに使われることのある漢方薬を、背景ごとに並べます。実際には、診察で体質や持病、のんでいるお薬を確かめたうえで、医師が選びます。ここに当てはまるからといって、効くとは限りません。
 
+![立ちくらみに使われることのある6つの漢方薬を背景ごとに並べ、市販薬の注意を示した図](/blog/figs/tachikurami-kampo-erabikata-1.jpg "立ちくらみに使われることのある漢方薬は、症状だけでなく体質に合わせて考えます。市販薬は甘草の重ねのみに注意し、医師や薬剤師に相談してください。")
+
 | 漢方薬 | 主な背景 | 使われることのある場面 | 甘草（かんぞう） |
 |---|---|---|---|
 | 苓桂朮甘湯（りょうけいじゅつかんとう） | 水のかたより | 立ちくらみやめまい、どうき、のぼせがあり、尿が少ない | 含む |
@@ -95,6 +97,8 @@ To answer first: **Kampo medicine is chosen by constitution, not just by symptom
 ### An outline of six formulas
 
 This is only a rough picture, but here are Kampo formulas sometimes used for dizziness on standing, grouped by background. In practice, a doctor chooses after checking your constitution, other conditions and current medicines. Fitting a description here doesn't mean a formula will work for you.
+
+![Six Kampo formulas sometimes used for dizziness on standing, grouped by background, with a caution about over-the-counter products](/blog/figs/tachikurami-kampo-erabikata-1.jpg "Kampo formulas sometimes used for dizziness are chosen by constitution, not just by symptom. With over-the-counter products, watch out for doubling up on licorice and ask a doctor or pharmacist.")
 
 | Formula | Main background | When it's sometimes used | Licorice (*kanzo*) |
 |---|---|---|---|

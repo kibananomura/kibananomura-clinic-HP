@@ -48,6 +48,8 @@ sources:
 
 ### 漢方で見る、立ちくらみの3つの背景
 
+![漢方で見る立ちくらみの3つの背景（水のかたより、体の冷え、エネルギー不足）の図](/blog/figs/tachikurami-kampo-1.jpg "同じ立ちくらみでも、水のかたより・体の冷え・エネルギー不足など、背景は人によって違います。")
+
 | 背景 | 体の中のイメージ | よくあるサイン |
 |---|---|---|
 | 水のかたより（水滞（すいたい）） | 体の水分がうまくめぐらず、偏っている | むくみやすい、雨や低気圧の日に重い、胃のあたりでちゃぽちゃぽ音がする、頭が重い |
@@ -122,6 +124,8 @@ In Kampo, even for the same dizziness, treatment is considered by looking at wha
 Think of a car that's hard to start: whether it's low on fuel, sluggish from the cold, or has water in it changes how you fix it. There are roughly three common backgrounds to dizziness on standing.
 
 ### Three backgrounds to dizziness, seen through Kampo
+
+![The three backgrounds to dizziness on standing seen through Kampo: uneven water, coldness and low energy](/blog/figs/tachikurami-kampo-1.jpg "Even with the same dizziness, the background differs from person to person: uneven water, coldness or low energy.")
 
 | Background | Picture inside the body | Common signs |
 |---|---|---|
