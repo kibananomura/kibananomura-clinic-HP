@@ -5,6 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useSite } from "../lib/site";
 import { OPEN_CHAT_EVENT } from "./chat-events";
+import { trackLineClick } from "../lib/line-track";
 
 /**
  * HP案内チャットボット「キバナビ」（右下のボタンから開くチャット窓）。
@@ -336,6 +337,14 @@ function MiniVideo({ lang }: { lang: keyof typeof MINI_VIDEO }) {
 
   if (hidden) return null;
 
+  // 再生の回数を数える（日本語版・英語版を分けて。Supabase の line_clicks に place=video_ja_play など。2026-12-28 所長指示）
+  // 小窓が出ただけでは数えない。タップして大きく再生したときと、最後まで見たときだけ
+  const videoKey = lang === "en" ? "en" : "ja";
+  function onOpen() {
+    trackLineClick(`video_${videoKey}_play`);
+    setExpanded(true);
+  }
+
   function onClose() {
     ref.current?.pause();
     sessionStorage.setItem(MINI_VIDEO_HIDE_KEY, "1");
@@ -353,7 +362,7 @@ function MiniVideo({ lang }: { lang: keyof typeof MINI_VIDEO }) {
           loop
           playsInline
           preload="metadata"
-          onClick={() => setExpanded(true)}
+          onClick={onOpen}
           className="h-full w-full cursor-pointer object-cover"
           aria-label={mv.open}
         />
@@ -395,6 +404,7 @@ function MiniVideo({ lang }: { lang: keyof typeof MINI_VIDEO }) {
               poster={mv.poster}
               playsInline
               controls
+              onEnded={() => trackLineClick(`video_${videoKey}_end`)}
               className="h-full w-full object-contain"
             />
             <button
