@@ -659,16 +659,16 @@ export const WORK_PATTERNS = {
         segments: [[8, 12.5, "work"], [12.5, 15, "rest"], [15, 18.5, "work"]],
         points: [
           "8:00〜18:30（休憩 12:30〜15:00）",
-          "週に1日、午後を休みにする形もご相談いただけます",
-          "水曜日の夜の時間（19:30まで）は、シフトで受け持つ予定です",
+          "週に1日、午後を休みにする形もご相談いただけます（その場合の勤務時間・給与の扱いは面談でご説明します）",
+          "水曜日は午後の診療が 16:00〜19:30 の予定のため、休憩を 12:30〜16:00 にずらして 19:30 まで受け持つ形を考えています（実働8時間は同じ）",
         ],
       },
       {
         title: "午前だけ（パート）",
         days: "週2〜5日など",
-        segments: [[8, 13, "work"]],
+        segments: [[8.5, 12.5, "work"]],
         points: [
-          "8:00〜13:00ごろ。お昼で仕事を終えられます",
+          "午前の4時間ほど（例：8:30〜12:30）。お昼で仕事を終えられます",
           "お子さんの送り迎えや、扶養の範囲で働きたい方に",
         ],
       },
@@ -678,7 +678,7 @@ export const WORK_PATTERNS = {
         segments: [[15, 18.5, "work"]],
         points: [
           "15:00〜18:30ごろ（水曜日は 16:00〜19:30 の予定）",
-          "午前は別のご予定がある方、子育てが一段落した方に",
+          "午前は別のご予定がある方、午後から働きたい方に",
         ],
       },
     ],
@@ -700,16 +700,16 @@ export const WORK_PATTERNS = {
         segments: [[8, 12.5, "work"], [12.5, 15, "rest"], [15, 18.5, "work"]],
         points: [
           "8:00–18:30 (break 12:30–15:00)",
-          "Taking one afternoon off each week can be discussed",
-          "The Wednesday evening hours (until 19:30) are planned to be covered by shifts",
+          "Taking one afternoon off each week can be discussed (working hours and pay in that case will be explained at interview)",
+          "As Wednesday afternoon clinic is planned for 16:00–19:30, we are considering shifting the break to 12:30–16:00 and working until 19:30 that day (still 8 hours of work)",
         ],
       },
       {
         title: "Mornings only (part-time)",
         days: "e.g. 2–5 days a week",
-        segments: [[8, 13, "work"]],
+        segments: [[8.5, 12.5, "work"]],
         points: [
-          "About 8:00–13:00 — finish by lunchtime",
+          "About 4 hours in the morning (e.g. 8:30–12:30) — finish by lunchtime",
           "Suits those doing school runs or working within dependent limits",
         ],
       },
@@ -719,7 +719,7 @@ export const WORK_PATTERNS = {
         segments: [[15, 18.5, "work"]],
         points: [
           "About 15:00–18:30 (Wednesdays planned 16:00–19:30)",
-          "Suits those with other plans in the morning, or whose children have grown",
+          "Suits those with other plans in the morning, or who prefer to start in the afternoon",
         ],
       },
     ],
