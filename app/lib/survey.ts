@@ -19,7 +19,9 @@ export const SURVEY_SOURCES = {
   instagram: "Instagram",
   facebook: "Facebook",
   hp: "ホームページ・所長ブログ",
-  family: "家族・知人などから人づてに",
+  // family は熊野堂地班の回覧板のQRで配り済み（2026-12-27 Muse依頼・所長指示）。家族・知人へのシェアは share を使う
+  family: "自治会の回覧板",
+  share: "家族・知人などから人づてに",
   poster: "建設地のポスター",
   dental: "歯科医院のポスター",
 } as const;
