@@ -8477,13 +8477,6 @@ export const generatedPosts: BlogPost[] = [
         "ja": "吐いたあと、すぐに水を飲ませていませんか？〜子どものおう吐・下痢のときの水分のとり方〜",
         "en": "Giving water right after your child vomits? — How to give fluids when children have vomiting and diarrhea"
       }
-    ],
-    "upcoming": [
-      {
-        "slug": "tachikurami-jushin-meyasu",
-        "ja": "「ただの立ちくらみ」と放っておいていい？〜受診の目安と、診察室で伝えてほしい3つのこと〜",
-        "en": "Is it \"just a head rush,\" or should you get it checked? — When to see a doctor, and three things to tell us"
-      }
     ]
   },
   {
@@ -14423,6 +14416,11 @@ export const generatedPosts: BlogPost[] = [
         "slug": "hanamizu-tankiri",
         "ja": "鼻水なのに「たんを切る薬」？——止めるより、治して出し切るための薬です",
         "en": "A \"phlegm medicine\" for a runny nose? — It's for healing and clearing, not just stopping"
+      },
+      {
+        "slug": "tachikurami-kampo-erabikata",
+        "ja": "立ちくらみに使われる漢方薬、選ぶ前に知っておきたいこと〜6つの処方の特徴と、市販薬で気をつけること〜",
+        "en": "Kampo for dizziness on standing: what to know before you choose — Six formulas, and cautions with over-the-counter Kampo"
       }
     ]
   },
@@ -14971,14 +14969,14 @@ export const generatedPosts: BlogPost[] = [
     ],
     "upcoming": [
       {
+        "slug": "kodomo-asa-okirarenai",
+        "ja": "子どもが朝起きられないのは、なまけ？〜立ちくらみと起立性調節障害、家庭でできること〜",
+        "en": "Is your child just being lazy in the morning? — Dizziness, orthostatic dysregulation, and what you can do at home"
+      },
+      {
         "slug": "female-hair-loss-systemic-signs",
         "ja": "女性の薄毛は「髪だけの問題」じゃない？——生理や貧血との、意外な関係",
         "en": "Is women's hair thinning just about hair? — The surprising links to periods and anemia"
-      },
-      {
-        "slug": "tachikurami-jushin-meyasu",
-        "ja": "「ただの立ちくらみ」と放っておいていい？〜受診の目安と、診察室で伝えてほしい3つのこと〜",
-        "en": "Is it \"just a head rush,\" or should you get it checked? — When to see a doctor, and three things to tell us"
       }
     ]
   },
@@ -20290,9 +20288,9 @@ export const generatedPosts: BlogPost[] = [
     ],
     "upcoming": [
       {
-        "slug": "tachikurami-kampo",
-        "ja": "検査は異常なし、でも立ちくらみがつらい〜漢方から見た「3つの背景」〜",
-        "en": "Tests came back normal, but the dizziness is still hard — the \"three backgrounds\" seen through Kampo"
+        "slug": "kodomo-asa-okirarenai",
+        "ja": "子どもが朝起きられないのは、なまけ？〜立ちくらみと起立性調節障害、家庭でできること〜",
+        "en": "Is your child just being lazy in the morning? — Dizziness, orthostatic dysregulation, and what you can do at home"
       }
     ]
   },
@@ -26053,8 +26051,22 @@ export const generatedPosts: BlogPost[] = [
 
 export const generatedUpcoming: UpcomingPost[] = [
   {
-    "slug": "koureisha-ketsuatsu-mokuhyou",
+    "slug": "kodomo-asa-okirarenai",
     "date": "2026.12.28",
+    "ja": {
+      "title": "子どもが朝起きられないのは、なまけ？〜立ちくらみと起立性調節障害、家庭でできること〜",
+      "excerpt": "「昨日の夜はあんなに元気だったのに」。何度起こしても起きない朝、つい声が大きくなっていませんか。",
+      "subcategory": "子どもの健康"
+    },
+    "en": {
+      "title": "Is your child just being lazy in the morning? — Dizziness, orthostatic dysregulation, and what you can do at home",
+      "excerpt": "“They were so lively last night.” On mornings when your child won't get up no matter how often you call, do you find yourself raising your voice?",
+      "subcategory": "Children's health"
+    }
+  },
+  {
+    "slug": "koureisha-ketsuatsu-mokuhyou",
+    "date": "2026.12.29",
     "ja": {
       "title": "年をとったら、血圧は少し高めでいい？——「下げるとふらつく」が心配な方へ",
       "excerpt": "「年をとったら、血圧は高めのほうが安心なんですよね？」——実は、新しいガイドラインの答えは少し違います。",
@@ -26068,7 +26080,7 @@ export const generatedUpcoming: UpcomingPost[] = [
   },
   {
     "slug": "ketsuatsu-130-asa",
-    "date": "2026.12.29",
+    "date": "2026.12.30",
     "ja": {
       "title": "痛くもかゆくもないから、血圧はまだ大丈夫？——40代・50代からの「130」と「朝の1回」",
       "excerpt": "職場の血圧計で「ちょっと高いかも」。そのまま忘れてしまっていませんか？",
@@ -26082,7 +26094,7 @@ export const generatedUpcoming: UpcomingPost[] = [
   },
   {
     "slug": "ai-shirabete-jushin",
-    "date": "2026.12.30",
+    "date": "2026.12.31",
     "ja": {
       "title": "「AIに聞いてきたんですが…」大歓迎です——血圧やお薬をAIで調べたあとに、診察室でしてほしいこと",
       "excerpt": "AIの答えと医師の説明が違ったとき、どちらを信じればいいのでしょう。",
@@ -26096,7 +26108,7 @@ export const generatedUpcoming: UpcomingPost[] = [
   },
   {
     "slug": "kouatsu-kusuri-fueru",
-    "date": "2026.12.31",
+    "date": "2027.01.01",
     "ja": {
       "title": "薬を飲んでいるのに、血圧が目標に届かないのはなぜ？——薬が増えるのは「悪化」ではありません",
       "excerpt": "「薬が増える＝悪くなっている」。そう思って、ひそかに落ちこんでいませんか？",
@@ -26110,7 +26122,7 @@ export const generatedUpcoming: UpcomingPost[] = [
   },
   {
     "slug": "ketsuatsu-tashizan-kintore",
-    "date": "2027.01.01",
+    "date": "2027.01.02",
     "ja": {
       "title": "減塩ばかりで、食べる楽しみがなくなった？——血圧のための「足し算」の習慣と、おうちでできる筋トレ",
       "excerpt": "「あれもダメ、これもダメ」に疲れたら、今日は「足すこと」から考えてみませんか。",
@@ -26124,7 +26136,7 @@ export const generatedUpcoming: UpcomingPost[] = [
   },
   {
     "slug": "katei-ketsuatsu-issho-ni",
-    "date": "2027.01.02",
+    "date": "2027.01.03",
     "ja": {
       "title": "「病院では緊張するだけ。家では低い日もあるから大丈夫」？——家の血圧を味方にして、治療を「一緒に決める」",
       "excerpt": "高い日は「たまたま」、低い日は「やっぱり大丈夫」。その見方、少しもったいないかもしれません。",
@@ -26138,7 +26150,7 @@ export const generatedUpcoming: UpcomingPost[] = [
   },
   {
     "slug": "ketsuatsu-kosodate-sedai",
-    "date": "2027.01.03",
+    "date": "2027.01.04",
     "ja": {
       "title": "血圧の話は、シニア世代だけのもの？——子育て世代こそ「気づいた今」がチャンスです",
       "excerpt": "整形外科や婦人科で、思いがけず「血圧が高いですね」と言われたことはありませんか？",
@@ -26152,7 +26164,7 @@ export const generatedUpcoming: UpcomingPost[] = [
   },
   {
     "slug": "hanamizu-tankiri",
-    "date": "2027.01.04",
+    "date": "2027.01.05",
     "ja": {
       "title": "鼻水なのに「たんを切る薬」？——止めるより、治して出し切るための薬です",
       "excerpt": "薬局で「たんを切るお薬です」。でも、出ているのは鼻水なんです。",
@@ -26166,7 +26178,7 @@ export const generatedUpcoming: UpcomingPost[] = [
   },
   {
     "slug": "alopecia-areata-stress-myth",
-    "date": "2027.01.05",
+    "date": "2027.01.06",
     "ja": {
       "title": "円形脱毛症は「ストレスのせい」？——自分を責めなくていい理由",
       "excerpt": "「ストレスをためこんだ自分のせいだ」。そう思いこんでいませんか。",
@@ -26180,7 +26192,7 @@ export const generatedUpcoming: UpcomingPost[] = [
   },
   {
     "slug": "hair-loss-2-3-months-ago",
-    "date": "2027.01.06",
+    "date": "2027.01.07",
     "ja": {
       "title": "急に抜け毛が増えたら、思い出してほしいのは「2〜3か月前」のこと",
       "excerpt": "排水口の髪の量にどきっとしたら、カレンダーを2〜3か月さかのぼってみてください。",
@@ -26194,7 +26206,7 @@ export const generatedUpcoming: UpcomingPost[] = [
   },
   {
     "slug": "circular-hair-loss-differential",
-    "date": "2027.01.07",
+    "date": "2027.01.08",
     "ja": {
       "title": "丸く髪が抜けたら、円形脱毛症？——ほかの病気がかくれていることもあります",
       "excerpt": "「10円ハゲ」と決めつけて、家にある塗り薬を使う前に。",
@@ -26208,7 +26220,7 @@ export const generatedUpcoming: UpcomingPost[] = [
   },
   {
     "slug": "female-hair-loss-collection-tips",
-    "date": "2027.01.08",
+    "date": "2027.01.09",
     "ja": {
       "title": "「最近、髪が減った気がする」——その直感は、たいてい正しい",
       "excerpt": "「気のせいですよ」と言われても、自分の髪のことは自分がいちばん知っています。",
@@ -26222,7 +26234,7 @@ export const generatedUpcoming: UpcomingPost[] = [
   },
   {
     "slug": "female-hair-loss-systemic-signs",
-    "date": "2027.01.09",
+    "date": "2027.01.10",
     "ja": {
       "title": "女性の薄毛は「髪だけの問題」じゃない？——生理や貧血との、意外な関係",
       "excerpt": "育毛剤を変えても変わらない。そんなときは、髪ではなく体の声を聞いてみませんか。",
@@ -26236,7 +26248,7 @@ export const generatedUpcoming: UpcomingPost[] = [
   },
   {
     "slug": "hair-transplant-medical-rules",
-    "date": "2027.01.10",
+    "date": "2027.01.11",
     "ja": {
       "title": "植毛や美容医療を考える前に——知っておきたい「医学のルール」",
       "excerpt": "植毛の広告に、つい目がとまる。その気持ち、よく分かります。",
@@ -26250,7 +26262,7 @@ export const generatedUpcoming: UpcomingPost[] = [
   },
   {
     "slug": "severe-alopecia-jak-inhibitors-timing",
-    "date": "2027.01.11",
+    "date": "2027.01.12",
     "ja": {
       "title": "円形脱毛症の治療は、大きく進んでいます——新しい飲み薬と「相談のタイミング」",
       "excerpt": "「どうせ治らない」とあきらめる前に、知ってほしい新しい選択肢があります。",
@@ -26264,7 +26276,7 @@ export const generatedUpcoming: UpcomingPost[] = [
   },
   {
     "slug": "pediatric-alopecia-parents-guide",
-    "date": "2027.01.12",
+    "date": "2027.01.13",
     "ja": {
       "title": "子どもが円形脱毛症になったら——親御さんに知っておいてほしい「言葉かけ」と治療のこと",
       "excerpt": "わが子の髪が抜けているのに気づいた夜。いちばん眠れないのは、親御さんかもしれません。",
@@ -26278,7 +26290,7 @@ export const generatedUpcoming: UpcomingPost[] = [
   },
   {
     "slug": "drug-induced-hair-loss",
-    "date": "2027.01.13",
+    "date": "2027.01.14",
     "ja": {
       "title": "その抜け毛、飲みはじめたお薬の影響かも？——自分でやめてはいけない理由",
       "excerpt": "抜け毛が増えた時期と、新しいお薬を始めた時期。3か月ずらして見比べてみてください。",
@@ -26292,7 +26304,7 @@ export const generatedUpcoming: UpcomingPost[] = [
   },
   {
     "slug": "hair-loss-mental-health-support",
-    "date": "2027.01.14",
+    "date": "2027.01.15",
     "ja": {
       "title": "「抜け毛くらいで病院なんて」と思っていませんか——心の負担を軽くするためにできること",
       "excerpt": "たかが髪、と言われても。毎朝の鏡がつらいのは、あなただけではありません。",
@@ -26306,21 +26318,21 @@ export const generatedUpcoming: UpcomingPost[] = [
   },
   {
     "slug": "tachikurami-jushin-meyasu",
-    "date": "2027.01.15",
+    "date": "2027.01.16",
     "ja": {
       "title": "「ただの立ちくらみ」と放っておいていい？〜受診の目安と、診察室で伝えてほしい3つのこと〜",
       "excerpt": "立ち上がった瞬間、目の前がすっと暗くなる。「貧血かな」で済ませていませんか。",
-      "subcategory": "子どもの健康"
+      "subcategory": "健診・検査"
     },
     "en": {
       "title": "Is it \"just a head rush,\" or should you get it checked? — When to see a doctor, and three things to tell us",
       "excerpt": "You stand up, and for a moment everything goes dark. Have you been brushing it off as \"just anemia\"?",
-      "subcategory": "Children's health"
+      "subcategory": "Checkups & tests"
     }
   },
   {
     "slug": "tachikurami-kampo",
-    "date": "2027.01.16",
+    "date": "2027.01.17",
     "ja": {
       "title": "検査は異常なし、でも立ちくらみがつらい〜漢方から見た「3つの背景」〜",
       "excerpt": "「検査では何もないと言われたんです。でも、朝がつらくて」——その声に、漢方の見方が役に立つことがあります。",
@@ -26329,7 +26341,21 @@ export const generatedUpcoming: UpcomingPost[] = [
     "en": {
       "title": "Tests came back normal, but the dizziness is still hard — the \"three backgrounds\" seen through Kampo",
       "excerpt": "“The tests showed nothing. But my mornings are still so hard.” — for that, the Kampo way of seeing things may help.",
-      "subcategory": "Sleep and rest"
+      "subcategory": "Sleep & rest"
+    }
+  },
+  {
+    "slug": "tachikurami-kampo-erabikata",
+    "date": "2027.01.18",
+    "ja": {
+      "title": "立ちくらみに使われる漢方薬、選ぶ前に知っておきたいこと〜6つの処方の特徴と、市販薬で気をつけること〜",
+      "excerpt": "「立ちくらみの漢方」を薬局で探して、どれを選べばいいか迷ったことはありませんか。",
+      "subcategory": "睡眠・休養"
+    },
+    "en": {
+      "title": "Kampo for dizziness on standing: what to know before you choose — Six formulas, and cautions with over-the-counter Kampo",
+      "excerpt": "Have you ever stood in a pharmacy looking for “Kampo for dizziness,” unsure which one to pick?",
+      "subcategory": "Sleep & rest"
     }
   }
 ];

@@ -50,6 +50,7 @@ export const BLOG_TAGS: Record<string, BlogTags> = {
   "kodomo-netsu-jushin": { ja: ["子どもの熱", "発熱", "受診の目安"], en: ["Fever in children", "Fever", "When to see a doctor"] },
   "kodomo-outo-geri-suibun": { ja: ["子どものおう吐", "下痢", "水分補給"], en: ["Vomiting in children", "Diarrhea", "Rehydration"] },
   "touen-toukou-itsukara": { ja: ["出席停止", "登園・登校", "インフルエンザ"], en: ["School exclusion", "Returning to school", "Influenza"] },
+  "kodomo-asa-okirarenai": { ja: ["朝起きられない", "立ちくらみ", "起立性調節障害", "頭痛"], en: ["Can't get up in the morning", "Dizziness on standing", "Orthostatic dysregulation", "Headache"] },
 
   // 子どものアレルギー（2027年1月のシリーズ）
   "rinyushoku-allergy-yobou": { ja: ["食物アレルギー", "離乳食", "卵アレルギー"], en: ["Food allergy", "Baby food", "Egg allergy"] },
@@ -136,8 +137,9 @@ export const BLOG_TAGS: Record<string, BlogTags> = {
   "obaachan-chie-yojo": { ja: ["養生", "鼻血", "冷え", "民間療法"], en: ["Self-care", "Nosebleeds", "Feeling cold", "Home remedies"] },
 
   // めまい・立ちくらみ（2027年1月）
-  "tachikurami-jushin-meyasu": { ja: ["立ちくらみ", "めまい", "起立性調節障害", "失神"], en: ["Dizziness on standing", "Dizziness", "Orthostatic dysregulation", "Fainting"] },
+  "tachikurami-jushin-meyasu": { ja: ["立ちくらみ", "めまい", "失神", "受診の目安"], en: ["Dizziness on standing", "Dizziness", "Fainting", "When to see a doctor"] },
   "tachikurami-kampo": { ja: ["立ちくらみ", "めまい", "漢方", "自律神経"], en: ["Dizziness on standing", "Dizziness", "Kampo", "Autonomic nerves"] },
+  "tachikurami-kampo-erabikata": { ja: ["立ちくらみ", "めまい", "漢方", "市販薬"], en: ["Dizziness on standing", "Dizziness", "Kampo", "Over-the-counter medicine"] },
 
   // 男性の健康（日付未定）
   "loh-chiryo": { ja: ["男性更年期", "LOH症候群"], en: ["Male menopause", "LOH syndrome"] },

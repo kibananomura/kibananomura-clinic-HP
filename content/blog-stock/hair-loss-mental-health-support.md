@@ -1,5 +1,5 @@
 ---
-date: 2027.01.14
+date: 2027.01.15
 cover: /blog/hair-loss-mental-health-support.jpg
 category_ja: 健康・予防の話
 category_en: Health and prevention

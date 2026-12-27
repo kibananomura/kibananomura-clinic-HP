@@ -14,6 +14,7 @@ import { withWbr } from "../lib/jp-break";
  *   - "[リンク文字](/blog/slug)" → サイト内リンク
  *   - "[リンク文字](https://...)" → 外部リンク（新しいタブで開く・↗ 付き）
  *   - 行頭 "> " が連続する行 → 引用・ひと言（左に線の入った囲み）
+ *   - 行頭 "|" が連続する行 → 表（1行目が見出し、"|---|" の行は区切り。スマホでは横にずらして読む。2026-12-27 所長が表を許可）
  */
 
 function renderInline(text: string, breakHints = false): ReactNode[] {
@@ -88,8 +89,50 @@ export default function BlogRichText({ text }: { text: string }) {
     quoteBuffer = [];
   };
 
+  let tableBuffer: string[][] = [];
+  const flushTable = (key: string) => {
+    if (tableBuffer.length === 0) return;
+    const [head, ...rows] = tableBuffer;
+    elements.push(
+      <div key={key} className="my-2 overflow-x-auto rounded-2xl border border-ink/10">
+        <table className="w-full min-w-[520px] border-collapse text-left text-[14px] leading-[1.8]">
+          <thead className="bg-accent/60">
+            <tr>
+              {head.map((h, j) => (
+                <th key={j} scope="col" className="px-3 py-2 font-bold text-ink">
+                  {renderInline(h)}
+                </th>
+              ))}
+            </tr>
+          </thead>
+          <tbody>
+            {rows.map((r, ri) => (
+              <tr key={ri} className="border-t border-ink/10 align-top">
+                {r.map((cell, j) => (
+                  <td key={j} className={`px-3 py-2 text-ink/80 ${j === 0 ? "font-bold text-ink" : ""}`}>
+                    {renderInline(cell)}
+                  </td>
+                ))}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    );
+    tableBuffer = [];
+  };
+
   lines.forEach((line, i) => {
     const trimmed = line.trim();
+    if (trimmed.startsWith("|")) {
+      flushList(`list-${i}`);
+      flushQuote(`quote-${i}`);
+      const cells = trimmed.replace(/^\|/, "").replace(/\|$/, "").split("|").map((c) => c.trim());
+      if (cells.every((c) => /^:?-{3,}:?$/.test(c))) return; // 区切りの行
+      tableBuffer.push(cells);
+      return;
+    }
+    flushTable(`table-${i}`);
     if (trimmed.startsWith("> ")) {
       flushList(`list-${i}`);
       quoteBuffer.push(trimmed.slice(2));
@@ -124,6 +167,7 @@ export default function BlogRichText({ text }: { text: string }) {
   });
   flushList("list-end");
   flushQuote("quote-end");
+  flushTable("table-end");
 
   return <div className="space-y-3">{elements}</div>;
 }
