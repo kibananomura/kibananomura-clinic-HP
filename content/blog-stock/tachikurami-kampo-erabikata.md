@@ -1,6 +1,6 @@
 ---
 date: 2027.01.18
-cover: /blog/kibana-landscape.jpg
+cover: /blog/tachikurami-kampo-erabikata.jpg
 category_ja: 健康・予防の話
 category_en: Health and prevention
 subcategory_ja: 睡眠・休養

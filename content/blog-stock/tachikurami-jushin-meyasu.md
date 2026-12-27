@@ -1,6 +1,6 @@
 ---
 date: 2027.01.16
-cover: /blog/kibana-landscape.jpg
+cover: /blog/tachikurami-jushin-meyasu.jpg
 category_ja: 健康・予防の話
 category_en: Health and prevention
 subcategory_ja: 健診・検査
@@ -44,6 +44,8 @@ sources:
 ろれつや手足の症状、気を失ったまま戻らない、胸の痛みが続く、突然の激しい頭痛のときは、迷わず119番を。
 
 ### 「どんな感じか」で、考える原因が変わります
+
+![立ちくらみ・めまいの感じ方の3つのタイプ「目の前が暗くなる」「ぐるぐる回る」「ふわふわする」を比べた図](/blog/figs/tachikurami-jushin-meyasu-1.jpg "「どんな感じか」が原因を考える手がかりになります。目の前が暗くなる、ぐるぐる回る、ふわふわするなど、感じたままを診察室で教えてください。")
 
 これまで医師として外来に立ってきたなかで、「貧血かと思って」と相談される方を多く見てきましたが、調べてみると、原因はいろいろです。手がかりになるのが「どんな感じか」です。
 
@@ -122,6 +124,8 @@ First, please remember this. In the following cases, don't wait — see a doctor
 If there's slurred speech, weakness on one side, someone who has fainted doesn't come round, chest pain that doesn't go away, or a sudden severe headache, call 119 without hesitating.
 
 ### What it feels like changes the likely cause
+
+![Three ways dizziness can feel: vision going dark, the room spinning, and a floating feeling](/blog/figs/tachikurami-jushin-meyasu-1.jpg "How it feels is a clue to the cause. Tell your doctor in your own words: going dark, spinning, or floating.")
 
 In my years in outpatient clinics, many people have told me "I thought it might be anemia," but when tested, the causes vary. A key clue is what it feels like.
 
