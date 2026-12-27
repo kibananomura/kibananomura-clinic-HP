@@ -1,5 +1,5 @@
 ---
-date: 2027.01.05
+date: 2027.01.06
 cover: /blog/hanamizu-tankiri.jpg
 category_ja: 健康・予防の話
 category_en: Health and prevention

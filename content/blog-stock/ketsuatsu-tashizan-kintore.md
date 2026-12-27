@@ -1,5 +1,5 @@
 ---
-date: 2027.01.02
+date: 2027.01.03
 cover: /blog/ketsuatsu-tashizan-kintore.jpg
 category_ja: 健康・予防の話
 category_en: Health and prevention
