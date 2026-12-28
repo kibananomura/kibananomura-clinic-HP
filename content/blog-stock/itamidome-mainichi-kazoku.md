@@ -1,6 +1,6 @@
 ---
 date: 2027.01.10
-cover: /blog/kibana-landscape.jpg
+cover: /blog/itamidome-mainichi-kazoku.jpg
 category_ja: 健康・予防の話
 category_en: Health and prevention
 subcategory_ja: 足・腰・けが

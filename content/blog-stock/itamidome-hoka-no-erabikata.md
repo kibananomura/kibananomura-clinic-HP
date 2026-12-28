@@ -1,6 +1,6 @@
 ---
 date: 2027.01.13
-cover: /blog/kibana-landscape.jpg
+cover: /blog/itamidome-hoka-no-erabikata.jpg
 category_ja: 健康・予防の話
 category_en: Health and prevention
 subcategory_ja: 足・腰・けが
@@ -51,6 +51,8 @@ sources:
 
 ### 飲み薬の痛み止めのほかにある選び方
 
+![ひざに貼り薬を貼る、ひざに塗り薬を塗る、外を歩く、という3つの選び方の図](/blog/figs/itamidome-hoka-no-erabikata-1.jpg "飲み薬のほかにも、貼り薬や塗り薬、体を動かすことなど、選び方があります。")
+
 | 選び方 | よいところ | 気をつけたいこと |
 |---|---|---|
 | **塗り薬・貼り薬** | 体に入る量が少ない | かぶれ。枚数を増やしすぎない。効き目が確かめられているのは主にひざ |
@@ -97,6 +99,8 @@ According to a review of the German guideline, the amount of drug that reaches t
 The burden is not zero, though. Using many patches, or combining them with pills, increases the amount that enters the body (see "[Is a pain patch always safe?](/blog/shippu-i-arenai)"). The most common side effects are rashes, redness and itching. With ketoprofen patches or creams, it's important **to keep the treated skin out of sunlight while using it and for at least 4 weeks after**, covering it with clothing or a support.
 
 ### Options besides painkiller pills
+
+![Diagram of three options: putting a patch on the knee, rubbing a cream on the knee, and walking outdoors](/blog/figs/itamidome-hoka-no-erabikata-1.jpg "Besides pills, there are other options, such as patches, creams and moving your body.")
 
 | Option | Good points | Things to watch |
 |---|---|---|
