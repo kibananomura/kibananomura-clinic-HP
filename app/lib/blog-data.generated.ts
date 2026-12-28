@@ -6538,6 +6538,13 @@ export const generatedPosts: BlogPost[] = [
         "ja": "梅干し、大根おろし、すりおろしりんご——お腹の不調の「おばあちゃんの知恵」を医師が確かめました",
         "en": "Pickled plums, grated radish, grated apple — a doctor checks grandma's tummy remedies"
       }
+    ],
+    "upcoming": [
+      {
+        "slug": "itamidome-mainichi-kazoku",
+        "ja": "親が毎日飲んでいる痛み止め——ご家族に知っておいてほしいこと",
+        "en": "When a parent takes painkillers every day: what families should know"
+      }
     ]
   },
   {
@@ -21207,6 +21214,18 @@ export const generatedPosts: BlogPost[] = [
         "ja": "体重計の数字に、一喜一憂していませんか？——体重より「体の調子」で考える、姿勢・筋力・日々の動き",
         "en": "Riding the ups and downs of the scale? Think in terms of how your body feels — posture, strength and everyday movement"
       }
+    ],
+    "upcoming": [
+      {
+        "slug": "itamidome-mainichi-kazoku",
+        "ja": "親が毎日飲んでいる痛み止め——ご家族に知っておいてほしいこと",
+        "en": "When a parent takes painkillers every day: what families should know"
+      },
+      {
+        "slug": "itamidome-hoka-no-erabikata",
+        "ja": "貼り薬や塗り薬は効かない？——飲み薬の痛み止めのほかにある選び方",
+        "en": "Do pain patches and creams really work? Options besides painkiller pills"
+      }
     ]
   },
   {
@@ -22443,6 +22462,13 @@ export const generatedPosts: BlogPost[] = [
         "slug": "shippu-i-arenai",
         "ja": "「貼り薬だから安心」は本当？——湿布で胃が悪くなる理由と、正しい使い方",
         "en": "Is a pain patch always safe? Why patches can upset your stomach, and how to use them properly"
+      }
+    ],
+    "upcoming": [
+      {
+        "slug": "itamidome-hoka-no-erabikata",
+        "ja": "貼り薬や塗り薬は効かない？——飲み薬の痛み止めのほかにある選び方",
+        "en": "Do pain patches and creams really work? Options besides painkiller pills"
       }
     ]
   },
@@ -26117,6 +26143,14 @@ export const generatedPosts: BlogPost[] = [
           "text": "立ち上がると、血液は重力で足のほうへ下がります。ふだんは自律神経（血圧や脈を、意識しなくても調整してくれる神経）がすぐに血管をしめて、頭へ血を送り返します。この調整が追いつかないと、頭への血が足りなくなり、立ちくらみやだるさが出ます。"
         },
         {
+          "kind": "image",
+          "src": "/blog/figs/kodomo-asa-okirarenai-1.jpg",
+          "caption": "立つと血液は足のほうへ下がります。調整が追いつかないと頭への血が足りなくなり、立ちくらみやだるさが出ます。家庭では、ゆっくり立つ、水分をこまめにとる、毎日歩くなどの工夫が中心になります。",
+          "alt": "起立性調節障害で、立つと血液が足へ下がり、自律神経の調整が追いつかないと頭への血が足りなくなるしくみと、家庭でできる工夫の図",
+          "width": 1600,
+          "height": 900
+        },
+        {
           "kind": "text",
           "text": "起立性調節障害は、小学校の高学年ごろから増え、日本小児心身医学会によると、軽いものも含めて**中学生の約1割**にみられます。体が大きく育つ時期に、自律神経の調整が追いつかないことが関係すると考えられています。"
         },
@@ -26237,6 +26271,14 @@ export const generatedPosts: BlogPost[] = [
         {
           "kind": "text",
           "text": "When you stand, gravity pulls blood toward your legs. Normally the autonomic nerves — the nerves that adjust blood pressure and heart rate without you thinking about it — quickly tighten the blood vessels and send blood back up to the head. When that adjustment can't keep up, the brain gets too little blood, causing dizziness and tiredness."
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/kodomo-asa-okirarenai-1.jpg",
+          "caption": "When you stand, blood moves toward the legs. If the autonomic adjustment cannot keep up, too little blood reaches the head, causing dizziness and tiredness. At home, standing up slowly, drinking fluids regularly and walking daily are the mainstays.",
+          "alt": "How orthostatic dysregulation happens: blood pooling in the legs when standing, and home tips",
+          "width": 1600,
+          "height": 900
         },
         {
           "kind": "text",
@@ -26542,6 +26584,20 @@ export const generatedUpcoming: UpcomingPost[] = [
     }
   },
   {
+    "slug": "itamidome-mainichi-kazoku",
+    "date": "2027.01.10",
+    "ja": {
+      "title": "親が毎日飲んでいる痛み止め——ご家族に知っておいてほしいこと",
+      "excerpt": "実家の薬の袋に「1日3回・30日分」の痛み止め。これ、ずっと飲んでいていいの？",
+      "subcategory": "足・腰・けが"
+    },
+    "en": {
+      "title": "When a parent takes painkillers every day: what families should know",
+      "excerpt": "In your parent's medicine bag: painkillers, three times a day, 30 days' worth. Is it okay to keep taking them?",
+      "subcategory": "Feet, back & injuries"
+    }
+  },
+  {
     "slug": "female-hair-loss-systemic-signs",
     "date": "2027.01.11",
     "ja": {
@@ -26567,6 +26623,20 @@ export const generatedUpcoming: UpcomingPost[] = [
       "title": "Before you consider a hair transplant — the \"medical rules\" worth knowing",
       "excerpt": "Hair transplant ads catch your eye. I understand that feeling well.",
       "subcategory": "Hair & skin"
+    }
+  },
+  {
+    "slug": "itamidome-hoka-no-erabikata",
+    "date": "2027.01.13",
+    "ja": {
+      "title": "貼り薬や塗り薬は効かない？——飲み薬の痛み止めのほかにある選び方",
+      "excerpt": "「塗り薬なんて気休めでしょう？」——ひざの痛みでは、そうとは言い切れないことが研究で示されています。",
+      "subcategory": "足・腰・けが"
+    },
+    "en": {
+      "title": "Do pain patches and creams really work? Options besides painkiller pills",
+      "excerpt": "“Aren't creams just for peace of mind?” For knee pain, research says that's not the whole story.",
+      "subcategory": "Feet, back & injuries"
     }
   },
   {

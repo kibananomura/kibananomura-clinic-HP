@@ -32,6 +32,8 @@ export const BLOG_TAGS: Record<string, BlogTags> = {
   "benpi-nannichi-kiken": { ja: ["便秘", "腸閉塞", "腹痛"], en: ["Constipation", "Bowel obstruction", "Abdominal pain"] },
   "obaachan-chie-ichou": { ja: ["胃もたれ", "下痢", "腹痛", "民間療法"], en: ["Indigestion", "Diarrhea", "Abdominal pain", "Home remedies"] },
   "shippu-i-arenai": { ja: ["湿布", "胃の荒れ", "痛み止め"], en: ["Pain patches", "Stomach irritation", "Painkillers"] },
+  "itamidome-mainichi-kazoku": { ja: ["痛み止め", "飲み合わせ", "腎臓", "高齢の家族"], en: ["Painkillers", "Drug interactions", "Kidneys", "Older family members"] },
+  "itamidome-hoka-no-erabikata": { ja: ["痛み止め", "ひざの痛み", "塗り薬・貼り薬", "運動"], en: ["Painkillers", "Knee pain", "Creams and patches", "Exercise"] },
   "tannouen-gimon": { ja: ["胆のう炎", "胆石", "腹痛"], en: ["Cholecystitis", "Gallstones", "Abdominal pain"] },
 
   // 感染症・ワクチン（感染症の週報は 2026-12-19 から /kansen の1ページに。「感染症週報」タグの記事はなくなった）

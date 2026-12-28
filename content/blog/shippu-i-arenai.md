@@ -13,7 +13,7 @@ seo_title_ja: "湿布で胃が荒れる？ 貼り薬の痛み止めが胃に届�
 seo_description_ja: "「飲み薬は胃に悪いから湿布にしている」という方へ。湿布の痛み止めの成分は皮ふから血液に入り、胃を守るバリアを弱めることがあります。ふつうの湿布を1〜2枚なら負担は少ないものの、何枚も貼る、飲み薬の痛み止めと一緒に使う、体の中まで効かせるタイプの貼り薬を使うときは注意が必要です。消化器外科医が解説します。"
 seo_title_en: "Can pain patches upset your stomach? How patch painkillers reach the stomach, and cautions on number, combining with pills and strong patches"
 seo_description_en: "Use patches because pills upset your stomach? Painkillers in patches enter the blood through the skin and can weaken the stomach's protective barrier. One or two ordinary patches are low-risk, but take care with many patches, combining with oral painkillers, or patches designed to work throughout the body."
-related: [sougou-kanyaku-nemuke, senna-choukirenyou, taiju-yori-condition]
+related: [itamidome-hoka-no-erabikata, itamidome-mainichi-kazoku, sougou-kanyaku-nemuke, senna-choukirenyou, taiju-yori-condition]
 sources:
   - label: "日本消化器病学会「消化性潰瘍診療ガイドライン2020」（Minds）"
     url: "https://minds.jcqhc.or.jp/summary/c00568/"
