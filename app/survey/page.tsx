@@ -53,7 +53,7 @@ export default async function SurveyPage({
   }
 
   return (
-    <main className="mx-auto max-w-2xl px-4 pb-16 pt-6 sm:pt-10">
+    <div className="page-top mx-auto max-w-2xl px-4 pb-16">
       <h1 className="text-center text-xl font-bold text-ink sm:text-2xl">診療時間・曜日アンケート</h1>
       <p className="mt-3 text-center text-sm leading-relaxed text-ink/80 [word-break:keep-all]">
         下の表（案）をご覧になってから、お答えください。
@@ -70,6 +70,6 @@ export default async function SurveyPage({
         />
       </div>
       <SurveyFormFrame formUrl={formUrl} />
-    </main>
+    </div>
   );
 }
