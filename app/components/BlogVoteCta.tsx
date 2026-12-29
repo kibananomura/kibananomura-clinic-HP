@@ -11,8 +11,11 @@ export default function BlogVoteCta({ slug, className = "" }: { slug: string; cl
   const hasNext = round.candidates.length === 2;
 
   return (
-    <div className={`rounded-2xl border-2 border-primary/40 bg-surface px-5 py-5 text-center ${className}`}>
-      <p className="font-bold text-primary-dark [word-break:keep-all]">
+    <div className={`rounded-2xl border-2 border-orange-300 bg-orange-50 px-5 py-5 text-center ${className}`}>
+      <span className="inline-block rounded-full bg-orange-700 px-3 py-0.5 text-[11px] font-bold text-white">
+        最後まで読んでくださった方へ
+      </span>
+      <p className="mt-2 font-bold text-orange-900 [word-break:keep-all]">
         {hasNext ? `${jaDate(round.targetDate)}の記事を、投票で決めます` : "次に読みたいジャンルを教えてください"}
       </p>
       <p className="mt-1 text-xs leading-relaxed text-ink/60">
@@ -22,7 +25,7 @@ export default function BlogVoteCta({ slug, className = "" }: { slug: string; cl
       </p>
       <Link
         href={`/blog/vote?from=${slug}`}
-        className="mt-3 inline-block rounded-full bg-primary px-7 py-2.5 text-sm font-bold text-white transition-transform hover:scale-105 hover:bg-primary-dark"
+        className="mt-3 inline-block rounded-full bg-orange-700 px-8 py-3 text-base font-bold text-white shadow-md transition-transform hover:scale-105 hover:bg-orange-800"
       >
         投票する
       </Link>
