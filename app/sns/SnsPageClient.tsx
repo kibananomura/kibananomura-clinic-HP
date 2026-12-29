@@ -1,7 +1,8 @@
 "use client";
 
 import Link from "next/link";
-import { SURVEY_FORM_URL, trackSurveyClick } from "../lib/survey";
+import { SURVEY_FORM_URL, trackSurveyClick, isSurveyOpen } from "../lib/survey";
+import LineLink from "../components/LineLink";
 import { useEffect, useState } from "react";
 import SectionHeading from "../components/SectionHeading";
 import { useSite } from "../lib/site";
@@ -56,16 +57,32 @@ export default function SnsPageClient() {
           </p>
         </div>
 
-        {/* 診療時間・曜日アンケート（2026-12-01 リールでお願いするため、いちばん上に） */}
-        <a
-          href={SURVEY_FORM_URL}
-          target="_blank"
-          rel="noopener noreferrer"
-          onClick={() => trackSurveyClick("sns_page")}
-          className="mx-auto mt-6 block max-w-3xl rounded-2xl border-2 border-primary bg-surface px-4 py-4 text-center text-[15px] font-bold text-primary-dark shadow-soft transition-transform hover:-translate-y-0.5"
-        >
-          {ja ? "開所準備アンケート：通いやすい曜日・時間を教えてください（約1〜2分）" : "Opening survey: which days and times work for you? (1–2 min)"}
-        </a>
+        {/* 大きなボタン3つ：アンケート／職員募集／公式LINE（2026-12-29 所長Go。プロフィールから来た人がそのまま次へ進めるように） */}
+        <div className="mx-auto mt-6 grid max-w-3xl gap-3">
+          {isSurveyOpen() && (
+            <a
+              href={SURVEY_FORM_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={() => trackSurveyClick("sns_page")}
+              className="block rounded-2xl bg-primary px-4 py-4 text-center text-[16px] font-bold text-white shadow-soft transition-transform hover:-translate-y-0.5"
+            >
+              {ja ? "開所準備アンケート：通いやすい曜日・時間を教えてください（約1〜2分）" : "Opening survey: which days and times work for you? (1–2 min)"}
+            </a>
+          )}
+          <Link
+            href={track("/careers", "careers")}
+            className="block rounded-2xl bg-accent px-4 py-4 text-center text-[16px] font-bold text-primary-dark shadow-soft transition-transform hover:-translate-y-0.5"
+          >
+            {ja ? "職員募集（看護師・事務のオープニングスタッフ）" : "Careers: nurses and administrative staff"}
+          </Link>
+          <LineLink
+            place="sns_page"
+            className="block rounded-2xl bg-[#06C755] px-4 py-4 text-center text-[16px] font-bold text-white shadow-soft transition-transform hover:-translate-y-0.5"
+          >
+            {ja ? "公式LINE：感染症の変化と内覧会の案内を先にお届けします" : "Official LINE: infection updates and open-house news first"}
+          </LineLink>
+        </div>
 
         {/* 近日公開の記事の「早く読みたい」（2026-12-02 リールで案内するため） */}
         <Link
@@ -84,18 +101,12 @@ export default function SnsPageClient() {
         </Link>
 
         {/* Instagram から来た人がよく見ている2ページ（2026-11-27 Vercel の数字より）を、いちばん上に */}
-        <div className="mx-auto mt-3 grid max-w-3xl grid-cols-2 gap-3">
+        <div className="mx-auto mt-3 grid max-w-3xl gap-3">
           <Link
             href={track("/director", "director")}
-            className="rounded-2xl bg-primary px-4 py-4 text-center text-[15px] font-bold text-white shadow-soft transition-transform hover:-translate-y-0.5"
+            className="rounded-2xl border-2 border-primary/50 bg-surface px-4 py-4 text-center text-[15px] font-bold text-primary-dark shadow-soft transition-transform hover:-translate-y-0.5"
           >
             {ja ? "所長の紹介" : "About the director"}
-          </Link>
-          <Link
-            href={track("/careers", "careers")}
-            className="rounded-2xl bg-accent px-4 py-4 text-center text-[15px] font-bold text-primary-dark shadow-soft transition-transform hover:-translate-y-0.5"
-          >
-            {ja ? "職員募集（看護師・医療事務）" : "Careers"}
           </Link>
         </div>
 

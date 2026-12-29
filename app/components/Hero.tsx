@@ -8,7 +8,6 @@ import HeroBackground from "./HeroBackground";
 import LineButton from "./LineButton";
 import OpeningCountdown from "./OpeningCountdown";
 import { useSite } from "../lib/site";
-import LineLink from "./LineLink";
 import { SURVEY_FORM_URL, isSurveyOpen, trackSurveyClick } from "../lib/survey";
 
 export default function Hero() {
@@ -31,9 +30,10 @@ export default function Hero() {
       </div>
 
       <div className="container-page">
-        {/* スマホ: 写真の上のすき間に、アンケート（期間限定・締め切り後は出さない）と LINE 登録を横並びで（2026-12-26 所長指示） */}
+        {/* スマホ: 写真の上のすき間に、アンケート（期間限定・締め切り後は出さない）。
+            LINE 登録は下のタブ（MobileTabBar）と二重になるため外した（2026-12-29 所長指示） */}
+        {isSurveyOpen() && (
         <div className="-mt-9 mb-4 flex gap-2 sm:hidden">
-          {isSurveyOpen() && (
             <a
               href={SURVEY_FORM_URL}
               target="_blank"
@@ -44,15 +44,8 @@ export default function Hero() {
               <span className="text-[13px] font-bold leading-tight [word-break:keep-all]">{t.hero.quickSurvey}</span>
               <span className="mt-0.5 text-[11px] leading-tight text-white/90">{t.hero.quickSurveyNote}</span>
             </a>
-          )}
-          <LineLink
-            place="hero_mobile"
-            className="flex min-w-0 flex-1 flex-col items-center justify-center rounded-2xl bg-[#06C755] px-2 py-2 text-center text-white shadow-soft"
-          >
-            <span className="text-[13px] font-bold leading-tight [word-break:keep-all]">{t.hero.quickLine}</span>
-            <span className="mt-0.5 text-[11px] leading-tight text-white/90">{t.hero.quickLineNote}</span>
-          </LineLink>
         </div>
+        )}
 
         {/* スマホ: 写真はバナーとして上に、テキストはその下に配置 */}
         <div className="relative -mx-5 mb-7 h-52 overflow-hidden sm:hidden">

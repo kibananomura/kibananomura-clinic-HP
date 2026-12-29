@@ -31,6 +31,9 @@ export const CAREERS_PAGE = {
     heading: "採用・求人募集",
     intro:
       "木花のむら診療所では、2027年10月1日の開所に向けて、ゼロから一緒に診療所をつくっていただける医療・事務スタッフを募集しています。目指すのは、「なんとなく」ではなく本気で地域の医療に向き合い、頑張る人がきちんと報われる診療所です。1日50〜100名程度の外来を支える体制づくりのため、看護師・事務の各職種でご相談を承ります。",
+    /** 募集の出し方（2026-12-29 所長決定。冒頭近くに小さく） */
+    recruitNote:
+      "開所までは、このホームページとハローワークのみで、看護師・事務のオープニングスタッフを募集します。求人広告の費用は、診療所づくりに回します。",
     /** 冒頭（必ず読まれる位置）で案内する所長ブログ */
     blogPick: {
       label: "応募を考えている方に、まず読んでいただきたい記事",
@@ -63,7 +66,7 @@ export const CAREERS_PAGE = {
       },
       {
         title: "職種の垣根を越えて助け合う（半学半教）",
-        body: "小さな診療所だからこそ、自分の職種の範囲だけに閉じこもるのではなく、手が空いたときは他の職種の業務にも柔軟にフォローに回れる職場を目指しています。看護師・医療事務・診療放射線技師・臨床検査技師など、互いに教え合い、支え合いながらチーム全体で医療の質を高めていきます。",
+        body: "小さな診療所だからこそ、自分の職種の範囲だけに閉じこもるのではなく、手が空いたときは他の職種の業務にも柔軟にフォローに回れる職場を目指しています。看護師と事務が互いに教え合い、支え合いながらチーム全体で医療の質を高めていきます。",
       },
       {
         title: "自己成長を楽しむ姿勢",
@@ -114,6 +117,8 @@ export const CAREERS_PAGE = {
     heading: "Recruitment",
     intro:
       "Kibana Nomura Clinic is recruiting medical and administrative staff to build the clinic with us from scratch, ahead of our opening in October 2027. Our aim is a clinic that takes local healthcare seriously, not one that just gets by, and where hard work is properly rewarded. We are building a team to support approximately 50 to 100 outpatients per day and welcome inquiries from nurses and office staff.",
+    recruitNote:
+      "Until we open, we are recruiting nurses and administrative staff for our opening team only through this website and Hello Work (the public employment service). The money we would spend on job advertising goes into building the clinic.",
     blogPick: {
       label: "If you're thinking of applying, please read this first",
       title: "In a world where interest rates are back, we are building this clinic with full commitment",
@@ -145,7 +150,7 @@ export const CAREERS_PAGE = {
       },
       {
         title: "Helping across roles, not confined to one (Hangaku Hankyo)",
-        body: "As a small clinic, we want everyone — nurses, admin staff, radiologic technologists, medical technologists and more — to look beyond the boundaries of their own role and step in to support other staff whenever they have a moment to spare. We teach and support each other across roles, raising the quality of care as one team.",
+        body: "As a small clinic, we want everyone — nurses and admin staff alike — to look beyond the boundaries of their own role and step in to support other staff whenever they have a moment to spare. We teach and support each other across roles, raising the quality of care as one team.",
       },
       {
         title: "Enjoying your own growth",
@@ -415,6 +420,8 @@ export const CAREER_POSITIONS: CareerPosition[] = [
   },
   {
     id: "radiologicTechnologist",
+    // 開所時は看護・事務だけを募集する（2026-12-29 所長決定）。データは残して表示しない
+    hidden: true,
     ja: {
       title: "診療放射線技師",
       badge: "CT・デジタルX線",
@@ -470,6 +477,7 @@ export const CAREER_POSITIONS: CareerPosition[] = [
   },
   {
     id: "medicalTechnologist",
+    hidden: true,
     ja: {
       title: "臨床検査技師",
       badge: "血液・尿検査／生理検査",

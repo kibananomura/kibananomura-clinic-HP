@@ -137,6 +137,11 @@ export default function CareersPageClient() {
           </p>
         </FadeIn>
 
+        {/* 募集の出し方（2026-12-29 所長決定。冒頭近くに小さく） */}
+        <p className="mx-auto mt-3 max-w-2xl text-center text-[13px] leading-relaxed text-ink/60">
+          {copy.recruitNote}
+        </p>
+
         <FadeIn delay={0.06}>
           <div className="mx-auto mt-10 max-w-3xl text-center">
             <p className="eyebrow">{t.mission.eyebrow}</p>
