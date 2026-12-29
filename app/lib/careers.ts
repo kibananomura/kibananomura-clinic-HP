@@ -49,7 +49,7 @@ export const CAREERS_PAGE = {
       { label: "所在地", value: "〒889-2151 宮崎県宮崎市熊野5233-2" },
       { label: "診療科", value: "内科・外科・小児科" },
       { label: "外来規模", value: "1日 50〜100名程度 を想定" },
-      { label: "勤務時間", value: "月〜金 8:00〜18:30（休憩12:30〜15:00・実働8時間）（案）。土日祝休み。パートは午前のみ・夕方のみの勤務も可" },
+      { label: "勤務時間", value: "月〜金 8:00〜18:30（休憩12:30〜15:00・実働8時間）（案）。土日祝休み（開所1年目は年5回ほど、休日当番医の日に交代で出勤）。パートは午前のみ・夕方のみの勤務も可" },
     ],
     directorMessageLabel: "所長からのメッセージ",
     directorMessageName: "所長　野村信介",
@@ -131,9 +131,9 @@ export const CAREERS_PAGE = {
     overviewItems: [
       { label: "Opening", value: "Planned October 2027 (currently under construction)" },
       { label: "Location", value: "5233-2 Kumano, Miyazaki City, Miyazaki 889-2151, Japan" },
-      { label: "Departments", value: "Internal medicine, gastroenterology, allergy, respiratory medicine, surgery, pediatrics" },
+      { label: "Departments", value: "Internal medicine, surgery, pediatrics" },
       { label: "Outpatient volume", value: "Approx. 50–100 patients per day" },
-      { label: "Working hours", value: "Mon–Fri 8:00–18:30 (break 12:30–15:00; 8 hours of work) (tentative). Closed Sat, Sun & holidays. Part-time morning-only or evening-only shifts are possible" },
+      { label: "Working hours", value: "Mon–Fri 8:00–18:30 (break 12:30–15:00; 8 hours of work) (tentative). Closed Sat, Sun & holidays (in our first year, staff take turns working on about five holiday duty days). Part-time morning-only or evening-only shifts are possible" },
     ],
     directorMessageLabel: "A message from our director",
     directorMessageName: "Director Shinsuke Nomura",
@@ -205,8 +205,8 @@ export const WORK_HIGHLIGHTS = {
     items: [
       {
         icon: "🏠",
-        title: "年間休日120日・平日勤務のみ（土日祝休み）で家庭と両立",
-        body: "原則平日の日勤のみで、週末や祝日はしっかり休める働きやすい環境です（※土日に所長が行うことがある短時間の「けが外来」は所長1人で行い、スタッフの出勤はありません）。",
+        title: "年間休日126日・平日勤務が基本（土日祝休み）で家庭と両立",
+        body: "原則平日の日勤で、週末や祝日は休める働きやすい環境です。ただし開所1年目は、医師会の割り当てで日曜・祝日などに診療所を開ける「休日当番医」の日が年5回ほどあり、その日はスタッフで交代して出勤します（休日出勤の手当あり。1人あたりの回数には上限を設けます）。当番に出ても年間休日の日数は減りません（※土日に所長が行うことがある短時間の「けが外来」は所長1人で行い、スタッフの出勤はありません）。",
       },
       {
         icon: "🌱",
@@ -235,8 +235,8 @@ export const WORK_HIGHLIGHTS = {
     items: [
       {
         icon: "🏠",
-        title: "120 days off a year, weekdays only (closed Sat, Sun & holidays) — balance work and family",
-        body: "You'll generally work daytime shifts on weekdays only, with weekends and holidays fully off (the director's occasional short weekend injury clinic is run by the director alone — staff do not work).",
+        title: "126 days off a year, mainly weekdays (closed Sat, Sun & holidays) — balance work and family",
+        body: "You'll generally work daytime shifts on weekdays, with weekends and holidays off. In our first year, however, the local medical association assigns us about five \"holiday duty\" days (Sundays or public holidays when the clinic opens), and staff take turns working on those days (with holiday-work pay, and a cap on how many each person works). Working a duty day does not reduce your annual days off (the director's occasional short weekend injury clinic is run by the director alone — staff do not work).",
       },
       {
         icon: "🌱",
@@ -750,19 +750,19 @@ export const SALARY_MODELS = {
         title: "モデル例①　常勤看護師",
         subtitle: "臨床経験5年・内視鏡介助経験あり",
         amount: "月給 250,000円（案） ＋ 賞与年2回",
-        note: "平日のみ勤務・土日祝休み",
+        note: "平日勤務が基本・土日祝休み（年数回の休日当番を除く）",
       },
       {
         title: "モデル例②　パート看護師",
         subtitle: "子育て中・扶養内または短時間勤務",
         amount: "時給 1,250円（案） × 1日4時間（午前のみ）× 週4日 ＝ 月収目安 約87,000円（案）（年収 約104万円）",
-        note: "通勤手当を含めても、社会保険の扶養の目安（年収130万円未満）に収まる働き方です。土日祝休み・お子さんの学校行事等も柔軟に相談可",
+        note: "通勤手当を含めても、社会保険の扶養の目安（年収130万円未満）に収まる働き方です。土日祝休み（年数回の休日当番を除く）・お子さんの学校行事等も柔軟に相談可",
       },
       {
         title: "モデル例③　常勤医療事務",
         subtitle: "クリニック算定経験3年",
         amount: "月給 200,000円（案） ＋ 賞与年2回",
-        note: "平日のみ勤務・土日祝休み",
+        note: "平日勤務が基本・土日祝休み（年数回の休日当番を除く）",
       },
     ],
     disclaimer: "※ 上記はモデル例であり、実際の給与は経験・能力・勤務形態等を踏まえ個別に決定します。特定の個人を示すものではありません。※ 扶養内で働きたい方へ：2025年の税制改正で、ご本人に所得税がかからない年収は160万円まで、配偶者控除を受けられる年収は123万円まで引き上げられました。社会保険の扶養の目安は年収130万円未満（通勤手当を含む）のままです。勤務日数・時間は、ご希望の働き方に合わせてご相談ください。",
@@ -774,19 +774,19 @@ export const SALARY_MODELS = {
         title: "Model ① Full-time nurse",
         subtitle: "5 years' clinical experience, gastroscopy assistance experience",
         amount: "JPY 250,000/month (tentative) + bonus twice a year",
-        note: "Weekdays only, closed Sat/Sun/holidays",
+        note: "Mainly weekdays, closed Sat/Sun/holidays (except a few holiday duty days a year)",
       },
       {
         title: "Model ② Part-time nurse",
         subtitle: "Raising children, within dependent limits or short hours",
         amount: "JPY 1,250/hr (tentative) × 4 hrs/day (mornings only) × 4 days/week ≈ JPY 87,000/month (tentative) (≈ JPY 1.04 million/year)",
-        note: "Even including the commuting allowance, this stays under the social insurance dependent threshold (annual income under JPY 1.3 million). Closed Sat/Sun/holidays; flexible around school events, etc.",
+        note: "Even including the commuting allowance, this stays under the social insurance dependent threshold (annual income under JPY 1.3 million). Closed Sat/Sun/holidays (except a few holiday duty days a year); flexible around school events, etc.",
       },
       {
         title: "Model ③ Full-time admin staff",
         subtitle: "3 years' clinic billing/claims experience",
         amount: "JPY 200,000/month (tentative) + bonus twice a year",
-        note: "Weekdays only, closed Sat/Sun/holidays",
+        note: "Mainly weekdays, closed Sat/Sun/holidays (except a few holiday duty days a year)",
       },
     ],
     disclaimer: "* These are illustrative models only. Actual pay is determined individually based on experience, ability and work arrangement, and does not represent any specific person. * If you want to stay within dependent limits: under Japan's 2025 tax reform, the income at which you pay no income tax rose to JPY 1.6 million, and the limit for the spouse deduction rose to JPY 1.23 million. The social insurance dependent threshold remains annual income under JPY 1.3 million (including commuting allowance). We will discuss work days and hours to suit how you want to work.",
@@ -800,7 +800,7 @@ export const COMMON_EMPLOYMENT_TERMS = {
     note: "※ 各職種の募集要項に別の記載がある場合は、そちらが優先されます。",
     items: [
       { label: "勤務日数・時間帯", value: "常勤は月〜金 8:00〜18:30（休憩12:30〜15:00・実働8時間、週40時間）（案）。パートは午前のみ・夕方のみの勤務も可能です。勤務日数などは、ご希望やライフスタイルに合わせてご相談に応じます" },
-      { label: "休日", value: "年間休日120日（土曜・日曜・祝日、年末年始〈12/29〜1/3〉）。土日に所長が行うことがある「けが外来」は所長1人で行い、スタッフの出勤はありません" },
+      { label: "休日", value: "年間休日126日（2028年度の見込み。土曜・日曜・祝日、夏季〈8/13〜15〉、年末年始〈12/29〜1/3〉、ゴールデンウィークに特別休暇1日。日数は年度ごとの年間カレンダーで決まります）。開所1年目は、医師会の割り当てで日曜・祝日などに診療所を開ける「休日当番医」の日が年5回ほどあり、スタッフで交代して出勤します。当番の日は休日出勤として手当を付け、年間休日の日数は減りません（1人あたりの回数には上限を設けます）。土日に所長が行うことがある「けが外来」は所長1人で行い、スタッフの出勤はありません" },
       { label: "昇給", value: "年1回（診療所の業績および個人の評価による ※開所初年度は規定による）" },
       { label: "賞与（予定）", value: "常勤：年2回、基本給の年間計3.0か月分（案）（開所初年度は計2.0か月分（案）から始め、2年目以降に引き上げます。一度決めた水準は下げない方針です。診療所の業績および個人の評価により決定）／パート：寸志あり（勤務状況による）" },
       { label: "退職金", value: "あり（勤続3年以上の方。支給額は退職金規程による）" },
@@ -819,7 +819,7 @@ export const COMMON_EMPLOYMENT_TERMS = {
     note: "* Where a role's listing states different terms, those take precedence.",
     items: [
       { label: "Work days & hours", value: "Full-time: Mon–Fri 8:00–18:30 (break 12:30–15:00; 8 hours of work, 40 hours a week) (tentative). Part-time morning-only or evening-only shifts are possible. We will discuss working days to suit your wishes and lifestyle" },
-      { label: "Holidays", value: "120 days off per year (Saturdays, Sundays, public holidays, and the New Year break, 29 Dec – 3 Jan). The director's occasional weekend injury clinic is run by the director alone, and staff do not work" },
+      { label: "Holidays", value: "126 days off per year (estimate for fiscal 2028: Saturdays, Sundays, public holidays, summer break 13–15 Aug, New Year break 29 Dec – 3 Jan, and one special day off during Golden Week; the exact number is set each year by the annual calendar). In our first year, the local medical association assigns us about five \"holiday duty\" days (Sundays or public holidays when the clinic opens), and staff take turns working on them. Duty days are paid as holiday work and do not reduce your annual days off (with a cap on how many each person works). The director's occasional weekend injury clinic is run by the director alone, and staff do not work" },
       { label: "Pay raises", value: "Once a year (based on clinic performance and individual evaluation; per internal rules in our first year)" },
       { label: "Bonus (planned)", value: "Full-time: twice a year, totaling 3.0 months of base salary per year (tentative) (starting at 2.0 months in our first year and raised from the second year; once set, we do not intend to lower the level. Decided based on clinic performance and individual evaluation) / Part-time: a small bonus, depending on work record" },
       { label: "Retirement allowance", value: "Provided for staff with 3 or more years of service (amount per our retirement allowance rules)" },
