@@ -1,15 +1,47 @@
 {
   "_説明": "所長ブログ末尾の投票（/blog/vote）の設定。使い方は content/blog-stock/README.md の「投票ボタン」。start の日付以降の最新記事にだけボタンが出る。rounds は『その日の記事の公開日』ごとに、明後日の候補2本（1本目＝予定どおり明後日に出す記事、2本目＝あとの日に出す記事）を書く。票で2本目が上回ったら、毎朝の予約公開が2本の date を入れ替え、decided に結果を書く。",
-  "start": "2027.01.19",
+  "start": "2026.12.29",
   "genres": [
-    { "id": "kodomo", "ja": "子どもの病気" },
-    { "id": "seikatsu", "ja": "血圧・糖尿病などの生活習慣病" },
-    { "id": "onaka", "ja": "胃腸・おなか" },
-    { "id": "hifu", "ja": "皮膚・髪" },
-    { "id": "kega", "ja": "けが・外科の処置" },
-    { "id": "kusuri", "ja": "薬の使い方" },
-    { "id": "kokoro", "ja": "こころと睡眠" },
-    { "id": "shinryojo", "ja": "診療所ができるまでの話" }
+    {
+      "id": "kodomo",
+      "ja": "子どもの病気"
+    },
+    {
+      "id": "seikatsu",
+      "ja": "血圧・糖尿病などの生活習慣病"
+    },
+    {
+      "id": "onaka",
+      "ja": "胃腸・おなか"
+    },
+    {
+      "id": "hifu",
+      "ja": "皮膚・髪"
+    },
+    {
+      "id": "kega",
+      "ja": "けが・外科の処置"
+    },
+    {
+      "id": "kusuri",
+      "ja": "薬の使い方"
+    },
+    {
+      "id": "kokoro",
+      "ja": "こころと睡眠"
+    },
+    {
+      "id": "shinryojo",
+      "ja": "診療所ができるまでの話"
+    }
   ],
-  "rounds": []
+  "rounds": [
+    {
+      "round": "2026.12.30",
+      "candidates": [
+        "ai-shirabete-jushin",
+        "hanamizu-tankiri"
+      ]
+    }
+  ]
 }
