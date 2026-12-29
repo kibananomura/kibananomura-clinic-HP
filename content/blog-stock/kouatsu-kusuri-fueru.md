@@ -5,8 +5,8 @@ category_ja: 健康・予防の話
 category_en: Health and prevention
 subcategory_ja: 血圧
 subcategory_en: Blood pressure
-title_ja: "薬を飲んでいるのに、血圧が目標に届かないのはなぜ？——薬が増えるのは「悪化」ではありません"
-title_en: "Why isn't my blood pressure reaching the target even with medicine? — More medicine doesn't mean you're getting worse"
+title_ja: "血圧の薬が増えても、「悪くなった」とは限りません"
+title_en: "More blood pressure medicine doesn't always mean you're getting worse"
 excerpt_ja: "「薬が増える＝悪くなっている」。そう思って、ひそかに落ちこんでいませんか？"
 excerpt_en: "\"More medicine means I'm getting worse.\" Is that thought quietly getting you down?"
 seo_title_ja: "降圧薬を飲んでも血圧が下がらない？ 薬が2種類に増えるのはなぜ｜併用療法・配合剤の考え方と、自己判断でやめない大切さ"

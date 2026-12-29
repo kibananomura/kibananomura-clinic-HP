@@ -5,8 +5,8 @@ category_ja: 健康・予防の話
 category_en: Health and prevention
 subcategory_ja: 健診・検査
 subcategory_en: Checkups & tests
-title_ja: 「ただの立ちくらみ」と放っておいていい？〜受診の目安と、診察室で伝えてほしい3つのこと〜
-title_en: Is it "just a head rush," or should you get it checked? — When to see a doctor, and three things to tell us
+title_ja: "「ただの立ちくらみ」と放っておいていい？——受診の目安と、診察室で伝えてほしいこと"
+title_en: "Is it “just a head rush”? — When to see a doctor, and what to tell us"
 excerpt_ja: 立ち上がった瞬間、目の前がすっと暗くなる。「貧血かな」で済ませていませんか。
 excerpt_en: You stand up, and for a moment everything goes dark. Have you been brushing it off as "just anemia"?
 seo_title_ja: 立ちくらみは受診すべき？ 危ないサインと原因の見分け方、受診前チェックリスト

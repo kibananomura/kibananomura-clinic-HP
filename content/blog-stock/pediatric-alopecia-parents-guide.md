@@ -5,8 +5,8 @@ category_ja: 健康・予防の話
 category_en: Health and prevention
 subcategory_ja: 子どもの健康
 subcategory_en: Children's health
-title_ja: "子どもが円形脱毛症になったら——親御さんに知っておいてほしい「言葉かけ」と治療のこと"
-title_en: "When your child has alopecia areata — what parents should know about words, support and treatment"
+title_ja: "子どもの髪が抜けた夜、親が最初にかける言葉"
+title_en: "The night you notice your child's hair falling out: the first words to say"
 excerpt_ja: "わが子の髪が抜けているのに気づいた夜。いちばん眠れないのは、親御さんかもしれません。"
 excerpt_en: "The night you notice your child's hair falling out, the one who can't sleep may be you."
 seo_title_ja: "子どもの円形脱毛症、親はどうする？ 声のかけ方・学校への伝え方・12歳以上の新しい治療"

@@ -5,8 +5,8 @@ category_ja: 健康・予防の話
 category_en: Health and prevention
 subcategory_ja: 髪・皮膚
 subcategory_en: Hair & skin
-title_ja: "丸く髪が抜けたら、円形脱毛症？——ほかの病気がかくれていることもあります"
-title_en: "A round bald patch means alopecia areata? — Sometimes another condition is hiding"
+title_ja: "丸く髪が抜けても、円形脱毛症とは限りません"
+title_en: "A round bald patch isn't always alopecia areata"
 excerpt_ja: "「10円ハゲ」と決めつけて、家にある塗り薬を使う前に。"
 excerpt_en: "Before you decide it's \"just a bald spot\" and reach for a cream at home."
 seo_title_ja: "丸く髪が抜けるのは円形脱毛症だけ？ 梅毒・感染症・抜毛症・はんこん性脱毛症との見分け方"

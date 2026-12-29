@@ -5,8 +5,8 @@ category_ja: 健康・予防の話
 category_en: Health and prevention
 subcategory_ja: 髪・皮膚
 subcategory_en: Hair & skin
-title_ja: "「抜け毛くらいで病院なんて」と思っていませんか——心の負担を軽くするためにできること"
-title_en: "\"Going to the doctor over hair loss?\" — What you can do to ease the emotional burden"
+title_ja: "「抜け毛くらいで病院なんて」と、思わなくていい"
+title_en: "You don't have to think “it's just hair loss, not worth a doctor”"
 excerpt_ja: "たかが髪、と言われても。毎朝の鏡がつらいのは、あなただけではありません。"
 excerpt_en: "\"It's only hair,\" they say. But you're not the only one who dreads the mirror each morning."
 seo_title_ja: "抜け毛・薄毛で気持ちが落ちこむのは普通？ 心の負担と、受診で得られる見通し・ウィッグ・患者会"

@@ -5,8 +5,8 @@ category_ja: 健康・予防の話
 category_en: Health and prevention
 subcategory_ja: 髪・皮膚
 subcategory_en: Hair & skin
-title_ja: "円形脱毛症は「ストレスのせい」？——自分を責めなくていい理由"
-title_en: "Is alopecia areata caused by stress? — Why you don't need to blame yourself"
+title_ja: "円形脱毛症は、あなたのせいではありません"
+title_en: "Alopecia areata is not your fault"
 excerpt_ja: "「ストレスをためこんだ自分のせいだ」。そう思いこんでいませんか。"
 excerpt_en: "\"It's my fault for letting stress build up.\" Is that what you've been telling yourself?"
 seo_title_ja: "円形脱毛症の原因はストレス？ 本当の原因（自己免疫）と、早めに治療を受けたい理由"

@@ -5,8 +5,8 @@ category_ja: 健康・予防の話
 category_en: Health and prevention
 subcategory_ja: 足・腰・けが
 subcategory_en: Feet, back & injuries
-title_ja: "親が毎日飲んでいる痛み止め——ご家族に知っておいてほしいこと"
-title_en: "When a parent takes painkillers every day: what families should know"
+title_ja: "実家の薬の袋に、毎日の痛み止めを見つけたら"
+title_en: "If you find daily painkillers in your parent's medicine bag"
 excerpt_ja: "実家の薬の袋に「1日3回・30日分」の痛み止め。これ、ずっと飲んでいていいの？"
 excerpt_en: "In your parent's medicine bag: painkillers, three times a day, 30 days' worth. Is it okay to keep taking them?"
 seo_title_ja: "痛み止めを毎日飲む高齢者の注意点｜胃・腎臓・心臓への影響、血圧の薬との飲み合わせ、受診で聞くこと"

@@ -5,8 +5,8 @@ category_ja: 健康・予防の話
 category_en: Health and prevention
 subcategory_ja: 髪・皮膚
 subcategory_en: Hair & skin
-title_ja: "円形脱毛症の治療は、大きく進んでいます——新しい飲み薬と「相談のタイミング」"
-title_en: "Treatment for alopecia areata has come a long way — new oral medicines and when to seek help"
+title_ja: "重い円形脱毛症に、飲み薬という選択肢が加わりました"
+title_en: "Oral medicine is now an option for severe alopecia areata"
 excerpt_ja: "「どうせ治らない」とあきらめる前に、知ってほしい新しい選択肢があります。"
 excerpt_en: "Before you give up thinking \"it'll never get better,\" there's a new option you should know about."
 seo_title_ja: "重い円形脱毛症の新しい飲み薬（JAK阻害薬）とは？ 使える条件と、早めに相談したい理由"

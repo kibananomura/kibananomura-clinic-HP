@@ -5,8 +5,8 @@ category_ja: 健康・予防の話
 category_en: Health and prevention
 subcategory_ja: 血圧
 subcategory_en: Blood pressure
-title_ja: "血圧の話は、シニア世代だけのもの？——子育て世代こそ「気づいた今」がチャンスです"
-title_en: "Is blood pressure only a concern for seniors? — For parents raising kids, \"now that you've noticed\" is your chance"
+title_ja: "子育て世代の血圧、気づいたら家で測ってみる"
+title_en: "Parents and blood pressure: once you notice, try measuring at home"
 excerpt_ja: "整形外科や婦人科で、思いがけず「血圧が高いですね」と言われたことはありませんか？"
 excerpt_en: "Have you ever been told \"your blood pressure is high\" unexpectedly, at an orthopedic or gynecology visit?"
 seo_title_ja: "30代・40代でも高血圧になる？｜別の科や妊娠前に見つかる血圧、家族の食卓でできる減塩、血圧手帳の気軽な使い方"

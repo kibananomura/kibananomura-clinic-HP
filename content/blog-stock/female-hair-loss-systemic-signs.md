@@ -5,8 +5,8 @@ category_ja: 健康・予防の話
 category_en: Health and prevention
 subcategory_ja: 髪・皮膚
 subcategory_en: Hair & skin
-title_ja: "女性の薄毛は「髪だけの問題」じゃない？——生理や貧血との、意外な関係"
-title_en: "Is women's hair thinning just about hair? — The surprising links to periods and anemia"
+title_ja: "女性の薄毛、髪より先に見てほしいのは「生理と貧血」"
+title_en: "Women's hair thinning: look at periods and anemia before the hair itself"
 excerpt_ja: "育毛剤を変えても変わらない。そんなときは、髪ではなく体の声を聞いてみませんか。"
 excerpt_en: "Switching hair tonics isn't helping? Maybe it's time to listen to your body instead of your hair."
 seo_title_ja: "若い女性の薄毛の原因は？ 多のう胞性卵巣症候群・隠れ貧血（フェリチン不足）・甲状腺と血液検査"

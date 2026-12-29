@@ -5,8 +5,8 @@ category_ja: 健康・予防の話
 category_en: Health and prevention
 subcategory_ja: 髪・皮膚
 subcategory_en: Hair & skin
-title_ja: "その抜け毛、飲みはじめたお薬の影響かも？——自分でやめてはいけない理由"
-title_en: "Could your hair loss be from a medicine you started? — Why you shouldn't stop it on your own"
+title_ja: "抜け毛が気になっても、お薬は自分でやめないで"
+title_en: "Worried about hair loss? Don't stop your medicine on your own"
 excerpt_ja: "抜け毛が増えた時期と、新しいお薬を始めた時期。3か月ずらして見比べてみてください。"
 excerpt_en: "Compare when your hair loss increased with when you started a new medicine — but shift the timeline by three months."
 seo_title_ja: "薬の副作用で抜け毛は起きる？ 血圧・コレステロール・心の薬などで約3か月後に増える理由と対処法"

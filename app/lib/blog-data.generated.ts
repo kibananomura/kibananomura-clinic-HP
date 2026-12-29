@@ -3883,8 +3883,8 @@ export const generatedPosts: BlogPost[] = [
       },
       {
         "slug": "kouatsu-kusuri-fueru",
-        "ja": "薬を飲んでいるのに、血圧が目標に届かないのはなぜ？——薬が増えるのは「悪化」ではありません",
-        "en": "Why isn't my blood pressure reaching the target even with medicine? — More medicine doesn't mean you're getting worse"
+        "ja": "血圧の薬が増えても、「悪くなった」とは限りません",
+        "en": "More blood pressure medicine doesn't always mean you're getting worse"
       }
     ]
   },
@@ -4792,8 +4792,8 @@ export const generatedPosts: BlogPost[] = [
     "upcoming": [
       {
         "slug": "tachikurami-kampo",
-        "ja": "検査は異常なし、でも立ちくらみがつらい〜漢方から見た「3つの背景」〜",
-        "en": "Tests came back normal, but the dizziness is still hard — the \"three backgrounds\" seen through Kampo"
+        "ja": "「検査では何もない」のに、立ちくらみがつらい方へ",
+        "en": "When tests show nothing, but dizziness on standing still troubles you"
       }
     ]
   },
@@ -6329,13 +6329,13 @@ export const generatedPosts: BlogPost[] = [
     "upcoming": [
       {
         "slug": "ketsuatsu-130-asa",
-        "ja": "痛くもかゆくもないから、血圧はまだ大丈夫？——40代・50代からの「130」と「朝の1回」",
-        "en": "No pain, no problem? Blood pressure in your 40s and 50s — starting with \"130\" and \"one morning reading\""
+        "ja": "40代・50代の血圧は、「130」と「朝の1回」から",
+        "en": "Blood pressure in your 40s and 50s starts with “130” and one morning reading"
       },
       {
         "slug": "katei-ketsuatsu-issho-ni",
-        "ja": "「病院では緊張するだけ。家では低い日もあるから大丈夫」？——家の血圧を味方にして、治療を「一緒に決める」",
-        "en": "\"I'm just nervous at the clinic — it's sometimes low at home, so I'm fine\"? Making home blood pressure your ally, and deciding treatment together"
+        "ja": "「家では低い日もあるんです」——その記録、ぜひ診察室で見せてください",
+        "en": "“It's sometimes low at home” — please bring that record to the exam room"
       }
     ]
   },
@@ -6542,8 +6542,8 @@ export const generatedPosts: BlogPost[] = [
     "upcoming": [
       {
         "slug": "itamidome-mainichi-kazoku",
-        "ja": "親が毎日飲んでいる痛み止め——ご家族に知っておいてほしいこと",
-        "en": "When a parent takes painkillers every day: what families should know"
+        "ja": "実家の薬の袋に、毎日の痛み止めを見つけたら",
+        "en": "If you find daily painkillers in your parent's medicine bag"
       }
     ]
   },
@@ -7103,13 +7103,13 @@ export const generatedPosts: BlogPost[] = [
     "upcoming": [
       {
         "slug": "ketsuatsu-130-asa",
-        "ja": "痛くもかゆくもないから、血圧はまだ大丈夫？——40代・50代からの「130」と「朝の1回」",
-        "en": "No pain, no problem? Blood pressure in your 40s and 50s — starting with \"130\" and \"one morning reading\""
+        "ja": "40代・50代の血圧は、「130」と「朝の1回」から",
+        "en": "Blood pressure in your 40s and 50s starts with “130” and one morning reading"
       },
       {
         "slug": "katei-ketsuatsu-issho-ni",
-        "ja": "「病院では緊張するだけ。家では低い日もあるから大丈夫」？——家の血圧を味方にして、治療を「一緒に決める」",
-        "en": "\"I'm just nervous at the clinic — it's sometimes low at home, so I'm fine\"? Making home blood pressure your ally, and deciding treatment together"
+        "ja": "「家では低い日もあるんです」——その記録、ぜひ診察室で見せてください",
+        "en": "“It's sometimes low at home” — please bring that record to the exam room"
       }
     ]
   },
@@ -11267,8 +11267,8 @@ export const generatedPosts: BlogPost[] = [
       },
       {
         "slug": "ketsuatsu-130-asa",
-        "ja": "痛くもかゆくもないから、血圧はまだ大丈夫？——40代・50代からの「130」と「朝の1回」",
-        "en": "No pain, no problem? Blood pressure in your 40s and 50s — starting with \"130\" and \"one morning reading\""
+        "ja": "40代・50代の血圧は、「130」と「朝の1回」から",
+        "en": "Blood pressure in your 40s and 50s starts with “130” and one morning reading"
       }
     ]
   },
@@ -11607,8 +11607,8 @@ export const generatedPosts: BlogPost[] = [
     "upcoming": [
       {
         "slug": "ketsuatsu-tashizan-kintore",
-        "ja": "減塩ばかりで、食べる楽しみがなくなった？——血圧のための「足し算」の習慣と、おうちでできる筋トレ",
-        "en": "Has cutting salt taken the joy out of eating? — \"Adding\" habits for blood pressure, and strength training at home"
+        "ja": "減らすだけでなく、足す——血圧のための食卓の工夫と、おうちでできる筋トレ",
+        "en": "Add, don't just cut — table habits for blood pressure, and strength training at home"
       }
     ]
   },
@@ -12181,8 +12181,8 @@ export const generatedPosts: BlogPost[] = [
       },
       {
         "slug": "ketsuatsu-130-asa",
-        "ja": "痛くもかゆくもないから、血圧はまだ大丈夫？——40代・50代からの「130」と「朝の1回」",
-        "en": "No pain, no problem? Blood pressure in your 40s and 50s — starting with \"130\" and \"one morning reading\""
+        "ja": "40代・50代の血圧は、「130」と「朝の1回」から",
+        "en": "Blood pressure in your 40s and 50s starts with “130” and one morning reading"
       }
     ]
   },
@@ -14426,8 +14426,8 @@ export const generatedPosts: BlogPost[] = [
       },
       {
         "slug": "tachikurami-kampo-erabikata",
-        "ja": "立ちくらみに使われる漢方薬、選ぶ前に知っておきたいこと〜6つの処方の特徴と、市販薬で気をつけること〜",
-        "en": "Kampo for dizziness on standing: what to know before you choose — Six formulas, and cautions with over-the-counter Kampo"
+        "ja": "立ちくらみの漢方薬は、体質で選ぶ——市販薬で気をつけること",
+        "en": "Kampo for dizziness on standing is chosen by constitution — cautions with over-the-counter Kampo"
       }
     ]
   },
@@ -14982,13 +14982,13 @@ export const generatedPosts: BlogPost[] = [
     "upcoming": [
       {
         "slug": "female-hair-loss-systemic-signs",
-        "ja": "女性の薄毛は「髪だけの問題」じゃない？——生理や貧血との、意外な関係",
-        "en": "Is women's hair thinning just about hair? — The surprising links to periods and anemia"
+        "ja": "女性の薄毛、髪より先に見てほしいのは「生理と貧血」",
+        "en": "Women's hair thinning: look at periods and anemia before the hair itself"
       },
       {
         "slug": "tachikurami-jushin-meyasu",
-        "ja": "「ただの立ちくらみ」と放っておいていい？〜受診の目安と、診察室で伝えてほしい3つのこと〜",
-        "en": "Is it \"just a head rush,\" or should you get it checked? — When to see a doctor, and three things to tell us"
+        "ja": "「ただの立ちくらみ」と放っておいていい？——受診の目安と、診察室で伝えてほしいこと",
+        "en": "Is it “just a head rush”? — When to see a doctor, and what to tell us"
       }
     ]
   },
@@ -15748,8 +15748,8 @@ export const generatedPosts: BlogPost[] = [
     "upcoming": [
       {
         "slug": "ketsuatsu-tashizan-kintore",
-        "ja": "減塩ばかりで、食べる楽しみがなくなった？——血圧のための「足し算」の習慣と、おうちでできる筋トレ",
-        "en": "Has cutting salt taken the joy out of eating? — \"Adding\" habits for blood pressure, and strength training at home"
+        "ja": "減らすだけでなく、足す——血圧のための食卓の工夫と、おうちでできる筋トレ",
+        "en": "Add, don't just cut — table habits for blood pressure, and strength training at home"
       }
     ]
   },
@@ -19773,8 +19773,8 @@ export const generatedPosts: BlogPost[] = [
       },
       {
         "slug": "ketsuatsu-130-asa",
-        "ja": "痛くもかゆくもないから、血圧はまだ大丈夫？——40代・50代からの「130」と「朝の1回」",
-        "en": "No pain, no problem? Blood pressure in your 40s and 50s — starting with \"130\" and \"one morning reading\""
+        "ja": "40代・50代の血圧は、「130」と「朝の1回」から",
+        "en": "Blood pressure in your 40s and 50s starts with “130” and one morning reading"
       }
     ]
   },
@@ -21197,8 +21197,8 @@ export const generatedPosts: BlogPost[] = [
     "upcoming": [
       {
         "slug": "itamidome-mainichi-kazoku",
-        "ja": "親が毎日飲んでいる痛み止め——ご家族に知っておいてほしいこと",
-        "en": "When a parent takes painkillers every day: what families should know"
+        "ja": "実家の薬の袋に、毎日の痛み止めを見つけたら",
+        "en": "If you find daily painkillers in your parent's medicine bag"
       },
       {
         "slug": "itamidome-hoka-no-erabikata",
@@ -26372,8 +26372,8 @@ export const generatedPosts: BlogPost[] = [
     "upcoming": [
       {
         "slug": "tachikurami-jushin-meyasu",
-        "ja": "「ただの立ちくらみ」と放っておいていい？〜受診の目安と、診察室で伝えてほしい3つのこと〜",
-        "en": "Is it \"just a head rush,\" or should you get it checked? — When to see a doctor, and three things to tell us"
+        "ja": "「ただの立ちくらみ」と放っておいていい？——受診の目安と、診察室で伝えてほしいこと",
+        "en": "Is it “just a head rush”? — When to see a doctor, and what to tell us"
       }
     ]
   },
@@ -26581,12 +26581,12 @@ export const generatedUpcoming: UpcomingPost[] = [
     "slug": "ketsuatsu-130-asa",
     "date": "2026.12.31",
     "ja": {
-      "title": "痛くもかゆくもないから、血圧はまだ大丈夫？——40代・50代からの「130」と「朝の1回」",
+      "title": "40代・50代の血圧は、「130」と「朝の1回」から",
       "excerpt": "職場の血圧計で「ちょっと高いかも」。そのまま忘れてしまっていませんか？",
       "subcategory": "血圧"
     },
     "en": {
-      "title": "No pain, no problem? Blood pressure in your 40s and 50s — starting with \"130\" and \"one morning reading\"",
+      "title": "Blood pressure in your 40s and 50s starts with “130” and one morning reading",
       "excerpt": "The blood pressure monitor at work said \"a bit high\" — and then you forgot about it?",
       "subcategory": "Blood pressure"
     }
@@ -26609,12 +26609,12 @@ export const generatedUpcoming: UpcomingPost[] = [
     "slug": "kouatsu-kusuri-fueru",
     "date": "2027.01.02",
     "ja": {
-      "title": "薬を飲んでいるのに、血圧が目標に届かないのはなぜ？——薬が増えるのは「悪化」ではありません",
+      "title": "血圧の薬が増えても、「悪くなった」とは限りません",
       "excerpt": "「薬が増える＝悪くなっている」。そう思って、ひそかに落ちこんでいませんか？",
       "subcategory": "血圧"
     },
     "en": {
-      "title": "Why isn't my blood pressure reaching the target even with medicine? — More medicine doesn't mean you're getting worse",
+      "title": "More blood pressure medicine doesn't always mean you're getting worse",
       "excerpt": "\"More medicine means I'm getting worse.\" Is that thought quietly getting you down?",
       "subcategory": "Blood pressure"
     }
@@ -26623,12 +26623,12 @@ export const generatedUpcoming: UpcomingPost[] = [
     "slug": "ketsuatsu-tashizan-kintore",
     "date": "2027.01.03",
     "ja": {
-      "title": "減塩ばかりで、食べる楽しみがなくなった？——血圧のための「足し算」の習慣と、おうちでできる筋トレ",
+      "title": "減らすだけでなく、足す——血圧のための食卓の工夫と、おうちでできる筋トレ",
       "excerpt": "「あれもダメ、これもダメ」に疲れたら、今日は「足すこと」から考えてみませんか。",
       "subcategory": "血圧"
     },
     "en": {
-      "title": "Has cutting salt taken the joy out of eating? — \"Adding\" habits for blood pressure, and strength training at home",
+      "title": "Add, don't just cut — table habits for blood pressure, and strength training at home",
       "excerpt": "Tired of \"don't eat this, don't eat that\"? Today, let's start by thinking about what to add.",
       "subcategory": "Blood pressure"
     }
@@ -26637,12 +26637,12 @@ export const generatedUpcoming: UpcomingPost[] = [
     "slug": "katei-ketsuatsu-issho-ni",
     "date": "2027.01.04",
     "ja": {
-      "title": "「病院では緊張するだけ。家では低い日もあるから大丈夫」？——家の血圧を味方にして、治療を「一緒に決める」",
+      "title": "「家では低い日もあるんです」——その記録、ぜひ診察室で見せてください",
       "excerpt": "高い日は「たまたま」、低い日は「やっぱり大丈夫」。その見方、少しもったいないかもしれません。",
       "subcategory": "血圧"
     },
     "en": {
-      "title": "\"I'm just nervous at the clinic — it's sometimes low at home, so I'm fine\"? Making home blood pressure your ally, and deciding treatment together",
+      "title": "“It's sometimes low at home” — please bring that record to the exam room",
       "excerpt": "High days are \"just a fluke,\" low days prove \"I'm fine.\" That way of looking at it may be a bit of a waste.",
       "subcategory": "Blood pressure"
     }
@@ -26651,12 +26651,12 @@ export const generatedUpcoming: UpcomingPost[] = [
     "slug": "ketsuatsu-kosodate-sedai",
     "date": "2027.01.05",
     "ja": {
-      "title": "血圧の話は、シニア世代だけのもの？——子育て世代こそ「気づいた今」がチャンスです",
+      "title": "子育て世代の血圧、気づいたら家で測ってみる",
       "excerpt": "整形外科や婦人科で、思いがけず「血圧が高いですね」と言われたことはありませんか？",
       "subcategory": "血圧"
     },
     "en": {
-      "title": "Is blood pressure only a concern for seniors? — For parents raising kids, \"now that you've noticed\" is your chance",
+      "title": "Parents and blood pressure: once you notice, try measuring at home",
       "excerpt": "Have you ever been told \"your blood pressure is high\" unexpectedly, at an orthopedic or gynecology visit?",
       "subcategory": "Blood pressure"
     }
@@ -26679,12 +26679,12 @@ export const generatedUpcoming: UpcomingPost[] = [
     "slug": "alopecia-areata-stress-myth",
     "date": "2027.01.07",
     "ja": {
-      "title": "円形脱毛症は「ストレスのせい」？——自分を責めなくていい理由",
+      "title": "円形脱毛症は、あなたのせいではありません",
       "excerpt": "「ストレスをためこんだ自分のせいだ」。そう思いこんでいませんか。",
       "subcategory": "髪・皮膚"
     },
     "en": {
-      "title": "Is alopecia areata caused by stress? — Why you don't need to blame yourself",
+      "title": "Alopecia areata is not your fault",
       "excerpt": "\"It's my fault for letting stress build up.\" Is that what you've been telling yourself?",
       "subcategory": "Hair & skin"
     }
@@ -26707,12 +26707,12 @@ export const generatedUpcoming: UpcomingPost[] = [
     "slug": "circular-hair-loss-differential",
     "date": "2027.01.09",
     "ja": {
-      "title": "丸く髪が抜けたら、円形脱毛症？——ほかの病気がかくれていることもあります",
+      "title": "丸く髪が抜けても、円形脱毛症とは限りません",
       "excerpt": "「10円ハゲ」と決めつけて、家にある塗り薬を使う前に。",
       "subcategory": "髪・皮膚"
     },
     "en": {
-      "title": "A round bald patch means alopecia areata? — Sometimes another condition is hiding",
+      "title": "A round bald patch isn't always alopecia areata",
       "excerpt": "Before you decide it's \"just a bald spot\" and reach for a cream at home.",
       "subcategory": "Hair & skin"
     }
@@ -26735,12 +26735,12 @@ export const generatedUpcoming: UpcomingPost[] = [
     "slug": "itamidome-mainichi-kazoku",
     "date": "2027.01.10",
     "ja": {
-      "title": "親が毎日飲んでいる痛み止め——ご家族に知っておいてほしいこと",
+      "title": "実家の薬の袋に、毎日の痛み止めを見つけたら",
       "excerpt": "実家の薬の袋に「1日3回・30日分」の痛み止め。これ、ずっと飲んでいていいの？",
       "subcategory": "足・腰・けが"
     },
     "en": {
-      "title": "When a parent takes painkillers every day: what families should know",
+      "title": "If you find daily painkillers in your parent's medicine bag",
       "excerpt": "In your parent's medicine bag: painkillers, three times a day, 30 days' worth. Is it okay to keep taking them?",
       "subcategory": "Feet, back & injuries"
     }
@@ -26749,12 +26749,12 @@ export const generatedUpcoming: UpcomingPost[] = [
     "slug": "female-hair-loss-systemic-signs",
     "date": "2027.01.11",
     "ja": {
-      "title": "女性の薄毛は「髪だけの問題」じゃない？——生理や貧血との、意外な関係",
+      "title": "女性の薄毛、髪より先に見てほしいのは「生理と貧血」",
       "excerpt": "育毛剤を変えても変わらない。そんなときは、髪ではなく体の声を聞いてみませんか。",
       "subcategory": "髪・皮膚"
     },
     "en": {
-      "title": "Is women's hair thinning just about hair? — The surprising links to periods and anemia",
+      "title": "Women's hair thinning: look at periods and anemia before the hair itself",
       "excerpt": "Switching hair tonics isn't helping? Maybe it's time to listen to your body instead of your hair.",
       "subcategory": "Hair & skin"
     }
@@ -26763,12 +26763,12 @@ export const generatedUpcoming: UpcomingPost[] = [
     "slug": "hair-transplant-medical-rules",
     "date": "2027.01.12",
     "ja": {
-      "title": "植毛や美容医療を考える前に——知っておきたい「医学のルール」",
+      "title": "植毛を考える前に、自分の薄毛のタイプを知る",
       "excerpt": "植毛の広告に、つい目がとまる。その気持ち、よく分かります。",
       "subcategory": "髪・皮膚"
     },
     "en": {
-      "title": "Before you consider a hair transplant — the \"medical rules\" worth knowing",
+      "title": "Before a hair transplant, know your type of hair loss",
       "excerpt": "Hair transplant ads catch your eye. I understand that feeling well.",
       "subcategory": "Hair & skin"
     }
@@ -26791,12 +26791,12 @@ export const generatedUpcoming: UpcomingPost[] = [
     "slug": "severe-alopecia-jak-inhibitors-timing",
     "date": "2027.01.13",
     "ja": {
-      "title": "円形脱毛症の治療は、大きく進んでいます——新しい飲み薬と「相談のタイミング」",
+      "title": "重い円形脱毛症に、飲み薬という選択肢が加わりました",
       "excerpt": "「どうせ治らない」とあきらめる前に、知ってほしい新しい選択肢があります。",
       "subcategory": "髪・皮膚"
     },
     "en": {
-      "title": "Treatment for alopecia areata has come a long way — new oral medicines and when to seek help",
+      "title": "Oral medicine is now an option for severe alopecia areata",
       "excerpt": "Before you give up thinking \"it'll never get better,\" there's a new option you should know about.",
       "subcategory": "Hair & skin"
     }
@@ -26805,12 +26805,12 @@ export const generatedUpcoming: UpcomingPost[] = [
     "slug": "pediatric-alopecia-parents-guide",
     "date": "2027.01.14",
     "ja": {
-      "title": "子どもが円形脱毛症になったら——親御さんに知っておいてほしい「言葉かけ」と治療のこと",
+      "title": "子どもの髪が抜けた夜、親が最初にかける言葉",
       "excerpt": "わが子の髪が抜けているのに気づいた夜。いちばん眠れないのは、親御さんかもしれません。",
       "subcategory": "子どもの健康"
     },
     "en": {
-      "title": "When your child has alopecia areata — what parents should know about words, support and treatment",
+      "title": "The night you notice your child's hair falling out: the first words to say",
       "excerpt": "The night you notice your child's hair falling out, the one who can't sleep may be you.",
       "subcategory": "Children's health"
     }
@@ -26819,12 +26819,12 @@ export const generatedUpcoming: UpcomingPost[] = [
     "slug": "drug-induced-hair-loss",
     "date": "2027.01.15",
     "ja": {
-      "title": "その抜け毛、飲みはじめたお薬の影響かも？——自分でやめてはいけない理由",
+      "title": "抜け毛が気になっても、お薬は自分でやめないで",
       "excerpt": "抜け毛が増えた時期と、新しいお薬を始めた時期。3か月ずらして見比べてみてください。",
       "subcategory": "髪・皮膚"
     },
     "en": {
-      "title": "Could your hair loss be from a medicine you started? — Why you shouldn't stop it on your own",
+      "title": "Worried about hair loss? Don't stop your medicine on your own",
       "excerpt": "Compare when your hair loss increased with when you started a new medicine — but shift the timeline by three months.",
       "subcategory": "Hair & skin"
     }
@@ -26833,12 +26833,12 @@ export const generatedUpcoming: UpcomingPost[] = [
     "slug": "hair-loss-mental-health-support",
     "date": "2027.01.16",
     "ja": {
-      "title": "「抜け毛くらいで病院なんて」と思っていませんか——心の負担を軽くするためにできること",
+      "title": "「抜け毛くらいで病院なんて」と、思わなくていい",
       "excerpt": "たかが髪、と言われても。毎朝の鏡がつらいのは、あなただけではありません。",
       "subcategory": "髪・皮膚"
     },
     "en": {
-      "title": "\"Going to the doctor over hair loss?\" — What you can do to ease the emotional burden",
+      "title": "You don't have to think “it's just hair loss, not worth a doctor”",
       "excerpt": "\"It's only hair,\" they say. But you're not the only one who dreads the mirror each morning.",
       "subcategory": "Hair & skin"
     }
@@ -26847,12 +26847,12 @@ export const generatedUpcoming: UpcomingPost[] = [
     "slug": "tachikurami-jushin-meyasu",
     "date": "2027.01.17",
     "ja": {
-      "title": "「ただの立ちくらみ」と放っておいていい？〜受診の目安と、診察室で伝えてほしい3つのこと〜",
+      "title": "「ただの立ちくらみ」と放っておいていい？——受診の目安と、診察室で伝えてほしいこと",
       "excerpt": "立ち上がった瞬間、目の前がすっと暗くなる。「貧血かな」で済ませていませんか。",
       "subcategory": "健診・検査"
     },
     "en": {
-      "title": "Is it \"just a head rush,\" or should you get it checked? — When to see a doctor, and three things to tell us",
+      "title": "Is it “just a head rush”? — When to see a doctor, and what to tell us",
       "excerpt": "You stand up, and for a moment everything goes dark. Have you been brushing it off as \"just anemia\"?",
       "subcategory": "Checkups & tests"
     }
@@ -26861,12 +26861,12 @@ export const generatedUpcoming: UpcomingPost[] = [
     "slug": "tachikurami-kampo",
     "date": "2027.01.18",
     "ja": {
-      "title": "検査は異常なし、でも立ちくらみがつらい〜漢方から見た「3つの背景」〜",
+      "title": "「検査では何もない」のに、立ちくらみがつらい方へ",
       "excerpt": "「検査では何もないと言われたんです。でも、朝がつらくて」——その声に、漢方の見方が役に立つことがあります。",
       "subcategory": "睡眠・休養"
     },
     "en": {
-      "title": "Tests came back normal, but the dizziness is still hard — the \"three backgrounds\" seen through Kampo",
+      "title": "When tests show nothing, but dizziness on standing still troubles you",
       "excerpt": "“The tests showed nothing. But my mornings are still so hard.” — for that, the Kampo way of seeing things may help.",
       "subcategory": "Sleep & rest"
     }
@@ -26875,12 +26875,12 @@ export const generatedUpcoming: UpcomingPost[] = [
     "slug": "tachikurami-kampo-erabikata",
     "date": "2027.01.19",
     "ja": {
-      "title": "立ちくらみに使われる漢方薬、選ぶ前に知っておきたいこと〜6つの処方の特徴と、市販薬で気をつけること〜",
+      "title": "立ちくらみの漢方薬は、体質で選ぶ——市販薬で気をつけること",
       "excerpt": "「立ちくらみの漢方」を薬局で探して、どれを選べばいいか迷ったことはありませんか。",
       "subcategory": "睡眠・休養"
     },
     "en": {
-      "title": "Kampo for dizziness on standing: what to know before you choose — Six formulas, and cautions with over-the-counter Kampo",
+      "title": "Kampo for dizziness on standing is chosen by constitution — cautions with over-the-counter Kampo",
       "excerpt": "Have you ever stood in a pharmacy looking for “Kampo for dizziness,” unsure which one to pick?",
       "subcategory": "Sleep & rest"
     }

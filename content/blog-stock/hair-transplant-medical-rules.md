@@ -5,8 +5,8 @@ category_ja: 健康・予防の話
 category_en: Health and prevention
 subcategory_ja: 髪・皮膚
 subcategory_en: Hair & skin
-title_ja: "植毛や美容医療を考える前に——知っておきたい「医学のルール」"
-title_en: "Before you consider a hair transplant — the \"medical rules\" worth knowing"
+title_ja: "植毛を考える前に、自分の薄毛のタイプを知る"
+title_en: "Before a hair transplant, know your type of hair loss"
 excerpt_ja: "植毛の広告に、つい目がとまる。その気持ち、よく分かります。"
 excerpt_en: "Hair transplant ads catch your eye. I understand that feeling well."
 seo_title_ja: "自毛植毛だけで大丈夫？ 植毛の前に知りたい、進行を抑える治療とガイドラインの推奨"

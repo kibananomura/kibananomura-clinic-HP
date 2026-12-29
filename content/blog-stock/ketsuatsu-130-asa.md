@@ -5,8 +5,8 @@ category_ja: 健康・予防の話
 category_en: Health and prevention
 subcategory_ja: 血圧
 subcategory_en: Blood pressure
-title_ja: "痛くもかゆくもないから、血圧はまだ大丈夫？——40代・50代からの「130」と「朝の1回」"
-title_en: "No pain, no problem? Blood pressure in your 40s and 50s — starting with \"130\" and \"one morning reading\""
+title_ja: "40代・50代の血圧は、「130」と「朝の1回」から"
+title_en: "Blood pressure in your 40s and 50s starts with “130” and one morning reading"
 excerpt_ja: "職場の血圧計で「ちょっと高いかも」。そのまま忘れてしまっていませんか？"
 excerpt_en: "The blood pressure monitor at work said \"a bit high\" — and then you forgot about it?"
 seo_title_ja: "血圧が少し高いのは放置していい？ 40代・50代の高血圧｜目安の130と、朝の家庭血圧の正しい測り方"

@@ -5,8 +5,8 @@ category_ja: 健康・予防の話
 category_en: Health and prevention
 subcategory_ja: 睡眠・休養
 subcategory_en: Sleep & rest
-title_ja: 検査は異常なし、でも立ちくらみがつらい〜漢方から見た「3つの背景」〜
-title_en: "Tests came back normal, but the dizziness is still hard — the \"three backgrounds\" seen through Kampo"
+title_ja: "「検査では何もない」のに、立ちくらみがつらい方へ"
+title_en: "When tests show nothing, but dizziness on standing still troubles you"
 excerpt_ja: 「検査では何もないと言われたんです。でも、朝がつらくて」——その声に、漢方の見方が役に立つことがあります。
 excerpt_en: “The tests showed nothing. But my mornings are still so hard.” — for that, the Kampo way of seeing things may help.
 seo_title_ja: 立ちくらみ・めまいと漢方の考え方｜自律神経と体質（証）、水滞・冷え・気虚の見分け方

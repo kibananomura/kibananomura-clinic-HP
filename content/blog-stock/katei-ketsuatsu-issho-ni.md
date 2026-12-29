@@ -5,8 +5,8 @@ category_ja: 健康・予防の話
 category_en: Health and prevention
 subcategory_ja: 血圧
 subcategory_en: Blood pressure
-title_ja: "「病院では緊張するだけ。家では低い日もあるから大丈夫」？——家の血圧を味方にして、治療を「一緒に決める」"
-title_en: "\"I'm just nervous at the clinic — it's sometimes low at home, so I'm fine\"? Making home blood pressure your ally, and deciding treatment together"
+title_ja: "「家では低い日もあるんです」——その記録、ぜひ診察室で見せてください"
+title_en: "“It's sometimes low at home” — please bring that record to the exam room"
 excerpt_ja: "高い日は「たまたま」、低い日は「やっぱり大丈夫」。その見方、少しもったいないかもしれません。"
 excerpt_en: "High days are \"just a fluke,\" low days prove \"I'm fine.\" That way of looking at it may be a bit of a waste."
 seo_title_ja: "家庭血圧は病院より大事？ 白衣高血圧・仮面高血圧とは｜血圧の変動のクセの見方と、医師と一緒に決める治療（共同意思決定）"
