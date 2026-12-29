@@ -13,9 +13,9 @@ export default function SurveyFormFrame({ formUrl }: { formUrl: string }) {
   const embedUrl = `${formUrl}&embedded=true`;
 
   return (
-    <section className="mt-8">
+    <section id="survey-form" className="mt-8 scroll-mt-48 sm:scroll-mt-52">
       <h2 className="text-center text-lg font-bold text-ink">アンケート</h2>
-      <div ref={wrap} className="mt-3 scroll-mt-24 overflow-hidden rounded-2xl bg-white shadow-card">
+      <div ref={wrap} className="mt-3 scroll-mt-48 sm:scroll-mt-52 overflow-hidden rounded-2xl bg-white shadow-card">
         <iframe
           src={embedUrl}
           title="診療時間・曜日アンケート（Googleフォーム）"

@@ -58,6 +58,14 @@ export default async function SurveyPage({
       <p className="mt-3 text-center text-sm leading-relaxed text-ink/80 [word-break:keep-all]">
         下の表（案）をご覧になってから、お答えください。
       </p>
+      <p className="mt-3 text-center">
+        <a
+          href="#survey-form"
+          className="inline-block rounded-full bg-[#1D6B3A] px-5 py-2 text-sm font-bold text-white [word-break:keep-all]"
+        >
+          ↓ 表の下にアンケートがあります
+        </a>
+      </p>
       <div className="mx-auto mt-5 max-w-[480px] overflow-hidden rounded-2xl shadow-card">
         <Image
           src="/survey/hours-plan-2026-12-29.jpg"
