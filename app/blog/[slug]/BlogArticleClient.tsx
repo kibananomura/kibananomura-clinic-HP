@@ -2,6 +2,7 @@
 
 import BlogLineCta from "../../components/BlogLineCta";
 import BlogSurveyCta from "../../components/BlogSurveyCta";
+import BlogVoteCta from "../../components/BlogVoteCta";
 import Link from "next/link";
 import Image from "next/image";
 import { notFound, useParams } from "next/navigation";
@@ -315,6 +316,8 @@ export default function BlogArticle({ relatedDiseases = [] }: { relatedDiseases?
               )}
             </div>
           )}
+
+          {lang !== "en" && <BlogVoteCta slug={post.slug} className="mt-12" />}
 
           <BlogLineCta lang={lang === "en" ? "en" : "ja"} slug={post.slug} className="mt-12" />
 
