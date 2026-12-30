@@ -389,16 +389,23 @@ export async function answerQuestion(
     after(() => logBlogRequest(blogTopic || question, question, channel));
   }
 
-  const mentioned = (s: Source) => answer.includes(s.title.split("：").pop() ?? s.title);
+  // ページの名前（「所長ブログ：」などの前置き、「（…）」の補足、「——」以降の副題を除いたもの）が回答に出てくるか
+  const pageName = (title: string) =>
+    (title.split("：").pop() ?? title).split("——")[0].replace(/（[^）]*）/g, "").trim();
+  const mentioned = (s: Source) => {
+    const name = pageName(s.title);
+    return name.length >= 2 && answer.includes(name);
+  };
   let sources = orderSources(
     chunks
       .filter((c, i) => c.url !== "/" && chunks.findIndex((x) => x.url === c.url) === i)
       .map((c) => ({ title: c.title, url: c.url }))
   );
-  if (lastQuestion) {
-    // 続きの質問は探す言葉があいまいで、関係の薄いページも拾いやすい。回答で名前を挙げたページだけを出す
+  // 回答で名前を挙げたページがあれば、それだけを出す（探した言葉が近いだけの、関係の薄いページを並べないため。2026-12-31 所長指示）。
+  // 挙げたページがなければ、上から数件だけ（続きの質問は探す言葉があいまいなので2件、それ以外は3件）
+  {
     const named = sources.filter(mentioned);
-    sources = named.length ? named : sources.slice(0, 2);
+    sources = named.length ? named : sources.slice(0, lastQuestion ? 2 : 3);
   }
   if (HEALTH_TOPIC.test(question) || (lastQuestion && HEALTH_TOPIC.test(lastQuestion))) {
     // 症状・病気の話題では、一覧ページも必ず下に出して解説ページへ誘導する
