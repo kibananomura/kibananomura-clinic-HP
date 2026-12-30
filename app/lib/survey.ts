@@ -30,6 +30,27 @@ export const SURVEY_SOURCES = {
 } as const;
 
 /**
+ * フォームに選択肢がない媒体は「その他」を選び、横の欄に文字を入れた状態で開く（2026-12-30 Muse依頼）。
+ * 押された回数は SURVEY_SOURCES と同じく survey_link_媒体 で数える。
+ */
+export const SURVEY_OTHER_SOURCES = {
+  // 地域包括支援センター・木花地域センターあての年賀はがきのQR（2026-12-30 投函）
+  nengajo: "年賀状",
+} as const;
+
+/** /survey?from=〇〇 の〇〇から、開くフォームのURLを作る。知らない値なら null（呼ぶ側で「ホームページ・所長ブログ」にする） */
+export function surveyFormUrlFor(from: string): string | null {
+  if (Object.prototype.hasOwnProperty.call(SURVEY_SOURCES, from)) {
+    return `${SURVEY_FORM_BASE}&entry.1744693976=${encodeURIComponent(SURVEY_SOURCES[from as keyof typeof SURVEY_SOURCES])}`;
+  }
+  if (Object.prototype.hasOwnProperty.call(SURVEY_OTHER_SOURCES, from)) {
+    const text = SURVEY_OTHER_SOURCES[from as keyof typeof SURVEY_OTHER_SOURCES];
+    return `${SURVEY_FORM_BASE}&entry.1744693976=__other_option__&entry.1744693976.other_option_response=${encodeURIComponent(text)}`;
+  }
+  return null;
+}
+
+/**
  * HP上のアンケートの入口が押されたことを数える（2026-12-17 Muse提案・所長承認）。
  * Googleフォームは URL の utm を回答に残さないため、HP側でどの入口から進んだかを数える。
  * 記録先は公式LINEボタンと同じ line_clicks（場所の記号に survey_ を付けて区別する。名前・連絡先は送らない）。

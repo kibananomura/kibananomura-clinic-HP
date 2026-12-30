@@ -5,7 +5,7 @@ import { useRef } from "react";
 /**
  * Googleフォームの埋め込み。送信すると iframe が読み込み直されるので、
  * 2回目以降の読み込みでフォームの上端まで戻す（下のほうに止まったまま、完了画面が見えないのを防ぐ）。
- * 高さはスマホ幅で全部の問いが iframe の中のスクロールなしで並ぶ大きさ（2026-12-29 実測：320px幅で約6,300px）。
+ * 高さはスマホ幅で全部の問いが iframe の中のスクロールなしで並ぶ大きさ（2026-12-30 実測：問いが増えて320px幅で約6,500px。少し余らせて7,600px）。
  */
 export default function SurveyFormFrame({ formUrl }: { formUrl: string }) {
   const loads = useRef(0);
@@ -19,7 +19,7 @@ export default function SurveyFormFrame({ formUrl }: { formUrl: string }) {
         <iframe
           src={embedUrl}
           title="診療時間・曜日アンケート（Googleフォーム）"
-          className="block h-[6900px] w-full sm:h-[5600px]"
+          className="block h-[7600px] w-full sm:h-[5600px]"
           onLoad={() => {
             loads.current += 1;
             if (loads.current > 1) wrap.current?.scrollIntoView({ behavior: "smooth", block: "start" });

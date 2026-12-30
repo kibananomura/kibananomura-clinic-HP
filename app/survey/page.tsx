@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { after } from "next/server";
 import { headers } from "next/headers";
 import Image from "next/image";
-import { SURVEY_FORM_BASE, SURVEY_SOURCES } from "../lib/survey";
+import { SURVEY_FORM_URL, surveyFormUrlFor } from "../lib/survey";
 import SurveyFormFrame from "./SurveyFormFrame";
 
 /**
@@ -32,9 +32,9 @@ export default async function SurveyPage({
   const sp = await searchParams;
   const raw = Array.isArray(sp.from) ? sp.from[0] : sp.from;
   const from = (raw ?? "").toLowerCase();
-  const known = Object.prototype.hasOwnProperty.call(SURVEY_SOURCES, from);
-  const choice = known ? SURVEY_SOURCES[from as keyof typeof SURVEY_SOURCES] : SURVEY_SOURCES.hp;
-  const formUrl = `${SURVEY_FORM_BASE}&entry.1744693976=${encodeURIComponent(choice)}`;
+  const matched = surveyFormUrlFor(from);
+  const known = matched !== null;
+  const formUrl = matched ?? SURVEY_FORM_URL;
 
   const ua = (await headers()).get("user-agent") ?? "";
   if (ua && !BOT_UA.test(ua)) {

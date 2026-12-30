@@ -3870,17 +3870,17 @@ export const generatedPosts: BlogPost[] = [
         "en": "My blood pressure is normal now — so why do I still need to take my medicine? — the difference between “cured” and “held steady by medicine”"
       },
       {
+        "slug": "koureisha-ketsuatsu-mokuhyou",
+        "ja": "年をとったら、血圧は少し高めでいい？——「下げるとふらつく」が心配な方へ",
+        "en": "Is slightly high blood pressure fine as you get older? — For those worried that lowering it will make them unsteady"
+      },
+      {
         "slug": "shita-no-ketsuatsu",
         "ja": "「上はいいのに、下だけ下がらない」のはなぜ？〜上の血圧と下の血圧、表しているものが違います〜",
         "en": "“My top number is fine, so why won't the bottom one come down?” — the two numbers measure different things"
       }
     ],
     "upcoming": [
-      {
-        "slug": "koureisha-ketsuatsu-mokuhyou",
-        "ja": "年をとったら、血圧は少し高めでいい？——「下げるとふらつく」が心配な方へ",
-        "en": "Is slightly high blood pressure fine as you get older? — For those worried that lowering it will make them unsteady"
-      },
       {
         "slug": "kouatsu-kusuri-fueru",
         "ja": "血圧の薬が増えても、「悪くなった」とは限りません",
@@ -11249,6 +11249,11 @@ export const generatedPosts: BlogPost[] = [
         "en": "Is it normal for blood pressure to be higher in the morning? — Rising is natural, but rising too much has a reason"
       },
       {
+        "slug": "koureisha-ketsuatsu-mokuhyou",
+        "ja": "年をとったら、血圧は少し高めでいい？——「下げるとふらつく」が心配な方へ",
+        "en": "Is slightly high blood pressure fine as you get older? — For those worried that lowering it will make them unsteady"
+      },
+      {
         "slug": "kusuri-yamerarenai",
         "ja": "「お薬は一生やめられない」は誤解です",
         "en": "'Once you start, you can never stop' is a myth"
@@ -11260,11 +11265,6 @@ export const generatedPosts: BlogPost[] = [
       }
     ],
     "upcoming": [
-      {
-        "slug": "koureisha-ketsuatsu-mokuhyou",
-        "ja": "年をとったら、血圧は少し高めでいい？——「下げるとふらつく」が心配な方へ",
-        "en": "Is slightly high blood pressure fine as you get older? — For those worried that lowering it will make them unsteady"
-      },
       {
         "slug": "ketsuatsu-130-asa",
         "ja": "40代・50代の血圧は、「130」と「朝の1回」から",
@@ -12175,14 +12175,14 @@ export const generatedPosts: BlogPost[] = [
     ],
     "upcoming": [
       {
-        "slug": "koureisha-ketsuatsu-mokuhyou",
-        "ja": "年をとったら、血圧は少し高めでいい？——「下げるとふらつく」が心配な方へ",
-        "en": "Is slightly high blood pressure fine as you get older? — For those worried that lowering it will make them unsteady"
-      },
-      {
         "slug": "ketsuatsu-130-asa",
         "ja": "40代・50代の血圧は、「130」と「朝の1回」から",
         "en": "Blood pressure in your 40s and 50s starts with “130” and one morning reading"
+      },
+      {
+        "slug": "kouatsu-kusuri-fueru",
+        "ja": "血圧の薬が増えても、「悪くなった」とは限りません",
+        "en": "More blood pressure medicine doesn't always mean you're getting worse"
       }
     ]
   },
@@ -19763,18 +19763,23 @@ export const generatedPosts: BlogPost[] = [
         "slug": "kouatsu-genryou-fuan",
         "ja": "血圧が低いけれど、お薬を減らしても大丈夫？〜減量の目安とよくある不安〜",
         "en": "My blood pressure is running low — is it okay to cut back on medication?"
-      }
-    ],
-    "upcoming": [
+      },
       {
         "slug": "koureisha-ketsuatsu-mokuhyou",
         "ja": "年をとったら、血圧は少し高めでいい？——「下げるとふらつく」が心配な方へ",
         "en": "Is slightly high blood pressure fine as you get older? — For those worried that lowering it will make them unsteady"
-      },
+      }
+    ],
+    "upcoming": [
       {
         "slug": "ketsuatsu-130-asa",
         "ja": "40代・50代の血圧は、「130」と「朝の1回」から",
         "en": "Blood pressure in your 40s and 50s starts with “130” and one morning reading"
+      },
+      {
+        "slug": "katei-ketsuatsu-issho-ni",
+        "ja": "「家では低い日もあるんです」——その記録、ぜひ診察室で見せてください",
+        "en": "“It's sometimes low at home” — please bring that record to the exam room"
       }
     ]
   },
@@ -26559,24 +26564,238 @@ export const generatedPosts: BlogPost[] = [
         "en": "Is a glass of milk every morning good for you, or not? — What milk does well, and where it falls short"
       }
     ]
+  },
+  {
+    "slug": "koureisha-ketsuatsu-mokuhyou",
+    "date": "2026.12.30",
+    "cover": "/blog/koureisha-ketsuatsu-mokuhyou.jpg",
+    "coverVersion": "5ddeac02",
+    "coverWidth": 1600,
+    "coverHeight": 900,
+    "sources": [
+      {
+        "label": "日本高血圧学会「高血圧管理・治療ガイドライン2025」",
+        "url": "https://www.jpnsh.jp/guideline.html"
+      },
+      {
+        "label": "日本高血圧学会「高血圧の10のファクト〜国民の皆さんへ〜」",
+        "url": "https://www.jpnsh.jp/10_facts.html"
+      },
+      {
+        "label": "日本高血圧学会「血圧に関する大切なお知らせ」（2024年）",
+        "url": "https://www.jpnsh.jp/topics/791.html"
+      }
+    ],
+    "ja": {
+      "category": "健康・予防の話",
+      "subcategory": "血圧",
+      "title": "年をとったら、血圧は少し高めでいい？——「下げるとふらつく」が心配な方へ",
+      "excerpt": "「年をとったら、血圧は高めのほうが安心なんですよね？」——実は、新しいガイドラインの答えは少し違います。",
+      "seoTitle": "高齢者の血圧の目標は？ 75歳以上も130/80未満に｜高血圧ガイドライン2025と、ふらつくときの血圧の測り方",
+      "seoDescription": "高血圧の新しいガイドライン（JSH2025）では、75歳以上も含めて年齢に関係なく130/80mmHg未満が目標になりました。「高めのほうが安心」と言われてきた理由、一人ひとりに合わせる考え方、ふらついたときに家で確かめる測り方を医師が解説します。",
+      "body": [
+        {
+          "kind": "text",
+          "text": "「先生、年をとったら血圧は少し高めのほうが安心なんですよね？」「薬で下げると、ふらついて転びそうで怖いんです」——医師として外来に立つなかで、ご本人からも、ご家族からも、本当によく聞いてきた言葉です。下げすぎが心配になるお気持ちは、とても自然なことだと思います。"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/koureisha-ketsuatsu-mokuhyou-1.jpg",
+          "caption": "年をとっても、血圧の目標は一人ひとりに合わせて考えます。",
+          "alt": "高齢の方が家で血圧を測るイメージの図",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "kind": "text",
+          "text": "先に答えをお伝えすると、2025年に改訂された高血圧のガイドライン（JSH2025）では、**年齢に関係なく「上の血圧130・下の血圧80（mmHg）未満」を目指す**ことが基本になりました。ただし、全員を同じ数字に当てはめるわけではありません。順にお話しします。"
+        },
+        {
+          "kind": "text",
+          "text": "### なぜ「高めのほうが安心」というイメージが残っているの？"
+        },
+        {
+          "kind": "text",
+          "text": "- **以前の目安が年齢で分かれていた**：前のガイドラインでは、75歳以上の方の目標は「140/90未満」と、若い方よりゆるめでした。この印象が今も残っています\n- **「下げすぎは危ない」という話のほうが記憶に残りやすい**：ふらつきや転倒の話は身近で、心に残ります。一方、血圧が高い状態が何年も続いて起きる脳卒中や心臓の病気は、すぐには目に見えません\n- **ネットや雑誌の情報がまちまち**：日本高血圧学会も「さまざまな情報があり混乱している」として、一般の方向けにお知らせを出しているほどです"
+        },
+        {
+          "kind": "text",
+          "text": "### 新しいガイドラインの「130/80未満」という考え方"
+        },
+        {
+          "kind": "text",
+          "text": "日本高血圧学会は、高血圧の方では**年齢に関係なく、上の血圧を130未満、下の血圧を80未満まで下げると、それより高い場合に比べて脳卒中や心臓病が少なくなる**とまとめています。上の血圧を10下げるだけでも、脳卒中や心臓病が約2割減るとされています。なお、家で測る血圧は診察室より低めに出るため、家での目標は**125/75未満**です。"
+        },
+        {
+          "kind": "text",
+          "text": "ただし、これは「どんな方でも、必ずこの数字まで」という意味ではありません。"
+        },
+        {
+          "kind": "text",
+          "text": "- 立ちくらみやふらつきが出やすい方\n- 体力や食欲が落ちている方、介護が必要な方\n- ほかの病気やお薬との兼ね合いがある方"
+        },
+        {
+          "kind": "text",
+          "text": "こうした場合は、**時間をかけて少しずつ下げる、目標をその方に合わせて調整する**のが基本です。数字は目印であって、暮らしを犠牲にしてまで追いかけるものではありません。「目標に届いていないから失敗」ではなく、ふらつかずに毎日を過ごせているかも、同じくらい大切な物差しです。"
+        },
+        {
+          "kind": "text",
+          "text": "### 「ふらつく＝薬の下げすぎ」と決めつけないコツ"
+        },
+        {
+          "kind": "text",
+          "text": "ふらつきの原因は、血圧の下がりすぎだけではありません。水分不足、貧血、耳の病気、脈の乱れなど、いくつも考えられます。だからこそ、**ふらついたときの血圧を、実際に測って確かめる**ことが大切です。"
+        },
+        {
+          "kind": "text",
+          "text": "- **立ち上がったときにふらつく**：座って測ったあと、立ち上がって1〜3分後にもう一度測る\n- **食事のあとにふらつく**：食後1時間ごろに測る\n- **測った数字はメモする**：時刻と「何をしていたか」を一緒に書いておく"
+        },
+        {
+          "kind": "text",
+          "text": "ふらつきがあるときは、まず座るか横になって、転ばないようにしてから測ってください。こうした記録は、お薬を減らすか、飲む時間を変えるか、別の原因を調べるかを決めるときの大切な手がかりになります。家で測った血圧が低めのときの考え方は、「[血圧が低いけれど、お薬を減らしても大丈夫？](/blog/kouatsu-genryou-fuan)」で詳しくお話ししています。"
+        },
+        {
+          "kind": "text",
+          "text": "なお、ふらつきに加えて、ろれつが回らない、手足に力が入らない、胸が痛い、意識がぼんやりするといった症状があるときは、迷わず救急車を呼んでください。"
+        },
+        {
+          "kind": "text",
+          "text": "### 所長からのメッセージ"
+        },
+        {
+          "kind": "text",
+          "text": "「もう年だから」と血圧を放っておくことも、「ふらつくのが怖いから」とお薬を自分でやめてしまうことも、どちらもおすすめできません。数字だけで一律に縛るのではなく、その方の体調や暮らしに合わせて、ちょうどよいところを一緒に探していくのが、血圧の治療だと考えています。"
+        },
+        {
+          "kind": "text",
+          "text": "気になる数字や症状があれば、記録を持って、かかりつけ医などにご相談ください（2027年10月の開所後は、当診療所でもお受けします）。高血圧そのものについては「[高血圧](/diseases/hypertension)」のページもご覧ください。"
+        }
+      ]
+    },
+    "en": {
+      "category": "Health and prevention",
+      "subcategory": "Blood pressure",
+      "title": "Is slightly high blood pressure fine as you get older? — For those worried that lowering it will make them unsteady",
+      "excerpt": "\"Isn't it safer for older people to keep their blood pressure a bit high?\" The new guideline actually gives a slightly different answer.",
+      "seoTitle": "What blood pressure target for older adults? Under 130/80 regardless of age (JSH2025), and how to check when you feel unsteady",
+      "seoDescription": "Under Japan's 2025 hypertension guideline, the target is below 130/80 mmHg regardless of age, including people 75 and over. A doctor explains why \"a bit high is safer\" lingers, how targets are tailored, and how to measure at home when you feel unsteady.",
+      "body": [
+        {
+          "kind": "text",
+          "text": "\"Doctor, isn't it safer for older people to keep their blood pressure a bit high?\" \"I'm scared that if the medicine lowers it, I'll get dizzy and fall.\" In my years seeing patients as a doctor, I've heard this many times, from patients and from their families. Worrying about going too low is completely natural."
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/koureisha-ketsuatsu-mokuhyou-1.jpg",
+          "caption": "Even in older age, blood pressure targets are set for each individual.",
+          "alt": "Illustration of an older person measuring blood pressure at home",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "kind": "text",
+          "text": "Here's the answer up front: under Japan's hypertension guideline revised in 2025 (JSH2025), the basic goal is now **below 130 systolic and 80 diastolic (mmHg), regardless of age**. That doesn't mean everyone is forced into the same number, though. Let me explain step by step."
+        },
+        {
+          "kind": "text",
+          "text": "### Why does \"a bit high is safer\" still stick around?"
+        },
+        {
+          "kind": "text",
+          "text": "- **Targets used to differ by age**: Under the previous guideline, the target for people 75 and over was \"below 140/90\", looser than for younger people. That impression remains\n- **Stories about going too low are easier to remember**: Dizziness and falls feel close to home. Strokes and heart disease that develop after years of high blood pressure aren't visible right away\n- **Information online and in magazines varies**: The Japanese Society of Hypertension has even issued a public notice because \"there is a lot of information out there, and people are confused\""
+        },
+        {
+          "kind": "text",
+          "text": "### The idea behind \"below 130/80\" in the new guideline"
+        },
+        {
+          "kind": "text",
+          "text": "The Japanese Society of Hypertension summarizes that in people with high blood pressure, **lowering it below 130 systolic and 80 diastolic, regardless of age, leads to fewer strokes and heart attacks than staying above that**. Lowering systolic pressure by just 10 is said to reduce stroke and heart disease by about 20%. Home readings tend to be lower than clinic readings, so the home target is **below 125/75**."
+        },
+        {
+          "kind": "text",
+          "text": "But this doesn't mean \"everyone, no matter what, must reach this number.\""
+        },
+        {
+          "kind": "text",
+          "text": "- People who are prone to lightheadedness or unsteadiness\n- People whose strength or appetite has dropped, or who need care\n- People with other conditions or medicines to balance"
+        },
+        {
+          "kind": "text",
+          "text": "In these cases, the basic approach is to **lower it gradually over time and adjust the target to the person**. The number is a guide, not something to chase at the cost of daily life. Not reaching the target isn't a failure — whether you can get through each day without feeling unsteady is just as important a measure."
+        },
+        {
+          "kind": "text",
+          "text": "### Tips for not assuming \"unsteady = medicine lowering it too much\""
+        },
+        {
+          "kind": "text",
+          "text": "Unsteadiness isn't only caused by low blood pressure. Dehydration, anemia, inner-ear problems and an irregular pulse are among many possible causes. That's why it matters to **actually measure your blood pressure when you feel unsteady**."
+        },
+        {
+          "kind": "text",
+          "text": "- **Unsteady when you stand up**: Measure sitting down, then again 1–3 minutes after standing\n- **Unsteady after meals**: Measure about an hour after eating\n- **Write the numbers down**: Note the time and what you were doing"
+        },
+        {
+          "kind": "text",
+          "text": "When you feel unsteady, sit or lie down first so you don't fall, then measure. These records are valuable clues when deciding whether to reduce the medicine, change when you take it, or look for another cause. For what to think about when home readings are on the low side, see \"[My blood pressure is low — is it okay to reduce my medicine?](/blog/kouatsu-genryou-fuan)\"."
+        },
+        {
+          "kind": "text",
+          "text": "If unsteadiness comes with slurred speech, weakness in an arm or leg, chest pain, or confusion, call an ambulance right away."
+        },
+        {
+          "kind": "text",
+          "text": "### A message from the director"
+        },
+        {
+          "kind": "text",
+          "text": "Leaving blood pressure alone because \"I'm old now\" and stopping medicine on your own because \"I'm afraid of feeling dizzy\" are both things I can't recommend. Rather than binding everyone to one number, I see blood pressure care as finding the right point together, based on each person's condition and life."
+        },
+        {
+          "kind": "text",
+          "text": "If you have numbers or symptoms that concern you, please bring your records and talk with your regular doctor (after we open in October 2027, we'll be glad to help here too). For more on high blood pressure itself, see our \"[High blood pressure](/diseases/hypertension)\" page."
+        }
+      ]
+    },
+    "related": [
+      {
+        "slug": "kouatsu-genryou-fuan",
+        "ja": "血圧が低いけれど、お薬を減らしても大丈夫？〜減量の目安とよくある不安〜",
+        "en": "My blood pressure is running low — is it okay to cut back on medication?"
+      },
+      {
+        "slug": "kouatsu-kusuri-tsuzukeru",
+        "ja": "血圧はもう正常なのに、どうして薬を飲み続けるの？〜「治った」と「薬が支えている」の違い〜",
+        "en": "My blood pressure is normal now — so why do I still need to take my medicine? — the difference between “cured” and “held steady by medicine”"
+      },
+      {
+        "slug": "shita-no-ketsuatsu",
+        "ja": "「上はいいのに、下だけ下がらない」のはなぜ？〜上の血圧と下の血圧、表しているものが違います〜",
+        "en": "“My top number is fine, so why won't the bottom one come down?” — the two numbers measure different things"
+      },
+      {
+        "slug": "asa-ketsuatsu-takai",
+        "ja": "朝の血圧が高いのは、普通のこと？——上がるのは自然。でも「上がりすぎ」には理由があります",
+        "en": "Is it normal for blood pressure to be higher in the morning? — Rising is natural, but rising too much has a reason"
+      }
+    ],
+    "upcoming": [
+      {
+        "slug": "ketsuatsu-130-asa",
+        "ja": "40代・50代の血圧は、「130」と「朝の1回」から",
+        "en": "Blood pressure in your 40s and 50s starts with “130” and one morning reading"
+      },
+      {
+        "slug": "ai-shirabete-jushin",
+        "ja": "「AIに聞いてきたんですが…」大歓迎です——血圧やお薬をAIで調べたあとに、診察室でしてほしいこと",
+        "en": "\"I asked an AI before coming...\" — Welcome! What to do in the exam room after looking up your blood pressure or medicine with AI"
+      }
+    ]
   }
 ];
 
 export const generatedUpcoming: UpcomingPost[] = [
-  {
-    "slug": "koureisha-ketsuatsu-mokuhyou",
-    "date": "2026.12.30",
-    "ja": {
-      "title": "年をとったら、血圧は少し高めでいい？——「下げるとふらつく」が心配な方へ",
-      "excerpt": "「年をとったら、血圧は高めのほうが安心なんですよね？」——実は、新しいガイドラインの答えは少し違います。",
-      "subcategory": "血圧"
-    },
-    "en": {
-      "title": "Is slightly high blood pressure fine as you get older? — For those worried that lowering it will make them unsteady",
-      "excerpt": "\"Isn't it safer for older people to keep their blood pressure a bit high?\" The new guideline actually gives a slightly different answer.",
-      "subcategory": "Blood pressure"
-    }
-  },
   {
     "slug": "ketsuatsu-130-asa",
     "date": "2026.12.31",

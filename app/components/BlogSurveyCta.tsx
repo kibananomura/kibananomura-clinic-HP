@@ -1,17 +1,16 @@
 "use client";
 
-import { SURVEY_FORM_URL, trackSurveyClick } from "../lib/survey";
+import { trackSurveyClick } from "../lib/survey";
 
 /**
  * 所長ブログの記事の最後に出す、診療時間アンケートの小さな入口（2026-12-17 Muse提案・所長承認）。
+ * 行き先は表つきの /survey（2026-12-30 所長指示。表を見てから答えられるように）。
  * 記事の読み味を壊さないよう、1行の小さな枠にする。フォームが日本語だけなので、日本語の記事にだけ出す。
  */
 export default function BlogSurveyCta({ className = "" }: { className?: string }) {
   return (
     <a
-      href={SURVEY_FORM_URL}
-      target="_blank"
-      rel="noopener noreferrer"
+      href="/survey?from=hp"
       onClick={() => trackSurveyClick("blog_end")}
       className={`flex items-center justify-between gap-3 rounded-2xl border border-primary/30 bg-primary/5 px-5 py-4 text-sm text-ink transition-colors hover:bg-primary/10 ${className}`}
     >
