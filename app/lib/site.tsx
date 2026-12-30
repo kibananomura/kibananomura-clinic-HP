@@ -879,7 +879,16 @@ const ja: SiteDict = {
         ],
       },
       {
-        title: "6. 案内チャットボット「キバナビ」について",
+        id: "systems",
+        title: "6. ご予約・問診のシステムと、医療のデジタル化について",
+        body: [
+          "開所後のご予約と問診（受診の前に、体調などを入力していただくもの）は、医療機関向けのシステムを提供する外部の事業者のサービスを使う予定です。お預かりする情報の管理は、当診療所の取り組みとあわせて、その事業者の安全対策にも支えられます。当診療所は、情報の取り扱いを任せる先として、その事業者が適切に管理しているかを確かめます。",
+          "・近年、医療機関や企業を狙ったサイバー攻撃や不正アクセスの被害が報告されており、大切な情報をお預かりすることに、ご心配な方もいらっしゃると思います。当診療所も、使うシステムの安全対策や事業者からのお知らせに注意を払い、必要な見直しを続けます。",
+          "・一方で、国は医療のデジタル化（マイナ保険証の利用など）を進めています。当診療所も、安全に配慮しながら、この取り組みに協力していきます。",
+        ],
+      },
+      {
+        title: "7. 案内チャットボット「キバナビ」について",
         body: [
           "当診療所のホームページと公式LINEでは、AI（人工知能）がホームページ内の情報をもとに自動でお答えする案内チャットボット「キバナビ」を提供しています。公式LINEでは、メニューの「キバナビに質問する」を選んだ場合にのみキバナビがお答えし、それ以外のメッセージには当診療所スタッフが対応します。",
           "・ご入力いただいたご質問は、回答を作成するため、AIサービス提供事業者（Anthropic社・米国）に送信されます。同社は、送信された内容をAIの学習には利用しません。",
@@ -889,32 +898,32 @@ const ja: SiteDict = {
         ],
       },
       {
-        title: "7. アクセス解析について",
+        title: "8. アクセス解析について",
         body: [
           "ホームページの改善のため、Google アナリティクス（Google社）と Vercel Web Analytics（Vercel社）を使い、閲覧されたページ・閲覧環境などの統計情報を集めています。Google アナリティクスは Cookie（クッキー）を使いますが、集める情報に、お名前など個人を特定する情報は含まれません。",
           "・Cookie は、ブラウザの設定で無効にできます。Google アナリティクスによる情報の収集は、Google社が提供する「Google アナリティクス オプトアウト アドオン」でも止められます。",
         ],
       },
       {
-        title: "8. 開示・訂正・利用停止のご請求",
+        title: "9. 開示・訂正・利用停止のご請求",
         body: [
           "ご本人からご自身の個人情報の開示・訂正・利用停止等のご請求をいただいた場合は、ご本人であることを確認のうえ、法令に従い適切に対応します。",
         ],
       },
       {
-        title: "9. お問い合わせ",
+        title: "10. お問い合わせ",
         body: [
           "個人情報の取り扱いに関するお問い合わせは、開所後に当診療所窓口・お電話・LINE公式アカウントにて承ります。",
         ],
       },
       {
-        title: "10. 本ポリシーの改定",
+        title: "11. 本ポリシーの改定",
         body: [
           "当診療所は、必要に応じて本ポリシーを見直し、改定することがあります。改定後の内容は、本ページに掲載した時点から適用されます。",
         ],
       },
     ],
-    updated: "制定日：2026年6月／改定日：2026年10月（案内チャットボット「キバナビ」・ホームページの安全性・アクセス解析の項目を追加。開所に合わせて改定予定）",
+    updated: "制定日：2026年6月／改定日：2026年12月（ご予約・問診のシステムと医療のデジタル化の項目を追加。開所に合わせて改定予定）",
   },
   equipment: {
     eyebrow: "診療所内の検査・設備",
@@ -1860,7 +1869,16 @@ const en: SiteDict = {
         ],
       },
       {
-        title: "6. Our guide chatbot, Kibanavi",
+        id: "systems",
+        title: "6. Booking and questionnaire systems, and the digitalization of healthcare",
+        body: [
+          "After opening, bookings and the pre-visit questionnaire (where you enter how you are feeling before your visit) will use a service provided by an outside company that builds systems for medical institutions. The protection of the information you entrust to us relies on that company's security measures as well as our own. As the party entrusting this information to the company, the Clinic will check that it is handled appropriately.",
+          "- In recent years, damage from cyberattacks and unauthorized access targeting medical institutions and companies has been reported, and we understand that some of you may feel concerned about entrusting us with important information. The Clinic will keep a close eye on the security measures of the systems we use and on notices from the providers, and will keep reviewing our practices as needed.",
+          "- At the same time, the national government is promoting the digitalization of healthcare (such as the use of My Number health insurance cards). The Clinic will cooperate with these efforts while giving due care to safety.",
+        ],
+      },
+      {
+        title: "7. Our guide chatbot, Kibanavi",
         body: [
           "On our website and our official LINE account, we offer a guide chatbot, Kibanavi, in which AI (artificial intelligence) automatically answers questions based on the information on this website. On LINE, Kibanavi answers only after you select \"キバナビに質問する\" (Ask Kibanavi) from the menu; other messages are handled by our staff.",
           "• Questions you enter are sent to an AI service provider (Anthropic, United States) to generate an answer. The provider does not use the content sent to train its AI.",
@@ -1870,32 +1888,32 @@ const en: SiteDict = {
         ],
       },
       {
-        title: "7. Website analytics",
+        title: "8. Website analytics",
         body: [
           "To improve the website, we use Google Analytics (Google) and Vercel Web Analytics (Vercel) to collect statistical information such as the pages viewed and the browsing environment. Google Analytics uses cookies, but the information collected does not include anything that identifies you, such as your name.",
           "• You can disable cookies in your browser settings. You can also stop Google Analytics from collecting information with the Google Analytics Opt-out Browser Add-on provided by Google.",
         ],
       },
       {
-        title: "8. Disclosure, correction and suspension of use",
+        title: "9. Disclosure, correction and suspension of use",
         body: [
           "If an individual requests the disclosure, correction or suspension of use of their own personal information, we will verify their identity and respond appropriately in accordance with the law.",
         ],
       },
       {
-        title: "9. Contact",
+        title: "10. Contact",
         body: [
           "Inquiries regarding the handling of personal information will be accepted after opening at our reception, by phone, or via our official LINE account.",
         ],
       },
       {
-        title: "10. Revisions to this policy",
+        title: "11. Revisions to this policy",
         body: [
           "The Clinic may review and revise this policy as necessary. Revised content applies from the time it is posted on this page.",
         ],
       },
     ],
-    updated: "Established: June 2026 / Revised: October 2026 (sections on our chatbot Kibanavi, website security and website analytics added; to be revised upon opening)",
+    updated: "Established: June 2026 / Revised: December 2026 (section on booking and questionnaire systems and the digitalization of healthcare added; to be revised upon opening)",
   },
   equipment: {
     eyebrow: "In-house tests & equipment",
