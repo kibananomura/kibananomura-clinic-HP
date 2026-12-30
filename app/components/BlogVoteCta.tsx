@@ -25,7 +25,7 @@ export default function BlogVoteCta({ slug, className = "" }: { slug: string; cl
       </p>
       <Link
         href={`/blog/vote?from=${slug}`}
-        className="mt-3 inline-block rounded-full bg-orange-700 px-8 py-3 text-base font-bold text-white shadow-md transition-transform hover:scale-105 hover:bg-orange-800"
+        className="mt-3 inline-block rounded-full bg-orange-700 px-8 py-3 text-base font-bold text-white hover:bg-orange-800"
       >
         投票する
       </Link>

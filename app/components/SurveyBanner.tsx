@@ -27,7 +27,7 @@ export default function SurveyBanner() {
     <div
       role="region"
       aria-label={s.badge}
-      className="relative border-b border-primary/20 bg-gradient-to-r from-primary/10 via-sky/20 to-primary/5"
+      className="relative border-b border-primary/20 bg-primary/10"
     >
       <div className="container-page py-4 sm:py-5 lg:py-7">
         {/* モバイル：閉じるボタンと重ならないよう上段に配置 */}

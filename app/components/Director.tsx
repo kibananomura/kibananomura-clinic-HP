@@ -51,11 +51,11 @@ export default function Director({ withPortrait = true }: { withPortrait?: boole
               ))}
             </div>
 
-            <ul className="mt-5 space-y-3">
+            <ul className="mt-5 divide-y divide-primary/15 border-y border-primary/15">
               {t.director.greetingDepts.map((d) => (
                 <li
                   key={d.label}
-                  className="flex items-start gap-3 rounded-2xl border-l-4 border-primary bg-accent/50 px-4 py-3 text-[15px] leading-relaxed text-ink"
+                  className="flex items-start gap-3 py-3 text-[15px] leading-relaxed text-ink"
                 >
                   <span className="mt-0.5 shrink-0 rounded-full bg-primary px-2.5 py-0.5 text-xs font-bold text-white">
                     {d.label}

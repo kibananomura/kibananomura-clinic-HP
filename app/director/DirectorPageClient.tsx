@@ -54,10 +54,9 @@ export default function DirectorPageClient() {
           <FadeIn delay={0.08}>
             <div className="mx-auto mt-12 max-w-3xl rounded-3xl bg-surface/90 p-6 shadow-card sm:p-8">
               <h2 className="text-lg font-bold text-primary-dark">{p.careerHeading}</h2>
-              <ol className="mt-4 space-y-3 border-l-2 border-primary/25 pl-5">
+              <ol className="mt-4 divide-y divide-primary/15">
                 {p.career.map((c, i) => (
-                  <li key={i} className="relative text-[15px] leading-relaxed text-ink/85">
-                    <span aria-hidden="true" className="absolute -left-[27px] top-2 h-2.5 w-2.5 rounded-full bg-primary" />
+                  <li key={i} className="py-2.5 text-[15px] leading-relaxed text-ink/85">
                     {c.when && <span className="mr-2 text-sm font-bold text-primary-dark">{c.when}</span>}
                     {c.text}
                   </li>

@@ -28,7 +28,7 @@ export default function RegisterCTA() {
           </p>
 
           <div className="mt-9 flex flex-wrap items-center justify-center gap-8">
-            <LineButton label={t.register.button} size="lg" className="!bg-line shadow-xl" place="register" />
+            <LineButton label={t.register.button} size="lg" className="!bg-line" place="register" />
             <LineQr caption={t.register.qrCaption} className="text-white/85" />
           </div>
 
