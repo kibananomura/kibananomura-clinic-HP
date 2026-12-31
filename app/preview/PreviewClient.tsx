@@ -332,8 +332,8 @@ function PreviewFeedback() {
 
 // メニューの中身。所長ブログは主画面に置かず、ここからたどる（受付・問診を主役にする。2026-12-13 Muse案）
 // ページの最後の入口は、よく使う順（診療時間・アクセス・初めての方へを上に。2026-12-14 Muse案）
-const MENU_BOTTOM = ["診療時間", "アクセス", "初めての方へ", "診療案内", "症状から探す", "病気について調べる", "無料Wi-Fi・スマホの画面", "よくある質問", "所長ブログ", "採用情報"];
-const MENU = ["初めての方へ", "診療案内", "症状から探す", "病気について調べる", "診療時間", "所長ブログ", "よくある質問", "アクセス", "無料Wi-Fi・スマホの画面", "採用情報"];
+const MENU_BOTTOM = ["診療時間", "アクセス", "初めての方へ", "診療案内", "症状から探す", "病気について調べる", "スマホで見る呼び出し状況", "よくある質問", "所長ブログ", "採用情報"];
+const MENU = ["初めての方へ", "診療案内", "症状から探す", "病気について調べる", "診療時間", "所長ブログ", "よくある質問", "アクセス", "スマホで見る呼び出し状況", "採用情報"];
 
 function Preview() {
   const [menu, setMenu] = useState(false);
@@ -411,7 +411,7 @@ function Preview() {
             <ul className="mx-auto grid max-w-6xl grid-cols-2 gap-2 px-4 py-4 sm:grid-cols-3 lg:grid-cols-5">
               {MENU.map((m) => (
                 <li key={m}>
-                  <a href={m.startsWith("無料Wi-Fi") ? "/preview/wifi" : undefined} onClick={toggleMenu} className="flex items-center justify-between rounded-xl bg-[#f4f8f5] px-4 py-3 text-sm font-bold text-primary-dark">
+                  <a href={m.startsWith("スマホで見る") ? "/preview/phone" : undefined} onClick={toggleMenu} className="flex items-center justify-between rounded-xl bg-[#f4f8f5] px-4 py-3 text-sm font-bold text-primary-dark">
                     {m} <span aria-hidden>›</span>
                   </a>
                 </li>
@@ -479,25 +479,22 @@ function Preview() {
           ))}
         </div>
 
-        {/* 敷地内の無料Wi-Fiと、スマホで見る呼び出し状況・発熱外来の到着受付（2026-12-14 所長） */}
+        {/* スマホで見る呼び出し状況・発熱外来の到着受付（2026-12-14 所長。2027-01-01 Wi-Fiの案内はやめ、ふだんの通信で開く形に） */}
         <section className="mt-6 rounded-[1.75rem] border-2 border-primary/30 bg-white p-5 shadow-card">
           <div className="flex items-center gap-3">
             <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-accent text-primary-dark">
-              <svg viewBox="0 0 24 24" className="h-7 w-7" {...ICON}><path d="M2 9a15 15 0 0120 0M5 12.5a10 10 0 0114 0M8.5 16a5 5 0 017 0M12 19.5h.01" /></svg>
+              <svg viewBox="0 0 24 24" className="h-7 w-7" {...ICON}><path d="M7 2.5h10a1.5 1.5 0 011.5 1.5v16a1.5 1.5 0 01-1.5 1.5H7A1.5 1.5 0 015.5 20V4A1.5 1.5 0 017 2.5zM10.5 18.5h3" /></svg>
             </span>
             <div>
-              <h2 className="text-base font-bold text-primary-dark">無料Wi-Fi・スマホで見る呼び出し状況</h2>
-              <p className="text-xs font-bold text-[#b34a1a]">診療所の敷地内（駐車場をふくむ）に入ると使えます</p>
+              <h2 className="text-base font-bold text-primary-dark">スマホで見る呼び出し状況</h2>
+              <p className="text-xs font-bold text-[#b34a1a]">ホームページと公式LINEのボタンから開けます</p>
             </div>
           </div>
           <p className="mt-3 text-sm leading-relaxed text-ink/80">
-            Wi-Fiにつなぐと、車の中でも呼び出しの順番が分かります。熱のある方は、車の中から到着をお知らせできます。
+            車の中でも、スマホで呼び出しの順番が分かります。熱のある方は、車の中から到着をお知らせできます。
           </p>
-          <div className="mt-4 grid gap-2 sm:grid-cols-2">
-            <Link href="/preview/wifi" className="flex items-center justify-between rounded-xl bg-primary px-4 py-3 text-sm font-bold text-white">
-              Wi-Fiのつなぎ方 <span aria-hidden>›</span>
-            </Link>
-            <Link href="/preview/phone" className="flex items-center justify-between rounded-xl border-2 border-primary/40 bg-white px-4 py-3 text-sm font-bold text-primary-dark">
+          <div className="mt-4 grid gap-2">
+            <Link href="/preview/phone" className="flex items-center justify-between rounded-xl bg-primary px-4 py-3 text-sm font-bold text-white">
               呼び出し状況・発熱外来の到着受付 <span aria-hidden>›</span>
             </Link>
           </div>
@@ -555,7 +552,7 @@ function Preview() {
           <ul className="mt-3 grid gap-2 sm:grid-cols-3 lg:grid-cols-5">
             {MENU_BOTTOM.map((m) => (
               <li key={m}>
-                <a href={m.startsWith("無料Wi-Fi") ? "/preview/wifi" : undefined} className="flex items-center justify-between rounded-xl bg-white px-5 py-4 text-base font-bold text-primary-dark shadow-card sm:px-4 sm:py-3 sm:text-sm">
+                <a href={m.startsWith("スマホで見る") ? "/preview/phone" : undefined} className="flex items-center justify-between rounded-xl bg-white px-5 py-4 text-base font-bold text-primary-dark shadow-card sm:px-4 sm:py-3 sm:text-sm">
                   {m} <span aria-hidden>›</span>
                 </a>
               </li>

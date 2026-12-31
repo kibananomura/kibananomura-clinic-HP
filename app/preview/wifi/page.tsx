@@ -1,11 +1,6 @@
-import type { Metadata } from "next";
-import WifiClient from "./WifiClient";
+import { redirect } from "next/navigation";
 
-export const metadata: Metadata = {
-  title: "無料Wi-Fiのつなぎ方（見本） | 木花のむら診療所",
-  robots: { index: false, follow: false },
-};
-
+// 無料Wi-Fiの案内はやめた（2027-01-01 所長決定：呼び出し状況はふだんのスマホの通信で開く）。前のURLは「スマホで見る院内の画面」へ
 export default function Page() {
-  return <WifiClient />;
+  redirect("/preview/phone");
 }

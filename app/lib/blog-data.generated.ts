@@ -6306,6 +6306,11 @@ export const generatedPosts: BlogPost[] = [
         "en": "Creating “a tomorrow where you can live without thinking about medical care” — how we arrived at these words"
       },
       {
+        "slug": "ketsuatsu-130-asa",
+        "ja": "40代・50代の血圧は、「130」と「朝の1回」から",
+        "en": "Blood pressure in your 40s and 50s starts with “130” and one morning reading"
+      },
+      {
         "slug": "kouatsu-kusuri-tsuzukeru",
         "ja": "血圧はもう正常なのに、どうして薬を飲み続けるの？〜「治った」と「薬が支えている」の違い〜",
         "en": "My blood pressure is normal now — so why do I still need to take my medicine? — the difference between “cured” and “held steady by medicine”"
@@ -6319,23 +6324,18 @@ export const generatedPosts: BlogPost[] = [
         "slug": "shita-no-ketsuatsu",
         "ja": "「上はいいのに、下だけ下がらない」のはなぜ？〜上の血圧と下の血圧、表しているものが違います〜",
         "en": "“My top number is fine, so why won't the bottom one come down?” — the two numbers measure different things"
-      },
-      {
-        "slug": "tounyoubyou-kankai",
-        "ja": "「糖尿病は一生治らない」は、もう昔の話？〜「寛解」を目指せる時代になりました〜",
-        "en": "“Diabetes never goes away” — is that an old idea now? — remission has become a realistic goal"
       }
     ],
     "upcoming": [
       {
-        "slug": "ketsuatsu-130-asa",
-        "ja": "40代・50代の血圧は、「130」と「朝の1回」から",
-        "en": "Blood pressure in your 40s and 50s starts with “130” and one morning reading"
-      },
-      {
         "slug": "katei-ketsuatsu-issho-ni",
         "ja": "「家では低い日もあるんです」——その記録、ぜひ診察室で見せてください",
         "en": "“It's sometimes low at home” — please bring that record to the exam room"
+      },
+      {
+        "slug": "drug-induced-hair-loss",
+        "ja": "抜け毛が気になっても、お薬は自分でやめないで",
+        "en": "Worried about hair loss? Don't stop your medicine on your own"
       }
     ]
   },
@@ -7095,17 +7095,17 @@ export const generatedPosts: BlogPost[] = [
         "en": "How would your checkup cholesterol be judged in the U.S.? Why the goals differ from Japan"
       },
       {
+        "slug": "ketsuatsu-130-asa",
+        "ja": "40代・50代の血圧は、「130」と「朝の1回」から",
+        "en": "Blood pressure in your 40s and 50s starts with “130” and one morning reading"
+      },
+      {
         "slug": "tetsu-vitamin-c-ekiden",
         "ja": "鉄分をとっているのに、貧血が良くならない？〜カギはビタミンC。走る子に貧血が多い理由と、まぶたのセルフチェック〜",
         "en": "Taking iron, but your anemia isn't improving? — vitamin C is the key, plus why young runners often become anemic and a simple eyelid self-check"
       }
     ],
     "upcoming": [
-      {
-        "slug": "ketsuatsu-130-asa",
-        "ja": "40代・50代の血圧は、「130」と「朝の1回」から",
-        "en": "Blood pressure in your 40s and 50s starts with “130” and one morning reading"
-      },
       {
         "slug": "katei-ketsuatsu-issho-ni",
         "ja": "「家では低い日もあるんです」——その記録、ぜひ診察室で見せてください",
@@ -11249,6 +11249,11 @@ export const generatedPosts: BlogPost[] = [
         "en": "Is it normal for blood pressure to be higher in the morning? — Rising is natural, but rising too much has a reason"
       },
       {
+        "slug": "ketsuatsu-130-asa",
+        "ja": "40代・50代の血圧は、「130」と「朝の1回」から",
+        "en": "Blood pressure in your 40s and 50s starts with “130” and one morning reading"
+      },
+      {
         "slug": "koureisha-ketsuatsu-mokuhyou",
         "ja": "年をとったら、血圧は少し高めでいい？——「下げるとふらつく」が心配な方へ",
         "en": "Is slightly high blood pressure fine as you get older? — For those worried that lowering it will make them unsteady"
@@ -11262,13 +11267,6 @@ export const generatedPosts: BlogPost[] = [
         "slug": "kouatsu-genryou-fuan",
         "ja": "血圧が低いけれど、お薬を減らしても大丈夫？〜減量の目安とよくある不安〜",
         "en": "My blood pressure is running low — is it okay to cut back on medication?"
-      }
-    ],
-    "upcoming": [
-      {
-        "slug": "ketsuatsu-130-asa",
-        "ja": "40代・50代の血圧は、「130」と「朝の1回」から",
-        "en": "Blood pressure in your 40s and 50s starts with “130” and one morning reading"
       }
     ]
   },
@@ -12158,6 +12156,11 @@ export const generatedPosts: BlogPost[] = [
         "en": "Creating “a tomorrow where you can live without thinking about medical care” — how we arrived at these words"
       },
       {
+        "slug": "ketsuatsu-130-asa",
+        "ja": "40代・50代の血圧は、「130」と「朝の1回」から",
+        "en": "Blood pressure in your 40s and 50s starts with “130” and one morning reading"
+      },
+      {
         "slug": "kouatsu-genryou-fuan",
         "ja": "血圧が低いけれど、お薬を減らしても大丈夫？〜減量の目安とよくある不安〜",
         "en": "My blood pressure is running low — is it okay to cut back on medication?"
@@ -12166,23 +12169,18 @@ export const generatedPosts: BlogPost[] = [
         "slug": "seikatsu-shukanbyo-gokai",
         "ja": "「生活習慣病」のレッテルで、ご自身を責めないでください",
         "en": "Please don't blame yourself for the label \"lifestyle disease\""
-      },
-      {
-        "slug": "kusuri-yamerarenai",
-        "ja": "「お薬は一生やめられない」は誤解です",
-        "en": "'Once you start, you can never stop' is a myth"
       }
     ],
     "upcoming": [
       {
-        "slug": "ketsuatsu-130-asa",
-        "ja": "40代・50代の血圧は、「130」と「朝の1回」から",
-        "en": "Blood pressure in your 40s and 50s starts with “130” and one morning reading"
-      },
-      {
         "slug": "kouatsu-kusuri-fueru",
         "ja": "血圧の薬が増えても、「悪くなった」とは限りません",
         "en": "More blood pressure medicine doesn't always mean you're getting worse"
+      },
+      {
+        "slug": "itamidome-mainichi-kazoku",
+        "ja": "実家の薬の袋に、毎日の痛み止めを見つけたら",
+        "en": "If you find daily painkillers in your parent's medicine bag"
       }
     ]
   },
@@ -19765,6 +19763,11 @@ export const generatedPosts: BlogPost[] = [
         "en": "My blood pressure is running low — is it okay to cut back on medication?"
       },
       {
+        "slug": "ketsuatsu-130-asa",
+        "ja": "40代・50代の血圧は、「130」と「朝の1回」から",
+        "en": "Blood pressure in your 40s and 50s starts with “130” and one morning reading"
+      },
+      {
         "slug": "koureisha-ketsuatsu-mokuhyou",
         "ja": "年をとったら、血圧は少し高めでいい？——「下げるとふらつく」が心配な方へ",
         "en": "Is slightly high blood pressure fine as you get older? — For those worried that lowering it will make them unsteady"
@@ -19772,14 +19775,14 @@ export const generatedPosts: BlogPost[] = [
     ],
     "upcoming": [
       {
-        "slug": "ketsuatsu-130-asa",
-        "ja": "40代・50代の血圧は、「130」と「朝の1回」から",
-        "en": "Blood pressure in your 40s and 50s starts with “130” and one morning reading"
-      },
-      {
         "slug": "katei-ketsuatsu-issho-ni",
         "ja": "「家では低い日もあるんです」——その記録、ぜひ診察室で見せてください",
         "en": "“It's sometimes low at home” — please bring that record to the exam room"
+      },
+      {
+        "slug": "ketsuatsu-kosodate-sedai",
+        "ja": "子育て世代の血圧、気づいたら家で測ってみる",
+        "en": "Parents and blood pressure: once you notice, try measuring at home"
       }
     ]
   },
@@ -26760,6 +26763,11 @@ export const generatedPosts: BlogPost[] = [
     },
     "related": [
       {
+        "slug": "ketsuatsu-130-asa",
+        "ja": "40代・50代の血圧は、「130」と「朝の1回」から",
+        "en": "Blood pressure in your 40s and 50s starts with “130” and one morning reading"
+      },
+      {
         "slug": "kouatsu-genryou-fuan",
         "ja": "血圧が低いけれど、お薬を減らしても大丈夫？〜減量の目安とよくある不安〜",
         "en": "My blood pressure is running low — is it okay to cut back on medication?"
@@ -26782,34 +26790,265 @@ export const generatedPosts: BlogPost[] = [
     ],
     "upcoming": [
       {
-        "slug": "ketsuatsu-130-asa",
-        "ja": "40代・50代の血圧は、「130」と「朝の1回」から",
-        "en": "Blood pressure in your 40s and 50s starts with “130” and one morning reading"
+        "slug": "ai-shirabete-jushin",
+        "ja": "「AIに聞いてきたんですが…」大歓迎です——血圧やお薬をAIで調べたあとに、診察室でしてほしいこと",
+        "en": "\"I asked an AI before coming...\" — Welcome! What to do in the exam room after looking up your blood pressure or medicine with AI"
       },
+      {
+        "slug": "kouatsu-kusuri-fueru",
+        "ja": "血圧の薬が増えても、「悪くなった」とは限りません",
+        "en": "More blood pressure medicine doesn't always mean you're getting worse"
+      }
+    ]
+  },
+  {
+    "slug": "ketsuatsu-130-asa",
+    "date": "2026.12.31",
+    "cover": "/blog/ketsuatsu-130-asa.jpg",
+    "coverVersion": "315bb275",
+    "coverWidth": 1600,
+    "coverHeight": 900,
+    "sources": [
+      {
+        "label": "日本高血圧学会「高血圧の10のファクト〜国民の皆さんへ〜」",
+        "url": "https://www.jpnsh.jp/10_facts.html"
+      },
+      {
+        "label": "日本高血圧学会「【血圧朝活】『キオスク測定&血圧朝活のススメ』冊子のご紹介」",
+        "url": "https://www.jpnsh.jp/topics/852.html"
+      },
+      {
+        "label": "日本高血圧学会「血圧に関する大切なお知らせ」（2024年）",
+        "url": "https://www.jpnsh.jp/topics/791.html"
+      },
+      {
+        "label": "日本高血圧学会「高血圧管理・治療ガイドライン2025」",
+        "url": "https://www.jpnsh.jp/guideline.html"
+      }
+    ],
+    "ja": {
+      "category": "健康・予防の話",
+      "subcategory": "血圧",
+      "title": "40代・50代の血圧は、「130」と「朝の1回」から",
+      "excerpt": "職場の血圧計で「ちょっと高いかも」。そのまま忘れてしまっていませんか？",
+      "seoTitle": "血圧が少し高いのは放置していい？ 40代・50代の高血圧｜目安の130と、朝の家庭血圧の正しい測り方",
+      "seoDescription": "自覚症状がなくても、血圧が高い状態が続くと脳卒中や心臓病のもとになります。日本の血圧の管理が進んでいない現状、日本高血圧学会の「血圧朝活」、130という目安と朝の家庭血圧の測り方、受診のタイミングを医師が解説します。",
+      "body": [
+        {
+          "kind": "text",
+          "text": "健診で「血圧が少し高め」と書かれていた。職場や薬局の血圧計で測ったら、思ったより高かった。でも、痛くもかゆくもないし、仕事も忙しい。「まだ40代だし、そのうち考えよう」——そう思って、そのままになっていませんか。"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/ketsuatsu-130-asa-1.jpg",
+          "caption": "40代・50代からは、朝の1回の血圧測定が大切です。",
+          "alt": "朝に血圧を測る習慣のイメージの図",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "kind": "text",
+          "text": "後回しにしたくなる気持ちは、よく分かります。ただ、血圧はまさに「何も感じないうちに進む」ものです。今日は、忙しい方でも始めやすい**最初の一歩**をお伝えします。"
+        },
+        {
+          "kind": "text",
+          "text": "### 気づかないうちに進むのが、血圧の特徴"
+        },
+        {
+          "kind": "text",
+          "text": "高い血圧は、それだけではほとんど症状がありません。そのため「サイレントキラー（静かな殺し屋）」とも呼ばれます。日本高血圧学会は、次のようなことを伝えています。"
+        },
+        {
+          "kind": "text",
+          "text": "- 日本では、**1年間に約17万人**が、高血圧が原因の病気（脳卒中や心臓病など）で亡くなっている\n- 日本の血圧のコントロール状況は、**主要な経済国の中で最下位レベル**\n- 高血圧は、脳卒中・心臓病・腎臓病、そして**認知症**のリスクも高める"
+        },
+        {
+          "kind": "text",
+          "text": "働き盛りの世代は、忙しさから健診の結果を見直す時間がとりにくく、また「薬を飲み始めたら一生やめられない」という思い込みから受診を先延ばしにしがちです。けれども、40代・50代で血圧が高い状態が続くと、10年、20年かけて血管に負担がたまっていきます。いま症状がないことは、「大丈夫」の証明にはなりません。"
+        },
+        {
+          "kind": "text",
+          "text": "### 「130」と「朝の1回」から始める"
+        },
+        {
+          "kind": "text",
+          "text": "日本高血圧学会は2025年に**「血圧朝活」**という呼びかけを始めました。合言葉は「朝の血圧130以上は危険」。職場や薬局などで測った上の血圧が130を超えたら、それをきっかけに**家での朝の測定**につなげよう、という考え方です。朝は1日の中でも血圧が上がりやすく、脳卒中や心筋梗塞（こうそく）（心臓の血管が詰まる病気）が起きやすい時間帯でもあります。とくに冬は、寒さで血管が縮み、朝の血圧がいっそう上がりやすくなります。寝室や脱衣所、トイレを暖かくしておくことも、朝の血圧を守る工夫の一つです。"
+        },
+        {
+          "kind": "text",
+          "text": "家で測るときのポイントは、次のとおりです。"
+        },
+        {
+          "kind": "text",
+          "text": "- **起きてから1時間以内**、トイレのあと、朝ごはんの前に測る\n- いすに座って1〜2分、静かに休んでから測る（測っている間は話さない）\n- 腕帯（カフ）は**心臓と同じ高さ**に。腕を入れるタイプは、腕を奥までしっかり入れ、背すじを伸ばす\n- 厚手の服の上から巻かない\n- できれば2回測って、数字を記録する"
+        },
+        {
+          "kind": "text",
+          "text": "家で測る血圧は、診察室より低めに出るのがふつうです。そのため、家での目標は**125/75未満**とされています。毎朝の数字が130をよく超えるようなら、それが相談のサインです。"
+        },
+        {
+          "kind": "text",
+          "text": "### 受診は「怒られる場」ではなく「確かめて、相談する場」"
+        },
+        {
+          "kind": "text",
+          "text": "「病院に行ったら、すぐ薬を出されそう」「生活のことを注意されそう」と、受診をためらう方もいます。でも、少し高いかなという段階で相談するほど、選べる方法は多くなります。"
+        },
+        {
+          "kind": "text",
+          "text": "- 本当に高いのか、測り方や時間帯の影響なのかを一緒に確かめる\n- 塩分、お酒、体重、運動など、その方の生活に合った見直しから始められる\n- 必要なときだけ、お薬を考える（お薬は一生やめられないとは限りません。所長ブログ[「お薬は一生やめられない」は誤解です](/blog/kusuri-yamerarenai)もご覧ください）"
+        },
+        {
+          "kind": "text",
+          "text": "なお、上の血圧が**160以上、または下が100以上**のときは、早めに医療機関を受診してください。"
+        },
+        {
+          "kind": "text",
+          "text": "### まずは今日、自分の数字を知ることから"
+        },
+        {
+          "kind": "text",
+          "text": "血圧の管理は、特別な努力から始めなくて大丈夫です。明日の朝、1回測ってみる。数字を書きとめてみる。それだけで、ご自身の体を知る一歩になります。ご家族に「最近、血圧を測った？」と声をかけるのも立派な一歩です。"
+        },
+        {
+          "kind": "text",
+          "text": "記録がたまったら、かかりつけ医などにご相談ください（2027年10月の開所後は、当診療所でも一緒に考えます）。高血圧について詳しくは「[高血圧](/diseases/hypertension)」のページ、年齢と目標の考え方は「[年をとったら、血圧は少し高めでいい？](/blog/koureisha-ketsuatsu-mokuhyou)」もご覧ください。"
+        }
+      ]
+    },
+    "en": {
+      "category": "Health and prevention",
+      "subcategory": "Blood pressure",
+      "title": "Blood pressure in your 40s and 50s starts with “130” and one morning reading",
+      "excerpt": "The blood pressure monitor at work said \"a bit high\" — and then you forgot about it?",
+      "seoTitle": "Is slightly high blood pressure okay to ignore? Hypertension in your 40s and 50s — the 130 mark and how to measure in the morning",
+      "seoDescription": "Even without symptoms, long-lasting high blood pressure leads to stroke and heart disease. A doctor explains Japan's poor blood pressure control, the \"morning blood pressure\" campaign, the 130 mark, how to measure at home in the morning, and when to see a doctor.",
+      "body": [
+        {
+          "kind": "text",
+          "text": "Your checkup said your blood pressure was \"slightly high.\" The monitor at work or at the pharmacy showed a higher number than you expected. But nothing hurts, and work is busy. \"I'm only in my 40s — I'll think about it later.\" Has it stayed that way?"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/ketsuatsu-130-asa-1.jpg",
+          "caption": "From your 40s and 50s, one blood pressure reading each morning is important.",
+          "alt": "Illustration of the habit of measuring blood pressure in the morning",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "kind": "text",
+          "text": "I understand the urge to put it off. But blood pressure is exactly the kind of thing that progresses while you feel nothing. Today I'd like to share a **first step** that's easy to start even when you're busy."
+        },
+        {
+          "kind": "text",
+          "text": "### What sets blood pressure apart: it progresses unnoticed"
+        },
+        {
+          "kind": "text",
+          "text": "High blood pressure alone causes almost no symptoms, which is why it's called a \"silent killer.\" The Japanese Society of Hypertension points out:"
+        },
+        {
+          "kind": "text",
+          "text": "- In Japan, **about 170,000 people a year** die from diseases caused by high blood pressure, such as stroke and heart disease\n- Japan's blood pressure control is **among the lowest of the major economies**\n- High blood pressure raises the risk of stroke, heart disease, kidney disease — and **dementia**"
+        },
+        {
+          "kind": "text",
+          "text": "People in their working prime often don't have time to look back at checkup results, and the belief that \"once I start medicine I can never stop\" leads many to put off seeing a doctor. But when blood pressure stays high through your 40s and 50s, strain builds up in the blood vessels over 10 or 20 years. Having no symptoms now is not proof that you're fine."
+        },
+        {
+          "kind": "text",
+          "text": "### Start with \"130\" and \"one morning reading\""
+        },
+        {
+          "kind": "text",
+          "text": "In 2025, the Japanese Society of Hypertension launched a campaign called **\"Morning Blood Pressure Action\" (Ketsuatsu Asakatsu)**. Its message: \"A morning blood pressure of 130 or higher is dangerous.\" If a reading at work or a pharmacy shows a systolic pressure above 130, use that as a trigger to start **measuring at home in the morning**. Morning is when blood pressure tends to rise most, and when strokes and heart attacks are most likely to happen. In winter especially, the cold narrows blood vessels and pushes morning readings even higher. Keeping the bedroom, changing area and toilet warm is one way to protect your morning blood pressure."
+        },
+        {
+          "kind": "text",
+          "text": "Points for measuring at home:"
+        },
+        {
+          "kind": "text",
+          "text": "- Measure **within an hour of waking**, after using the toilet, and before breakfast\n- Sit in a chair and rest quietly for 1–2 minutes first (don't talk while measuring)\n- Keep the cuff **at heart level**. With the type you slide your arm into, push your arm all the way in and sit up straight\n- Don't wrap the cuff over thick clothing\n- If you can, measure twice and write the numbers down"
+        },
+        {
+          "kind": "text",
+          "text": "Home readings are usually lower than readings at the clinic, so the home target is **below 125/75**. If your morning readings often go above 130, that's a sign to talk to a doctor."
+        },
+        {
+          "kind": "text",
+          "text": "### A clinic visit isn't a place to be scolded — it's a place to check and talk"
+        },
+        {
+          "kind": "text",
+          "text": "Some people hesitate because they think, \"They'll put me on medicine right away\" or \"I'll get lectured about my lifestyle.\" But the earlier you talk to someone when it seems a bit high, the more options you have."
+        },
+        {
+          "kind": "text",
+          "text": "- Check together whether it's truly high, or affected by how or when you measured\n- Start with changes that fit your life: salt, alcohol, weight, exercise\n- Consider medicine only when it's needed (medicine isn't necessarily for life — see \"[“You can never stop your medicine” is a misunderstanding](/blog/kusuri-yamerarenai)\")"
+        },
+        {
+          "kind": "text",
+          "text": "If your systolic pressure is **160 or higher, or your diastolic is 100 or higher**, please see a doctor soon."
+        },
+        {
+          "kind": "text",
+          "text": "### Start today by knowing your own numbers"
+        },
+        {
+          "kind": "text",
+          "text": "Managing blood pressure doesn't have to start with a big effort. Measure once tomorrow morning. Write the number down. That alone is a step toward knowing your own body. Asking a family member, \"Have you checked your blood pressure lately?\" is a fine first step too."
+        },
+        {
+          "kind": "text",
+          "text": "Once you have some records, please talk with your regular doctor (after we open in October 2027, we'll be glad to work through it with you here). For more on high blood pressure, see our \"[High blood pressure](/diseases/hypertension)\" page, and for how targets relate to age, see \"[Is slightly high blood pressure fine as you get older?](/blog/koureisha-ketsuatsu-mokuhyou)\"."
+        }
+      ]
+    },
+    "related": [
+      {
+        "slug": "asa-ketsuatsu-takai",
+        "ja": "朝の血圧が高いのは、普通のこと？——上がるのは自然。でも「上がりすぎ」には理由があります",
+        "en": "Is it normal for blood pressure to be higher in the morning? — Rising is natural, but rising too much has a reason"
+      },
+      {
+        "slug": "koureisha-ketsuatsu-mokuhyou",
+        "ja": "年をとったら、血圧は少し高めでいい？——「下げるとふらつく」が心配な方へ",
+        "en": "Is slightly high blood pressure fine as you get older? — For those worried that lowering it will make them unsteady"
+      },
+      {
+        "slug": "kouatsu-kusuri-tsuzukeru",
+        "ja": "血圧はもう正常なのに、どうして薬を飲み続けるの？〜「治った」と「薬が支えている」の違い〜",
+        "en": "My blood pressure is normal now — so why do I still need to take my medicine? — the difference between “cured” and “held steady by medicine”"
+      },
+      {
+        "slug": "shita-no-ketsuatsu",
+        "ja": "「上はいいのに、下だけ下がらない」のはなぜ？〜上の血圧と下の血圧、表しているものが違います〜",
+        "en": "“My top number is fine, so why won't the bottom one come down?” — the two numbers measure different things"
+      },
+      {
+        "slug": "kusuri-yamerarenai",
+        "ja": "「お薬は一生やめられない」は誤解です",
+        "en": "'Once you start, you can never stop' is a myth"
+      }
+    ],
+    "upcoming": [
       {
         "slug": "ai-shirabete-jushin",
         "ja": "「AIに聞いてきたんですが…」大歓迎です——血圧やお薬をAIで調べたあとに、診察室でしてほしいこと",
         "en": "\"I asked an AI before coming...\" — Welcome! What to do in the exam room after looking up your blood pressure or medicine with AI"
+      },
+      {
+        "slug": "katei-ketsuatsu-issho-ni",
+        "ja": "「家では低い日もあるんです」——その記録、ぜひ診察室で見せてください",
+        "en": "“It's sometimes low at home” — please bring that record to the exam room"
       }
     ]
   }
 ];
 
 export const generatedUpcoming: UpcomingPost[] = [
-  {
-    "slug": "ketsuatsu-130-asa",
-    "date": "2026.12.31",
-    "ja": {
-      "title": "40代・50代の血圧は、「130」と「朝の1回」から",
-      "excerpt": "職場の血圧計で「ちょっと高いかも」。そのまま忘れてしまっていませんか？",
-      "subcategory": "血圧"
-    },
-    "en": {
-      "title": "Blood pressure in your 40s and 50s starts with “130” and one morning reading",
-      "excerpt": "The blood pressure monitor at work said \"a bit high\" — and then you forgot about it?",
-      "subcategory": "Blood pressure"
-    }
-  },
   {
     "slug": "ai-shirabete-jushin",
     "date": "2027.01.01",

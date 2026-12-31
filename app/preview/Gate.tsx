@@ -22,7 +22,7 @@ export default function Gate({ children }: { children: ReactNode }) {
 export function SubHeader({ title }: { title: string }) {
   return (
     <>
-      <div className="bg-ink py-1.5 text-center text-[11px] font-bold text-white">見本（開所後のイメージ）・Wi-Fiの名前や画面は仮です</div>
+      <div className="bg-ink py-1.5 text-center text-[11px] font-bold text-white">見本（開所後のイメージ）・画面は仮です</div>
       <header className="sticky top-0 z-20 border-b border-ink/5 bg-white/95 backdrop-blur">
         <div className="mx-auto flex h-14 max-w-3xl items-center gap-3 px-4">
           <Link href="/preview" className="shrink-0 whitespace-nowrap text-sm font-bold text-primary-dark">‹ トップ</Link>

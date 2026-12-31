@@ -1,12 +1,12 @@
 "use client";
 /* eslint-disable @next/next/no-img-element */
 
-import Link from "next/link";
 import Gate, { SubHeader } from "../Gate";
 
 /**
  * 院内サイネージのスマホ画面の説明（見本）。画像は Clinic_signage の mobile.html・fever.html を見本のデータで撮ったもの（2026-12-14）。
- * どちらも診療所の敷地内のWi-Fiにつないだときだけ開ける。順番はLINEで知らせず、この画面で確かめてもらう（2026-12-13 所長）。
+ * ホームページ・公式LINEのボタンから、ふだんのスマホの通信で開く（2027-01-01 所長決定でWi-Fiの案内はやめた）。順番はLINEで知らせず、この画面で確かめてもらう（2026-12-13 所長）。
+ * 発熱の方の車は色だけ伺う（ナンバーは聞かない。2027-01-01 所長決定）。
  */
 const SECTIONS: { tag: string; title: string; img: string; alt: string; hot?: boolean; steps: string[]; note?: string }[] = [
   {
@@ -36,13 +36,13 @@ const SECTIONS: { tag: string; title: string; img: string; alt: string; hot?: bo
     tag: "熱のある方",
     title: "発熱外来の到着受付",
     img: "/preview/signage-fever.jpg",
-    alt: "発熱外来の到着受付の画面。駐車番号、お車のナンバー4桁、受診される方の人数を選び、到着を知らせるボタンを押す",
+    alt: "発熱外来の到着受付の画面。駐車番号、お車の色、受診される方の人数を選び、到着を知らせるボタンを押す",
     hot: true,
     steps: [
       "来所の前に、Web問診で熱があることをお知らせください",
       "地面に「発熱1〜4」と書かれた区画に、頭から入れて駐車してください",
-      "無料Wi-Fiにつないで、ホームページの「発熱外来の到着受付」を押す（公式LINEで「発熱到着」と送っても、この画面が届きます）",
-      "駐車番号・お車のナンバー（4桁）・受診される方の人数を選んで「到着を知らせる」",
+      "ホームページの「発熱外来の到着受付」を押す（公式LINEで「発熱到着」と送っても、この画面が届きます）",
+      "駐車番号・お車の色・受診される方の人数を選んで「到着を知らせる」",
       "診察の準備が整うと、画面に「待機室にお入りください」と出ます。それまで車の中でお待ちください",
     ],
     note: "お会計のあとは、画面の案内にしたがって一般の駐車場へ移り、駐車番号を送ってください",
@@ -56,10 +56,8 @@ export default function PhoneClient() {
         <SubHeader title="スマホで見る院内の画面" />
         <main className="mx-auto max-w-3xl px-4">
           <div className="mt-5 rounded-2xl border-2 border-[#f0b42e] bg-[#fffbe6] px-4 py-3">
-            <p className="text-sm font-bold text-[#8a4b00]">診療所の敷地内（駐車場をふくむ）で、無料Wi-Fiにつなぐと使えます</p>
-            <p className="mt-1 text-xs leading-relaxed text-ink/70">
-              まだつないでいない方は <Link href="/preview/wifi" className="font-bold text-primary underline">Wi-Fiのつなぎ方</Link> をご覧ください。画面にお名前は出ません。
-            </p>
+            <p className="text-sm font-bold text-[#8a4b00]">ホームページと公式LINEのボタンから開けます</p>
+            <p className="mt-1 text-xs leading-relaxed text-ink/70">画面にお名前は出ません。</p>
           </div>
 
           {SECTIONS.map((s, i) => (
