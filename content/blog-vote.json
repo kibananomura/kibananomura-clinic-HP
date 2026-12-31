@@ -41,7 +41,12 @@
       "candidates": [
         "ai-shirabete-jushin",
         "hanamizu-tankiri"
-      ]
+      ],
+      "decided": "ai-shirabete-jushin",
+      "votes": {
+        "ai-shirabete-jushin": 0,
+        "hanamizu-tankiri": 0
+      }
     }
   ]
 }
