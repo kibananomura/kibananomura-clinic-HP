@@ -5,7 +5,7 @@ category_ja: 健康・予防の話
 category_en: Health and prevention
 subcategory_ja: 血圧
 subcategory_en: Blood pressure
-title_ja: "「AIに聞いてきたんですが…」大歓迎です——血圧やお薬をAIで調べたあとに、診察室でしてほしいこと"
+title_ja: "「AIに聞いてきたんですが…」大歓迎です"
 title_en: "\"I asked an AI before coming...\" — Welcome! What to do in the exam room after looking up your blood pressure or medicine with AI"
 excerpt_ja: "AIの答えと医師の説明が違ったとき、どちらを信じればいいのでしょう。"
 excerpt_en: "When the AI's answer and your doctor's explanation differ, which should you trust?"

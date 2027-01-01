@@ -5,7 +5,7 @@ category_ja: 健康・予防の話
 category_en: Health and prevention
 subcategory_ja: 睡眠・休養
 subcategory_en: Sleep & rest
-title_ja: "たくさん寝たのに疲れが取れない？——大切なのは、睡眠の「長さ」より「翌朝の回復感」"
+title_ja: "睡眠は「長さ」より「翌朝の回復感」"
 title_en: "Slept plenty but still tired? What matters more than hours is how rested you feel the next morning"
 excerpt_ja: "8時間寝たのに、朝からだるい。その答えは、時計の外にあるかもしれません。"
 excerpt_en: "Eight hours of sleep, yet tired from the moment you wake. The answer may lie beyond the clock."

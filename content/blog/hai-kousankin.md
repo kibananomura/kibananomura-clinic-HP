@@ -5,7 +5,7 @@ category_ja: 健康・予防の話
 category_en: Health and prevention
 subcategory_ja: 肺・呼吸器・アレルギー
 subcategory_en: Lungs, breathing & allergies
-title_ja: 「抗酸菌」は酸を出す最強の菌？——名前のせいで誤解されがちな菌の正体
+title_ja: "「抗酸菌」は、酸を出す菌ではありません"
 title_en: Are “acid-fast bacteria” super-germs that spit acid? The truth behind a misleading name
 excerpt_ja: 「抗酸菌が出ています」と言われて、酸を吐く凶悪な菌を想像していませんか。実はその名前、ある「検査の都合」でついたものなのです。
 excerpt_en: Told “acid-fast bacteria were found” and picturing a vicious germ that spits acid? That name actually comes from how the bacteria behave in a lab test.

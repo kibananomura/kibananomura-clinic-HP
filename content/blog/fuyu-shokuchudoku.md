@@ -5,7 +5,7 @@ category_ja: 健康・予防の話
 category_en: Health and prevention
 subcategory_ja: 感染症・ワクチン
 subcategory_en: Infections & vaccines
-title_ja: "食中毒は夏だけじゃない？——冬のノロウイルス、家でできることと受診の目安"
+title_ja: "食中毒は、冬にもある"
 title_en: "Food poisoning isn't just a summer thing — norovirus in winter, what to do at home and when to see a doctor"
 excerpt_ja: "冬の食中毒の原因で多いのは、細菌ではなくウイルスです。"
 excerpt_en: "In winter, the most common cause of food poisoning isn't bacteria — it's a virus."

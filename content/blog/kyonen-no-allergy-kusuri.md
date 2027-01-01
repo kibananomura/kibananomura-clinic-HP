@@ -5,7 +5,7 @@ category_ja: 健康・予防の話
 category_en: Health and prevention
 subcategory_ja: 肺・呼吸器・アレルギー
 subcategory_en: Lungs, breathing & allergies
-title_ja: 去年の残りの薬でしのいでいませんか？——抗アレルギー薬の組み合わせと、自己判断の落とし穴
+title_ja: "去年の残りの薬で、しのいでいませんか？"
 title_en: Getting by on last year's leftover pills? How allergy medicines work together — and the pitfalls of choosing your own
 excerpt_ja: 「去年の薬がまだ何種類か残っているから、とりあえず飲んでおこう」——その引き出しの中の薬、実は「効く相手」がそれぞれ違うかもしれません。
 excerpt_en: “There are still a few kinds left from last year, so I'll just take those” — but the medicines in that drawer may each be aimed at a different target.

@@ -5,7 +5,7 @@ category_ja: 健康・予防の話
 category_en: Health and prevention
 subcategory_ja: 子どもの健康
 subcategory_en: Children's health
-title_ja: "子どものぜんそく、発作がなくなったら「卒業」？——本当のゴールは、肺がしっかり育つこと"
+title_ja: "子どものぜんそくの本当のゴールは、肺がしっかり育つこと"
 title_en: "Is your child's asthma \"done\" once the attacks stop? — The real goal is healthy lung growth"
 excerpt_ja: "もう1年、発作は出ていません。吸入をやめて、通院も卒業していいですよね？"
 excerpt_en: "No attacks for a whole year. Surely we can stop the inhaler and stop coming in?"

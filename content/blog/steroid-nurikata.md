@@ -5,7 +5,7 @@ category_ja: 健康・予防の話
 category_en: Health and prevention
 subcategory_ja: 子どもの健康
 subcategory_en: Children's health
-title_ja: "ステロイドの塗り薬、「薄く・少しだけ・すぐやめる」になっていませんか？——きれいに見える肌の「隠れ炎症」"
+title_ja: "ステロイドの塗り薬、「薄く・少しだけ・すぐやめる」になっていませんか？"
 title_en: "Using steroid cream \"thinly, sparingly, and stopping fast\"? — The hidden inflammation under skin that looks clear"
 excerpt_ja: "赤みが引いたから、塗るのをやめた。数日後、また同じ所が赤くなる。そのくり返しには理由があります。"
 excerpt_en: "The redness faded, so you stopped the cream. A few days later, the same spot flares again. There's a reason."

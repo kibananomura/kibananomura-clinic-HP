@@ -5,7 +5,7 @@ category_ja: 健康・予防の話
 category_en: Health and prevention
 subcategory_ja: 血圧
 subcategory_en: Blood pressure
-title_ja: "「家では低い日もあるんです」——その記録、ぜひ診察室で見せてください"
+title_ja: "「家では低い日もあるんです」。その記録、ぜひ見せてください"
 title_en: "“It's sometimes low at home” — please bring that record to the exam room"
 excerpt_ja: "高い日は「たまたま」、低い日は「やっぱり大丈夫」。その見方、少しもったいないかもしれません。"
 excerpt_en: "High days are \"just a fluke,\" low days prove \"I'm fine.\" That way of looking at it may be a bit of a waste."

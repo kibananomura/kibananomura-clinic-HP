@@ -134,11 +134,12 @@ export default function ChatWidget() {
           <button
             type="button"
             onClick={() => setOpen(true)}
-            className="inline-flex items-center gap-2 rounded-full bg-primary py-1.5 pl-1.5 pr-4 text-sm font-bold text-white shadow-soft transition-transform hover:scale-105"
+            className="inline-flex items-center gap-2 rounded-full bg-primary p-1.5 text-sm font-bold text-white shadow-soft transition-transform hover:scale-105 sm:pr-4"
             aria-label={t.open}
           >
             <Image src="/kibanavi/kibanavi-face.png" alt="" width={40} height={40} className="h-10 w-10 rounded-full ring-2 ring-white" />
-            {t.open}
+            {/* スマホでは顔だけにして、本文の上にかぶる幅を小さくする（2027-01-01 所長指示） */}
+            <span className="hidden sm:inline">{t.open}</span>
           </button>
         </div>
       )}

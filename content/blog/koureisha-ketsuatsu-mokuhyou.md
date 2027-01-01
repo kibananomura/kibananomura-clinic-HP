@@ -5,7 +5,7 @@ category_ja: 健康・予防の話
 category_en: Health and prevention
 subcategory_ja: 血圧
 subcategory_en: Blood pressure
-title_ja: "年をとったら、血圧は少し高めでいい？——「下げるとふらつく」が心配な方へ"
+title_ja: "年をとったら、血圧は少し高めでいい？"
 title_en: "Is slightly high blood pressure fine as you get older? — For those worried that lowering it will make them unsteady"
 excerpt_ja: "「年をとったら、血圧は高めのほうが安心なんですよね？」——実は、新しいガイドラインの答えは少し違います。"
 excerpt_en: "\"Isn't it safer for older people to keep their blood pressure a bit high?\" The new guideline actually gives a slightly different answer."

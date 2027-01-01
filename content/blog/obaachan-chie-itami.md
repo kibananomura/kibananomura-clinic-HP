@@ -5,7 +5,7 @@ category_ja: 健康・予防の話
 category_en: Health and prevention
 subcategory_ja: 足・腰・けが
 subcategory_en: Feet, back & injuries
-title_ja: "里芋湿布、キャベツの葉、しゃっくり止め——体の痛みの「おばあちゃんの知恵」を医師が確かめました"
+title_ja: "里芋湿布、キャベツの葉、しゃっくり止め。体の痛みの「おばあちゃんの知恵」を医師が確かめました"
 title_en: "Taro compresses, cabbage leaves, hiccup tricks — a doctor checks grandma's remedies for aches and pains"
 excerpt_ja: "歯が痛いとき、ほおの外から冷やすのは大正解。でも、温めるのは逆効果になることがあります。"
 excerpt_en: "Cooling a toothache from outside the cheek is spot on. Warming it, though, can backfire."

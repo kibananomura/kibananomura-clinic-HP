@@ -5,7 +5,7 @@ category_ja: 健康・予防の話
 category_en: Health and prevention
 subcategory_ja: 子どもの健康
 subcategory_en: Children's health
-title_ja: "卵アレルギーでも、固ゆで卵やクッキーなら食べられることがある？——生と加熱で変わる「原因のたんぱく質」"
+title_ja: "卵アレルギーでも、固ゆで卵なら食べられることがある？"
 title_en: "Egg allergy, yet hard-boiled egg or cookies may be okay? — How cooking changes the proteins behind the allergy"
 excerpt_ja: "卵アレルギーと言われた日から、卵の入った物は全部だめ。でも、本当に「全部」でしょうか。"
 excerpt_en: "Since the egg allergy diagnosis, anything with egg has been off-limits. But does it really have to be everything?"

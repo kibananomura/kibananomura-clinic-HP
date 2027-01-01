@@ -5,7 +5,7 @@ category_ja: 健康・予防の話
 category_en: Health and prevention
 subcategory_ja: 足・腰・けが
 subcategory_en: Feet, back & injuries
-title_ja: "ゆず湯、しょうが湿布、唐辛子の足湯——冷えとしもやけの「おばあちゃんの知恵」を医師が確かめました"
+title_ja: "ゆず湯、しょうが湿布、唐辛子の足湯。冷えとしもやけの「おばあちゃんの知恵」を医師が確かめました"
 title_en: "Yuzu baths, ginger compresses, chili foot baths — a doctor checks grandma's remedies for cold hands, feet and chilblains"
 excerpt_ja: "冬至のゆず湯は、体を温める見事な知恵。ただ、しもやけに唐辛子は、少し待ってください。"
 excerpt_en: "A winter-solstice yuzu bath is a wonderful way to warm up. But please hold off on chili peppers for chilblains."

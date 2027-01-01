@@ -5,7 +5,7 @@ category_ja: 健康・予防の話
 category_en: Health and prevention
 subcategory_ja: 髪・皮膚
 subcategory_en: Hair & skin
-title_ja: "「最近、髪が減った気がする」——その直感は、たいてい正しい"
+title_ja: "「最近、髪が減った気がする」。その直感は、たいてい正しい"
 title_en: "\"I feel like my hair is thinning\" — that instinct is usually right"
 excerpt_ja: "「気のせいですよ」と言われても、自分の髪のことは自分がいちばん知っています。"
 excerpt_en: "Even if someone says \"it's your imagination,\" no one knows your hair better than you."

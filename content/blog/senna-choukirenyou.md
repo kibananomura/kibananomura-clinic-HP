@@ -5,7 +5,7 @@ category_ja: 健康・予防の話
 category_en: Health and prevention
 subcategory_ja: 胃腸・消化器
 subcategory_en: Stomach & digestion
-title_ja: センナ茶・センナの便秘薬、毎日飲んでも大丈夫？——量が増えていく理由と見直し方
+title_ja: "センナ茶・センナの便秘薬、毎日飲んでも大丈夫？"
 title_en: Is your laxative dose creeping up? Why senna isn't meant for every day
 excerpt_ja: 「最初は1錠で出ていたのに、今は3錠飲まないと出ない」——それは、あなたのせいではありません。センナを長く毎日続けたときに、お腹の中で起きていることをお話しします。
 seo_title_ja: センナ茶は毎日飲んでも大丈夫？ 続けないほうがよい理由と、効きすぎるときの対処

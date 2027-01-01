@@ -5,7 +5,7 @@ category_ja: 健康・予防の話
 category_en: Health and prevention
 subcategory_ja: 食事・運動
 subcategory_en: Diet & exercise
-title_ja: "お酢、あずき茶、しじみ汁、足裏ニンニク——疲れと二日酔いの「おばあちゃんの知恵」を医師が確かめました"
+title_ja: "お酢、あずき茶、しじみ汁、足裏ニンニク。疲れと二日酔いの「おばあちゃんの知恵」を医師が確かめました"
 title_en: "Vinegar, azuki tea, clam soup, garlic on the soles — a doctor checks grandma's fatigue and hangover remedies"
 excerpt_ja: "しじみ汁が二日酔いに効く本当の理由は、もしかすると成分よりも「温かい汁物」そのものかもしれません。"
 excerpt_en: "The real reason clam miso soup helps a hangover may be less about its nutrients and more about being a warm, salty soup."

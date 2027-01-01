@@ -5,7 +5,7 @@ category_ja: 健康・予防の話
 category_en: Health and prevention
 subcategory_ja: コレステロール・尿酸
 subcategory_en: Cholesterol & uric acid
-title_ja: "善玉コレステロールが高すぎるのは、良いこと？ 下げたほうがいい？——健診で「HDLだけ高い」と言われた方へ"
+title_ja: "善玉コレステロールが高すぎるのは、良いこと？"
 title_en: "Is very high \"good\" cholesterol a good thing? Should you lower it? For anyone told only their HDL is high"
 excerpt_ja: "「善玉は高いほど良い」と聞いていたのに、基準値を超えていた。そのわけを、お掃除トラックにたとえてお話しします。"
 excerpt_en: "You'd heard \"good\" cholesterol is better the higher it is — yet yours was flagged. Here's why, explained with a garbage-truck analogy."

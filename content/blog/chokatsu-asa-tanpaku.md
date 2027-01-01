@@ -5,7 +5,7 @@ category_ja: 健康・予防の話
 category_en: Health and prevention
 subcategory_ja: 食事・運動
 subcategory_en: Diet & exercise
-title_ja: "朝から体が重いのは、朝ごはんのせい？——「腸活」と「たんぱく質」を一緒にとる朝の習慣"
+title_ja: "「腸活」とたんぱく質は、朝ごはんで一緒にとる"
 title_en: "Feeling heavy every morning? Pair gut-friendly foods with protein at breakfast"
 excerpt_ja: "パンとコーヒーだけの朝。そこに「もう一品」を足すだけで、変わることがあります。"
 excerpt_en: "Just toast and coffee in the morning? Adding one more item can make a difference."

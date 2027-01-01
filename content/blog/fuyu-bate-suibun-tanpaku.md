@@ -5,7 +5,7 @@ category_ja: 健康・予防の話
 category_en: Health and prevention
 subcategory_ja: 食事・運動
 subcategory_en: Diet & exercise
-title_ja: "寒くなってから、なんだか疲れやすい？——冬のだるさを防ぐ「水分」と「たんぱく質」、コンビニでもできる工夫"
+title_ja: "冬のだるさは、水分とたんぱく質で防ぐ"
 title_en: "More tired since it got cold? Water and protein for winter fatigue — easy fixes, even from the convenience store"
 excerpt_ja: "冬は、のどが渇きにくい季節。でも、体の水分は夏と同じように失われています。"
 excerpt_en: "In winter you feel less thirsty — but your body loses water just as it does in summer."

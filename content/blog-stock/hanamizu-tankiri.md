@@ -5,7 +5,7 @@ category_ja: 健康・予防の話
 category_en: Health and prevention
 subcategory_ja: 肺・呼吸器・アレルギー
 subcategory_en: Lungs, breathing and allergies
-title_ja: "鼻水なのに「たんを切る薬」？——止めるより、治して出し切るための薬です"
+title_ja: "鼻水なのに「たんを切る薬」が出るわけ"
 title_en: "A \"phlegm medicine\" for a runny nose? — It's for healing and clearing, not just stopping"
 excerpt_ja: "薬局で「たんを切るお薬です」。でも、出ているのは鼻水なんです。"
 excerpt_en: "\"This one loosens phlegm,\" says the pharmacist. But it's your nose that's running."

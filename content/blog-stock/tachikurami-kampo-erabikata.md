@@ -5,7 +5,7 @@ category_ja: 健康・予防の話
 category_en: Health and prevention
 subcategory_ja: 睡眠・休養
 subcategory_en: Sleep & rest
-title_ja: "立ちくらみの漢方薬は、体質で選ぶ——市販薬で気をつけること"
+title_ja: "立ちくらみの漢方薬は、体質で選ぶ"
 title_en: "Kampo for dizziness on standing is chosen by constitution — cautions with over-the-counter Kampo"
 excerpt_ja: 「立ちくらみの漢方」を薬局で探して、どれを選べばいいか迷ったことはありませんか。
 excerpt_en: Have you ever stood in a pharmacy looking for “Kampo for dizziness,” unsure which one to pick?

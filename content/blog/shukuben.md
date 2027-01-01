@@ -5,7 +5,7 @@ category_ja: 健康・予防の話
 category_en: Health and prevention
 subcategory_ja: 胃腸・消化器
 subcategory_en: Stomach & digestion
-title_ja: "「宿便がたまっている」って本当？——腸の中で、実際に起きていること"
+title_ja: "「宿便がたまっている」って本当？"
 title_en: "Is \"old stool stuck in your gut\" real? What's actually happening inside your bowel"
 excerpt_ja: "「お腹に何年分もの宿便が…」。その話、実は医学の言葉ではありません。"
 excerpt_en: "\"Years of old waste stuck in your gut\" — that idea isn't actually medicine."

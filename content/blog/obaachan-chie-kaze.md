@@ -5,7 +5,7 @@ category_ja: 健康・予防の話
 category_en: Health and prevention
 subcategory_ja: 感染症・ワクチン
 subcategory_en: Infections & vaccines
-title_ja: "はちみつ大根、焼きネギ、卵酒——風邪のときの「おばあちゃんの知恵」を医師が確かめました"
+title_ja: "はちみつ大根、焼きネギ、卵酒。風邪のときの「おばあちゃんの知恵」を医師が確かめました"
 title_en: "Honey-soaked radish, roasted leeks, egg sake — a doctor checks grandma's cold remedies"
 excerpt_ja: "はちみつ大根も卵酒も、薬のない時代に生まれた立派な工夫です。ただ、1つだけ「1歳未満には絶対にだめ」があります。"
 excerpt_en: "Honey radish and egg sake were clever ideas from a time without medicine. But one of them must never be given to babies under one."

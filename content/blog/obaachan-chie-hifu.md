@@ -5,7 +5,7 @@ category_ja: 健康・予防の話
 category_en: Health and prevention
 subcategory_ja: 足・腰・けが
 subcategory_en: Feet, back & injuries
-title_ja: "アロエ、卵の薄皮、きゅうりパック——肌とけがの「おばあちゃんの知恵」を医師が確かめました"
+title_ja: "アロエ、卵の薄皮、きゅうりパック。肌とけがの「おばあちゃんの知恵」を医師が確かめました"
 title_en: "Aloe, eggshell membrane, cucumber packs — a doctor checks grandma's remedies for skin and minor injuries"
 excerpt_ja: "傷に卵の薄皮を貼る知恵は、実は今の「乾かさない手当て」と同じ発想でした。ただし、そのまま真似するのは待ってください。"
 excerpt_en: "Covering a cut with eggshell membrane follows the same idea as today's \"keep it moist\" wound care. But please don't copy it as is."

@@ -177,12 +177,19 @@ export default function Services() {
             </p>
 
             <ul className="mt-3 space-y-1 text-sm leading-relaxed text-ink/80">
-              {t.services.scheduleNotes.map((note) => (
+              {/* トップでは長い「けが外来」の説明（3つ目）を出さず、診療案内のページへ（トップは簡単に。2027-01-01 所長指示） */}
+              {t.services.scheduleNotes.slice(0, 2).map((note) => (
                 <li key={note}>{note}</li>
               ))}
             </ul>
             <p className="mt-2 text-sm font-bold text-primary-dark">
-              {t.services.closedNote}
+              {t.services.closedNote}{" "}
+              <Link
+                href="/services#schedule"
+                className="font-normal underline decoration-primary/40 underline-offset-2 transition-colors hover:text-primary"
+              >
+                {lang === "en" ? "About the injury clinic" : "けが外来について"}
+              </Link>
             </p>
             <p className="mt-2 text-sm text-ink/75">
               {linkCopy.schedulePrompt}{" "}

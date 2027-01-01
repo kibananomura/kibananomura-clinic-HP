@@ -5,7 +5,7 @@ category_ja: 健康・予防の話
 category_en: Health and prevention
 subcategory_ja: 睡眠・休養
 subcategory_en: Sleep & rest
-title_ja: "スマホを見ていると、目も首も肩も重い——完璧じゃなくていい、1日5分のリセット習慣"
+title_ja: "スマホで重くなった目と首と肩に、1日5分のリセット"
 title_en: "Eyes, neck and shoulders heavy from screens? A 5-minute daily reset — no need to be perfect"
 excerpt_ja: "気づけば、首が前に出ていませんか。まばたきの回数も、思った以上に減っています。"
 excerpt_en: "Notice your head creeping forward? Your blinking drops more than you'd think, too."

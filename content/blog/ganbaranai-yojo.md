@@ -5,7 +5,7 @@ category_ja: 健康・予防の話
 category_en: Health and prevention
 subcategory_ja: 睡眠・休養
 subcategory_en: Sleep & rest
-title_ja: "「これくらい大丈夫」と後回しにしていませんか？——忙しい人のための「頑張らない養生」"
+title_ja: "忙しい人のための「頑張らない養生」"
 title_en: "Putting off \"it's nothing\"? Effortless self-care for busy people"
 excerpt_ja: "健康法が続かないのは、あなたのせいではありません。続く形が、まだ見つかっていないだけです。"
 excerpt_en: "If health routines never stick, it isn't your fault. You just haven't found a form that lasts yet."

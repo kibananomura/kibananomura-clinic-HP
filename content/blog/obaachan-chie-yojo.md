@@ -5,7 +5,7 @@ category_ja: 健康・予防の話
 category_en: Health and prevention
 subcategory_ja: 睡眠・休養
 subcategory_en: Sleep & rest
-title_ja: "朝の白湯、あずきカイロ、鼻血の止め方——毎日の養生の「おばあちゃんの知恵」を医師が確かめました"
+title_ja: "朝の白湯、あずきカイロ、鼻血の止め方。毎日の養生の「おばあちゃんの知恵」を医師が確かめました"
 title_en: "Morning hot water, azuki bean warmers, stopping nosebleeds — a doctor checks grandma's everyday wisdom"
 excerpt_ja: "「鼻血が出たら上を向かない」。このおばあちゃんの知恵は、今の医学から見ても満点です。"
 excerpt_en: "\"Don't tilt your head back for a nosebleed.\" This piece of grandma's wisdom gets full marks from modern medicine."

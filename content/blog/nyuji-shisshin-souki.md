@@ -5,7 +5,7 @@ category_ja: 健康・予防の話
 category_en: Health and prevention
 subcategory_ja: 子どもの健康
 subcategory_en: Children's health
-title_ja: "「ただの乳児湿しんだから、様子を見よう」の落とし穴——かゆい湿しんは、早めの治療が近道です"
+title_ja: "かゆい乳児湿しんは、早めの治療が近道です"
 title_en: "\"It's just baby eczema, let's wait and see\" — why itchy rashes are best treated early"
 excerpt_ja: "赤ちゃんの顔のぶつぶつ。「そのうち治るよ」と言われて、もう2か月。本当に待っていて大丈夫でしょうか。"
 excerpt_en: "Bumps on your baby's face. \"It'll clear up,\" they said. That was two months ago."

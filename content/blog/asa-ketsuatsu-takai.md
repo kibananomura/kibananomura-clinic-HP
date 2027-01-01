@@ -5,7 +5,7 @@ category_ja: 健康・予防の話
 category_en: Health and prevention
 subcategory_ja: 血圧
 subcategory_en: Blood pressure
-title_ja: "朝の血圧が高いのは、普通のこと？——上がるのは自然。でも「上がりすぎ」には理由があります"
+title_ja: "朝の血圧が上がるのは自然。でも「上がりすぎ」には理由がある"
 title_en: "Is it normal for blood pressure to be higher in the morning? — Rising is natural, but rising too much has a reason"
 excerpt_ja: "朝に測ると、夜より高い。血圧計が壊れているわけではありません。"
 excerpt_en: "Higher in the morning than at night? Your monitor isn't broken."

@@ -5,7 +5,7 @@ category_ja: 健康・予防の話
 category_en: Health and prevention
 subcategory_ja: 胃腸・消化器
 subcategory_en: Stomach & digestion
-title_ja: "梅干し、大根おろし、すりおろしりんご——お腹の不調の「おばあちゃんの知恵」を医師が確かめました"
+title_ja: "梅干し、大根おろし、すりおろしりんご。お腹の不調の「おばあちゃんの知恵」を医師が確かめました"
 title_en: "Pickled plums, grated radish, grated apple — a doctor checks grandma's tummy remedies"
 excerpt_ja: "「胃もたれには冷やご飯」は、実は逆かもしれません。お腹の知恵の、すごいところと気をつけたいところ。"
 excerpt_en: "\"Cold rice for an upset stomach\" may actually be the other way round. What grandma's tummy remedies got right — and what to watch."

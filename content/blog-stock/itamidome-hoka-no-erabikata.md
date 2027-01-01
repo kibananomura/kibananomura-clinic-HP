@@ -5,7 +5,7 @@ category_ja: 健康・予防の話
 category_en: Health and prevention
 subcategory_ja: 足・腰・けが
 subcategory_en: Feet, back & injuries
-title_ja: "貼り薬や塗り薬は効かない？——飲み薬の痛み止めのほかにある選び方"
+title_ja: "飲み薬のほかにもある、痛み止めの選び方"
 title_en: "Do pain patches and creams really work? Options besides painkiller pills"
 excerpt_ja: "「塗り薬なんて気休めでしょう？」——ひざの痛みでは、そうとは言い切れないことが研究で示されています。"
 excerpt_en: "“Aren't creams just for peace of mind?” For knee pain, research says that's not the whole story."

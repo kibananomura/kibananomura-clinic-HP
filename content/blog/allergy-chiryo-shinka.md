@@ -5,7 +5,7 @@ category_ja: 健康・予防の話
 category_en: Health and prevention
 subcategory_ja: 子どもの健康
 subcategory_en: Children's health
-title_ja: "重いぜんそくやアトピーも「体質だから」とあきらめないで——子どものアレルギー治療は、ここまで変わりました"
+title_ja: "重いぜんそくやアトピーも、「体質だから」とあきらめないで"
 title_en: "Severe asthma or eczema? Don't give up because \"it's just their constitution\" — how far children's allergy care has come"
 excerpt_ja: "「この子の体質だから、一生付き合うしかない」。そう思ってきたご家族に、知ってほしい変化があります。"
 excerpt_en: "\"It's just how my child is. We'll live with it forever.\" If you've thought that, here's what has changed."

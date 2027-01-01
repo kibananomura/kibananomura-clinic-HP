@@ -14,8 +14,7 @@ type Props = {
 };
 
 /**
- * セクション見出し。アイビーブロウ＋タイトル＋手描き風のうねった下線で、
- * 医療的な硬さをやわらげる。
+ * セクション見出し。ラベル＋タイトル。飾りの下線は 2027-01-01 に外した（AIのひな形に見えやすいため。所長指示）。
  */
 export default function SectionHeading({
   eyebrow,
@@ -33,24 +32,6 @@ export default function SectionHeading({
         <Heading className="text-2xl font-bold text-ink [text-wrap:balance] sm:text-3xl">
           {jpHeading(eyebrow)}
         </Heading>
-        <svg
-          viewBox="0 0 180 22"
-          className={`deco mt-3 h-4 w-36 text-primary ${isCenter ? "mx-auto" : ""}`}
-          fill="none"
-          aria-hidden="true"
-          xmlns="http://www.w3.org/2000/svg"
-        >
-          <path
-            d="M6 14 C 46 4 96 4 140 11"
-            stroke="currentColor"
-            strokeWidth="3.5"
-            strokeLinecap="round"
-            opacity="0.5"
-          />
-          <g transform="translate(146 4)">
-            <path d="M0 7 C 8 4 16 6 22 0 C 18 10 10 12 0 7 Z" fill="currentColor" opacity="0.85" />
-          </g>
-        </svg>
       </div>
     );
   }
@@ -59,24 +40,6 @@ export default function SectionHeading({
     <div className={isCenter ? "text-center" : "text-left"}>
       <span className="eyebrow">{eyebrow}</span>
       <Heading className="mt-5 text-2xl font-bold text-ink [text-wrap:balance] sm:text-3xl">{title ? jpHeading(title) : title}</Heading>
-      <svg
-        viewBox="0 0 180 22"
-        className={`deco mt-3 h-4 w-36 text-primary ${isCenter ? "mx-auto" : ""}`}
-        fill="none"
-        aria-hidden="true"
-        xmlns="http://www.w3.org/2000/svg"
-      >
-        <path
-          d="M6 14 C 46 4 96 4 140 11"
-          stroke="currentColor"
-          strokeWidth="3.5"
-          strokeLinecap="round"
-          opacity="0.5"
-        />
-        <g transform="translate(146 4)">
-          <path d="M0 7 C 8 4 16 6 22 0 C 18 10 10 12 0 7 Z" fill="currentColor" opacity="0.85" />
-        </g>
-      </svg>
     </div>
   );
 }

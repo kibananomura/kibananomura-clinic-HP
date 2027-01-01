@@ -5,7 +5,7 @@ category_ja: 健康・予防の話
 category_en: Health and prevention
 subcategory_ja: 子どもの健康
 subcategory_en: Children's health
-title_ja: "卵は1歳まで待ったほうがいい？——子どものアレルギー、「遅らせて守る」から「食べて守る」へ"
+title_ja: "卵は1歳まで待ったほうがいい？"
 title_en: "Should you wait until age 1 to give eggs? — Child allergies: from protecting by delaying to protecting by eating"
 excerpt_ja: "「卵は、アレルギーが怖いから遅めに」。上の子のときに、そう教わった方も多いと思います。"
 excerpt_en: "\"Hold off on eggs, just in case.\" Many parents heard that with their first child."

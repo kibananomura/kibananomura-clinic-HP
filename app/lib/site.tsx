@@ -480,7 +480,7 @@ const ja: SiteDict = {
   },
   features: {
     eyebrow: "当診療所の特徴",
-    heading: "診療所の4つの特徴",
+    heading: "診療所の特徴",
     items: [
       {
         title: "発熱の方は、予約制でほかの患者さんと分けて診察",
@@ -492,7 +492,7 @@ const ja: SiteDict = {
       },
       {
         title: "受付から診察までの流れ",
-        body: "患者さんには先に診察室に入っていただき、医師が診察室を回ってうかがう形にする予定です。お名前を呼んで急いで入っていただくのではなく、座って落ち着いてから、伝えたいことを整理していただく時間をつくるためです。受付や会計、記録などの裏側はデジタルの仕組みで効率化し、職員が患者さんと向き合う時間を増やすことを目指します。患者さんに新しい操作をお願いするためのものではありません。これまでどおり、そのままご来所いただいても、直接ご予約いただいても大丈夫です。スマホをお使いの方は、問診を前もって入力したり、お車の中で呼び出し番号を確かめたりすることもできるようにする予定です。テクノロジーは、人に寄り添うための道具です。",
+        body: "予約の方も、予約なしで来られた方も受け付けます。問診が済んで準備が整った方から、先に診察室に入っていただき、医師がうかがう形にする予定です。スマホでの問診が難しい方は、診察室でスタッフがお手伝いします。",
       },
       {
         title: "地元の医師が、長く診続ける",
@@ -1465,7 +1465,7 @@ const en: SiteDict = {
   },
   features: {
     eyebrow: "Why Us",
-    heading: "4 features of our clinic",
+    heading: "About our clinic",
     items: [
       {
         title: "Patients with a fever are seen separately, by appointment",
@@ -1477,7 +1477,7 @@ const en: SiteDict = {
       },
       {
         title: "From reception to your consultation",
-        body: "We plan to have you settle into an exam room first, with the doctor coming to you. Rather than calling your name and hurrying you in, we want to give you time to sit down and gather your thoughts about what you want to tell us. Behind the scenes, we use digital systems to streamline reception, payment and record-keeping, so our staff can spend more time with patients. None of this is meant to ask you to learn something new. As always, you are welcome to simply walk in or book directly. If you use a smartphone, you will also be able to fill in your questionnaire ahead of time and check your call number from your car. Technology is simply a tool to stay close to people.",
+        body: "You can book a time or simply walk in. Once your questionnaire is done and you are ready, we plan to show you into an exam room first, and the doctor will come to you. If filling in the questionnaire on a smartphone is hard, our staff will help you in the exam room.",
       },
       {
         title: "A local doctor who keeps caring, long-term",
@@ -1778,8 +1778,8 @@ const en: SiteDict = {
       { label: "From stations & the airport (by car)", value: "About 5 min from JR Kibana Station\n11 min from JR Kiyotake Station\n13 min from JR Aoshima Station\n14 min from Miyazaki Airport\n16 min from JR Minami-Miyazaki Station\n20 min from JR Tano Station" },
       { label: "From expressway interchanges (by car)", value: "About 10 min from Kiyotake-minami IC\n11 min from Kiyotake IC\n30 min from Nichinan-Togo IC" },
       { label: "From nearby landmarks (by car)", value: "About 2 min from University of Miyazaki (Kibana Campus)\n5 min from Miyazaki Prefectural Sports Park\n5 min from University of Miyazaki Hospital" },
-      { label: "From nearby schools (by car)", value: "About 2–5 min: 木花中学校, 木花小学校, 学園木花台小学校\n7–8 min: 清武小学校, 清武中学校, 国富小学校, 鏡洲小学校\n11–13 min: 本郷小学校, 本郷中学校, 赤江中学校, 青島小学校, 青島中学校\n14–15 min: 宮崎南小学校, 加納小学校, 加納中学校, 赤江東中学校\n20–21 min: 田野小学校, 田野中学校\n(All times are approximate.)" },
-      { label: "Bus", value: "About a 3-minute walk from the nearest stop, “下原”" },
+      { label: "From nearby schools (by car)", value: "About 2–5 min: Kibana Junior High, Kibana Elementary, Gakuen-Kibanadai Elementary\n7–8 min: Kiyotake Elementary, Kiyotake Junior High, Kunitomi Elementary, Kagamizu Elementary\n11–13 min: Hongo Elementary, Hongo Junior High, Akae Junior High, Aoshima Elementary, Aoshima Junior High\n14–15 min: Miyazaki-Minami Elementary, Kano Elementary, Kano Junior High, Akae-Higashi Junior High\n20–21 min: Tano Elementary, Tano Junior High\n(All times are approximate.)" },
+      { label: "Bus", value: "About a 3-minute walk from the nearest stop (shown as “下原” on the bus)" },
       { label: "Pharmacy", value: "A dispensing pharmacy is planned on the neighbouring lot" },
       { label: "Accessibility", value: "The clinic is barrier-free and wheelchair accessible, with a wheelchair-accessible restroom, 1 accessible parking space and a covered drop-off area in front of the main entrance (planned)" },
     ],

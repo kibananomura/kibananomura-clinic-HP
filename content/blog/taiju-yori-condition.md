@@ -5,7 +5,7 @@ category_ja: 健康・予防の話
 category_en: Health and prevention
 subcategory_ja: 食事・運動
 subcategory_en: Diet & exercise
-title_ja: "体重計の数字に、一喜一憂していませんか？——体重より「体の調子」で考える、姿勢・筋力・日々の動き"
+title_ja: "体重計の数字より、体の調子で考える"
 title_en: "Riding the ups and downs of the scale? Think in terms of how your body feels — posture, strength and everyday movement"
 excerpt_ja: "体重が1キロ減っても、疲れやすくなっていたら、それは前進でしょうか。"
 excerpt_en: "If you lose a kilo but tire more easily, is that really progress?"

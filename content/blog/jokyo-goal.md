@@ -5,7 +5,7 @@ category_ja: 健康・予防の話
 category_en: Health and prevention
 subcategory_ja: 子どもの健康
 subcategory_en: Children's health
-title_ja: "食物アレルギーのゴールは「完全に食べない」ではありません——「食べられる量」を見つけて、少しずつ"
+title_ja: "食物アレルギーのゴールは、「完全に食べない」ではありません"
 title_en: "The goal for food allergy isn't \"never eat it\" — find a safe amount and build up little by little"
 excerpt_ja: "「小学校に上がるまでは、卵は一切だめ」。そう決めて、何年もがんばってきたご家族へ。"
 excerpt_en: "\"No egg at all until elementary school.\" For families who have held to that for years."

@@ -5,7 +5,7 @@ category_ja: 健康・予防の話
 category_en: Health and prevention
 subcategory_ja: 食事・運動
 subcategory_en: Diet & exercise
-title_ja: "サプリを飲む前に、見直したい3つの土台——「睡眠・食事・軽い動き」"
+title_ja: "サプリを飲む前に、睡眠・食事・軽い動きを"
 title_en: "Before you reach for supplements: three foundations to check first — sleep, meals and light movement"
 excerpt_ja: "サプリは悪者ではありません。ただ、土台があってこそ生きる道具です。"
 excerpt_en: "Supplements aren't the villain. But they work best on a solid foundation."

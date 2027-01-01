@@ -5,7 +5,7 @@ category_ja: 健康・予防の話
 category_en: Health and prevention
 subcategory_ja: 胃腸・消化器
 subcategory_en: Stomach & digestion
-title_ja: "便が何日出なかったら危ない？——日数よりも大切な、腸閉塞のサイン"
+title_ja: "便が何日出なかったら危ない？"
 title_en: "How many days without a bowel movement is dangerous? The signs of bowel obstruction matter more than the count"
 excerpt_ja: "「もう4日も出ていない」。その不安、日数だけで決めなくて大丈夫です。"
 excerpt_en: "\"It's been four days.\" You don't need to judge the danger by the number of days alone."

@@ -56,13 +56,10 @@ export default function Features() {
           {t.features.items.map((f, i) => (
             <FadeIn key={f.title} delay={(i % 2) * 0.1} as="article">
               <div className="flex h-full flex-col rounded-[1.75rem] bg-surface/90 p-6 shadow-card transition-all hover:-translate-y-1 hover:shadow-soft sm:p-7">
-                <div className="flex items-start justify-between">
+                <div className="flex items-start">
                   <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-primary/10 text-primary sm:h-14 sm:w-14">
                     {ICONS[i]}
                   </div>
-                  <span className="font-display text-2xl font-bold text-primary/20 sm:text-3xl">
-                    {String(i + 1).padStart(2, "0")}
-                  </span>
                 </div>
                 <h3 className="mt-4 text-lg font-bold text-ink">{jpHeading(f.title)}</h3>
                 <p className="mt-2 text-[15px] leading-relaxed text-ink/75">

@@ -89,7 +89,7 @@ export const generatedPosts: BlogPost[] = [
       },
       {
         "slug": "kara-no-michi",
-        "ja": "外科医から開業医へ（前編）——十数年、一つの場所に留まらなかった道のり",
+        "ja": "外科医から開業医へ（前編）一つの場所に留まらなかった十数年",
         "en": "From surgeon to clinic director, Part 1 — more than a decade without staying in one place"
       },
       {
@@ -228,7 +228,7 @@ export const generatedPosts: BlogPost[] = [
     "coverHeight": 900,
     "ja": {
       "category": "所長の歩み",
-      "title": "外科医から開業医へ（前編）——十数年、一つの場所に留まらなかった道のり",
+      "title": "外科医から開業医へ（前編）一つの場所に留まらなかった十数年",
       "excerpt": "防衛医科大学校、災害医療の最前線、自衛隊病院、大学、そしてアメリカ留学へ——十数年、一つの場所に留まらなかった所長のキャリアを振り返る前編です。",
       "seoDescription": "外科医から開業医へ、キャリアを振り返る前編。防衛医科大学校から災害医療の最前線、自衛隊病院、大学、そしてアメリカ留学まで、十数年ひとつの場所に留まらなかった所長の歩みと、アメリカでの一年半が教えてくれたことをつづります。",
       "body": [
@@ -367,7 +367,7 @@ export const generatedPosts: BlogPost[] = [
       },
       {
         "slug": "kara-no-michi-2",
-        "ja": "外科医から開業医へ（後編）——遠回りのようで、まっすぐだった道のり",
+        "ja": "外科医から開業医へ（後編）遠回りのようで、まっすぐだった道",
         "en": "From surgeon to clinic director, Part 2 — a path that looked winding, but wasn't"
       }
     ]
@@ -381,7 +381,7 @@ export const generatedPosts: BlogPost[] = [
     "coverHeight": 900,
     "ja": {
       "category": "所長の歩み",
-      "title": "外科医から開業医へ（後編）——遠回りのようで、まっすぐだった道のり",
+      "title": "外科医から開業医へ（後編）遠回りのようで、まっすぐだった道",
       "excerpt": "手術室に立ち続ける道も、大学に残る道もあった中で、私があえて開業を選んだ理由。進路に迷う学生の皆さんへのメッセージも添えた、キャリア振り返りの後編です。",
       "seoDescription": "外科医から開業医へ、キャリアを振り返る後編。手術室に立ち続ける道や大学に残る道もあった中で、なぜいま木花で開業を選んだのか。「どこに相談したらいいか分からない」方をまず受け止めたい思いと、進路に迷う学生へのメッセージをつづります。",
       "body": [
@@ -509,7 +509,7 @@ export const generatedPosts: BlogPost[] = [
       },
       {
         "slug": "kara-no-michi",
-        "ja": "外科医から開業医へ（前編）——十数年、一つの場所に留まらなかった道のり",
+        "ja": "外科医から開業医へ（前編）一つの場所に留まらなかった十数年",
         "en": "From surgeon to clinic director, Part 1 — more than a decade without staying in one place"
       }
     ]
@@ -730,7 +730,7 @@ export const generatedPosts: BlogPost[] = [
       },
       {
         "slug": "shukuben",
-        "ja": "「宿便がたまっている」って本当？——腸の中で、実際に起きていること",
+        "ja": "「宿便がたまっている」って本当？",
         "en": "Is \"old stool stuck in your gut\" real? What's actually happening inside your bowel"
       }
     ]
@@ -972,7 +972,7 @@ export const generatedPosts: BlogPost[] = [
       },
       {
         "slug": "shukuben",
-        "ja": "「宿便がたまっている」って本当？——腸の中で、実際に起きていること",
+        "ja": "「宿便がたまっている」って本当？",
         "en": "Is \"old stool stuck in your gut\" real? What's actually happening inside your bowel"
       }
     ]
@@ -1698,12 +1698,12 @@ export const generatedPosts: BlogPost[] = [
       },
       {
         "slug": "kara-no-michi",
-        "ja": "外科医から開業医へ（前編）——十数年、一つの場所に留まらなかった道のり",
+        "ja": "外科医から開業医へ（前編）一つの場所に留まらなかった十数年",
         "en": "From surgeon to clinic director, Part 1 — more than a decade without staying in one place"
       },
       {
         "slug": "kara-no-michi-2",
-        "ja": "外科医から開業医へ（後編）——遠回りのようで、まっすぐだった道のり",
+        "ja": "外科医から開業医へ（後編）遠回りのようで、まっすぐだった道",
         "en": "From surgeon to clinic director, Part 2 — a path that looked winding, but wasn't"
       }
     ]
@@ -2385,7 +2385,7 @@ export const generatedPosts: BlogPost[] = [
       },
       {
         "slug": "tannouen-gimon",
-        "ja": "胆のう炎は自然に治る？ 手術しないとだめ？——よく調べられている7つの疑問に、医師が答えます",
+        "ja": "胆のう炎は、自然に治る？",
         "en": "Does cholecystitis heal on its own? Do I need surgery? A doctor answers 7 common questions"
       }
     ]
@@ -2413,7 +2413,7 @@ export const generatedPosts: BlogPost[] = [
     "ja": {
       "category": "健康・予防の話",
       "subcategory": "胃腸・消化器",
-      "title": "右下腹部が痛い、もしかして盲腸？——実は多い「回腸末端炎（小腸の出口の炎症）」のこと",
+      "title": "右下腹部が痛いのは、盲腸とはかぎらない",
       "excerpt": "「盲腸だと思って来たんです」——そう心配して受診され、検査の結果「回腸末端炎」だった、という方は少なくありません。聞き慣れない病名に不安になった方へ。",
       "seoTitle": "回腸末端炎の原因と症状｜盲腸（虫垂炎）との違いを消化器外科医が解説",
       "seoDescription": "回腸末端炎（末端回腸炎とも）とは何か。回腸末端とは、小腸の最後の部分で、大腸につながる手前の場所です。回腸末端炎（かいちょうまったんえん・小腸末端の炎症）の主な原因3つと、右下腹部の痛み・下痢などの症状を、消化器外科医が解説します。多くは細菌などによる一時的なもので、自然に、またはお薬で良くなります。盲腸（虫垂炎）や右側の大腸憩室炎との違い、治療と回復までの目安、詳しく調べたほうがよいサインも。",
@@ -2825,7 +2825,7 @@ export const generatedPosts: BlogPost[] = [
     "related": [
       {
         "slug": "benpi-nannichi-kiken",
-        "ja": "便が何日出なかったら危ない？——日数よりも大切な、腸閉塞のサイン",
+        "ja": "便が何日出なかったら危ない？",
         "en": "How many days without a bowel movement is dangerous? The signs of bowel obstruction matter more than the count"
       },
       {
@@ -2835,7 +2835,7 @@ export const generatedPosts: BlogPost[] = [
       },
       {
         "slug": "tannouen-gimon",
-        "ja": "胆のう炎は自然に治る？ 手術しないとだめ？——よく調べられている7つの疑問に、医師が答えます",
+        "ja": "胆のう炎は、自然に治る？",
         "en": "Does cholecystitis heal on its own? Do I need surgery? A doctor answers 7 common questions"
       }
     ]
@@ -2860,7 +2860,7 @@ export const generatedPosts: BlogPost[] = [
     "ja": {
       "category": "健康・予防の話",
       "subcategory": "肺・呼吸器・アレルギー",
-      "title": "「抗酸菌」は酸を出す最強の菌？——名前のせいで誤解されがちな菌の正体",
+      "title": "「抗酸菌」は、酸を出す菌ではありません",
       "excerpt": "「抗酸菌が出ています」と言われて、酸を吐く凶悪な菌を想像していませんか。実はその名前、ある「検査の都合」でついたものなのです。",
       "seoTitle": "抗酸菌とは？ 名前の意味と、結核菌・非結核性抗酸菌（NTM）の違い",
       "seoDescription": "「抗酸菌」は酸を出す菌ではありません。名前の由来になった検査の仕組み、ロウのよろいで薬が効きにくい理由、結核菌と非結核性抗酸菌（NTM・肺MAC症）の違い、たんの検査が大切な理由を医師が解説します。",
@@ -3222,7 +3222,7 @@ export const generatedPosts: BlogPost[] = [
     "related": [
       {
         "slug": "hai-ntm-sho",
-        "ja": "せきが長引く・健診で「影」——結核菌の仲間による肺の病気「肺NTM症」とは？原因・症状と「人にうつるの？」にお答えします",
+        "ja": "結核菌の仲間による肺の病気「肺NTM症」は、人にうつる？",
         "en": "A lingering cough or a “shadow” on your checkup — what is pulmonary NTM (MAC) disease? Causes, symptoms, and “Is it contagious?”"
       },
       {
@@ -3232,7 +3232,7 @@ export const generatedPosts: BlogPost[] = [
       },
       {
         "slug": "kyonen-no-allergy-kusuri",
-        "ja": "去年の残りの薬でしのいでいませんか？——抗アレルギー薬の組み合わせと、自己判断の落とし穴",
+        "ja": "去年の残りの薬で、しのいでいませんか？",
         "en": "Getting by on last year's leftover pills? How allergy medicines work together — and the pitfalls of choosing your own"
       }
     ]
@@ -3256,7 +3256,7 @@ export const generatedPosts: BlogPost[] = [
     "ja": {
       "category": "健康・予防の話",
       "subcategory": "肺・呼吸器・アレルギー",
-      "title": "せきが長引く・健診で「影」——結核菌の仲間による肺の病気「肺NTM症」とは？原因・症状と「人にうつるの？」にお答えします",
+      "title": "結核菌の仲間による肺の病気「肺NTM症」は、人にうつる？",
       "excerpt": "「肺NTM症って結核の仲間？家族にうつる？」——健診で影を指摘されて不安な方へ。先にお伝えすると、この病気は人から人へはうつりません。",
       "seoTitle": "肺NTM症・肺MAC症とは？ 長引くせきや健診の影の原因と症状、「人にうつるの？」を医師が解説",
       "seoDescription": "肺NTM症（非結核性抗酸菌症）の多くは、肺MAC症と呼ばれるタイプです。結核菌の仲間ですが、人から人へはうつりません。長引くせきや健診の胸の影で見つかる原因、症状、検査と治療の考え方を医師が解説します。",
@@ -3644,7 +3644,7 @@ export const generatedPosts: BlogPost[] = [
     "related": [
       {
         "slug": "hai-kousankin",
-        "ja": "「抗酸菌」は酸を出す最強の菌？——名前のせいで誤解されがちな菌の正体",
+        "ja": "「抗酸菌」は、酸を出す菌ではありません",
         "en": "Are “acid-fast bacteria” super-germs that spit acid? The truth behind a misleading name"
       },
       {
@@ -3654,7 +3654,7 @@ export const generatedPosts: BlogPost[] = [
       },
       {
         "slug": "kyonen-no-allergy-kusuri",
-        "ja": "去年の残りの薬でしのいでいませんか？——抗アレルギー薬の組み合わせと、自己判断の落とし穴",
+        "ja": "去年の残りの薬で、しのいでいませんか？",
         "en": "Getting by on last year's leftover pills? How allergy medicines work together — and the pitfalls of choosing your own"
       }
     ]
@@ -3861,7 +3861,7 @@ export const generatedPosts: BlogPost[] = [
     "related": [
       {
         "slug": "asa-ketsuatsu-takai",
-        "ja": "朝の血圧が高いのは、普通のこと？——上がるのは自然。でも「上がりすぎ」には理由があります",
+        "ja": "朝の血圧が上がるのは自然。でも「上がりすぎ」には理由がある",
         "en": "Is it normal for blood pressure to be higher in the morning? — Rising is natural, but rising too much has a reason"
       },
       {
@@ -3871,7 +3871,7 @@ export const generatedPosts: BlogPost[] = [
       },
       {
         "slug": "koureisha-ketsuatsu-mokuhyou",
-        "ja": "年をとったら、血圧は少し高めでいい？——「下げるとふらつく」が心配な方へ",
+        "ja": "年をとったら、血圧は少し高めでいい？",
         "en": "Is slightly high blood pressure fine as you get older? — For those worried that lowering it will make them unsteady"
       },
       {
@@ -4113,7 +4113,7 @@ export const generatedPosts: BlogPost[] = [
       },
       {
         "slug": "yasete-iru-noni-ldl",
-        "ja": "痩せているのに、なぜコレステロールが高いの？——薬をやめると数値が戻ってしまう本当の理由",
+        "ja": "痩せているのに、コレステロールが高いのはなぜ？",
         "en": "Slim, but high cholesterol? The real reason your numbers bounce back when you stop the medicine"
       }
     ]
@@ -4335,7 +4335,7 @@ export const generatedPosts: BlogPost[] = [
     "related": [
       {
         "slug": "hdl-takasugi",
-        "ja": "善玉コレステロールが高すぎるのは、良いこと？ 下げたほうがいい？——健診で「HDLだけ高い」と言われた方へ",
+        "ja": "善玉コレステロールが高すぎるのは、良いこと？",
         "en": "Is very high \"good\" cholesterol a good thing? Should you lower it? For anyone told only their HDL is high"
       },
       {
@@ -4641,7 +4641,7 @@ export const generatedPosts: BlogPost[] = [
     "related": [
       {
         "slug": "honne-ga-ienai",
-        "ja": "「もうやれることはやったのに」——その言葉、診察室で言っていいんです",
+        "ja": "「もうやれることはやったのに」。その言葉、診察室で言っていいんです",
         "en": "“I've already done everything I can” — it's okay to say that in the exam room"
       },
       {
@@ -4785,7 +4785,7 @@ export const generatedPosts: BlogPost[] = [
       },
       {
         "slug": "honne-ga-ienai",
-        "ja": "「もうやれることはやったのに」——その言葉、診察室で言っていいんです",
+        "ja": "「もうやれることはやったのに」。その言葉、診察室で言っていいんです",
         "en": "“I've already done everything I can” — it's okay to say that in the exam room"
       }
     ],
@@ -5103,7 +5103,7 @@ export const generatedPosts: BlogPost[] = [
       },
       {
         "slug": "kara-no-michi-2",
-        "ja": "外科医から開業医へ（後編）——遠回りのようで、まっすぐだった道のり",
+        "ja": "外科医から開業医へ（後編）遠回りのようで、まっすぐだった道",
         "en": "From surgeon to clinic director, Part 2 — a path that looked winding, but wasn't"
       },
       {
@@ -5223,7 +5223,7 @@ export const generatedPosts: BlogPost[] = [
       },
       {
         "slug": "kara-no-michi-2",
-        "ja": "外科医から開業医へ（後編）——遠回りのようで、まっすぐだった道のり",
+        "ja": "外科医から開業医へ（後編）遠回りのようで、まっすぐだった道",
         "en": "From surgeon to clinic director, Part 2 — a path that looked winding, but wasn't"
       }
     ]
@@ -5951,7 +5951,7 @@ export const generatedPosts: BlogPost[] = [
     "related": [
       {
         "slug": "kodomo-zensoku-hai",
-        "ja": "子どものぜんそく、発作がなくなったら「卒業」？——本当のゴールは、肺がしっかり育つこと",
+        "ja": "子どものぜんそくの本当のゴールは、肺がしっかり育つこと",
         "en": "Is your child's asthma \"done\" once the attacks stop? — The real goal is healthy lung growth"
       },
       {
@@ -5961,7 +5961,7 @@ export const generatedPosts: BlogPost[] = [
       },
       {
         "slug": "kyonen-no-allergy-kusuri",
-        "ja": "去年の残りの薬でしのいでいませんか？——抗アレルギー薬の組み合わせと、自己判断の落とし穴",
+        "ja": "去年の残りの薬で、しのいでいませんか？",
         "en": "Getting by on last year's leftover pills? How allergy medicines work together — and the pitfalls of choosing your own"
       }
     ]
@@ -6112,7 +6112,7 @@ export const generatedPosts: BlogPost[] = [
     "related": [
       {
         "slug": "honne-ga-ienai",
-        "ja": "「もうやれることはやったのに」——その言葉、診察室で言っていいんです",
+        "ja": "「もうやれることはやったのに」。その言葉、診察室で言っていいんです",
         "en": "“I've already done everything I can” — it's okay to say that in the exam room"
       },
       {
@@ -6317,7 +6317,7 @@ export const generatedPosts: BlogPost[] = [
       },
       {
         "slug": "yasete-iru-noni-ldl",
-        "ja": "痩せているのに、なぜコレステロールが高いの？——薬をやめると数値が戻ってしまう本当の理由",
+        "ja": "痩せているのに、コレステロールが高いのはなぜ？",
         "en": "Slim, but high cholesterol? The real reason your numbers bounce back when you stop the medicine"
       },
       {
@@ -6329,7 +6329,7 @@ export const generatedPosts: BlogPost[] = [
     "upcoming": [
       {
         "slug": "katei-ketsuatsu-issho-ni",
-        "ja": "「家では低い日もあるんです」——その記録、ぜひ診察室で見せてください",
+        "ja": "「家では低い日もあるんです」。その記録、ぜひ見せてください",
         "en": "“It's sometimes low at home” — please bring that record to the exam room"
       },
       {
@@ -6525,17 +6525,17 @@ export const generatedPosts: BlogPost[] = [
     "related": [
       {
         "slug": "tannouen-gimon",
-        "ja": "胆のう炎は自然に治る？ 手術しないとだめ？——よく調べられている7つの疑問に、医師が答えます",
+        "ja": "胆のう炎は、自然に治る？",
         "en": "Does cholecystitis heal on its own? Do I need surgery? A doctor answers 7 common questions"
       },
       {
         "slug": "benpi-nannichi-kiken",
-        "ja": "便が何日出なかったら危ない？——日数よりも大切な、腸閉塞のサイン",
+        "ja": "便が何日出なかったら危ない？",
         "en": "How many days without a bowel movement is dangerous? The signs of bowel obstruction matter more than the count"
       },
       {
         "slug": "obaachan-chie-ichou",
-        "ja": "梅干し、大根おろし、すりおろしりんご——お腹の不調の「おばあちゃんの知恵」を医師が確かめました",
+        "ja": "梅干し、大根おろし、すりおろしりんご。お腹の不調の「おばあちゃんの知恵」を医師が確かめました",
         "en": "Pickled plums, grated radish, grated apple — a doctor checks grandma's tummy remedies"
       }
     ],
@@ -6778,12 +6778,12 @@ export const generatedPosts: BlogPost[] = [
       },
       {
         "slug": "obaachan-chie-kaze",
-        "ja": "はちみつ大根、焼きネギ、卵酒——風邪のときの「おばあちゃんの知恵」を医師が確かめました",
+        "ja": "はちみつ大根、焼きネギ、卵酒。風邪のときの「おばあちゃんの知恵」を医師が確かめました",
         "en": "Honey-soaked radish, roasted leeks, egg sake — a doctor checks grandma's cold remedies"
       },
       {
         "slug": "fuyu-shokuchudoku",
-        "ja": "食中毒は夏だけじゃない？——冬のノロウイルス、家でできることと受診の目安",
+        "ja": "食中毒は、冬にもある",
         "en": "Food poisoning isn't just a summer thing — norovirus in winter, what to do at home and when to see a doctor"
       }
     ]
@@ -6923,12 +6923,12 @@ export const generatedPosts: BlogPost[] = [
       },
       {
         "slug": "obaachan-chie-kaze",
-        "ja": "はちみつ大根、焼きネギ、卵酒——風邪のときの「おばあちゃんの知恵」を医師が確かめました",
+        "ja": "はちみつ大根、焼きネギ、卵酒。風邪のときの「おばあちゃんの知恵」を医師が確かめました",
         "en": "Honey-soaked radish, roasted leeks, egg sake — a doctor checks grandma's cold remedies"
       },
       {
         "slug": "fuyu-shokuchudoku",
-        "ja": "食中毒は夏だけじゃない？——冬のノロウイルス、家でできることと受診の目安",
+        "ja": "食中毒は、冬にもある",
         "en": "Food poisoning isn't just a summer thing — norovirus in winter, what to do at home and when to see a doctor"
       }
     ]
@@ -7108,7 +7108,7 @@ export const generatedPosts: BlogPost[] = [
     "upcoming": [
       {
         "slug": "katei-ketsuatsu-issho-ni",
-        "ja": "「家では低い日もあるんです」——その記録、ぜひ診察室で見せてください",
+        "ja": "「家では低い日もあるんです」。その記録、ぜひ見せてください",
         "en": "“It's sometimes low at home” — please bring that record to the exam room"
       }
     ]
@@ -7283,17 +7283,17 @@ export const generatedPosts: BlogPost[] = [
     "related": [
       {
         "slug": "obaachan-chie-hifu",
-        "ja": "アロエ、卵の薄皮、きゅうりパック——肌とけがの「おばあちゃんの知恵」を医師が確かめました",
+        "ja": "アロエ、卵の薄皮、きゅうりパック。肌とけがの「おばあちゃんの知恵」を医師が確かめました",
         "en": "Aloe, eggshell membrane, cucumber packs — a doctor checks grandma's remedies for skin and minor injuries"
       },
       {
         "slug": "obaachan-chie-itami",
-        "ja": "里芋湿布、キャベツの葉、しゃっくり止め——体の痛みの「おばあちゃんの知恵」を医師が確かめました",
+        "ja": "里芋湿布、キャベツの葉、しゃっくり止め。体の痛みの「おばあちゃんの知恵」を医師が確かめました",
         "en": "Taro compresses, cabbage leaves, hiccup tricks — a doctor checks grandma's remedies for aches and pains"
       },
       {
         "slug": "obaachan-chie-hie",
-        "ja": "ゆず湯、しょうが湿布、唐辛子の足湯——冷えとしもやけの「おばあちゃんの知恵」を医師が確かめました",
+        "ja": "ゆず湯、しょうが湿布、唐辛子の足湯。冷えとしもやけの「おばあちゃんの知恵」を医師が確かめました",
         "en": "Yuzu baths, ginger compresses, chili foot baths — a doctor checks grandma's remedies for cold hands, feet and chilblains"
       }
     ]
@@ -7532,12 +7532,12 @@ export const generatedPosts: BlogPost[] = [
       },
       {
         "slug": "obaachan-chie-kaze",
-        "ja": "はちみつ大根、焼きネギ、卵酒——風邪のときの「おばあちゃんの知恵」を医師が確かめました",
+        "ja": "はちみつ大根、焼きネギ、卵酒。風邪のときの「おばあちゃんの知恵」を医師が確かめました",
         "en": "Honey-soaked radish, roasted leeks, egg sake — a doctor checks grandma's cold remedies"
       },
       {
         "slug": "fuyu-shokuchudoku",
-        "ja": "食中毒は夏だけじゃない？——冬のノロウイルス、家でできることと受診の目安",
+        "ja": "食中毒は、冬にもある",
         "en": "Food poisoning isn't just a summer thing — norovirus in winter, what to do at home and when to see a doctor"
       }
     ]
@@ -7880,12 +7880,12 @@ export const generatedPosts: BlogPost[] = [
     "related": [
       {
         "slug": "obaachan-chie-kaze",
-        "ja": "はちみつ大根、焼きネギ、卵酒——風邪のときの「おばあちゃんの知恵」を医師が確かめました",
+        "ja": "はちみつ大根、焼きネギ、卵酒。風邪のときの「おばあちゃんの知恵」を医師が確かめました",
         "en": "Honey-soaked radish, roasted leeks, egg sake — a doctor checks grandma's cold remedies"
       },
       {
         "slug": "fuyu-shokuchudoku",
-        "ja": "食中毒は夏だけじゃない？——冬のノロウイルス、家でできることと受診の目安",
+        "ja": "食中毒は、冬にもある",
         "en": "Food poisoning isn't just a summer thing — norovirus in winter, what to do at home and when to see a doctor"
       },
       {
@@ -7915,7 +7915,7 @@ export const generatedPosts: BlogPost[] = [
     "ja": {
       "category": "健康・予防の話",
       "subcategory": "足・腰・けが",
-      "title": "すり傷に消毒、実は逆効果？——「洗って、乾かさない」が早くきれいに治すコツ",
+      "title": "すり傷は、消毒より「洗って、乾かさない」",
       "excerpt": "転んですりむいたとき、つい赤茶色の消毒薬を塗って「乾かさなきゃ」と思っていませんか。良かれと思ったその手当て、実は傷の治りを遅らせているかもしれません。",
       "seoDescription": "すり傷に消毒して乾かす手当ては、実は治りを遅らせることがあります。強い消毒薬が治す細胞まで傷つける理由、流水でしっかり洗い、乾かさずに潤った状態を保つ湿潤療法（モイストヒーリング）の3つのよいところと家庭でのやり方を医師が解説します。",
       "body": [
@@ -8263,7 +8263,7 @@ export const generatedPosts: BlogPost[] = [
       },
       {
         "slug": "obaachan-chie-hifu",
-        "ja": "アロエ、卵の薄皮、きゅうりパック——肌とけがの「おばあちゃんの知恵」を医師が確かめました",
+        "ja": "アロエ、卵の薄皮、きゅうりパック。肌とけがの「おばあちゃんの知恵」を医師が確かめました",
         "en": "Aloe, eggshell membrane, cucumber packs — a doctor checks grandma's remedies for skin and minor injuries"
       }
     ]
@@ -8471,7 +8471,7 @@ export const generatedPosts: BlogPost[] = [
       },
       {
         "slug": "fuyu-shokuchudoku",
-        "ja": "食中毒は夏だけじゃない？——冬のノロウイルス、家でできることと受診の目安",
+        "ja": "食中毒は、冬にもある",
         "en": "Food poisoning isn't just a summer thing — norovirus in winter, what to do at home and when to see a doctor"
       },
       {
@@ -8708,7 +8708,7 @@ export const generatedPosts: BlogPost[] = [
     "related": [
       {
         "slug": "fuyu-shokuchudoku",
-        "ja": "食中毒は夏だけじゃない？——冬のノロウイルス、家でできることと受診の目安",
+        "ja": "食中毒は、冬にもある",
         "en": "Food poisoning isn't just a summer thing — norovirus in winter, what to do at home and when to see a doctor"
       },
       {
@@ -9084,7 +9084,7 @@ export const generatedPosts: BlogPost[] = [
     "related": [
       {
         "slug": "chokatsu-asa-tanpaku",
-        "ja": "朝から体が重いのは、朝ごはんのせい？——「腸活」と「たんぱく質」を一緒にとる朝の習慣",
+        "ja": "「腸活」とたんぱく質は、朝ごはんで一緒にとる",
         "en": "Feeling heavy every morning? Pair gut-friendly foods with protein at breakfast"
       },
       {
@@ -9099,7 +9099,7 @@ export const generatedPosts: BlogPost[] = [
       },
       {
         "slug": "taiju-yori-condition",
-        "ja": "体重計の数字に、一喜一憂していませんか？——体重より「体の調子」で考える、姿勢・筋力・日々の動き",
+        "ja": "体重計の数字より、体の調子で考える",
         "en": "Riding the ups and downs of the scale? Think in terms of how your body feels — posture, strength and everyday movement"
       }
     ]
@@ -9664,7 +9664,7 @@ export const generatedPosts: BlogPost[] = [
     "related": [
       {
         "slug": "honne-ga-ienai",
-        "ja": "「もうやれることはやったのに」——その言葉、診察室で言っていいんです",
+        "ja": "「もうやれることはやったのに」。その言葉、診察室で言っていいんです",
         "en": "“I've already done everything I can” — it's okay to say that in the exam room"
       },
       {
@@ -9679,7 +9679,7 @@ export const generatedPosts: BlogPost[] = [
       },
       {
         "slug": "yasete-iru-noni-ldl",
-        "ja": "痩せているのに、なぜコレステロールが高いの？——薬をやめると数値が戻ってしまう本当の理由",
+        "ja": "痩せているのに、コレステロールが高いのはなぜ？",
         "en": "Slim, but high cholesterol? The real reason your numbers bounce back when you stop the medicine"
       },
       {
@@ -9710,7 +9710,7 @@ export const generatedPosts: BlogPost[] = [
     "ja": {
       "category": "健康・予防の話",
       "subcategory": "胃腸・消化器",
-      "title": "センナ茶・センナの便秘薬、毎日飲んでも大丈夫？——量が増えていく理由と見直し方",
+      "title": "センナ茶・センナの便秘薬、毎日飲んでも大丈夫？",
       "excerpt": "「最初は1錠で出ていたのに、今は3錠飲まないと出ない」——それは、あなたのせいではありません。センナを長く毎日続けたときに、お腹の中で起きていることをお話しします。",
       "seoTitle": "センナ茶は毎日飲んでも大丈夫？ 続けないほうがよい理由と、効きすぎるときの対処",
       "seoDescription": "センナ茶やセンナの便秘薬は、毎日続けると効きにくくなり、量が増えがちです。毎日飲まないほうがよい理由、効きすぎておなかが痛い・下痢が続くときの対処、急にやめずに切り替える方法を医師が解説します。",
@@ -10082,17 +10082,17 @@ export const generatedPosts: BlogPost[] = [
     "related": [
       {
         "slug": "benpi-nannichi-kiken",
-        "ja": "便が何日出なかったら危ない？——日数よりも大切な、腸閉塞のサイン",
+        "ja": "便が何日出なかったら危ない？",
         "en": "How many days without a bowel movement is dangerous? The signs of bowel obstruction matter more than the count"
       },
       {
         "slug": "shukuben",
-        "ja": "「宿便がたまっている」って本当？——腸の中で、実際に起きていること",
+        "ja": "「宿便がたまっている」って本当？",
         "en": "Is \"old stool stuck in your gut\" real? What's actually happening inside your bowel"
       },
       {
         "slug": "shippu-i-arenai",
-        "ja": "「貼り薬だから安心」は本当？——湿布で胃が悪くなる理由と、正しい使い方",
+        "ja": "湿布でも、胃が荒れることがある",
         "en": "Is a pain patch always safe? Why patches can upset your stomach, and how to use them properly"
       }
     ]
@@ -10113,7 +10113,7 @@ export const generatedPosts: BlogPost[] = [
     "ja": {
       "category": "健康・予防の話",
       "subcategory": "肺・呼吸器・アレルギー",
-      "title": "去年の残りの薬でしのいでいませんか？——抗アレルギー薬の組み合わせと、自己判断の落とし穴",
+      "title": "去年の残りの薬で、しのいでいませんか？",
       "excerpt": "「去年の薬がまだ何種類か残っているから、とりあえず飲んでおこう」——その引き出しの中の薬、実は「効く相手」がそれぞれ違うかもしれません。",
       "seoDescription": "去年の残りの抗アレルギー薬、なんとなく飲んでいませんか。くしゃみ・サラサラ鼻水に強い抗ヒスタミン薬と、鼻づまりに強い抗ロイコトリエン薬の違い、症状に合った組み合わせの考え方、残った薬を自己判断で飲むときの落とし穴を医師が解説します。",
       "body": [
@@ -10511,7 +10511,7 @@ export const generatedPosts: BlogPost[] = [
     "upcoming": [
       {
         "slug": "hanamizu-tankiri",
-        "ja": "鼻水なのに「たんを切る薬」？——止めるより、治して出し切るための薬です",
+        "ja": "鼻水なのに「たんを切る薬」が出るわけ",
         "en": "A \"phlegm medicine\" for a runny nose? — It's for healing and clearing, not just stopping"
       }
     ]
@@ -10525,7 +10525,7 @@ export const generatedPosts: BlogPost[] = [
     "coverHeight": 900,
     "ja": {
       "category": "診療で大切にしていること",
-      "title": "「もうやれることはやったのに」——その言葉、診察室で言っていいんです",
+      "title": "「もうやれることはやったのに」。その言葉、診察室で言っていいんです",
       "excerpt": "診察の最後、ドアに手をかけたところで、ようやく出てくる本音があります。言えなかったのは、あなたの勇気が足りなかったからではありません。",
       "seoDescription": "「頑張ったのに数値が良くならない」「納得できない」という気持ちを、診察室で言えずに帰っていませんか。本音が最後にしか出てこない理由、言えなかった気持ちが治療の大切な手がかりになるわけ、メモやWeb問診を使った伝え方のコツを医師が書きました。",
       "body": [
@@ -10768,7 +10768,7 @@ export const generatedPosts: BlogPost[] = [
       },
       {
         "slug": "yasete-iru-noni-ldl",
-        "ja": "痩せているのに、なぜコレステロールが高いの？——薬をやめると数値が戻ってしまう本当の理由",
+        "ja": "痩せているのに、コレステロールが高いのはなぜ？",
         "en": "Slim, but high cholesterol? The real reason your numbers bounce back when you stop the medicine"
       },
       {
@@ -10800,7 +10800,7 @@ export const generatedPosts: BlogPost[] = [
     "ja": {
       "category": "健康・予防の話",
       "subcategory": "コレステロール・尿酸",
-      "title": "痩せているのに、なぜコレステロールが高いの？——薬をやめると数値が戻ってしまう本当の理由",
+      "title": "痩せているのに、コレステロールが高いのはなぜ？",
       "excerpt": "「太っていないし、食事も気をつけているのに……」——実は、コレステロールの7〜8割は、食べ物ではなくご自身の肝臓が作っています。",
       "seoDescription": "痩せているのに、なぜLDL（悪玉）コレステロールが高いの？ コレステロールの7〜8割は肝臓が作っていること、体質や年齢の影響、薬をやめると数値が戻る理由、薬が将来の心筋こうそくや脳こうそくから血管を守る役目を医師が解説します。",
       "body": [
@@ -11018,12 +11018,12 @@ export const generatedPosts: BlogPost[] = [
     "related": [
       {
         "slug": "hdl-takasugi",
-        "ja": "善玉コレステロールが高すぎるのは、良いこと？ 下げたほうがいい？——健診で「HDLだけ高い」と言われた方へ",
+        "ja": "善玉コレステロールが高すぎるのは、良いこと？",
         "en": "Is very high \"good\" cholesterol a good thing? Should you lower it? For anyone told only their HDL is high"
       },
       {
         "slug": "honne-ga-ienai",
-        "ja": "「もうやれることはやったのに」——その言葉、診察室で言っていいんです",
+        "ja": "「もうやれることはやったのに」。その言葉、診察室で言っていいんです",
         "en": "“I've already done everything I can” — it's okay to say that in the exam room"
       },
       {
@@ -11245,7 +11245,7 @@ export const generatedPosts: BlogPost[] = [
     "related": [
       {
         "slug": "asa-ketsuatsu-takai",
-        "ja": "朝の血圧が高いのは、普通のこと？——上がるのは自然。でも「上がりすぎ」には理由があります",
+        "ja": "朝の血圧が上がるのは自然。でも「上がりすぎ」には理由がある",
         "en": "Is it normal for blood pressure to be higher in the morning? — Rising is natural, but rising too much has a reason"
       },
       {
@@ -11255,7 +11255,7 @@ export const generatedPosts: BlogPost[] = [
       },
       {
         "slug": "koureisha-ketsuatsu-mokuhyou",
-        "ja": "年をとったら、血圧は少し高めでいい？——「下げるとふらつく」が心配な方へ",
+        "ja": "年をとったら、血圧は少し高めでいい？",
         "en": "Is slightly high blood pressure fine as you get older? — For those worried that lowering it will make them unsteady"
       },
       {
@@ -11605,7 +11605,7 @@ export const generatedPosts: BlogPost[] = [
     "upcoming": [
       {
         "slug": "ketsuatsu-tashizan-kintore",
-        "ja": "減らすだけでなく、足す——血圧のための食卓の工夫と、おうちでできる筋トレ",
+        "ja": "血圧のために、減らすだけでなく足す食卓",
         "en": "Add, don't just cut — table habits for blood pressure, and strength training at home"
       }
     ]
@@ -11888,17 +11888,17 @@ export const generatedPosts: BlogPost[] = [
     "related": [
       {
         "slug": "kizu-shoudoku",
-        "ja": "すり傷に消毒、実は逆効果？——「洗って、乾かさない」が早くきれいに治すコツ",
+        "ja": "すり傷は、消毒より「洗って、乾かさない」",
         "en": "Is disinfecting a scrape actually counterproductive? Why “wash it, and don't let it dry out” heals faster and cleaner"
       },
       {
         "slug": "obaachan-chie-kaze",
-        "ja": "はちみつ大根、焼きネギ、卵酒——風邪のときの「おばあちゃんの知恵」を医師が確かめました",
+        "ja": "はちみつ大根、焼きネギ、卵酒。風邪のときの「おばあちゃんの知恵」を医師が確かめました",
         "en": "Honey-soaked radish, roasted leeks, egg sake — a doctor checks grandma's cold remedies"
       },
       {
         "slug": "fuyu-shokuchudoku",
-        "ja": "食中毒は夏だけじゃない？——冬のノロウイルス、家でできることと受診の目安",
+        "ja": "食中毒は、冬にもある",
         "en": "Food poisoning isn't just a summer thing — norovirus in winter, what to do at home and when to see a doctor"
       }
     ]
@@ -12147,7 +12147,7 @@ export const generatedPosts: BlogPost[] = [
     "related": [
       {
         "slug": "asa-ketsuatsu-takai",
-        "ja": "朝の血圧が高いのは、普通のこと？——上がるのは自然。でも「上がりすぎ」には理由があります",
+        "ja": "朝の血圧が上がるのは自然。でも「上がりすぎ」には理由がある",
         "en": "Is it normal for blood pressure to be higher in the morning? — Rising is natural, but rising too much has a reason"
       },
       {
@@ -12438,12 +12438,12 @@ export const generatedPosts: BlogPost[] = [
       },
       {
         "slug": "obaachan-chie-hifu",
-        "ja": "アロエ、卵の薄皮、きゅうりパック——肌とけがの「おばあちゃんの知恵」を医師が確かめました",
+        "ja": "アロエ、卵の薄皮、きゅうりパック。肌とけがの「おばあちゃんの知恵」を医師が確かめました",
         "en": "Aloe, eggshell membrane, cucumber packs — a doctor checks grandma's remedies for skin and minor injuries"
       },
       {
         "slug": "obaachan-chie-itami",
-        "ja": "里芋湿布、キャベツの葉、しゃっくり止め——体の痛みの「おばあちゃんの知恵」を医師が確かめました",
+        "ja": "里芋湿布、キャベツの葉、しゃっくり止め。体の痛みの「おばあちゃんの知恵」を医師が確かめました",
         "en": "Taro compresses, cabbage leaves, hiccup tricks — a doctor checks grandma's remedies for aches and pains"
       }
     ]
@@ -13450,12 +13450,12 @@ export const generatedPosts: BlogPost[] = [
     "related": [
       {
         "slug": "ai-shirabete-jushin",
-        "ja": "「AIに聞いてきたんですが…」大歓迎です——血圧やお薬をAIで調べたあとに、診察室でしてほしいこと",
+        "ja": "「AIに聞いてきたんですが…」大歓迎です",
         "en": "\"I asked an AI before coming...\" — Welcome! What to do in the exam room after looking up your blood pressure or medicine with AI"
       },
       {
         "slug": "honne-ga-ienai",
-        "ja": "「もうやれることはやったのに」——その言葉、診察室で言っていいんです",
+        "ja": "「もうやれることはやったのに」。その言葉、診察室で言っていいんです",
         "en": "“I've already done everything I can” — it's okay to say that in the exam room"
       },
       {
@@ -14002,7 +14002,7 @@ export const generatedPosts: BlogPost[] = [
       },
       {
         "slug": "kizu-shoudoku",
-        "ja": "すり傷に消毒、実は逆効果？——「洗って、乾かさない」が早くきれいに治すコツ",
+        "ja": "すり傷は、消毒より「洗って、乾かさない」",
         "en": "Is disinfecting a scrape actually counterproductive? Why “wash it, and don't let it dry out” heals faster and cleaner"
       }
     ]
@@ -14390,17 +14390,17 @@ export const generatedPosts: BlogPost[] = [
     "related": [
       {
         "slug": "kyonen-no-allergy-kusuri",
-        "ja": "去年の残りの薬でしのいでいませんか？——抗アレルギー薬の組み合わせと、自己判断の落とし穴",
+        "ja": "去年の残りの薬で、しのいでいませんか？",
         "en": "Getting by on last year's leftover pills? How allergy medicines work together — and the pitfalls of choosing your own"
       },
       {
         "slug": "obaachan-chie-kaze",
-        "ja": "はちみつ大根、焼きネギ、卵酒——風邪のときの「おばあちゃんの知恵」を医師が確かめました",
+        "ja": "はちみつ大根、焼きネギ、卵酒。風邪のときの「おばあちゃんの知恵」を医師が確かめました",
         "en": "Honey-soaked radish, roasted leeks, egg sake — a doctor checks grandma's cold remedies"
       },
       {
         "slug": "shippu-i-arenai",
-        "ja": "「貼り薬だから安心」は本当？——湿布で胃が悪くなる理由と、正しい使い方",
+        "ja": "湿布でも、胃が荒れることがある",
         "en": "Is a pain patch always safe? Why patches can upset your stomach, and how to use them properly"
       },
       {
@@ -14410,19 +14410,19 @@ export const generatedPosts: BlogPost[] = [
       },
       {
         "slug": "suimin-kaifukukan",
-        "ja": "たくさん寝たのに疲れが取れない？——大切なのは、睡眠の「長さ」より「翌朝の回復感」",
+        "ja": "睡眠は「長さ」より「翌朝の回復感」",
         "en": "Slept plenty but still tired? What matters more than hours is how rested you feel the next morning"
       }
     ],
     "upcoming": [
       {
         "slug": "hanamizu-tankiri",
-        "ja": "鼻水なのに「たんを切る薬」？——止めるより、治して出し切るための薬です",
+        "ja": "鼻水なのに「たんを切る薬」が出るわけ",
         "en": "A \"phlegm medicine\" for a runny nose? — It's for healing and clearing, not just stopping"
       },
       {
         "slug": "tachikurami-kampo-erabikata",
-        "ja": "立ちくらみの漢方薬は、体質で選ぶ——市販薬で気をつけること",
+        "ja": "立ちくらみの漢方薬は、体質で選ぶ",
         "en": "Kampo for dizziness on standing is chosen by constitution — cautions with over-the-counter Kampo"
       }
     ]
@@ -14690,7 +14690,7 @@ export const generatedPosts: BlogPost[] = [
       },
       {
         "slug": "yasete-iru-noni-ldl",
-        "ja": "痩せているのに、なぜコレステロールが高いの？——薬をやめると数値が戻ってしまう本当の理由",
+        "ja": "痩せているのに、コレステロールが高いのはなぜ？",
         "en": "Slim, but high cholesterol? The real reason your numbers bounce back when you stop the medicine"
       }
     ]
@@ -14983,7 +14983,7 @@ export const generatedPosts: BlogPost[] = [
       },
       {
         "slug": "tachikurami-jushin-meyasu",
-        "ja": "「ただの立ちくらみ」と放っておいていい？——受診の目安と、診察室で伝えてほしいこと",
+        "ja": "「ただの立ちくらみ」と放っておいていい？",
         "en": "Is it “just a head rush”? — When to see a doctor, and what to tell us"
       }
     ]
@@ -15722,12 +15722,12 @@ export const generatedPosts: BlogPost[] = [
       },
       {
         "slug": "fuyu-bate-suibun-tanpaku",
-        "ja": "寒くなってから、なんだか疲れやすい？——冬のだるさを防ぐ「水分」と「たんぱく質」、コンビニでもできる工夫",
+        "ja": "冬のだるさは、水分とたんぱく質で防ぐ",
         "en": "More tired since it got cold? Water and protein for winter fatigue — easy fixes, even from the convenience store"
       },
       {
         "slug": "ganbaranai-yojo",
-        "ja": "「これくらい大丈夫」と後回しにしていませんか？——忙しい人のための「頑張らない養生」",
+        "ja": "忙しい人のための「頑張らない養生」",
         "en": "Putting off \"it's nothing\"? Effortless self-care for busy people"
       },
       {
@@ -15744,7 +15744,7 @@ export const generatedPosts: BlogPost[] = [
     "upcoming": [
       {
         "slug": "ketsuatsu-tashizan-kintore",
-        "ja": "減らすだけでなく、足す——血圧のための食卓の工夫と、おうちでできる筋トレ",
+        "ja": "血圧のために、減らすだけでなく足す食卓",
         "en": "Add, don't just cut — table habits for blood pressure, and strength training at home"
       }
     ]
@@ -15964,7 +15964,7 @@ export const generatedPosts: BlogPost[] = [
     "related": [
       {
         "slug": "chokatsu-asa-tanpaku",
-        "ja": "朝から体が重いのは、朝ごはんのせい？——「腸活」と「たんぱく質」を一緒にとる朝の習慣",
+        "ja": "「腸活」とたんぱく質は、朝ごはんで一緒にとる",
         "en": "Feeling heavy every morning? Pair gut-friendly foods with protein at breakfast"
       },
       {
@@ -16281,7 +16281,7 @@ export const generatedPosts: BlogPost[] = [
     "related": [
       {
         "slug": "hdl-takasugi",
-        "ja": "善玉コレステロールが高すぎるのは、良いこと？ 下げたほうがいい？——健診で「HDLだけ高い」と言われた方へ",
+        "ja": "善玉コレステロールが高すぎるのは、良いこと？",
         "en": "Is very high \"good\" cholesterol a good thing? Should you lower it? For anyone told only their HDL is high"
       },
       {
@@ -16291,7 +16291,7 @@ export const generatedPosts: BlogPost[] = [
       },
       {
         "slug": "yasete-iru-noni-ldl",
-        "ja": "痩せているのに、なぜコレステロールが高いの？——薬をやめると数値が戻ってしまう本当の理由",
+        "ja": "痩せているのに、コレステロールが高いのはなぜ？",
         "en": "Slim, but high cholesterol? The real reason your numbers bounce back when you stop the medicine"
       },
       {
@@ -16575,12 +16575,12 @@ export const generatedPosts: BlogPost[] = [
     "related": [
       {
         "slug": "obaachan-chie-kaze",
-        "ja": "はちみつ大根、焼きネギ、卵酒——風邪のときの「おばあちゃんの知恵」を医師が確かめました",
+        "ja": "はちみつ大根、焼きネギ、卵酒。風邪のときの「おばあちゃんの知恵」を医師が確かめました",
         "en": "Honey-soaked radish, roasted leeks, egg sake — a doctor checks grandma's cold remedies"
       },
       {
         "slug": "kyonen-no-allergy-kusuri",
-        "ja": "去年の残りの薬でしのいでいませんか？——抗アレルギー薬の組み合わせと、自己判断の落とし穴",
+        "ja": "去年の残りの薬で、しのいでいませんか？",
         "en": "Getting by on last year's leftover pills? How allergy medicines work together — and the pitfalls of choosing your own"
       },
       {
@@ -16592,7 +16592,7 @@ export const generatedPosts: BlogPost[] = [
     "upcoming": [
       {
         "slug": "hanamizu-tankiri",
-        "ja": "鼻水なのに「たんを切る薬」？——止めるより、治して出し切るための薬です",
+        "ja": "鼻水なのに「たんを切る薬」が出るわけ",
         "en": "A \"phlegm medicine\" for a runny nose? — It's for healing and clearing, not just stopping"
       }
     ]
@@ -16806,7 +16806,7 @@ export const generatedPosts: BlogPost[] = [
       },
       {
         "slug": "kaicho-mattan-en",
-        "ja": "右下腹部が痛い、もしかして盲腸？——実は多い「回腸末端炎（小腸の出口の炎症）」のこと",
+        "ja": "右下腹部が痛いのは、盲腸とはかぎらない",
         "en": "Pain in your lower right belly — is it appendicitis? Meet the often-overlooked “terminal ileitis”"
       }
     ]
@@ -17380,7 +17380,7 @@ export const generatedPosts: BlogPost[] = [
       },
       {
         "slug": "female-hair-loss-collection-tips",
-        "ja": "「最近、髪が減った気がする」——その直感は、たいてい正しい",
+        "ja": "「最近、髪が減った気がする」。その直感は、たいてい正しい",
         "en": "\"I feel like my hair is thinning\" — that instinct is usually right"
       }
     ]
@@ -17405,7 +17405,7 @@ export const generatedPosts: BlogPost[] = [
     "ja": {
       "category": "健康・予防の話",
       "subcategory": "胃腸・消化器",
-      "title": "「宿便がたまっている」って本当？——腸の中で、実際に起きていること",
+      "title": "「宿便がたまっている」って本当？",
       "excerpt": "「お腹に何年分もの宿便が…」。その話、実は医学の言葉ではありません。",
       "seoTitle": "宿便とは？ 本当にたまるのか、センナ茶や腸内洗浄で出すべきかを消化器外科医が解説",
       "seoDescription": "「宿便を出すとやせる」「腸に古い便がこびりついている」は本当でしょうか。宿便は医学の言葉ではありません。腸の壁が生まれ変わるしくみ、センナ茶や腸内洗浄で出し切ろうとしたときの体への負担、本当に気をつけたい便の変化を、消化器外科医が解説します。",
@@ -17633,22 +17633,22 @@ export const generatedPosts: BlogPost[] = [
     "related": [
       {
         "slug": "benpi-nannichi-kiken",
-        "ja": "便が何日出なかったら危ない？——日数よりも大切な、腸閉塞のサイン",
+        "ja": "便が何日出なかったら危ない？",
         "en": "How many days without a bowel movement is dangerous? The signs of bowel obstruction matter more than the count"
       },
       {
         "slug": "chokatsu-asa-tanpaku",
-        "ja": "朝から体が重いのは、朝ごはんのせい？——「腸活」と「たんぱく質」を一緒にとる朝の習慣",
+        "ja": "「腸活」とたんぱく質は、朝ごはんで一緒にとる",
         "en": "Feeling heavy every morning? Pair gut-friendly foods with protein at breakfast"
       },
       {
         "slug": "obaachan-chie-ichou",
-        "ja": "梅干し、大根おろし、すりおろしりんご——お腹の不調の「おばあちゃんの知恵」を医師が確かめました",
+        "ja": "梅干し、大根おろし、すりおろしりんご。お腹の不調の「おばあちゃんの知恵」を医師が確かめました",
         "en": "Pickled plums, grated radish, grated apple — a doctor checks grandma's tummy remedies"
       },
       {
         "slug": "senna-choukirenyou",
-        "ja": "センナ茶・センナの便秘薬、毎日飲んでも大丈夫？——量が増えていく理由と見直し方",
+        "ja": "センナ茶・センナの便秘薬、毎日飲んでも大丈夫？",
         "en": "Is your laxative dose creeping up? Why senna isn't meant for every day"
       },
       {
@@ -17674,7 +17674,7 @@ export const generatedPosts: BlogPost[] = [
     "ja": {
       "category": "健康・予防の話",
       "subcategory": "感染症・ワクチン",
-      "title": "食中毒は夏だけじゃない？——冬のノロウイルス、家でできることと受診の目安",
+      "title": "食中毒は、冬にもある",
       "excerpt": "冬の食中毒の原因で多いのは、細菌ではなくウイルスです。",
       "seoTitle": "冬の食中毒・ノロウイルスの症状と潜伏期間、吐いたものの片づけ方と受診の目安を医師が解説",
       "seoDescription": "食中毒は夏だけではありません。冬に多いノロウイルスは、潜伏期間が24〜48時間で、吐き気・おう吐・下痢が1〜2日続きます。家でできる水分のとり方、下痢止めを自己判断で使わない理由、家族にうつさない吐いたものの片づけ方、受診の目安を医師が解説します。",
@@ -17894,7 +17894,7 @@ export const generatedPosts: BlogPost[] = [
     "related": [
       {
         "slug": "fuyu-bate-suibun-tanpaku",
-        "ja": "寒くなってから、なんだか疲れやすい？——冬のだるさを防ぐ「水分」と「たんぱく質」、コンビニでもできる工夫",
+        "ja": "冬のだるさは、水分とたんぱく質で防ぐ",
         "en": "More tired since it got cold? Water and protein for winter fatigue — easy fixes, even from the convenience store"
       },
       {
@@ -17909,7 +17909,7 @@ export const generatedPosts: BlogPost[] = [
       },
       {
         "slug": "obaachan-chie-ichou",
-        "ja": "梅干し、大根おろし、すりおろしりんご——お腹の不調の「おばあちゃんの知恵」を医師が確かめました",
+        "ja": "梅干し、大根おろし、すりおろしりんご。お腹の不調の「おばあちゃんの知恵」を医師が確かめました",
         "en": "Pickled plums, grated radish, grated apple — a doctor checks grandma's tummy remedies"
       }
     ]
@@ -17942,7 +17942,7 @@ export const generatedPosts: BlogPost[] = [
     "ja": {
       "category": "健康・予防の話",
       "subcategory": "コレステロール・尿酸",
-      "title": "善玉コレステロールが高すぎるのは、良いこと？ 下げたほうがいい？——健診で「HDLだけ高い」と言われた方へ",
+      "title": "善玉コレステロールが高すぎるのは、良いこと？",
       "excerpt": "「善玉は高いほど良い」と聞いていたのに、基準値を超えていた。そのわけを、お掃除トラックにたとえてお話しします。",
       "seoTitle": "HDL（善玉）コレステロールが高すぎる原因と下げ方は？ 悪玉は正常なのに高い3つの理由と、タイプ別の向き合い方",
       "seoDescription": "健診でHDL（善玉）コレステロールだけが高いと言われたら。運動、お酒、生まれつきの体質という3つの理由と、90mg/dL以上のとても高い値で分かってきた注意点、お酒の量や肝臓の数値とあわせた見方、首の血管の検査、下げる薬は必要か（お酒・運動・体質のタイプ別の向き合い方）を医師が解説します。",
@@ -18276,7 +18276,7 @@ export const generatedPosts: BlogPost[] = [
       },
       {
         "slug": "yasete-iru-noni-ldl",
-        "ja": "痩せているのに、なぜコレステロールが高いの？——薬をやめると数値が戻ってしまう本当の理由",
+        "ja": "痩せているのに、コレステロールが高いのはなぜ？",
         "en": "Slim, but high cholesterol? The real reason your numbers bounce back when you stop the medicine"
       }
     ]
@@ -18305,7 +18305,7 @@ export const generatedPosts: BlogPost[] = [
     "ja": {
       "category": "健康・予防の話",
       "subcategory": "睡眠・休養",
-      "title": "たくさん寝たのに疲れが取れない？——大切なのは、睡眠の「長さ」より「翌朝の回復感」",
+      "title": "睡眠は「長さ」より「翌朝の回復感」",
       "excerpt": "8時間寝たのに、朝からだるい。その答えは、時計の外にあるかもしれません。",
       "seoTitle": "寝ても疲れが取れない原因は？ 睡眠の長さより大切な「休養感」と、起きる時刻・朝の光・カフェインの整え方",
       "seoDescription": "しっかり寝ているのに疲れが取れない、朝スッキリ起きられない。厚生労働省の「健康づくりのための睡眠ガイド2023」は、睡眠時間だけでなく、朝目覚めたときの休養感を大切にしています。起きる時刻をそろえる、朝の光を浴びる、カフェインのとり方を見直すなど、今日からできる整え方を医師が解説します。",
@@ -18573,22 +18573,22 @@ export const generatedPosts: BlogPost[] = [
     "related": [
       {
         "slug": "ganbaranai-yojo",
-        "ja": "「これくらい大丈夫」と後回しにしていませんか？——忙しい人のための「頑張らない養生」",
+        "ja": "忙しい人のための「頑張らない養生」",
         "en": "Putting off \"it's nothing\"? Effortless self-care for busy people"
       },
       {
         "slug": "me-kata-kubi-reset",
-        "ja": "スマホを見ていると、目も首も肩も重い——完璧じゃなくていい、1日5分のリセット習慣",
+        "ja": "スマホで重くなった目と首と肩に、1日5分のリセット",
         "en": "Eyes, neck and shoulders heavy from screens? A 5-minute daily reset — no need to be perfect"
       },
       {
         "slug": "obaachan-chie-yojo",
-        "ja": "朝の白湯、あずきカイロ、鼻血の止め方——毎日の養生の「おばあちゃんの知恵」を医師が確かめました",
+        "ja": "朝の白湯、あずきカイロ、鼻血の止め方。毎日の養生の「おばあちゃんの知恵」を医師が確かめました",
         "en": "Morning hot water, azuki bean warmers, stopping nosebleeds — a doctor checks grandma's everyday wisdom"
       },
       {
         "slug": "suimin-checklist-7",
-        "ja": "眠りが浅い・途中で目が覚める方へ——国の睡眠ガイドから選んだ「今夜からの7つのチェックリスト」",
+        "ja": "眠りが浅い方へ。国の睡眠ガイドから選んだ7つのチェック",
         "en": "Light sleep or waking at night? A 7-point checklist for tonight, based on Japan's national sleep guide"
       },
       {
@@ -18622,7 +18622,7 @@ export const generatedPosts: BlogPost[] = [
     "ja": {
       "category": "健康・予防の話",
       "subcategory": "睡眠・休養",
-      "title": "スマホを見ていると、目も首も肩も重い——完璧じゃなくていい、1日5分のリセット習慣",
+      "title": "スマホで重くなった目と首と肩に、1日5分のリセット",
       "excerpt": "気づけば、首が前に出ていませんか。まばたきの回数も、思った以上に減っています。",
       "seoTitle": "スマホ・パソコンの目の疲れ、首こり・肩こりの原因と、1日5分のリセット習慣（姿勢・まばたき・温める）",
       "seoDescription": "スマホやパソコンを長く見ると、目の疲れや首・肩のこりが起きやすくなります。前かがみの姿勢、まばたきの減少、近くを見続けることが主な原因です。厚生労働省のガイドラインもふまえ、姿勢のリセット、意識したまばたき、目元や首肩を温める・軽く伸ばす、1日5分でできる工夫を医師が解説します。",
@@ -18898,12 +18898,12 @@ export const generatedPosts: BlogPost[] = [
     "related": [
       {
         "slug": "ganbaranai-yojo",
-        "ja": "「これくらい大丈夫」と後回しにしていませんか？——忙しい人のための「頑張らない養生」",
+        "ja": "忙しい人のための「頑張らない養生」",
         "en": "Putting off \"it's nothing\"? Effortless self-care for busy people"
       },
       {
         "slug": "suimin-kaifukukan",
-        "ja": "たくさん寝たのに疲れが取れない？——大切なのは、睡眠の「長さ」より「翌朝の回復感」",
+        "ja": "睡眠は「長さ」より「翌朝の回復感」",
         "en": "Slept plenty but still tired? What matters more than hours is how rested you feel the next morning"
       },
       {
@@ -18913,7 +18913,7 @@ export const generatedPosts: BlogPost[] = [
       },
       {
         "slug": "suimin-checklist-7",
-        "ja": "眠りが浅い・途中で目が覚める方へ——国の睡眠ガイドから選んだ「今夜からの7つのチェックリスト」",
+        "ja": "眠りが浅い方へ。国の睡眠ガイドから選んだ7つのチェック",
         "en": "Light sleep or waking at night? A 7-point checklist for tonight, based on Japan's national sleep guide"
       }
     ]
@@ -18946,7 +18946,7 @@ export const generatedPosts: BlogPost[] = [
     "ja": {
       "category": "健康・予防の話",
       "subcategory": "食事・運動",
-      "title": "朝から体が重いのは、朝ごはんのせい？——「腸活」と「たんぱく質」を一緒にとる朝の習慣",
+      "title": "「腸活」とたんぱく質は、朝ごはんで一緒にとる",
       "excerpt": "パンとコーヒーだけの朝。そこに「もう一品」を足すだけで、変わることがあります。",
       "seoTitle": "朝だるい人の腸活と朝のたんぱく質。発酵食品・食物繊維と卵・納豆・ヨーグルト・魚の組み合わせ例",
       "seoDescription": "朝から体が重い・だるいと感じる方へ。腸内環境は消化や免疫の働きと関わっています。朝食がパンやコーヒーだけになりがちな方に、発酵食品・食物繊維（腸活）と、卵・納豆・ヨーグルト・魚などのたんぱく質を組み合わせる朝の習慣と、手軽な組み合わせ例を医師が解説します。",
@@ -19179,7 +19179,7 @@ export const generatedPosts: BlogPost[] = [
       },
       {
         "slug": "shukuben",
-        "ja": "「宿便がたまっている」って本当？——腸の中で、実際に起きていること",
+        "ja": "「宿便がたまっている」って本当？",
         "en": "Is \"old stool stuck in your gut\" real? What's actually happening inside your bowel"
       },
       {
@@ -19189,7 +19189,7 @@ export const generatedPosts: BlogPost[] = [
       },
       {
         "slug": "fuyu-bate-suibun-tanpaku",
-        "ja": "寒くなってから、なんだか疲れやすい？——冬のだるさを防ぐ「水分」と「たんぱく質」、コンビニでもできる工夫",
+        "ja": "冬のだるさは、水分とたんぱく質で防ぐ",
         "en": "More tired since it got cold? Water and protein for winter fatigue — easy fixes, even from the convenience store"
       },
       {
@@ -19219,7 +19219,7 @@ export const generatedPosts: BlogPost[] = [
     "ja": {
       "category": "健康・予防の話",
       "subcategory": "睡眠・休養",
-      "title": "「これくらい大丈夫」と後回しにしていませんか？——忙しい人のための「頑張らない養生」",
+      "title": "忙しい人のための「頑張らない養生」",
       "excerpt": "健康法が続かないのは、あなたのせいではありません。続く形が、まだ見つかっていないだけです。",
       "seoTitle": "体調不良を放置しがちな忙しい人へ。時間も気合もいらない「頑張らない養生」と、すき間でできる小さな習慣",
       "seoDescription": "仕事や家事・育児に追われ、体の不調を後回しにしていませんか。気合や時間が必要な健康法ではなく、ゆっくりした深呼吸、朝の光を浴びる、座りっぱなしを区切るなど、日常に溶け込む小さな習慣から始める「頑張らない養生」を、受診の目安とあわせて医師が解説します。",
@@ -19487,12 +19487,12 @@ export const generatedPosts: BlogPost[] = [
     "related": [
       {
         "slug": "suimin-kaifukukan",
-        "ja": "たくさん寝たのに疲れが取れない？——大切なのは、睡眠の「長さ」より「翌朝の回復感」",
+        "ja": "睡眠は「長さ」より「翌朝の回復感」",
         "en": "Slept plenty but still tired? What matters more than hours is how rested you feel the next morning"
       },
       {
         "slug": "me-kata-kubi-reset",
-        "ja": "スマホを見ていると、目も首も肩も重い——完璧じゃなくていい、1日5分のリセット習慣",
+        "ja": "スマホで重くなった目と首と肩に、1日5分のリセット",
         "en": "Eyes, neck and shoulders heavy from screens? A 5-minute daily reset — no need to be perfect"
       },
       {
@@ -19502,7 +19502,7 @@ export const generatedPosts: BlogPost[] = [
       },
       {
         "slug": "suimin-checklist-7",
-        "ja": "眠りが浅い・途中で目が覚める方へ——国の睡眠ガイドから選んだ「今夜からの7つのチェックリスト」",
+        "ja": "眠りが浅い方へ。国の睡眠ガイドから選んだ7つのチェック",
         "en": "Light sleep or waking at night? A 7-point checklist for tonight, based on Japan's national sleep guide"
       }
     ]
@@ -19535,7 +19535,7 @@ export const generatedPosts: BlogPost[] = [
     "ja": {
       "category": "健康・予防の話",
       "subcategory": "血圧",
-      "title": "朝の血圧が高いのは、普通のこと？——上がるのは自然。でも「上がりすぎ」には理由があります",
+      "title": "朝の血圧が上がるのは自然。でも「上がりすぎ」には理由がある",
       "excerpt": "朝に測ると、夜より高い。血圧計が壊れているわけではありません。",
       "seoTitle": "朝の血圧が高いのはなぜ？ 早朝高血圧とモーニングサージ｜135/85の目安と今日からできる対策",
       "seoDescription": "朝はだれでも血圧が上がりますが、家庭血圧で135/85以上が続くなら早朝高血圧です。朝に上がる仕組み、2つのタイプ（夜も下がらない・明け方に急に上がる）、正しい測り方、寒い朝の対策、受診の目安を医師が解説します。",
@@ -19767,14 +19767,14 @@ export const generatedPosts: BlogPost[] = [
       },
       {
         "slug": "koureisha-ketsuatsu-mokuhyou",
-        "ja": "年をとったら、血圧は少し高めでいい？——「下げるとふらつく」が心配な方へ",
+        "ja": "年をとったら、血圧は少し高めでいい？",
         "en": "Is slightly high blood pressure fine as you get older? — For those worried that lowering it will make them unsteady"
       }
     ],
     "upcoming": [
       {
         "slug": "katei-ketsuatsu-issho-ni",
-        "ja": "「家では低い日もあるんです」——その記録、ぜひ診察室で見せてください",
+        "ja": "「家では低い日もあるんです」。その記録、ぜひ見せてください",
         "en": "“It's sometimes low at home” — please bring that record to the exam room"
       },
       {
@@ -19808,7 +19808,7 @@ export const generatedPosts: BlogPost[] = [
     "ja": {
       "category": "健康・予防の話",
       "subcategory": "食事・運動",
-      "title": "寒くなってから、なんだか疲れやすい？——冬のだるさを防ぐ「水分」と「たんぱく質」、コンビニでもできる工夫",
+      "title": "冬のだるさは、水分とたんぱく質で防ぐ",
       "excerpt": "冬は、のどが渇きにくい季節。でも、体の水分は夏と同じように失われています。",
       "seoTitle": "冬バテ・秋バテの原因は水分不足とたんぱく質不足？ コンビニや簡単レシピでとれる組み合わせ例",
       "seoDescription": "季節の変わり目から冬にかけて疲れやすい方へ。冬はのどが渇きにくく、気づかないうちに水分が不足しがちです。体を支えるたんぱく質も、手軽な食事では不足しやすくなります。こまめな水分補給のコツと、ゆで卵・サラダチキン・豆腐・缶詰・スープなどを使ったコンビニでもできる組み合わせ例を医師が解説します。",
@@ -20004,12 +20004,12 @@ export const generatedPosts: BlogPost[] = [
     "related": [
       {
         "slug": "chokatsu-asa-tanpaku",
-        "ja": "朝から体が重いのは、朝ごはんのせい？——「腸活」と「たんぱく質」を一緒にとる朝の習慣",
+        "ja": "「腸活」とたんぱく質は、朝ごはんで一緒にとる",
         "en": "Feeling heavy every morning? Pair gut-friendly foods with protein at breakfast"
       },
       {
         "slug": "fuyu-shokuchudoku",
-        "ja": "食中毒は夏だけじゃない？——冬のノロウイルス、家でできることと受診の目安",
+        "ja": "食中毒は、冬にもある",
         "en": "Food poisoning isn't just a summer thing — norovirus in winter, what to do at home and when to see a doctor"
       },
       {
@@ -20019,12 +20019,12 @@ export const generatedPosts: BlogPost[] = [
       },
       {
         "slug": "obaachan-chie-hie",
-        "ja": "ゆず湯、しょうが湿布、唐辛子の足湯——冷えとしもやけの「おばあちゃんの知恵」を医師が確かめました",
+        "ja": "ゆず湯、しょうが湿布、唐辛子の足湯。冷えとしもやけの「おばあちゃんの知恵」を医師が確かめました",
         "en": "Yuzu baths, ginger compresses, chili foot baths — a doctor checks grandma's remedies for cold hands, feet and chilblains"
       },
       {
         "slug": "obaachan-chie-hirou",
-        "ja": "お酢、あずき茶、しじみ汁、足裏ニンニク——疲れと二日酔いの「おばあちゃんの知恵」を医師が確かめました",
+        "ja": "お酢、あずき茶、しじみ汁、足裏ニンニク。疲れと二日酔いの「おばあちゃんの知恵」を医師が確かめました",
         "en": "Vinegar, azuki tea, clam soup, garlic on the soles — a doctor checks grandma's fatigue and hangover remedies"
       }
     ]
@@ -20049,7 +20049,7 @@ export const generatedPosts: BlogPost[] = [
     "ja": {
       "category": "健康・予防の話",
       "subcategory": "睡眠・休養",
-      "title": "眠りが浅い・途中で目が覚める方へ——国の睡眠ガイドから選んだ「今夜からの7つのチェックリスト」",
+      "title": "眠りが浅い方へ。国の睡眠ガイドから選んだ7つのチェック",
       "excerpt": "全部できなくて大丈夫。1つ✓が増えるだけでも、眠りは少しずつ変わります。",
       "seoTitle": "睡眠の質を上げる7つのチェックリスト。寝室の光・音・温度、日中の運動、夕食、寝る前の過ごし方（厚労省の睡眠ガイドより）",
       "seoDescription": "眠りが浅い、途中で目が覚める、寝つきが悪い方へ。厚生労働省「健康づくりのための睡眠ガイド2023」の考え方をもとに、寝室の光・音・温度、朝の光と日中の運動、夕食や入浴の時間、カフェイン・お酒・たばこ、寝る前の過ごし方を、今夜から見直せる7つのチェックリストにまとめました。",
@@ -20290,17 +20290,17 @@ export const generatedPosts: BlogPost[] = [
       },
       {
         "slug": "suimin-kaifukukan",
-        "ja": "たくさん寝たのに疲れが取れない？——大切なのは、睡眠の「長さ」より「翌朝の回復感」",
+        "ja": "睡眠は「長さ」より「翌朝の回復感」",
         "en": "Slept plenty but still tired? What matters more than hours is how rested you feel the next morning"
       },
       {
         "slug": "ganbaranai-yojo",
-        "ja": "「これくらい大丈夫」と後回しにしていませんか？——忙しい人のための「頑張らない養生」",
+        "ja": "忙しい人のための「頑張らない養生」",
         "en": "Putting off \"it's nothing\"? Effortless self-care for busy people"
       },
       {
         "slug": "me-kata-kubi-reset",
-        "ja": "スマホを見ていると、目も首も肩も重い——完璧じゃなくていい、1日5分のリセット習慣",
+        "ja": "スマホで重くなった目と首と肩に、1日5分のリセット",
         "en": "Eyes, neck and shoulders heavy from screens? A 5-minute daily reset — no need to be perfect"
       }
     ]
@@ -20325,7 +20325,7 @@ export const generatedPosts: BlogPost[] = [
     "ja": {
       "category": "健康・予防の話",
       "subcategory": "食事・運動",
-      "title": "体重計の数字に、一喜一憂していませんか？——体重より「体の調子」で考える、姿勢・筋力・日々の動き",
+      "title": "体重計の数字より、体の調子で考える",
       "excerpt": "体重が1キロ減っても、疲れやすくなっていたら、それは前進でしょうか。",
       "seoTitle": "体重より体調を大切に。無理な減量のリスクと、姿勢・筋力・日常の活動量を整えるボディマネジメント",
       "seoDescription": "体重の数字ばかり気にしていませんか。無理な減量は筋肉を減らし、疲れやすさや体調の崩れにつながることがあります。厚生労働省の身体活動・運動ガイド2023をもとに、姿勢の意識、筋力の維持、こまめな歩行や家事など日常の活動量という3つの柱で、疲れにくく動ける体を目指す考え方を医師が解説します。",
@@ -20593,12 +20593,12 @@ export const generatedPosts: BlogPost[] = [
     "related": [
       {
         "slug": "shippu-i-arenai",
-        "ja": "「貼り薬だから安心」は本当？——湿布で胃が悪くなる理由と、正しい使い方",
+        "ja": "湿布でも、胃が荒れることがある",
         "en": "Is a pain patch always safe? Why patches can upset your stomach, and how to use them properly"
       },
       {
         "slug": "supplement-mae-kihon",
-        "ja": "サプリを飲む前に、見直したい3つの土台——「睡眠・食事・軽い動き」",
+        "ja": "サプリを飲む前に、睡眠・食事・軽い動きを",
         "en": "Before you reach for supplements: three foundations to check first — sleep, meals and light movement"
       },
       {
@@ -20645,7 +20645,7 @@ export const generatedPosts: BlogPost[] = [
     "ja": {
       "category": "健康・予防の話",
       "subcategory": "食事・運動",
-      "title": "サプリを飲む前に、見直したい3つの土台——「睡眠・食事・軽い動き」",
+      "title": "サプリを飲む前に、睡眠・食事・軽い動きを",
       "excerpt": "サプリは悪者ではありません。ただ、土台があってこそ生きる道具です。",
       "seoTitle": "サプリメントに頼る前に。睡眠・食事（主食・主菜・副菜）・軽い運動の3つの基本と、サプリとの上手な付き合い方",
       "seoDescription": "サプリメントを飲んでいる、または検討している方へ。サプリを頭ごなしに否定せず、その前に見直したい睡眠・食事・軽い動きの3つの基本と、薬との飲み合わせや「足し算しすぎ」に気をつける上手な付き合い方を、厚生労働省・食品安全委員会の情報をもとに医師が解説します。",
@@ -20878,17 +20878,17 @@ export const generatedPosts: BlogPost[] = [
       },
       {
         "slug": "taiju-yori-condition",
-        "ja": "体重計の数字に、一喜一憂していませんか？——体重より「体の調子」で考える、姿勢・筋力・日々の動き",
+        "ja": "体重計の数字より、体の調子で考える",
         "en": "Riding the ups and downs of the scale? Think in terms of how your body feels — posture, strength and everyday movement"
       },
       {
         "slug": "suimin-kaifukukan",
-        "ja": "たくさん寝たのに疲れが取れない？——大切なのは、睡眠の「長さ」より「翌朝の回復感」",
+        "ja": "睡眠は「長さ」より「翌朝の回復感」",
         "en": "Slept plenty but still tired? What matters more than hours is how rested you feel the next morning"
       },
       {
         "slug": "chokatsu-asa-tanpaku",
-        "ja": "朝から体が重いのは、朝ごはんのせい？——「腸活」と「たんぱく質」を一緒にとる朝の習慣",
+        "ja": "「腸活」とたんぱく質は、朝ごはんで一緒にとる",
         "en": "Feeling heavy every morning? Pair gut-friendly foods with protein at breakfast"
       }
     ]
@@ -20921,7 +20921,7 @@ export const generatedPosts: BlogPost[] = [
     "ja": {
       "category": "健康・予防の話",
       "subcategory": "胃腸・消化器",
-      "title": "「貼り薬だから安心」は本当？——湿布で胃が悪くなる理由と、正しい使い方",
+      "title": "湿布でも、胃が荒れることがある",
       "excerpt": "胃に触れない湿布でも、胃が荒れることがあります。カギは「血液」です。",
       "seoTitle": "湿布で胃が荒れる？ 貼り薬の痛み止めが胃に届く仕組みと、枚数・飲み薬との併用・強い湿布の注意点",
       "seoDescription": "「飲み薬は胃に悪いから湿布にしている」という方へ。湿布の痛み止めの成分は皮ふから血液に入り、胃を守るバリアを弱めることがあります。ふつうの湿布を1〜2枚なら負担は少ないものの、何枚も貼る、飲み薬の痛み止めと一緒に使う、体の中まで効かせるタイプの貼り薬を使うときは注意が必要です。消化器外科医が解説します。",
@@ -21181,7 +21181,7 @@ export const generatedPosts: BlogPost[] = [
     "related": [
       {
         "slug": "obaachan-chie-itami",
-        "ja": "里芋湿布、キャベツの葉、しゃっくり止め——体の痛みの「おばあちゃんの知恵」を医師が確かめました",
+        "ja": "里芋湿布、キャベツの葉、しゃっくり止め。体の痛みの「おばあちゃんの知恵」を医師が確かめました",
         "en": "Taro compresses, cabbage leaves, hiccup tricks — a doctor checks grandma's remedies for aches and pains"
       },
       {
@@ -21191,12 +21191,12 @@ export const generatedPosts: BlogPost[] = [
       },
       {
         "slug": "senna-choukirenyou",
-        "ja": "センナ茶・センナの便秘薬、毎日飲んでも大丈夫？——量が増えていく理由と見直し方",
+        "ja": "センナ茶・センナの便秘薬、毎日飲んでも大丈夫？",
         "en": "Is your laxative dose creeping up? Why senna isn't meant for every day"
       },
       {
         "slug": "taiju-yori-condition",
-        "ja": "体重計の数字に、一喜一憂していませんか？——体重より「体の調子」で考える、姿勢・筋力・日々の動き",
+        "ja": "体重計の数字より、体の調子で考える",
         "en": "Riding the ups and downs of the scale? Think in terms of how your body feels — posture, strength and everyday movement"
       }
     ],
@@ -21208,7 +21208,7 @@ export const generatedPosts: BlogPost[] = [
       },
       {
         "slug": "itamidome-hoka-no-erabikata",
-        "ja": "貼り薬や塗り薬は効かない？——飲み薬の痛み止めのほかにある選び方",
+        "ja": "飲み薬のほかにもある、痛み止めの選び方",
         "en": "Do pain patches and creams really work? Options besides painkiller pills"
       }
     ]
@@ -21237,7 +21237,7 @@ export const generatedPosts: BlogPost[] = [
     "ja": {
       "category": "健康・予防の話",
       "subcategory": "感染症・ワクチン",
-      "title": "はちみつ大根、焼きネギ、卵酒——風邪のときの「おばあちゃんの知恵」を医師が確かめました",
+      "title": "はちみつ大根、焼きネギ、卵酒。風邪のときの「おばあちゃんの知恵」を医師が確かめました",
       "excerpt": "はちみつ大根も卵酒も、薬のない時代に生まれた立派な工夫です。ただ、1つだけ「1歳未満には絶対にだめ」があります。",
       "seoTitle": "風邪の民間療法を医師が検証｜はちみつ大根・ネギ・お茶うがい・卵酒・しょうが湯・れんこん",
       "seoDescription": "はちみつ大根、焼きネギを首に巻く、お茶うがい、きんかん、しょうが湯・卵酒・くず湯、れんこんの汁。風邪のときのおばあちゃんの知恵の理にかなった点と、1歳未満のはちみつや卵酒のアルコールなど気をつけたい点を医師が解説します。",
@@ -21465,7 +21465,7 @@ export const generatedPosts: BlogPost[] = [
     "related": [
       {
         "slug": "obaachan-chie-ichou",
-        "ja": "梅干し、大根おろし、すりおろしりんご——お腹の不調の「おばあちゃんの知恵」を医師が確かめました",
+        "ja": "梅干し、大根おろし、すりおろしりんご。お腹の不調の「おばあちゃんの知恵」を医師が確かめました",
         "en": "Pickled plums, grated radish, grated apple — a doctor checks grandma's tummy remedies"
       },
       {
@@ -21480,7 +21480,7 @@ export const generatedPosts: BlogPost[] = [
       },
       {
         "slug": "obaachan-chie-yojo",
-        "ja": "朝の白湯、あずきカイロ、鼻血の止め方——毎日の養生の「おばあちゃんの知恵」を医師が確かめました",
+        "ja": "朝の白湯、あずきカイロ、鼻血の止め方。毎日の養生の「おばあちゃんの知恵」を医師が確かめました",
         "en": "Morning hot water, azuki bean warmers, stopping nosebleeds — a doctor checks grandma's everyday wisdom"
       }
     ]
@@ -21505,7 +21505,7 @@ export const generatedPosts: BlogPost[] = [
     "ja": {
       "category": "健康・予防の話",
       "subcategory": "胃腸・消化器",
-      "title": "梅干し、大根おろし、すりおろしりんご——お腹の不調の「おばあちゃんの知恵」を医師が確かめました",
+      "title": "梅干し、大根おろし、すりおろしりんご。お腹の不調の「おばあちゃんの知恵」を医師が確かめました",
       "excerpt": "「胃もたれには冷やご飯」は、実は逆かもしれません。お腹の知恵の、すごいところと気をつけたいところ。",
       "seoTitle": "お腹の不調の民間療法を医師が検証｜梅干し・大根おろし・冷やご飯・干し柿・りんご・重湯",
       "seoDescription": "梅干しや梅しょう番茶、大根おろし、冷やご飯、干し柿・焼きりんご、すりおろしりんご、重湯・くず湯。お腹が弱ったときのおばあちゃんの知恵の理にかなった点と、塩分や冷やご飯の消化など気をつけたい点を医師が解説します。",
@@ -21725,22 +21725,22 @@ export const generatedPosts: BlogPost[] = [
     "related": [
       {
         "slug": "obaachan-chie-hirou",
-        "ja": "お酢、あずき茶、しじみ汁、足裏ニンニク——疲れと二日酔いの「おばあちゃんの知恵」を医師が確かめました",
+        "ja": "お酢、あずき茶、しじみ汁、足裏ニンニク。疲れと二日酔いの「おばあちゃんの知恵」を医師が確かめました",
         "en": "Vinegar, azuki tea, clam soup, garlic on the soles — a doctor checks grandma's fatigue and hangover remedies"
       },
       {
         "slug": "shukuben",
-        "ja": "「宿便がたまっている」って本当？——腸の中で、実際に起きていること",
+        "ja": "「宿便がたまっている」って本当？",
         "en": "Is \"old stool stuck in your gut\" real? What's actually happening inside your bowel"
       },
       {
         "slug": "fuyu-shokuchudoku",
-        "ja": "食中毒は夏だけじゃない？——冬のノロウイルス、家でできることと受診の目安",
+        "ja": "食中毒は、冬にもある",
         "en": "Food poisoning isn't just a summer thing — norovirus in winter, what to do at home and when to see a doctor"
       },
       {
         "slug": "obaachan-chie-kaze",
-        "ja": "はちみつ大根、焼きネギ、卵酒——風邪のときの「おばあちゃんの知恵」を医師が確かめました",
+        "ja": "はちみつ大根、焼きネギ、卵酒。風邪のときの「おばあちゃんの知恵」を医師が確かめました",
         "en": "Honey-soaked radish, roasted leeks, egg sake — a doctor checks grandma's cold remedies"
       }
     ]
@@ -21769,7 +21769,7 @@ export const generatedPosts: BlogPost[] = [
     "ja": {
       "category": "健康・予防の話",
       "subcategory": "食事・運動",
-      "title": "お酢、あずき茶、しじみ汁、足裏ニンニク——疲れと二日酔いの「おばあちゃんの知恵」を医師が確かめました",
+      "title": "お酢、あずき茶、しじみ汁、足裏ニンニク。疲れと二日酔いの「おばあちゃんの知恵」を医師が確かめました",
       "excerpt": "しじみ汁が二日酔いに効く本当の理由は、もしかすると成分よりも「温かい汁物」そのものかもしれません。",
       "seoTitle": "疲れ・二日酔いの民間療法を医師が検証｜お酢・あずき茶・しじみ汁・足裏にニンニク",
       "seoDescription": "お酢・梅酢・黒酢、あずき茶、しじみのみそ汁、足の裏にニンニクを貼る。疲れや夏バテ、二日酔いのときのおばあちゃんの知恵の理にかなった点と、お酢の飲み方やオルニチンの本当のところ、ニンニクのかぶれなど気をつけたい点を医師が解説します。",
@@ -21965,17 +21965,17 @@ export const generatedPosts: BlogPost[] = [
     "related": [
       {
         "slug": "obaachan-chie-hie",
-        "ja": "ゆず湯、しょうが湿布、唐辛子の足湯——冷えとしもやけの「おばあちゃんの知恵」を医師が確かめました",
+        "ja": "ゆず湯、しょうが湿布、唐辛子の足湯。冷えとしもやけの「おばあちゃんの知恵」を医師が確かめました",
         "en": "Yuzu baths, ginger compresses, chili foot baths — a doctor checks grandma's remedies for cold hands, feet and chilblains"
       },
       {
         "slug": "obaachan-chie-ichou",
-        "ja": "梅干し、大根おろし、すりおろしりんご——お腹の不調の「おばあちゃんの知恵」を医師が確かめました",
+        "ja": "梅干し、大根おろし、すりおろしりんご。お腹の不調の「おばあちゃんの知恵」を医師が確かめました",
         "en": "Pickled plums, grated radish, grated apple — a doctor checks grandma's tummy remedies"
       },
       {
         "slug": "fuyu-bate-suibun-tanpaku",
-        "ja": "寒くなってから、なんだか疲れやすい？——冬のだるさを防ぐ「水分」と「たんぱく質」、コンビニでもできる工夫",
+        "ja": "冬のだるさは、水分とたんぱく質で防ぐ",
         "en": "More tired since it got cold? Water and protein for winter fatigue — easy fixes, even from the convenience store"
       }
     ]
@@ -22000,7 +22000,7 @@ export const generatedPosts: BlogPost[] = [
     "ja": {
       "category": "健康・予防の話",
       "subcategory": "足・腰・けが",
-      "title": "ゆず湯、しょうが湿布、唐辛子の足湯——冷えとしもやけの「おばあちゃんの知恵」を医師が確かめました",
+      "title": "ゆず湯、しょうが湿布、唐辛子の足湯。冷えとしもやけの「おばあちゃんの知恵」を医師が確かめました",
       "excerpt": "冬至のゆず湯は、体を温める見事な知恵。ただ、しもやけに唐辛子は、少し待ってください。",
       "seoTitle": "冷え性・しもやけの民間療法を医師が検証｜ゆず湯・しょうが湿布・足湯・ごま油・唐辛子",
       "seoDescription": "ゆず湯・みかんの皮風呂、しょうが湯・しょうが湿布、塩やお酒、唐辛子入りの足湯、ごま油の足裏マッサージ、しもやけに唐辛子やみかんの汁。冷えのときのおばあちゃんの知恵の理にかなった点と、かぶれや低温やけどなど気をつけたい点を医師が解説します。",
@@ -22204,17 +22204,17 @@ export const generatedPosts: BlogPost[] = [
     "related": [
       {
         "slug": "obaachan-chie-hirou",
-        "ja": "お酢、あずき茶、しじみ汁、足裏ニンニク——疲れと二日酔いの「おばあちゃんの知恵」を医師が確かめました",
+        "ja": "お酢、あずき茶、しじみ汁、足裏ニンニク。疲れと二日酔いの「おばあちゃんの知恵」を医師が確かめました",
         "en": "Vinegar, azuki tea, clam soup, garlic on the soles — a doctor checks grandma's fatigue and hangover remedies"
       },
       {
         "slug": "obaachan-chie-itami",
-        "ja": "里芋湿布、キャベツの葉、しゃっくり止め——体の痛みの「おばあちゃんの知恵」を医師が確かめました",
+        "ja": "里芋湿布、キャベツの葉、しゃっくり止め。体の痛みの「おばあちゃんの知恵」を医師が確かめました",
         "en": "Taro compresses, cabbage leaves, hiccup tricks — a doctor checks grandma's remedies for aches and pains"
       },
       {
         "slug": "fuyu-bate-suibun-tanpaku",
-        "ja": "寒くなってから、なんだか疲れやすい？——冬のだるさを防ぐ「水分」と「たんぱく質」、コンビニでもできる工夫",
+        "ja": "冬のだるさは、水分とたんぱく質で防ぐ",
         "en": "More tired since it got cold? Water and protein for winter fatigue — easy fixes, even from the convenience store"
       }
     ]
@@ -22239,7 +22239,7 @@ export const generatedPosts: BlogPost[] = [
     "ja": {
       "category": "健康・予防の話",
       "subcategory": "足・腰・けが",
-      "title": "里芋湿布、キャベツの葉、しゃっくり止め——体の痛みの「おばあちゃんの知恵」を医師が確かめました",
+      "title": "里芋湿布、キャベツの葉、しゃっくり止め。体の痛みの「おばあちゃんの知恵」を医師が確かめました",
       "excerpt": "歯が痛いとき、ほおの外から冷やすのは大正解。でも、温めるのは逆効果になることがあります。",
       "seoTitle": "痛みの民間療法を医師が検証｜里芋湿布・キャベツ湿布・歯痛に梅干し・口内炎・しゃっくり止め",
       "seoDescription": "里芋湿布（いもパスター）、キャベツの葉の湿布、歯痛に塩・梅干し・氷、口内炎にはちみつや昆布の黒焼き、しゃっくり止め。体の痛みのときのおばあちゃんの知恵の理にかなった点と、かぶれや受診の目安など気をつけたい点を医師が解説します。",
@@ -22435,24 +22435,24 @@ export const generatedPosts: BlogPost[] = [
     "related": [
       {
         "slug": "obaachan-chie-hie",
-        "ja": "ゆず湯、しょうが湿布、唐辛子の足湯——冷えとしもやけの「おばあちゃんの知恵」を医師が確かめました",
+        "ja": "ゆず湯、しょうが湿布、唐辛子の足湯。冷えとしもやけの「おばあちゃんの知恵」を医師が確かめました",
         "en": "Yuzu baths, ginger compresses, chili foot baths — a doctor checks grandma's remedies for cold hands, feet and chilblains"
       },
       {
         "slug": "obaachan-chie-hifu",
-        "ja": "アロエ、卵の薄皮、きゅうりパック——肌とけがの「おばあちゃんの知恵」を医師が確かめました",
+        "ja": "アロエ、卵の薄皮、きゅうりパック。肌とけがの「おばあちゃんの知恵」を医師が確かめました",
         "en": "Aloe, eggshell membrane, cucumber packs — a doctor checks grandma's remedies for skin and minor injuries"
       },
       {
         "slug": "shippu-i-arenai",
-        "ja": "「貼り薬だから安心」は本当？——湿布で胃が悪くなる理由と、正しい使い方",
+        "ja": "湿布でも、胃が荒れることがある",
         "en": "Is a pain patch always safe? Why patches can upset your stomach, and how to use them properly"
       }
     ],
     "upcoming": [
       {
         "slug": "itamidome-hoka-no-erabikata",
-        "ja": "貼り薬や塗り薬は効かない？——飲み薬の痛み止めのほかにある選び方",
+        "ja": "飲み薬のほかにもある、痛み止めの選び方",
         "en": "Do pain patches and creams really work? Options besides painkiller pills"
       }
     ]
@@ -22485,7 +22485,7 @@ export const generatedPosts: BlogPost[] = [
     "ja": {
       "category": "健康・予防の話",
       "subcategory": "足・腰・けが",
-      "title": "アロエ、卵の薄皮、きゅうりパック——肌とけがの「おばあちゃんの知恵」を医師が確かめました",
+      "title": "アロエ、卵の薄皮、きゅうりパック。肌とけがの「おばあちゃんの知恵」を医師が確かめました",
       "excerpt": "傷に卵の薄皮を貼る知恵は、実は今の「乾かさない手当て」と同じ発想でした。ただし、そのまま真似するのは待ってください。",
       "seoTitle": "肌・けがの民間療法を医師が検証｜アロエ・お茶パック・きゅうり・卵の薄皮・桃の葉風呂",
       "seoDescription": "アロエ（医者いらず）、緑茶パック、きゅうりやじゃがいもの湿布、切り傷に卵の薄皮やはちみつ、あせもに桃の葉・びわの葉風呂。肌やけがのおばあちゃんの知恵の理にかなった点と、かぶれや細菌の感染、やけどの冷やし方など気をつけたい点を医師が解説します。",
@@ -22681,17 +22681,17 @@ export const generatedPosts: BlogPost[] = [
     "related": [
       {
         "slug": "kizu-shoudoku",
-        "ja": "すり傷に消毒、実は逆効果？——「洗って、乾かさない」が早くきれいに治すコツ",
+        "ja": "すり傷は、消毒より「洗って、乾かさない」",
         "en": "Is disinfecting a scrape actually counterproductive? Why “wash it, and don't let it dry out” heals faster and cleaner"
       },
       {
         "slug": "obaachan-chie-itami",
-        "ja": "里芋湿布、キャベツの葉、しゃっくり止め——体の痛みの「おばあちゃんの知恵」を医師が確かめました",
+        "ja": "里芋湿布、キャベツの葉、しゃっくり止め。体の痛みの「おばあちゃんの知恵」を医師が確かめました",
         "en": "Taro compresses, cabbage leaves, hiccup tricks — a doctor checks grandma's remedies for aches and pains"
       },
       {
         "slug": "obaachan-chie-yojo",
-        "ja": "朝の白湯、あずきカイロ、鼻血の止め方——毎日の養生の「おばあちゃんの知恵」を医師が確かめました",
+        "ja": "朝の白湯、あずきカイロ、鼻血の止め方。毎日の養生の「おばあちゃんの知恵」を医師が確かめました",
         "en": "Morning hot water, azuki bean warmers, stopping nosebleeds — a doctor checks grandma's everyday wisdom"
       }
     ]
@@ -22716,7 +22716,7 @@ export const generatedPosts: BlogPost[] = [
     "ja": {
       "category": "健康・予防の話",
       "subcategory": "睡眠・休養",
-      "title": "朝の白湯、あずきカイロ、鼻血の止め方——毎日の養生の「おばあちゃんの知恵」を医師が確かめました",
+      "title": "朝の白湯、あずきカイロ、鼻血の止め方。毎日の養生の「おばあちゃんの知恵」を医師が確かめました",
       "excerpt": "「鼻血が出たら上を向かない」。このおばあちゃんの知恵は、今の医学から見ても満点です。",
       "seoTitle": "毎日の養生の民間療法を医師が検証｜白湯・玉ねぎの皮茶・枕元に玉ねぎ・あずきカイロ・鼻血の止め方",
       "seoDescription": "朝の白湯、玉ねぎの皮茶・柿の葉茶・黒豆茶、枕元に玉ねぎやローズマリー、あずきカイロ、鼻血は上を向かず小鼻をつまむ。毎日の養生のおばあちゃんの知恵の理にかなった点と、お茶と血圧の薬、温めすぎ、鼻血で受診する目安など気をつけたい点を医師が解説します。",
@@ -22912,17 +22912,17 @@ export const generatedPosts: BlogPost[] = [
     "related": [
       {
         "slug": "obaachan-chie-hifu",
-        "ja": "アロエ、卵の薄皮、きゅうりパック——肌とけがの「おばあちゃんの知恵」を医師が確かめました",
+        "ja": "アロエ、卵の薄皮、きゅうりパック。肌とけがの「おばあちゃんの知恵」を医師が確かめました",
         "en": "Aloe, eggshell membrane, cucumber packs — a doctor checks grandma's remedies for skin and minor injuries"
       },
       {
         "slug": "obaachan-chie-kaze",
-        "ja": "はちみつ大根、焼きネギ、卵酒——風邪のときの「おばあちゃんの知恵」を医師が確かめました",
+        "ja": "はちみつ大根、焼きネギ、卵酒。風邪のときの「おばあちゃんの知恵」を医師が確かめました",
         "en": "Honey-soaked radish, roasted leeks, egg sake — a doctor checks grandma's cold remedies"
       },
       {
         "slug": "suimin-kaifukukan",
-        "ja": "たくさん寝たのに疲れが取れない？——大切なのは、睡眠の「長さ」より「翌朝の回復感」",
+        "ja": "睡眠は「長さ」より「翌朝の回復感」",
         "en": "Slept plenty but still tired? What matters more than hours is how rested you feel the next morning"
       }
     ]
@@ -22955,7 +22955,7 @@ export const generatedPosts: BlogPost[] = [
     "ja": {
       "category": "健康・予防の話",
       "subcategory": "子どもの健康",
-      "title": "卵は1歳まで待ったほうがいい？——子どものアレルギー、「遅らせて守る」から「食べて守る」へ",
+      "title": "卵は1歳まで待ったほうがいい？",
       "excerpt": "「卵は、アレルギーが怖いから遅めに」。上の子のときに、そう教わった方も多いと思います。",
       "seoTitle": "離乳食の卵はいつから？ 食物アレルギーは「遅らせる」より「少しずつ早めに」｜免疫寛容と始め方の注意",
       "seoDescription": "離乳食の卵などは遅らせたほうがアレルギーを防げる、という考え方は変わりました。少しずつ早めに食べると体が「安全な食べ物」と覚える仕組み（免疫寛容）、卵の始め方、先に医師に相談したい赤ちゃんを医師が解説します。",
@@ -23187,22 +23187,22 @@ export const generatedPosts: BlogPost[] = [
     "related": [
       {
         "slug": "hada-are-shokumotsu-allergy",
-        "ja": "食物アレルギーの入り口は「口」より「肌」だった？——離乳食の前に、まず肌をつるつるに",
+        "ja": "食物アレルギーの入り口は、口より肌だった",
         "en": "Does food allergy start in the skin, not the mouth? — Before baby food, get the skin smooth"
       },
       {
         "slug": "ige-yousei-taberu",
-        "ja": "アレルギーの血液検査で「陽性」、もう食べさせてはいけない？——検査の数字より大切なこと",
+        "ja": "血液検査で「陽性」でも、食べられることがある",
         "en": "A \"positive\" allergy blood test: should my child stop eating that food? — What matters more than the number"
       },
       {
         "slug": "jokyo-goal",
-        "ja": "食物アレルギーのゴールは「完全に食べない」ではありません——「食べられる量」を見つけて、少しずつ",
+        "ja": "食物アレルギーのゴールは、「完全に食べない」ではありません",
         "en": "The goal for food allergy isn't \"never eat it\" — find a safe amount and build up little by little"
       },
       {
         "slug": "tamago-kanetsu",
-        "ja": "卵アレルギーでも、固ゆで卵やクッキーなら食べられることがある？——生と加熱で変わる「原因のたんぱく質」",
+        "ja": "卵アレルギーでも、固ゆで卵なら食べられることがある？",
         "en": "Egg allergy, yet hard-boiled egg or cookies may be okay? — How cooking changes the proteins behind the allergy"
       }
     ]
@@ -23235,7 +23235,7 @@ export const generatedPosts: BlogPost[] = [
     "ja": {
       "category": "健康・予防の話",
       "subcategory": "子どもの健康",
-      "title": "食物アレルギーの入り口は「口」より「肌」だった？——離乳食の前に、まず肌をつるつるに",
+      "title": "食物アレルギーの入り口は、口より肌だった",
       "excerpt": "食べてもいない食べ物に、なぜ検査で反応が出るのでしょう。答えは、赤ちゃんの肌にありました。",
       "seoTitle": "食物アレルギーは肌荒れから？ 経皮感作の仕組みと、離乳食の前にできる赤ちゃんのスキンケア",
       "seoDescription": "食物アレルギーは、湿しんで荒れた肌から食べ物の成分が入ることで起こりやすくなります（経皮感作）。昔と今の考え方の違い、口から入ると味方・肌から入ると敵になる仕組み、離乳食の前に肌を整えるスキンケアを医師が解説します。",
@@ -23431,17 +23431,17 @@ export const generatedPosts: BlogPost[] = [
     "related": [
       {
         "slug": "rinyushoku-allergy-yobou",
-        "ja": "卵は1歳まで待ったほうがいい？——子どものアレルギー、「遅らせて守る」から「食べて守る」へ",
+        "ja": "卵は1歳まで待ったほうがいい？",
         "en": "Should you wait until age 1 to give eggs? — Child allergies: from protecting by delaying to protecting by eating"
       },
       {
         "slug": "nyuji-shisshin-souki",
-        "ja": "「ただの乳児湿しんだから、様子を見よう」の落とし穴——かゆい湿しんは、早めの治療が近道です",
+        "ja": "かゆい乳児湿しんは、早めの治療が近道です",
         "en": "\"It's just baby eczema, let's wait and see\" — why itchy rashes are best treated early"
       },
       {
         "slug": "steroid-nurikata",
-        "ja": "ステロイドの塗り薬、「薄く・少しだけ・すぐやめる」になっていませんか？——きれいに見える肌の「隠れ炎症」",
+        "ja": "ステロイドの塗り薬、「薄く・少しだけ・すぐやめる」になっていませんか？",
         "en": "Using steroid cream \"thinly, sparingly, and stopping fast\"? — The hidden inflammation under skin that looks clear"
       }
     ]
@@ -23470,7 +23470,7 @@ export const generatedPosts: BlogPost[] = [
     "ja": {
       "category": "健康・予防の話",
       "subcategory": "子どもの健康",
-      "title": "アレルギーの血液検査で「陽性」、もう食べさせてはいけない？——検査の数字より大切なこと",
+      "title": "血液検査で「陽性」でも、食べられることがある",
       "excerpt": "毎日おいしく食べていた小麦。検査の結果を見たとたん、食べさせるのが怖くなっていませんか。",
       "seoTitle": "アレルギー検査（IgE抗体）で陽性でも食べられる？ 陽性と食物アレルギーの違いと、自己判断で除去しない理由",
       "seoDescription": "血液検査でIgE抗体が陽性でも、食べて症状が出なければ食物アレルギーとは限りません。検査で分かること・分からないこと、食べられている物を除くとかえって治りにくくなる理由、結果を見たときの相談の仕方を医師が解説します。",
@@ -23682,17 +23682,17 @@ export const generatedPosts: BlogPost[] = [
     "related": [
       {
         "slug": "jokyo-goal",
-        "ja": "食物アレルギーのゴールは「完全に食べない」ではありません——「食べられる量」を見つけて、少しずつ",
+        "ja": "食物アレルギーのゴールは、「完全に食べない」ではありません",
         "en": "The goal for food allergy isn't \"never eat it\" — find a safe amount and build up little by little"
       },
       {
         "slug": "tamago-kanetsu",
-        "ja": "卵アレルギーでも、固ゆで卵やクッキーなら食べられることがある？——生と加熱で変わる「原因のたんぱく質」",
+        "ja": "卵アレルギーでも、固ゆで卵なら食べられることがある？",
         "en": "Egg allergy, yet hard-boiled egg or cookies may be okay? — How cooking changes the proteins behind the allergy"
       },
       {
         "slug": "rinyushoku-allergy-yobou",
-        "ja": "卵は1歳まで待ったほうがいい？——子どものアレルギー、「遅らせて守る」から「食べて守る」へ",
+        "ja": "卵は1歳まで待ったほうがいい？",
         "en": "Should you wait until age 1 to give eggs? — Child allergies: from protecting by delaying to protecting by eating"
       },
       {
@@ -23722,7 +23722,7 @@ export const generatedPosts: BlogPost[] = [
     "ja": {
       "category": "健康・予防の話",
       "subcategory": "子どもの健康",
-      "title": "ステロイドの塗り薬、「薄く・少しだけ・すぐやめる」になっていませんか？——きれいに見える肌の「隠れ炎症」",
+      "title": "ステロイドの塗り薬、「薄く・少しだけ・すぐやめる」になっていませんか？",
       "excerpt": "赤みが引いたから、塗るのをやめた。数日後、また同じ所が赤くなる。そのくり返しには理由があります。",
       "seoTitle": "ステロイドの塗り薬の正しい量と塗り方｜子どものアトピー・湿しんがくり返す「隠れ炎症」とプロアクティブ療法",
       "seoDescription": "ステロイドの塗り薬を薄く少しだけ塗り、赤みが引くとすぐやめていませんか。見た目がきれいでも残る「隠れ炎症」、ティッシュがくっつくくらいの量（FTU）、良い状態を保つ塗り方（プロアクティブ療法）を医師が解説します。",
@@ -23974,17 +23974,17 @@ export const generatedPosts: BlogPost[] = [
     "related": [
       {
         "slug": "allergy-chiryo-shinka",
-        "ja": "重いぜんそくやアトピーも「体質だから」とあきらめないで——子どものアレルギー治療は、ここまで変わりました",
+        "ja": "重いぜんそくやアトピーも、「体質だから」とあきらめないで",
         "en": "Severe asthma or eczema? Don't give up because \"it's just their constitution\" — how far children's allergy care has come"
       },
       {
         "slug": "hada-are-shokumotsu-allergy",
-        "ja": "食物アレルギーの入り口は「口」より「肌」だった？——離乳食の前に、まず肌をつるつるに",
+        "ja": "食物アレルギーの入り口は、口より肌だった",
         "en": "Does food allergy start in the skin, not the mouth? — Before baby food, get the skin smooth"
       },
       {
         "slug": "nyuji-shisshin-souki",
-        "ja": "「ただの乳児湿しんだから、様子を見よう」の落とし穴——かゆい湿しんは、早めの治療が近道です",
+        "ja": "かゆい乳児湿しんは、早めの治療が近道です",
         "en": "\"It's just baby eczema, let's wait and see\" — why itchy rashes are best treated early"
       }
     ]
@@ -24013,7 +24013,7 @@ export const generatedPosts: BlogPost[] = [
     "ja": {
       "category": "健康・予防の話",
       "subcategory": "子どもの健康",
-      "title": "「ただの乳児湿しんだから、様子を見よう」の落とし穴——かゆい湿しんは、早めの治療が近道です",
+      "title": "かゆい乳児湿しんは、早めの治療が近道です",
       "excerpt": "赤ちゃんの顔のぶつぶつ。「そのうち治るよ」と言われて、もう2か月。本当に待っていて大丈夫でしょうか。",
       "seoTitle": "乳児湿しんは様子見でいい？ 赤ちゃんのかゆい湿しんを早く治す理由とアレルギーマーチ、受診の目安",
       "seoDescription": "赤ちゃんの湿しんは保湿だけで様子を見る、という考え方は見直されています。かゆみのある湿しんを早めに治す理由、食物アレルギーやぜんそくへと続く「アレルギーマーチ」、受診を考えたいサインを医師が解説します。",
@@ -24225,17 +24225,17 @@ export const generatedPosts: BlogPost[] = [
     "related": [
       {
         "slug": "hada-are-shokumotsu-allergy",
-        "ja": "食物アレルギーの入り口は「口」より「肌」だった？——離乳食の前に、まず肌をつるつるに",
+        "ja": "食物アレルギーの入り口は、口より肌だった",
         "en": "Does food allergy start in the skin, not the mouth? — Before baby food, get the skin smooth"
       },
       {
         "slug": "kodomo-zensoku-hai",
-        "ja": "子どものぜんそく、発作がなくなったら「卒業」？——本当のゴールは、肺がしっかり育つこと",
+        "ja": "子どものぜんそくの本当のゴールは、肺がしっかり育つこと",
         "en": "Is your child's asthma \"done\" once the attacks stop? — The real goal is healthy lung growth"
       },
       {
         "slug": "steroid-nurikata",
-        "ja": "ステロイドの塗り薬、「薄く・少しだけ・すぐやめる」になっていませんか？——きれいに見える肌の「隠れ炎症」",
+        "ja": "ステロイドの塗り薬、「薄く・少しだけ・すぐやめる」になっていませんか？",
         "en": "Using steroid cream \"thinly, sparingly, and stopping fast\"? — The hidden inflammation under skin that looks clear"
       }
     ]
@@ -24260,7 +24260,7 @@ export const generatedPosts: BlogPost[] = [
     "ja": {
       "category": "健康・予防の話",
       "subcategory": "子どもの健康",
-      "title": "食物アレルギーのゴールは「完全に食べない」ではありません——「食べられる量」を見つけて、少しずつ",
+      "title": "食物アレルギーのゴールは、「完全に食べない」ではありません",
       "excerpt": "「小学校に上がるまでは、卵は一切だめ」。そう決めて、何年もがんばってきたご家族へ。",
       "seoTitle": "食物アレルギーは完全除去しなくていい？ 必要最小限の除去と「食べられる量」、食物経口負荷試験の役割",
       "seoDescription": "食物アレルギーは、何年も完全除去を続けるより、症状が出ない量を医師と決めて食べ続けたほうが治りやすいと分かってきました。必要最小限の除去の考え方、食物経口負荷試験で量を見直す意味、自己判断の危険を医師が解説します。",
@@ -24476,17 +24476,17 @@ export const generatedPosts: BlogPost[] = [
     "related": [
       {
         "slug": "ige-yousei-taberu",
-        "ja": "アレルギーの血液検査で「陽性」、もう食べさせてはいけない？——検査の数字より大切なこと",
+        "ja": "血液検査で「陽性」でも、食べられることがある",
         "en": "A \"positive\" allergy blood test: should my child stop eating that food? — What matters more than the number"
       },
       {
         "slug": "tamago-kanetsu",
-        "ja": "卵アレルギーでも、固ゆで卵やクッキーなら食べられることがある？——生と加熱で変わる「原因のたんぱく質」",
+        "ja": "卵アレルギーでも、固ゆで卵なら食べられることがある？",
         "en": "Egg allergy, yet hard-boiled egg or cookies may be okay? — How cooking changes the proteins behind the allergy"
       },
       {
         "slug": "rinyushoku-allergy-yobou",
-        "ja": "卵は1歳まで待ったほうがいい？——子どものアレルギー、「遅らせて守る」から「食べて守る」へ",
+        "ja": "卵は1歳まで待ったほうがいい？",
         "en": "Should you wait until age 1 to give eggs? — Child allergies: from protecting by delaying to protecting by eating"
       }
     ]
@@ -24743,17 +24743,17 @@ export const generatedPosts: BlogPost[] = [
     "related": [
       {
         "slug": "allergy-chiryo-shinka",
-        "ja": "重いぜんそくやアトピーも「体質だから」とあきらめないで——子どものアレルギー治療は、ここまで変わりました",
+        "ja": "重いぜんそくやアトピーも、「体質だから」とあきらめないで",
         "en": "Severe asthma or eczema? Don't give up because \"it's just their constitution\" — how far children's allergy care has come"
       },
       {
         "slug": "kyonen-no-allergy-kusuri",
-        "ja": "去年の残りの薬でしのいでいませんか？——抗アレルギー薬の組み合わせと、自己判断の落とし穴",
+        "ja": "去年の残りの薬で、しのいでいませんか？",
         "en": "Getting by on last year's leftover pills? How allergy medicines work together — and the pitfalls of choosing your own"
       },
       {
         "slug": "ige-yousei-taberu",
-        "ja": "アレルギーの血液検査で「陽性」、もう食べさせてはいけない？——検査の数字より大切なこと",
+        "ja": "血液検査で「陽性」でも、食べられることがある",
         "en": "A \"positive\" allergy blood test: should my child stop eating that food? — What matters more than the number"
       }
     ]
@@ -24782,7 +24782,7 @@ export const generatedPosts: BlogPost[] = [
     "ja": {
       "category": "健康・予防の話",
       "subcategory": "子どもの健康",
-      "title": "子どものぜんそく、発作がなくなったら「卒業」？——本当のゴールは、肺がしっかり育つこと",
+      "title": "子どものぜんそくの本当のゴールは、肺がしっかり育つこと",
       "excerpt": "もう1年、発作は出ていません。吸入をやめて、通院も卒業していいですよね？",
       "seoTitle": "子どものぜんそく、症状がなくなったら薬をやめていい？ 肺の成長と大人のCOPDの関係、呼吸機能検査の大切さ",
       "seoDescription": "子どものぜんそくは、発作がなくなっても気道の炎症が残っていることがあります。子どものうちの肺の成長と、大人になってからのCOPD（慢性閉塞性肺疾患）の関係、呼吸機能を確かめながら薬を減らす考え方を医師が解説します。",
@@ -25002,7 +25002,7 @@ export const generatedPosts: BlogPost[] = [
     "related": [
       {
         "slug": "allergy-chiryo-shinka",
-        "ja": "重いぜんそくやアトピーも「体質だから」とあきらめないで——子どものアレルギー治療は、ここまで変わりました",
+        "ja": "重いぜんそくやアトピーも、「体質だから」とあきらめないで",
         "en": "Severe asthma or eczema? Don't give up because \"it's just their constitution\" — how far children's allergy care has come"
       },
       {
@@ -25012,7 +25012,7 @@ export const generatedPosts: BlogPost[] = [
       },
       {
         "slug": "nyuji-shisshin-souki",
-        "ja": "「ただの乳児湿しんだから、様子を見よう」の落とし穴——かゆい湿しんは、早めの治療が近道です",
+        "ja": "かゆい乳児湿しんは、早めの治療が近道です",
         "en": "\"It's just baby eczema, let's wait and see\" — why itchy rashes are best treated early"
       }
     ]
@@ -25041,7 +25041,7 @@ export const generatedPosts: BlogPost[] = [
     "ja": {
       "category": "健康・予防の話",
       "subcategory": "子どもの健康",
-      "title": "卵アレルギーでも、固ゆで卵やクッキーなら食べられることがある？——生と加熱で変わる「原因のたんぱく質」",
+      "title": "卵アレルギーでも、固ゆで卵なら食べられることがある？",
       "excerpt": "卵アレルギーと言われた日から、卵の入った物は全部だめ。でも、本当に「全部」でしょうか。",
       "seoTitle": "卵アレルギーでも加熱卵は食べられる？ オボムコイドとコンポーネント検査、固ゆで卵・焼き菓子の考え方",
       "seoDescription": "卵アレルギーでも、よく加熱した卵や焼き菓子なら食べられる子は少なくありません。生と加熱で変わるアレルギーの原因のたんぱく質、オボムコイドを調べるコンポーネント検査の意味、食物経口負荷試験で確かめる大切さを医師が解説します。",
@@ -25281,17 +25281,17 @@ export const generatedPosts: BlogPost[] = [
     "related": [
       {
         "slug": "ige-yousei-taberu",
-        "ja": "アレルギーの血液検査で「陽性」、もう食べさせてはいけない？——検査の数字より大切なこと",
+        "ja": "血液検査で「陽性」でも、食べられることがある",
         "en": "A \"positive\" allergy blood test: should my child stop eating that food? — What matters more than the number"
       },
       {
         "slug": "jokyo-goal",
-        "ja": "食物アレルギーのゴールは「完全に食べない」ではありません——「食べられる量」を見つけて、少しずつ",
+        "ja": "食物アレルギーのゴールは、「完全に食べない」ではありません",
         "en": "The goal for food allergy isn't \"never eat it\" — find a safe amount and build up little by little"
       },
       {
         "slug": "rinyushoku-allergy-yobou",
-        "ja": "卵は1歳まで待ったほうがいい？——子どものアレルギー、「遅らせて守る」から「食べて守る」へ",
+        "ja": "卵は1歳まで待ったほうがいい？",
         "en": "Should you wait until age 1 to give eggs? — Child allergies: from protecting by delaying to protecting by eating"
       }
     ]
@@ -25320,7 +25320,7 @@ export const generatedPosts: BlogPost[] = [
     "ja": {
       "category": "健康・予防の話",
       "subcategory": "子どもの健康",
-      "title": "重いぜんそくやアトピーも「体質だから」とあきらめないで——子どものアレルギー治療は、ここまで変わりました",
+      "title": "重いぜんそくやアトピーも、「体質だから」とあきらめないで",
       "excerpt": "「この子の体質だから、一生付き合うしかない」。そう思ってきたご家族に、知ってほしい変化があります。",
       "seoTitle": "子どもの重いぜんそく・アトピーの新しい治療｜生物学的製剤（注射薬）・JAK阻害薬・舌下免疫療法とは",
       "seoDescription": "子どものぜんそくで亡くなる方は大きく減り、重いぜんそくやアトピー性皮膚炎にも、炎症の原因だけを狙う注射薬（生物学的製剤）や飲み薬（JAK阻害薬）、体質に働きかける舌下免疫療法が使えるようになりました。それぞれの特徴を医師が解説します。",
@@ -25552,12 +25552,12 @@ export const generatedPosts: BlogPost[] = [
     "related": [
       {
         "slug": "kodomo-zensoku-hai",
-        "ja": "子どものぜんそく、発作がなくなったら「卒業」？——本当のゴールは、肺がしっかり育つこと",
+        "ja": "子どものぜんそくの本当のゴールは、肺がしっかり育つこと",
         "en": "Is your child's asthma \"done\" once the attacks stop? — The real goal is healthy lung growth"
       },
       {
         "slug": "steroid-nurikata",
-        "ja": "ステロイドの塗り薬、「薄く・少しだけ・すぐやめる」になっていませんか？——きれいに見える肌の「隠れ炎症」",
+        "ja": "ステロイドの塗り薬、「薄く・少しだけ・すぐやめる」になっていませんか？",
         "en": "Using steroid cream \"thinly, sparingly, and stopping fast\"? — The hidden inflammation under skin that looks clear"
       },
       {
@@ -25591,7 +25591,7 @@ export const generatedPosts: BlogPost[] = [
     "ja": {
       "category": "健康・予防の話",
       "subcategory": "胃腸・消化器",
-      "title": "便が何日出なかったら危ない？——日数よりも大切な、腸閉塞のサイン",
+      "title": "便が何日出なかったら危ない？",
       "excerpt": "「もう4日も出ていない」。その不安、日数だけで決めなくて大丈夫です。",
       "seoTitle": "便が何日出ないと危険？｜排便の間隔は人それぞれ。腸閉塞を疑うサインとなりやすい人を医師が解説",
       "seoDescription": "便が3日、4日出ないと危ないの？ 排便の間隔は1日3回から週3回まで人それぞれです。日数よりも大切な腸閉塞のサイン（おならも出ない・お腹が張る・吐く・波のような腹痛）、腸閉塞になりやすい人、気にしすぎが腸の動きに与える影響と、受診の目安を医師が解説します。",
@@ -25787,22 +25787,22 @@ export const generatedPosts: BlogPost[] = [
     "related": [
       {
         "slug": "senna-choukirenyou",
-        "ja": "センナ茶・センナの便秘薬、毎日飲んでも大丈夫？——量が増えていく理由と見直し方",
+        "ja": "センナ茶・センナの便秘薬、毎日飲んでも大丈夫？",
         "en": "Is your laxative dose creeping up? Why senna isn't meant for every day"
       },
       {
         "slug": "shukuben",
-        "ja": "「宿便がたまっている」って本当？——腸の中で、実際に起きていること",
+        "ja": "「宿便がたまっている」って本当？",
         "en": "Is \"old stool stuck in your gut\" real? What's actually happening inside your bowel"
       },
       {
         "slug": "kaicho-mattan-en",
-        "ja": "右下腹部が痛い、もしかして盲腸？——実は多い「回腸末端炎（小腸の出口の炎症）」のこと",
+        "ja": "右下腹部が痛いのは、盲腸とはかぎらない",
         "en": "Pain in your lower right belly — is it appendicitis? Meet the often-overlooked “terminal ileitis”"
       },
       {
         "slug": "tannouen-gimon",
-        "ja": "胆のう炎は自然に治る？ 手術しないとだめ？——よく調べられている7つの疑問に、医師が答えます",
+        "ja": "胆のう炎は、自然に治る？",
         "en": "Does cholecystitis heal on its own? Do I need surgery? A doctor answers 7 common questions"
       }
     ]
@@ -25831,7 +25831,7 @@ export const generatedPosts: BlogPost[] = [
     "ja": {
       "category": "健康・予防の話",
       "subcategory": "胃腸・消化器",
-      "title": "胆のう炎は自然に治る？ 手術しないとだめ？——よく調べられている7つの疑問に、医師が答えます",
+      "title": "胆のう炎は、自然に治る？",
       "excerpt": "痛みが引いたから、もう大丈夫。実はそこが、胆のう炎でいちばん多い勘違いです。",
       "seoTitle": "胆のう炎（胆嚢炎）は自然に治る？｜症状・痛む場所、手術が必要な理由、胆のうを取ったあとの生活と食事を医師が解説",
       "seoDescription": "胆のう炎はどこが痛む？ 胃痛との違いは？ 自然に治るのか、手術しないとだめなのか、胆のうを取っても大丈夫か、食べてはいけないもの、健診で胆石と言われたときの考え方まで、よく調べられている7つの疑問に医師が答えます。",
@@ -26067,12 +26067,12 @@ export const generatedPosts: BlogPost[] = [
     "related": [
       {
         "slug": "benpi-nannichi-kiken",
-        "ja": "便が何日出なかったら危ない？——日数よりも大切な、腸閉塞のサイン",
+        "ja": "便が何日出なかったら危ない？",
         "en": "How many days without a bowel movement is dangerous? The signs of bowel obstruction matter more than the count"
       },
       {
         "slug": "kaicho-mattan-en",
-        "ja": "右下腹部が痛い、もしかして盲腸？——実は多い「回腸末端炎（小腸の出口の炎症）」のこと",
+        "ja": "右下腹部が痛いのは、盲腸とはかぎらない",
         "en": "Pain in your lower right belly — is it appendicitis? Meet the often-overlooked “terminal ileitis”"
       },
       {
@@ -26371,14 +26371,14 @@ export const generatedPosts: BlogPost[] = [
       },
       {
         "slug": "suimin-checklist-7",
-        "ja": "眠りが浅い・途中で目が覚める方へ——国の睡眠ガイドから選んだ「今夜からの7つのチェックリスト」",
+        "ja": "眠りが浅い方へ。国の睡眠ガイドから選んだ7つのチェック",
         "en": "Light sleep or waking at night? A 7-point checklist for tonight, based on Japan's national sleep guide"
       }
     ],
     "upcoming": [
       {
         "slug": "tachikurami-jushin-meyasu",
-        "ja": "「ただの立ちくらみ」と放っておいていい？——受診の目安と、診察室で伝えてほしいこと",
+        "ja": "「ただの立ちくらみ」と放っておいていい？",
         "en": "Is it “just a head rush”? — When to see a doctor, and what to tell us"
       }
     ]
@@ -26551,12 +26551,12 @@ export const generatedPosts: BlogPost[] = [
     "related": [
       {
         "slug": "supplement-mae-kihon",
-        "ja": "サプリを飲む前に、見直したい3つの土台——「睡眠・食事・軽い動き」",
+        "ja": "サプリを飲む前に、睡眠・食事・軽い動きを",
         "en": "Before you reach for supplements: three foundations to check first — sleep, meals and light movement"
       },
       {
         "slug": "chokatsu-asa-tanpaku",
-        "ja": "朝から体が重いのは、朝ごはんのせい？——「腸活」と「たんぱく質」を一緒にとる朝の習慣",
+        "ja": "「腸活」とたんぱく質は、朝ごはんで一緒にとる",
         "en": "Feeling heavy every morning? Pair gut-friendly foods with protein at breakfast"
       },
       {
@@ -26590,7 +26590,7 @@ export const generatedPosts: BlogPost[] = [
     "ja": {
       "category": "健康・予防の話",
       "subcategory": "血圧",
-      "title": "年をとったら、血圧は少し高めでいい？——「下げるとふらつく」が心配な方へ",
+      "title": "年をとったら、血圧は少し高めでいい？",
       "excerpt": "「年をとったら、血圧は高めのほうが安心なんですよね？」——実は、新しいガイドラインの答えは少し違います。",
       "seoTitle": "高齢者の血圧の目標は？ 75歳以上も130/80未満に｜高血圧ガイドライン2025と、ふらつくときの血圧の測り方",
       "seoDescription": "高血圧の新しいガイドライン（JSH2025）では、75歳以上も含めて年齢に関係なく130/80mmHg未満が目標になりました。「高めのほうが安心」と言われてきた理由、一人ひとりに合わせる考え方、ふらついたときに家で確かめる測り方を医師が解説します。",
@@ -26762,7 +26762,7 @@ export const generatedPosts: BlogPost[] = [
     "related": [
       {
         "slug": "ai-shirabete-jushin",
-        "ja": "「AIに聞いてきたんですが…」大歓迎です——血圧やお薬をAIで調べたあとに、診察室でしてほしいこと",
+        "ja": "「AIに聞いてきたんですが…」大歓迎です",
         "en": "\"I asked an AI before coming...\" — Welcome! What to do in the exam room after looking up your blood pressure or medicine with AI"
       },
       {
@@ -27002,17 +27002,17 @@ export const generatedPosts: BlogPost[] = [
     "related": [
       {
         "slug": "ai-shirabete-jushin",
-        "ja": "「AIに聞いてきたんですが…」大歓迎です——血圧やお薬をAIで調べたあとに、診察室でしてほしいこと",
+        "ja": "「AIに聞いてきたんですが…」大歓迎です",
         "en": "\"I asked an AI before coming...\" — Welcome! What to do in the exam room after looking up your blood pressure or medicine with AI"
       },
       {
         "slug": "asa-ketsuatsu-takai",
-        "ja": "朝の血圧が高いのは、普通のこと？——上がるのは自然。でも「上がりすぎ」には理由があります",
+        "ja": "朝の血圧が上がるのは自然。でも「上がりすぎ」には理由がある",
         "en": "Is it normal for blood pressure to be higher in the morning? — Rising is natural, but rising too much has a reason"
       },
       {
         "slug": "koureisha-ketsuatsu-mokuhyou",
-        "ja": "年をとったら、血圧は少し高めでいい？——「下げるとふらつく」が心配な方へ",
+        "ja": "年をとったら、血圧は少し高めでいい？",
         "en": "Is slightly high blood pressure fine as you get older? — For those worried that lowering it will make them unsteady"
       },
       {
@@ -27029,7 +27029,7 @@ export const generatedPosts: BlogPost[] = [
     "upcoming": [
       {
         "slug": "katei-ketsuatsu-issho-ni",
-        "ja": "「家では低い日もあるんです」——その記録、ぜひ診察室で見せてください",
+        "ja": "「家では低い日もあるんです」。その記録、ぜひ見せてください",
         "en": "“It's sometimes low at home” — please bring that record to the exam room"
       },
       {
@@ -27063,7 +27063,7 @@ export const generatedPosts: BlogPost[] = [
     "ja": {
       "category": "健康・予防の話",
       "subcategory": "血圧",
-      "title": "「AIに聞いてきたんですが…」大歓迎です——血圧やお薬をAIで調べたあとに、診察室でしてほしいこと",
+      "title": "「AIに聞いてきたんですが…」大歓迎です",
       "excerpt": "AIの答えと医師の説明が違ったとき、どちらを信じればいいのでしょう。",
       "seoTitle": "血圧や薬をAI（ChatGPTなど）で調べてもいい？｜AIの答えと医師の説明が違うときの考え方と、受診前の上手な使い方",
       "seoDescription": "血圧の数値や薬について、受診前にChatGPTなどの生成AIで調べる方が増えています。AIで調べるよい点と気をつけたい落とし穴、診察室での話し合いが欠かせない理由、AIを「下調べ役」として使うコツを医師が解説します。",
@@ -27243,7 +27243,7 @@ export const generatedPosts: BlogPost[] = [
     "related": [
       {
         "slug": "koureisha-ketsuatsu-mokuhyou",
-        "ja": "年をとったら、血圧は少し高めでいい？——「下げるとふらつく」が心配な方へ",
+        "ja": "年をとったら、血圧は少し高めでいい？",
         "en": "Is slightly high blood pressure fine as you get older? — For those worried that lowering it will make them unsteady"
       },
       {
@@ -27260,7 +27260,7 @@ export const generatedPosts: BlogPost[] = [
     "upcoming": [
       {
         "slug": "katei-ketsuatsu-issho-ni",
-        "ja": "「家では低い日もあるんです」——その記録、ぜひ診察室で見せてください",
+        "ja": "「家では低い日もあるんです」。その記録、ぜひ見せてください",
         "en": "“It's sometimes low at home” — please bring that record to the exam room"
       },
       {
@@ -27291,7 +27291,7 @@ export const generatedUpcoming: UpcomingPost[] = [
     "slug": "ketsuatsu-tashizan-kintore",
     "date": "2027.01.03",
     "ja": {
-      "title": "減らすだけでなく、足す——血圧のための食卓の工夫と、おうちでできる筋トレ",
+      "title": "血圧のために、減らすだけでなく足す食卓",
       "excerpt": "「あれもダメ、これもダメ」に疲れたら、今日は「足すこと」から考えてみませんか。",
       "subcategory": "血圧"
     },
@@ -27305,7 +27305,7 @@ export const generatedUpcoming: UpcomingPost[] = [
     "slug": "katei-ketsuatsu-issho-ni",
     "date": "2027.01.04",
     "ja": {
-      "title": "「家では低い日もあるんです」——その記録、ぜひ診察室で見せてください",
+      "title": "「家では低い日もあるんです」。その記録、ぜひ見せてください",
       "excerpt": "高い日は「たまたま」、低い日は「やっぱり大丈夫」。その見方、少しもったいないかもしれません。",
       "subcategory": "血圧"
     },
@@ -27333,7 +27333,7 @@ export const generatedUpcoming: UpcomingPost[] = [
     "slug": "hanamizu-tankiri",
     "date": "2027.01.06",
     "ja": {
-      "title": "鼻水なのに「たんを切る薬」？——止めるより、治して出し切るための薬です",
+      "title": "鼻水なのに「たんを切る薬」が出るわけ",
       "excerpt": "薬局で「たんを切るお薬です」。でも、出ているのは鼻水なんです。",
       "subcategory": "肺・呼吸器・アレルギー"
     },
@@ -27389,7 +27389,7 @@ export const generatedUpcoming: UpcomingPost[] = [
     "slug": "female-hair-loss-collection-tips",
     "date": "2027.01.10",
     "ja": {
-      "title": "「最近、髪が減った気がする」——その直感は、たいてい正しい",
+      "title": "「最近、髪が減った気がする」。その直感は、たいてい正しい",
       "excerpt": "「気のせいですよ」と言われても、自分の髪のことは自分がいちばん知っています。",
       "subcategory": "髪・皮膚"
     },
@@ -27445,7 +27445,7 @@ export const generatedUpcoming: UpcomingPost[] = [
     "slug": "itamidome-hoka-no-erabikata",
     "date": "2027.01.13",
     "ja": {
-      "title": "貼り薬や塗り薬は効かない？——飲み薬の痛み止めのほかにある選び方",
+      "title": "飲み薬のほかにもある、痛み止めの選び方",
       "excerpt": "「塗り薬なんて気休めでしょう？」——ひざの痛みでは、そうとは言い切れないことが研究で示されています。",
       "subcategory": "足・腰・けが"
     },
@@ -27515,7 +27515,7 @@ export const generatedUpcoming: UpcomingPost[] = [
     "slug": "tachikurami-jushin-meyasu",
     "date": "2027.01.17",
     "ja": {
-      "title": "「ただの立ちくらみ」と放っておいていい？——受診の目安と、診察室で伝えてほしいこと",
+      "title": "「ただの立ちくらみ」と放っておいていい？",
       "excerpt": "立ち上がった瞬間、目の前がすっと暗くなる。「貧血かな」で済ませていませんか。",
       "subcategory": "健診・検査"
     },
@@ -27543,7 +27543,7 @@ export const generatedUpcoming: UpcomingPost[] = [
     "slug": "tachikurami-kampo-erabikata",
     "date": "2027.01.19",
     "ja": {
-      "title": "立ちくらみの漢方薬は、体質で選ぶ——市販薬で気をつけること",
+      "title": "立ちくらみの漢方薬は、体質で選ぶ",
       "excerpt": "「立ちくらみの漢方」を薬局で探して、どれを選べばいいか迷ったことはありませんか。",
       "subcategory": "睡眠・休養"
     },

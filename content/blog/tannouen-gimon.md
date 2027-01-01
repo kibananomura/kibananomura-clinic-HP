@@ -5,7 +5,7 @@ category_ja: 健康・予防の話
 category_en: Health and prevention
 subcategory_ja: 胃腸・消化器
 subcategory_en: Stomach & digestion
-title_ja: "胆のう炎は自然に治る？ 手術しないとだめ？——よく調べられている7つの疑問に、医師が答えます"
+title_ja: "胆のう炎は、自然に治る？"
 title_en: "Does cholecystitis heal on its own? Do I need surgery? A doctor answers 7 common questions"
 excerpt_ja: "痛みが引いたから、もう大丈夫。実はそこが、胆のう炎でいちばん多い勘違いです。"
 excerpt_en: "\"The pain is gone, so I'm fine.\" That's actually the most common misunderstanding about cholecystitis."

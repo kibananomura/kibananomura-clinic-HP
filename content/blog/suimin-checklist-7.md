@@ -5,7 +5,7 @@ category_ja: 健康・予防の話
 category_en: Health and prevention
 subcategory_ja: 睡眠・休養
 subcategory_en: Sleep & rest
-title_ja: "眠りが浅い・途中で目が覚める方へ——国の睡眠ガイドから選んだ「今夜からの7つのチェックリスト」"
+title_ja: "眠りが浅い方へ。国の睡眠ガイドから選んだ7つのチェック"
 title_en: "Light sleep or waking at night? A 7-point checklist for tonight, based on Japan's national sleep guide"
 excerpt_ja: "全部できなくて大丈夫。1つ✓が増えるだけでも、眠りは少しずつ変わります。"
 excerpt_en: "You don't have to tick every box. Even one more tick can change your sleep, little by little."

@@ -27,7 +27,8 @@ export default function SurveyBanner() {
     <div
       role="region"
       aria-label={s.badge}
-      className="relative border-b border-primary/20 bg-primary/10"
+      // スマホでは写真の上に「開所準備アンケート」のボタンがあるので、このカードは出さない（同じ案内を2回出さない。2027-01-01 所長指示）
+      className="relative hidden border-b border-primary/20 bg-primary/10 sm:block"
     >
       <div className="container-page py-4 sm:py-5 lg:py-7">
         {/* モバイル：閉じるボタンと重ならないよう上段に配置 */}

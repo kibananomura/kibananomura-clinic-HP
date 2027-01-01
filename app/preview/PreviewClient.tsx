@@ -566,10 +566,12 @@ function Preview() {
         {/* ページの最後にもメニューと同じ入口を並べる（右上のメニューに気づかなくても、たどれるように） */}
         <section className="mt-8">
           <h2 className="text-base font-bold text-primary-dark">ほかの情報</h2>
-          <ul className="mt-3 grid gap-2 sm:grid-cols-3 lg:grid-cols-5">
-            {MENU_BOTTOM.map((m) => (
+          {/* 上の画面にもう出ている入口（診療時間・アクセス・初めての方へ・呼び出し状況）は、ここではくり返さない。
+              カードを並べず、細い線で区切った1本の一覧に（2027-01-01 所長指示：同じものを何度も出さない） */}
+          <ul className="mt-3 divide-y divide-primary/10 overflow-hidden rounded-xl bg-white shadow-card">
+            {MENU_BOTTOM.filter((m) => !/^(診療時間|アクセス|初めての方へ|スマホで見る)/.test(m)).map((m) => (
               <li key={m}>
-                <a href={m.startsWith("スマホで見る") ? "/preview/phone" : undefined} className="flex items-center justify-between rounded-xl bg-white px-5 py-4 text-base font-bold text-primary-dark shadow-card sm:px-4 sm:py-3 sm:text-sm">
+                <a className="flex items-center justify-between px-5 py-4 text-base font-bold text-primary-dark sm:px-4 sm:py-3 sm:text-sm">
                   {m} <span aria-hidden>›</span>
                 </a>
               </li>

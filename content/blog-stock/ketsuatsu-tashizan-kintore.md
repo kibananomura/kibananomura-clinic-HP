@@ -5,7 +5,7 @@ category_ja: 健康・予防の話
 category_en: Health and prevention
 subcategory_ja: 血圧
 subcategory_en: Blood pressure
-title_ja: "減らすだけでなく、足す——血圧のための食卓の工夫と、おうちでできる筋トレ"
+title_ja: "血圧のために、減らすだけでなく足す食卓"
 title_en: "Add, don't just cut — table habits for blood pressure, and strength training at home"
 excerpt_ja: "「あれもダメ、これもダメ」に疲れたら、今日は「足すこと」から考えてみませんか。"
 excerpt_en: "Tired of \"don't eat this, don't eat that\"? Today, let's start by thinking about what to add."
