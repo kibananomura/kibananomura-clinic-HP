@@ -216,25 +216,37 @@ function TodayStatus() {
 const CROWD_LEVELS = ["空いている", "ふつう", "混んでいる"];
 function Crowd() {
   const groups = 4; // 見本の数字
-  const level = 1; // 目安の分け方（仮）：0〜2組＝空いている、3〜5組＝ふつう、6組以上＝混んでいる。開所前に所長と決める
+  const level = groups <= 2 ? 0 : groups <= 5 ? 1 : 2; // 0〜2組＝空いている、3〜5組＝ふつう、6組以上＝混んでいる（2027-01-01 所長決定）
+  // 数えるのは、診察室1〜4の待機リストの合計（診療所内と車の中、家族は1組）。診察中・検査中・点滴中・お会計待ち・熱のある方は数えない
   return (
     <div className="relative mt-3 overflow-hidden border-t border-ink/10 pt-3">
       {/* 見本のしるし：本番と同じ見た目のまま、背景に薄く SAMPLE（2027-01-01 所長） */}
       <span aria-hidden className="pointer-events-none absolute inset-0 flex select-none items-center justify-center text-6xl font-black tracking-widest text-ink/[0.07] -rotate-12">SAMPLE</span>
       <p className="text-xs font-bold text-ink/50">いまの混み具合</p>
       <p className="mt-1 text-base">
-        診療所内で待っている方 <b className="text-2xl text-primary-dark">{groups}</b> 組
+        診察を待っている方 <b className="text-2xl text-primary-dark">{groups}</b> 組
       </p>
       <div className="mt-2 grid grid-cols-3 gap-1 text-center text-xs font-bold">
         {CROWD_LEVELS.map((l, i) => (
           <span key={l} className={`rounded-full py-1 ${i === level ? "bg-primary text-white" : "bg-[#f4f8f5] text-ink/40"}`}>{l}</span>
         ))}
       </div>
-      <p className="mt-2 text-[11px] leading-relaxed text-ink/60">
-        受付の実際の数字です。熱のある方は入りません（<Link href="/blog/kansen-dousen-bunri" className="font-bold text-primary underline underline-offset-2">動線を分けています</Link>）。
-        <br />
-        具合が悪いときは、混んでいても遠慮なくお越しください。
-      </p>
+      <p className="mt-2 text-[11px] leading-relaxed text-ink/60">具合が悪いときは、混んでいても遠慮なくお越しください。</p>
+      {/* 詳しい説明は押したときだけ開く（トップは簡単に。2027-01-01 所長） */}
+      <details className="group mt-1 text-[11px] leading-relaxed text-ink/60">
+        <summary className="relative inline-flex cursor-pointer list-none items-center gap-1 font-bold text-primary [&::-webkit-details-marker]:hidden">
+          <span className="flex h-4 w-4 items-center justify-center rounded-full border border-primary text-[10px]">?</span>
+          数え方
+          <span className="transition-transform group-open:rotate-90" aria-hidden>›</span>
+        </summary>
+        <div className="relative mt-1 rounded-xl bg-[#f4f8f5] px-3 py-2">
+          受付の実際の数字です。受付が済んで、診察室に呼ばれるのを待っている組の数です（車の中で待っている方も入ります。ご家族は1組）。診察中・検査中・お会計待ちの方と、熱のある方は入りません（
+          <Link href="/blog/kansen-dousen-bunri" className="font-bold text-primary underline underline-offset-2">熱のある方とは動線を分けています</Link>
+          ）。
+          <br />
+          目安：0〜2組＝空いている、3〜5組＝ふつう、6組以上＝混んでいる
+        </div>
+      </details>
       <Link href="/preview/phone" className="relative mt-2 flex items-center justify-between rounded-xl bg-[#f4f8f5] px-3 py-2.5 text-sm font-bold text-primary-dark">
         番号をお持ちの方：呼び出し状況を見る <span aria-hidden>›</span>
       </Link>
