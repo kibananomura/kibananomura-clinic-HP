@@ -67,9 +67,9 @@ export default function PreviewClient() {
 const ICON = { fill: "none", stroke: "currentColor", strokeWidth: 1.6, strokeLinecap: "round" as const, strokeLinejoin: "round" as const };
 // 来所のしかたが変わる入口（熱・せき・けが・子ども）。「熱」と「せき」は分ける（せきだけの方はぜんそく等のこともあり、発熱外来へ行くか迷わせない。2026-12-13 所長）
 const ROUTES: { label: string; sub: string; d: string; hot?: boolean }[] = [
-  { label: "熱がある", sub: "発熱外来。来所前にWeb問診を", d: "M14 14.5V5a2 2 0 10-4 0v9.5a4 4 0 104 0zM12 9v7", hot: true },
+  { label: "熱がある", sub: "来所前にWeb問診を", d: "M14 14.5V5a2 2 0 10-4 0v9.5a4 4 0 104 0zM12 9v7", hot: true },
   { label: "せき・息苦しい", sub: "熱がなくても先に問診を", d: "M12 3v8M12 11c-2 0-3-2-5-2-2 0-3 3-3 7 0 3 1 5 3 5 3 0 5-3 5-6M12 11c2 0 3-2 5-2 2 0 3 3 3 7 0 3-1 5-3 5-3 0-5-3-5-6" },
-  { label: "けが・やけど", sub: "すぐ処置が要るときは電話を", d: "M5 15l10-10 4 4-10 10H5v-4zM12 8l4 4" },
+  { label: "けが・やけど", sub: "急ぐときは電話を", d: "M5 15l10-10 4 4-10 10H5v-4zM12 8l4 4" },
   { label: "子どもの受診", sub: "保護者の方が問診を", d: "M12 10a3 3 0 100-6 3 3 0 000 6zM7 21v-4a5 5 0 0110 0v4M10 7h.01M14 7h.01" },
 ];
 // そのほかの症状（来所のしかたは通常どおり）
@@ -144,7 +144,7 @@ function Calendar() {
         ))}
       </div>
       <p className="mt-2 flex flex-wrap gap-x-3 gap-y-1 text-[11px] text-ink/60">
-        <span><i className="mr-1 inline-block h-2.5 w-2.5 rounded-sm bg-[#f08c2e]" />けが外来の日（土日の一部。時間は日によってちがいます）</span>
+        <span><i className="mr-1 inline-block h-2.5 w-2.5 rounded-sm bg-[#f08c2e]" />けが外来の日</span>
         <span><i className="mr-1 inline-block h-2.5 w-2.5 rounded-sm bg-[#ffe7dc]" />休診</span>
       </p>
     </div>
@@ -203,7 +203,7 @@ function TodayStatus() {
           受付時間　{slots.map((s) => `${s.label} ${fmt(s.open)}〜${fmt(s.last)}`).join("　")}
         </p>
       )}
-      {slots.length === 0 && <p className="mt-1 pl-5 text-xs text-ink/55">土日の一部は夕方にけが外来を開きます（けが・やけど・きずの処置のみ。日と時間はカレンダーで）</p>}
+      {slots.length === 0 && <p className="mt-1 pl-5 text-xs text-ink/55">土日の一部は けが外来（日と時間はカレンダーで）</p>}
       <Crowd />
     </div>
   );
@@ -293,7 +293,7 @@ function Hours() {
           </tr>
         </tbody>
       </table>
-      <p className="mt-2 text-[11px] leading-relaxed text-ink/60">▲ 水曜は16:00〜19:30　※ 土日はカレンダーのけが外来の日だけ（時間は日によってちがいます）　受付は終了の15分前まで　祝日休診</p>
+      <p className="mt-2 text-[11px] leading-relaxed text-ink/60">▲ 水曜は16:00〜19:30　※ 土日はけが外来の日だけ　祝日休診</p>
     </div>
   );
 }
@@ -491,11 +491,10 @@ function Preview() {
         <p className="mt-2 text-center text-sm">
           <a className="font-bold text-primary-dark underline underline-offset-4">LINEをお持ちでない方はこちら</a>
         </p>
-        <p className="mt-1 text-center text-xs text-ink/60">準備が整った方から、診察室へご案内します</p>
 
         {/* 来所のしかたが変わる症状だけを上に（病気の目次ではなく受診の入口。押すとその受付・問診へ。2026-12-14 Muse案） */}
         <section className="mt-6">
-          <h2 className="text-base font-bold text-primary-dark">次の方は、受付のしかたが変わります</h2>
+          <h2 className="text-base font-bold text-primary-dark">受付のしかたが変わる方</h2>
           <div className="mt-3 grid grid-cols-2 gap-3 sm:grid-cols-4">
             {ROUTES.map((r) => (
               <a key={r.label} className={`flex items-center gap-2 rounded-2xl px-3 py-4 shadow-soft ${r.hot ? "bg-[#f08c2e] text-white" : "border-2 border-primary/25 bg-white text-primary-dark"}`}>
@@ -513,34 +512,10 @@ function Preview() {
         <ul className="mt-4 divide-y divide-ink/10 rounded-2xl bg-white px-4 text-sm font-bold text-primary-dark shadow-card">
           <li><a className="flex items-center justify-between py-3">駐車場32台・住所・地図 <span aria-hidden>›</span></a></li>
           <li><a className="flex items-center justify-between py-3">再診・予約の変更・検査結果 <span aria-hidden>›</span></a></li>
-          <li><a className="flex items-center justify-between py-3">診療時間・カレンダー・所長ブログ <span aria-hidden>›</span></a></li>
+          <li><Link href="/preview/phone" className="flex items-center justify-between py-3">スマホで見る呼び出し状況・発熱外来の到着受付 <span aria-hidden>›</span></Link></li>
         </ul>
-        <div className="mt-3 flex flex-wrap gap-2 text-[11px] font-bold text-primary-dark">
-          {["CT・内視鏡", "駐車場32台", "隣に調剤薬局"].map((t) => (
-            <span key={t} className="rounded-full border border-primary/30 bg-white px-3 py-1">{t}</span>
-          ))}
-        </div>
 
-        {/* スマホで見る呼び出し状況・発熱外来の到着受付（2026-12-14 所長。2027-01-01 Wi-Fiの案内はやめ、ふだんの通信で開く形に） */}
-        <section className="mt-6 rounded-[1.75rem] border-2 border-primary/30 bg-white p-5 shadow-card">
-          <div className="flex items-center gap-3">
-            <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-accent text-primary-dark">
-              <svg viewBox="0 0 24 24" className="h-7 w-7" {...ICON}><path d="M7 2.5h10a1.5 1.5 0 011.5 1.5v16a1.5 1.5 0 01-1.5 1.5H7A1.5 1.5 0 015.5 20V4A1.5 1.5 0 017 2.5zM10.5 18.5h3" /></svg>
-            </span>
-            <div>
-              <h2 className="text-base font-bold text-primary-dark">スマホで見る呼び出し状況</h2>
-              <p className="text-xs font-bold text-[#b34a1a]">ホームページと公式LINEのボタンから開けます</p>
-            </div>
-          </div>
-          <p className="mt-3 text-sm leading-relaxed text-ink/80">
-            車の中でも、スマホで呼び出しの順番が分かります。熱のある方は、車の中から到着をお知らせできます。
-          </p>
-          <div className="mt-4 grid gap-2">
-            <Link href="/preview/phone" className="flex items-center justify-between rounded-xl bg-primary px-4 py-3 text-sm font-bold text-white">
-              呼び出し状況・発熱外来の到着受付 <span aria-hidden>›</span>
-            </Link>
-          </div>
-        </section>
+        {/* スマホで見る呼び出し状況の大きな案内は、上の1行と混み具合のボタンにまとめた（トップは簡単に。2027-01-01 所長） */}
 
         <div className="mt-6 grid gap-6 lg:grid-cols-[1fr_1.1fr]">
           {/* そのほかの症状（絵と短い言葉だけ）。来所のしかたは通常どおり */}
