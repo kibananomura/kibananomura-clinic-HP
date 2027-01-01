@@ -170,7 +170,7 @@ function TodayStatus() {
     const t = setInterval(() => setNow(new Date()), 60_000);
     return () => clearInterval(t);
   }, []);
-  if (!now) return <div className="-mt-4 relative z-10 h-[124px] rounded-2xl bg-white shadow-card" />;
+  if (!now) return <div className="-mt-4 relative z-10 h-[420px] rounded-2xl bg-white shadow-card" />;
   const t = now.getHours() * 60 + now.getMinutes();
   const slots = slotsOf(now.getDay());
   const open = slots.find((s) => t >= s.open && t <= s.last);
@@ -198,16 +198,48 @@ function TodayStatus() {
         <span className={`mt-1.5 h-3 w-3 shrink-0 rounded-full ${dot}`} />
         <b className="text-base leading-snug">{head}</b>
       </p>
-      {tone === "on" && (
-        <p className="mt-1 pl-5 text-sm text-ink/70">待ち時間の目安 <b className="text-ink">—分</b><span className="ml-1 text-xs text-ink/45">（見本・{fmt(Math.max(t - 7, open!.open))}更新）</span></p>
-      )}
       {slots.length > 0 && (
         <p className="mt-1 pl-5 text-xs text-ink/55">
           受付時間　{slots.map((s) => `${s.label} ${fmt(s.open)}〜${fmt(s.last)}`).join("　")}
         </p>
       )}
       {slots.length === 0 && <p className="mt-1 pl-5 text-xs text-ink/55">土日の一部は夕方にけが外来を開きます（けが・やけど・きずの処置のみ。日と時間はカレンダーで）</p>}
-      <p className="mt-1 pl-5 text-[11px] text-ink/45">混み合っているときも受付しています。急ぐ症状はお電話ください</p>
+      <Crowd />
+    </div>
+  );
+}
+
+/* ---------- いまの混み具合（2027-01-01 所長：家からも見られるように、トップの見えるところに） ----------
+   本番は受付の実際の数字（待っている組数）を数秒ごとに出す。待ち時間（○分）は出さない（約束しない決まり）。
+   熱のある方はこの数に入れない（発熱の方の混み具合は、Web予約の発熱の方用の枠の空きそのもの）。
+   見本は固定の数字。本番では受付時間外は出さない。 */
+const CROWD_LEVELS = ["空いている", "ふつう", "混んでいる"];
+function Crowd() {
+  const groups = 4; // 見本の数字
+  const level = 1; // 目安の分け方（仮）：0〜2組＝空いている、3〜5組＝ふつう、6組以上＝混んでいる。開所前に所長と決める
+  return (
+    <div className="mt-3 border-t border-ink/10 pt-3">
+      <p className="flex items-baseline justify-between text-xs font-bold text-ink/50">
+        いまの混み具合<span className="rounded-full bg-ink/10 px-2 py-0.5 text-[10px] text-ink/60">見本の数字</span>
+      </p>
+      <p className="mt-1 text-base">
+        診療所内で待っている方 <b className="text-2xl text-primary-dark">{groups}</b> 組
+      </p>
+      <div className="mt-2 grid grid-cols-3 gap-1 text-center text-xs font-bold">
+        {CROWD_LEVELS.map((l, i) => (
+          <span key={l} className={`rounded-full py-1 ${i === level ? "bg-primary text-white" : "bg-[#f4f8f5] text-ink/40"}`}>{l}</span>
+        ))}
+      </div>
+      <p className="mt-2 text-[11px] leading-relaxed text-ink/60">開所後は、受付の実際の数字を出します（いまは見本）。熱のある方は数に入れません。</p>
+      <p className="mt-1 text-[11px] leading-relaxed text-ink/60">
+        熱のある方と、そうでない方は、駐車場から診察までの動線を分けます。
+        <Link href="/blog/kansen-dousen-bunri" className="font-bold text-primary underline underline-offset-2">動線について</Link>
+      </p>
+      <p className="mt-1 text-[11px] leading-relaxed text-ink/60">熱のある方は、来所前にWeb予約の発熱の方用の枠からご予約ください（空いている時間が分かります）。</p>
+      <p className="mt-1 text-[11px] font-bold leading-relaxed text-ink/70">具合が悪いときは、混んでいても遠慮なくお越しください。急な強い症状は119番へ。</p>
+      <Link href="/preview/phone" className="mt-2 flex items-center justify-between rounded-xl bg-[#f4f8f5] px-3 py-2.5 text-sm font-bold text-primary-dark">
+        番号をお持ちの方：呼び出し状況を見る <span aria-hidden>›</span>
+      </Link>
     </div>
   );
 }
