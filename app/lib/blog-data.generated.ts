@@ -13449,6 +13449,11 @@ export const generatedPosts: BlogPost[] = [
     },
     "related": [
       {
+        "slug": "ai-shirabete-jushin",
+        "ja": "「AIに聞いてきたんですが…」大歓迎です——血圧やお薬をAIで調べたあとに、診察室でしてほしいこと",
+        "en": "\"I asked an AI before coming...\" — Welcome! What to do in the exam room after looking up your blood pressure or medicine with AI"
+      },
+      {
         "slug": "honne-ga-ienai",
         "ja": "「もうやれることはやったのに」——その言葉、診察室で言っていいんです",
         "en": "“I've already done everything I can” — it's okay to say that in the exam room"
@@ -13462,13 +13467,6 @@ export const generatedPosts: BlogPost[] = [
         "slug": "nagaku-tsukiau-iryou",
         "ja": "「治す」だけでなく、「長く付き合う」医療について",
         "en": "Medicine isn't only about curing — it's also about staying alongside you"
-      }
-    ],
-    "upcoming": [
-      {
-        "slug": "ai-shirabete-jushin",
-        "ja": "「AIに聞いてきたんですが…」大歓迎です——血圧やお薬をAIで調べたあとに、診察室でしてほしいこと",
-        "en": "\"I asked an AI before coming...\" — Welcome! What to do in the exam room after looking up your blood pressure or medicine with AI"
       }
     ]
   },
@@ -26763,6 +26761,11 @@ export const generatedPosts: BlogPost[] = [
     },
     "related": [
       {
+        "slug": "ai-shirabete-jushin",
+        "ja": "「AIに聞いてきたんですが…」大歓迎です——血圧やお薬をAIで調べたあとに、診察室でしてほしいこと",
+        "en": "\"I asked an AI before coming...\" — Welcome! What to do in the exam room after looking up your blood pressure or medicine with AI"
+      },
+      {
         "slug": "ketsuatsu-130-asa",
         "ja": "40代・50代の血圧は、「130」と「朝の1回」から",
         "en": "Blood pressure in your 40s and 50s starts with “130” and one morning reading"
@@ -26781,19 +26784,9 @@ export const generatedPosts: BlogPost[] = [
         "slug": "shita-no-ketsuatsu",
         "ja": "「上はいいのに、下だけ下がらない」のはなぜ？〜上の血圧と下の血圧、表しているものが違います〜",
         "en": "“My top number is fine, so why won't the bottom one come down?” — the two numbers measure different things"
-      },
-      {
-        "slug": "asa-ketsuatsu-takai",
-        "ja": "朝の血圧が高いのは、普通のこと？——上がるのは自然。でも「上がりすぎ」には理由があります",
-        "en": "Is it normal for blood pressure to be higher in the morning? — Rising is natural, but rising too much has a reason"
       }
     ],
     "upcoming": [
-      {
-        "slug": "ai-shirabete-jushin",
-        "ja": "「AIに聞いてきたんですが…」大歓迎です——血圧やお薬をAIで調べたあとに、診察室でしてほしいこと",
-        "en": "\"I asked an AI before coming...\" — Welcome! What to do in the exam room after looking up your blood pressure or medicine with AI"
-      },
       {
         "slug": "kouatsu-kusuri-fueru",
         "ja": "血圧の薬が増えても、「悪くなった」とは限りません",
@@ -27008,6 +27001,11 @@ export const generatedPosts: BlogPost[] = [
     },
     "related": [
       {
+        "slug": "ai-shirabete-jushin",
+        "ja": "「AIに聞いてきたんですが…」大歓迎です——血圧やお薬をAIで調べたあとに、診察室でしてほしいこと",
+        "en": "\"I asked an AI before coming...\" — Welcome! What to do in the exam room after looking up your blood pressure or medicine with AI"
+      },
+      {
         "slug": "asa-ketsuatsu-takai",
         "ja": "朝の血圧が高いのは、普通のこと？——上がるのは自然。でも「上がりすぎ」には理由があります",
         "en": "Is it normal for blood pressure to be higher in the morning? — Rising is natural, but rising too much has a reason"
@@ -27026,43 +27024,255 @@ export const generatedPosts: BlogPost[] = [
         "slug": "shita-no-ketsuatsu",
         "ja": "「上はいいのに、下だけ下がらない」のはなぜ？〜上の血圧と下の血圧、表しているものが違います〜",
         "en": "“My top number is fine, so why won't the bottom one come down?” — the two numbers measure different things"
-      },
-      {
-        "slug": "kusuri-yamerarenai",
-        "ja": "「お薬は一生やめられない」は誤解です",
-        "en": "'Once you start, you can never stop' is a myth"
       }
     ],
     "upcoming": [
       {
-        "slug": "ai-shirabete-jushin",
-        "ja": "「AIに聞いてきたんですが…」大歓迎です——血圧やお薬をAIで調べたあとに、診察室でしてほしいこと",
-        "en": "\"I asked an AI before coming...\" — Welcome! What to do in the exam room after looking up your blood pressure or medicine with AI"
+        "slug": "katei-ketsuatsu-issho-ni",
+        "ja": "「家では低い日もあるんです」——その記録、ぜひ診察室で見せてください",
+        "en": "“It's sometimes low at home” — please bring that record to the exam room"
       },
+      {
+        "slug": "ketsuatsu-kosodate-sedai",
+        "ja": "子育て世代の血圧、気づいたら家で測ってみる",
+        "en": "Parents and blood pressure: once you notice, try measuring at home"
+      }
+    ]
+  },
+  {
+    "slug": "ai-shirabete-jushin",
+    "date": "2027.01.01",
+    "cover": "/blog/ai-shirabete-jushin.jpg",
+    "coverVersion": "0740d58f",
+    "coverWidth": 1600,
+    "coverHeight": 900,
+    "sources": [
+      {
+        "label": "日本高血圧学会「血圧に関する大切なお知らせ」（2024年）",
+        "url": "https://www.jpnsh.jp/topics/791.html"
+      },
+      {
+        "label": "日本高血圧学会「高血圧管理・治療ガイドライン2025」",
+        "url": "https://www.jpnsh.jp/guideline.html"
+      },
+      {
+        "label": "日本高血圧学会「高血圧の10のファクト〜国民の皆さんへ〜」",
+        "url": "https://www.jpnsh.jp/10_facts.html"
+      }
+    ],
+    "ja": {
+      "category": "健康・予防の話",
+      "subcategory": "血圧",
+      "title": "「AIに聞いてきたんですが…」大歓迎です——血圧やお薬をAIで調べたあとに、診察室でしてほしいこと",
+      "excerpt": "AIの答えと医師の説明が違ったとき、どちらを信じればいいのでしょう。",
+      "seoTitle": "血圧や薬をAI（ChatGPTなど）で調べてもいい？｜AIの答えと医師の説明が違うときの考え方と、受診前の上手な使い方",
+      "seoDescription": "血圧の数値や薬について、受診前にChatGPTなどの生成AIで調べる方が増えています。AIで調べるよい点と気をつけたい落とし穴、診察室での話し合いが欠かせない理由、AIを「下調べ役」として使うコツを医師が解説します。",
+      "body": [
+        {
+          "kind": "text",
+          "text": "「先生、実はAIに聞いてきたんですが…」。最近、こんなふうに話を切り出す方が増えてきたと、医師の仲間うちでもよく話題になります。健診の血圧の数字や、飲んでいるお薬の名前をAIに入れて、意味を調べてから受診される方です。"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/ai-shirabete-jushin-1.jpg",
+          "caption": "血圧やお薬をAIで調べたあとは、診察室で相談してください。",
+          "alt": "AIで調べたメモを持って診察室で相談するイメージの図",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "kind": "text",
+          "text": "少し遠慮がちに話される方が多いのですが、私は**大歓迎**です。ご自分の体に関心を持って調べてくださるのは、とても素晴らしいことだからです。そのうえで、AIの答えとどう付き合えばよいか、医師の目線からお話しします。"
+        },
+        {
+          "kind": "text",
+          "text": "### AIで調べる、よいところ"
+        },
+        {
+          "kind": "text",
+          "text": "- **気になったときに、すぐ調べられる**：夜中でも、聞きにくいことでも気軽に質問できる\n- **言葉の意味を整理してくれる**：「収縮期血圧って何？」といった基本を、分かりやすく言いかえてくれる\n- **聞きたいことがはっきりする**：調べるうちに、何が不安なのかが自分でも見えてくる"
+        },
+        {
+          "kind": "text",
+          "text": "### 気をつけたい落とし穴"
+        },
+        {
+          "kind": "text",
+          "text": "一方で、AIの答えには限界もあります。"
+        },
+        {
+          "kind": "text",
+          "text": "- **古い情報が混ざることがある**：たとえば血圧の目標は、2025年のガイドラインで、年齢に関係なく「130/80未満」に変わりました。以前の「75歳以上は140/90未満」といった情報が、そのまま出てくることもあります\n- **一般論にとどまる**：AIは「多くの人に当てはまる話」は得意ですが、あなたの体のことは知りません\n- **もっともらしい間違いがある**：自信のある文章でも、内容が正しいとは限りません\n- **入力する内容に注意**：名前や住所など、個人が分かる情報は入れないようにしましょう"
+        },
+        {
+          "kind": "text",
+          "text": "血圧については、日本高血圧学会も「さまざまな情報があり混乱している」として、一般の方向けにお知らせを出しています。調べたことは、学会や公的機関の情報と見比べると安心です。"
+        },
+        {
+          "kind": "text",
+          "text": "### なぜ「診察室での対話」が欠かせないのか"
+        },
+        {
+          "kind": "text",
+          "text": "血圧は、同じ方でも朝と夜、季節、体調、寝不足やストレスで変わります。お薬の効き方や副作用の出方も、一人ひとり違います。"
+        },
+        {
+          "kind": "text",
+          "text": "- 家で測った数字と、診察室の数字の違い\n- ほかに飲んでいるお薬や、持っている病気\n- お仕事や食事、睡眠など、毎日の暮らし\n- 「ふらつく」「むくむ」といった、言葉にしにくい体の変化"
+        },
+        {
+          "kind": "text",
+          "text": "たとえば、AIに「上の血圧が135です。高いですか？」と聞くと、多くの場合は一般的な基準での答えが返ってきます。でも、それが朝に家で測った数字なのか、急いで駆けこんだ職場の血圧計の数字なのかで、意味はまったく変わります。糖尿病や腎臓の病気があるかどうかでも、考え方は違ってきます。"
+        },
+        {
+          "kind": "text",
+          "text": "こうしたことを、実際に診て、話し合いながら合わせていくことで、その方にとっての「ちょうどよい治療」が見えてきます。ここは、AIにはまだ代われないところです。"
+        },
+        {
+          "kind": "text",
+          "text": "### AIを「賢い下調べ役」にするコツ"
+        },
+        {
+          "kind": "text",
+          "text": "- **疑問をメモして持っていく**：「AIはこう言っていたけれど、私の場合は？」と聞いていただければ十分です\n- **AIの答えも見せてみましょう**：画面やメモを医師と一緒に見ると、合っているところ、ご自身には当てはまらないところを整理しやすくなります\n- **自分の記録と一緒に**：家庭血圧の記録やお薬手帳があると、話がぐっと具体的になります\n- **AIの答えだけで、お薬をやめたり変えたりしない**：気になったら、まず相談を"
+        },
+        {
+          "kind": "text",
+          "text": "### まとめ"
+        },
+        {
+          "kind": "text",
+          "text": "AIは、上手に使えば心強い下調べ役です。でも最後に「あなたにとっての答え」を決めるのは、あなた自身と、あなたを知るかかりつけ医との対話だと考えています。AIで調べたことも遠慮なくかかりつけ医に伝えて、納得できる治療を一緒につくっていってください。"
+        },
+        {
+          "kind": "text",
+          "text": "いまお困りのことがあれば、かかりつけ医などにご相談ください（2027年10月の開所後は、当診療所でもお待ちしています）。血圧の目標の考え方は「[年をとったら、血圧は少し高めでいい？](/blog/koureisha-ketsuatsu-mokuhyou)」、診察室での対話の力については「[同じ言葉なのに、診察室だと心に届くのはなぜ？](/blog/shinsatsushitsu-no-chikara)」もご覧ください。"
+        }
+      ]
+    },
+    "en": {
+      "category": "Health and prevention",
+      "subcategory": "Blood pressure",
+      "title": "\"I asked an AI before coming...\" — Welcome! What to do in the exam room after looking up your blood pressure or medicine with AI",
+      "excerpt": "When the AI's answer and your doctor's explanation differ, which should you trust?",
+      "seoTitle": "Is it okay to look up blood pressure or medicine with AI (like ChatGPT)? When AI and your doctor disagree, and how to use AI before a visit",
+      "seoDescription": "More people look up their blood pressure numbers and medicines with generative AI before seeing a doctor. A doctor explains the benefits and pitfalls, why the conversation in the exam room still matters, and how to use AI as a smart \"research assistant\".",
+      "body": [
+        {
+          "kind": "text",
+          "text": "\"Doctor, I actually asked an AI before coming...\" Among fellow doctors, we often talk about how more and more people start a visit this way. They type their checkup blood pressure numbers or the names of their medicines into an AI and look up what they mean before coming in."
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/ai-shirabete-jushin-1.jpg",
+          "caption": "After looking up blood pressure or medicines with AI, talk it over in the consultation room.",
+          "alt": "Illustration of bringing notes from an AI search to talk them over in the consultation room",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "kind": "text",
+          "text": "Many people mention it a little apologetically, but I **welcome it**. Taking an interest in your own body and looking things up is a wonderful thing. With that in mind, let me share a doctor's view on how to work with AI's answers."
+        },
+        {
+          "kind": "text",
+          "text": "### The good side of looking things up with AI"
+        },
+        {
+          "kind": "text",
+          "text": "- **You can look things up the moment you wonder**: Even late at night, even questions that feel awkward to ask\n- **It helps sort out terms**: It can rephrase basics like \"What is systolic blood pressure?\" in plain words\n- **Your questions become clearer**: As you look things up, you start to see what you're actually worried about"
+        },
+        {
+          "kind": "text",
+          "text": "### Pitfalls to watch for"
+        },
+        {
+          "kind": "text",
+          "text": "AI's answers also have limits."
+        },
+        {
+          "kind": "text",
+          "text": "- **Old information can slip in**: For example, the 2025 guideline changed the blood pressure target to \"below 130/80\" regardless of age. Older information like \"below 140/90 for people 75 and over\" may still come up\n- **It stays general**: AI is good at \"what applies to most people,\" but it doesn't know your body\n- **Plausible-sounding mistakes happen**: A confident answer isn't necessarily correct\n- **Be careful what you enter**: Avoid entering anything that identifies you, such as your name or address"
+        },
+        {
+          "kind": "text",
+          "text": "On blood pressure, the Japanese Society of Hypertension has issued a public notice because \"there is a lot of information out there, and people are confused.\" It's reassuring to compare what you find with information from medical societies and public agencies."
+        },
+        {
+          "kind": "text",
+          "text": "### Why the conversation in the exam room still matters"
+        },
+        {
+          "kind": "text",
+          "text": "Even in the same person, blood pressure changes between morning and night, across seasons, and with health, lack of sleep and stress. How medicines work and what side effects appear also differ from person to person."
+        },
+        {
+          "kind": "text",
+          "text": "- The difference between home readings and clinic readings\n- Other medicines you take and other conditions you have\n- Your daily life: work, meals, sleep\n- Physical changes that are hard to put into words, like \"feeling unsteady\" or \"swelling\""
+        },
+        {
+          "kind": "text",
+          "text": "For example, if you ask an AI, \"My systolic pressure is 135 — is that high?\", you'll usually get an answer based on general standards. But the meaning is completely different depending on whether it was measured at home in the morning or on the monitor at work right after rushing in. Whether you have diabetes or kidney disease also changes how it's viewed."
+        },
+        {
+          "kind": "text",
+          "text": "By actually examining you and talking these through, the \"right treatment\" for you comes into view. This is something AI can't yet replace."
+        },
+        {
+          "kind": "text",
+          "text": "### Tips for making AI a smart research assistant"
+        },
+        {
+          "kind": "text",
+          "text": "- **Take your questions written down**: Simply asking, \"The AI said this — what about in my case?\" is plenty\n- **Try showing the AI's answer too**: Looking at the screen or notes together with your doctor makes it easier to sort out what's right and what doesn't apply to you\n- **Take your own records along**: Home blood pressure logs and your medicine notebook make the conversation much more concrete\n- **Don't stop or change medicine based on AI alone**: If something worries you, talk to your doctor first"
+        },
+        {
+          "kind": "text",
+          "text": "### In summary"
+        },
+        {
+          "kind": "text",
+          "text": "Used well, AI is a reliable research assistant. But I believe the final \"answer for you\" comes from a conversation between you and a regular doctor who knows you. Feel free to share what you found with AI with your regular doctor, and build a treatment you're comfortable with together."
+        },
+        {
+          "kind": "text",
+          "text": "If something is troubling you now, please talk with your regular doctor (after we open in October 2027, we'll be glad to see you here too). For how blood pressure targets work, see \"[Is slightly high blood pressure fine as you get older?](/blog/koureisha-ketsuatsu-mokuhyou)\", and on the power of conversation in the exam room, see \"[Why do the same words reach the heart differently in the exam room?](/blog/shinsatsushitsu-no-chikara)\"."
+        }
+      ]
+    },
+    "related": [
+      {
+        "slug": "koureisha-ketsuatsu-mokuhyou",
+        "ja": "年をとったら、血圧は少し高めでいい？——「下げるとふらつく」が心配な方へ",
+        "en": "Is slightly high blood pressure fine as you get older? — For those worried that lowering it will make them unsteady"
+      },
+      {
+        "slug": "ketsuatsu-130-asa",
+        "ja": "40代・50代の血圧は、「130」と「朝の1回」から",
+        "en": "Blood pressure in your 40s and 50s starts with “130” and one morning reading"
+      },
+      {
+        "slug": "shinsatsushitsu-no-chikara",
+        "ja": "同じ言葉なのに、診察室だと心に届くのはなぜ？〜「場」が持つ、もうひとつの治療の力〜",
+        "en": "Why do the same words reach you differently in the exam room? — the other healing power of a “place”"
+      }
+    ],
+    "upcoming": [
       {
         "slug": "katei-ketsuatsu-issho-ni",
         "ja": "「家では低い日もあるんです」——その記録、ぜひ診察室で見せてください",
         "en": "“It's sometimes low at home” — please bring that record to the exam room"
+      },
+      {
+        "slug": "ketsuatsu-kosodate-sedai",
+        "ja": "子育て世代の血圧、気づいたら家で測ってみる",
+        "en": "Parents and blood pressure: once you notice, try measuring at home"
       }
     ]
   }
 ];
 
 export const generatedUpcoming: UpcomingPost[] = [
-  {
-    "slug": "ai-shirabete-jushin",
-    "date": "2027.01.01",
-    "ja": {
-      "title": "「AIに聞いてきたんですが…」大歓迎です——血圧やお薬をAIで調べたあとに、診察室でしてほしいこと",
-      "excerpt": "AIの答えと医師の説明が違ったとき、どちらを信じればいいのでしょう。",
-      "subcategory": "血圧"
-    },
-    "en": {
-      "title": "\"I asked an AI before coming...\" — Welcome! What to do in the exam room after looking up your blood pressure or medicine with AI",
-      "excerpt": "When the AI's answer and your doctor's explanation differ, which should you trust?",
-      "subcategory": "Blood pressure"
-    }
-  },
   {
     "slug": "kouatsu-kusuri-fueru",
     "date": "2027.01.02",
