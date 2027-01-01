@@ -14,6 +14,8 @@ type Section = {
   img: string;
   alt: string;
   hot?: boolean;
+  sub?: string;
+  fold?: boolean;
   steps: string[];
   note?: string;
 };
@@ -34,7 +36,9 @@ const SECTIONS: Section[] = [
   },
   {
     tag: "受付で「車でお待ちください」と言われた方",
-    title: "駐車場所を薬局に知らせる（上の画面のいちばん下）",
+    title: "駐車場所を薬局に知らせる",
+    sub: "（上の画面のいちばん下）",
+    fold: true, // 当てはまる方は少ないので、押したときだけ開く（2027-01-01 所長）
     img: "/preview/signage-pharmacy.jpg",
     alt: "駐車場所を薬局に知らせる欄。受付番号と駐車番号を選び、薬局に知らせるボタンを押す",
     steps: [
@@ -125,40 +129,70 @@ export default function PhoneClient() {
 }
 
 function Card({ s }: { s: Section }) {
+  const title = (
+    <h3 className="mt-1 text-lg font-bold text-primary-dark">
+      {s.title}
+      {s.sub && <span className="block text-base">{s.sub}</span>}
+    </h3>
+  );
+  const tag = (
+    <p
+      className={`text-xs font-bold ${s.hot ? "text-[#c8611a]" : "text-primary"}`}
+    >
+      {s.tag}
+    </p>
+  );
+  const body = (
+    <div className="mt-4 grid gap-5 sm:grid-cols-[220px_1fr]">
+      <img
+        src={s.img}
+        alt={s.alt}
+        className="mx-auto w-56 rounded-2xl border border-ink/10 shadow-soft sm:w-full"
+      />
+      <div>
+        <ol className="space-y-3">
+          {s.steps.map((t, j) => (
+            <li key={t} className="flex gap-3">
+              <span
+                className={`flex h-7 w-7 shrink-0 items-center justify-center rounded-full text-sm font-bold text-white ${s.hot ? "bg-[#f08c2e]" : "bg-primary"}`}
+              >
+                {j + 1}
+              </span>
+              <span className="pt-0.5 text-sm leading-relaxed">{t}</span>
+            </li>
+          ))}
+        </ol>
+        {s.note && (
+          <p className="mt-3 rounded-xl bg-[#f4f8f5] px-3 py-2 text-xs leading-relaxed text-ink/70">
+            {s.note}
+          </p>
+        )}
+      </div>
+    </div>
+  );
+  if (s.fold)
+    return (
+      <details className="group mt-4 rounded-[1.75rem] bg-white p-5 shadow-card">
+        <summary className="flex cursor-pointer list-none items-center gap-3 [&::-webkit-details-marker]:hidden">
+          <div className="min-w-0 flex-1">
+            {tag}
+            {title}
+          </div>
+          <span
+            className="text-2xl text-primary transition-transform group-open:rotate-90"
+            aria-hidden
+          >
+            ›
+          </span>
+        </summary>
+        {body}
+      </details>
+    );
   return (
     <section className="mt-4 rounded-[1.75rem] bg-white p-5 shadow-card">
-      <p
-        className={`text-xs font-bold ${s.hot ? "text-[#c8611a]" : "text-primary"}`}
-      >
-        {s.tag}
-      </p>
-      <h3 className="mt-1 text-lg font-bold text-primary-dark">{s.title}</h3>
-      <div className="mt-4 grid gap-5 sm:grid-cols-[220px_1fr]">
-        <img
-          src={s.img}
-          alt={s.alt}
-          className="mx-auto w-56 rounded-2xl border border-ink/10 shadow-soft sm:w-full"
-        />
-        <div>
-          <ol className="space-y-3">
-            {s.steps.map((t, j) => (
-              <li key={t} className="flex gap-3">
-                <span
-                  className={`flex h-7 w-7 shrink-0 items-center justify-center rounded-full text-sm font-bold text-white ${s.hot ? "bg-[#f08c2e]" : "bg-primary"}`}
-                >
-                  {j + 1}
-                </span>
-                <span className="pt-0.5 text-sm leading-relaxed">{t}</span>
-              </li>
-            ))}
-          </ol>
-          {s.note && (
-            <p className="mt-3 rounded-xl bg-[#f4f8f5] px-3 py-2 text-xs leading-relaxed text-ink/70">
-              {s.note}
-            </p>
-          )}
-        </div>
-      </div>
+      {tag}
+      {title}
+      {body}
     </section>
   );
 }
