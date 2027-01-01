@@ -3222,7 +3222,7 @@ export const generatedPosts: BlogPost[] = [
     "related": [
       {
         "slug": "hai-ntm-sho",
-        "ja": "結核菌の仲間による肺の病気「肺NTM症」は、人にうつる？",
+        "ja": "結核菌の仲間の肺の病気「肺NTM症」。人にはうつりません",
         "en": "A lingering cough or a “shadow” on your checkup — what is pulmonary NTM (MAC) disease? Causes, symptoms, and “Is it contagious?”"
       },
       {
@@ -3256,7 +3256,7 @@ export const generatedPosts: BlogPost[] = [
     "ja": {
       "category": "健康・予防の話",
       "subcategory": "肺・呼吸器・アレルギー",
-      "title": "結核菌の仲間による肺の病気「肺NTM症」は、人にうつる？",
+      "title": "結核菌の仲間の肺の病気「肺NTM症」。人にはうつりません",
       "excerpt": "「肺NTM症って結核の仲間？家族にうつる？」——健診で影を指摘されて不安な方へ。先にお伝えすると、この病気は人から人へはうつりません。",
       "seoTitle": "肺NTM症・肺MAC症とは？ 長引くせきや健診の影の原因と症状、「人にうつるの？」を医師が解説",
       "seoDescription": "肺NTM症（非結核性抗酸菌症）の多くは、肺MAC症と呼ばれるタイプです。結核菌の仲間ですが、人から人へはうつりません。長引くせきや健診の胸の影で見つかる原因、症状、検査と治療の考え方を医師が解説します。",
@@ -10092,7 +10092,7 @@ export const generatedPosts: BlogPost[] = [
       },
       {
         "slug": "shippu-i-arenai",
-        "ja": "湿布でも、胃が荒れることがある",
+        "ja": "湿布の貼りすぎで、胃が荒れることがある",
         "en": "Is a pain patch always safe? Why patches can upset your stomach, and how to use them properly"
       }
     ]
@@ -14400,7 +14400,7 @@ export const generatedPosts: BlogPost[] = [
       },
       {
         "slug": "shippu-i-arenai",
-        "ja": "湿布でも、胃が荒れることがある",
+        "ja": "湿布の貼りすぎで、胃が荒れることがある",
         "en": "Is a pain patch always safe? Why patches can upset your stomach, and how to use them properly"
       },
       {
@@ -15722,7 +15722,7 @@ export const generatedPosts: BlogPost[] = [
       },
       {
         "slug": "fuyu-bate-suibun-tanpaku",
-        "ja": "冬のだるさは、水分とたんぱく質で防ぐ",
+        "ja": "冬のだるさ、水分とたんぱく質は足りていますか",
         "en": "More tired since it got cold? Water and protein for winter fatigue — easy fixes, even from the convenience store"
       },
       {
@@ -17380,7 +17380,7 @@ export const generatedPosts: BlogPost[] = [
       },
       {
         "slug": "female-hair-loss-collection-tips",
-        "ja": "「最近、髪が減った気がする」。その直感は、たいてい正しい",
+        "ja": "「最近、髪が減った気がする」。その直感は、大切なサインかもしれません",
         "en": "\"I feel like my hair is thinning\" — that instinct is usually right"
       }
     ]
@@ -17894,7 +17894,7 @@ export const generatedPosts: BlogPost[] = [
     "related": [
       {
         "slug": "fuyu-bate-suibun-tanpaku",
-        "ja": "冬のだるさは、水分とたんぱく質で防ぐ",
+        "ja": "冬のだるさ、水分とたんぱく質は足りていますか",
         "en": "More tired since it got cold? Water and protein for winter fatigue — easy fixes, even from the convenience store"
       },
       {
@@ -19189,7 +19189,7 @@ export const generatedPosts: BlogPost[] = [
       },
       {
         "slug": "fuyu-bate-suibun-tanpaku",
-        "ja": "冬のだるさは、水分とたんぱく質で防ぐ",
+        "ja": "冬のだるさ、水分とたんぱく質は足りていますか",
         "en": "More tired since it got cold? Water and protein for winter fatigue — easy fixes, even from the convenience store"
       },
       {
@@ -19808,7 +19808,7 @@ export const generatedPosts: BlogPost[] = [
     "ja": {
       "category": "健康・予防の話",
       "subcategory": "食事・運動",
-      "title": "冬のだるさは、水分とたんぱく質で防ぐ",
+      "title": "冬のだるさ、水分とたんぱく質は足りていますか",
       "excerpt": "冬は、のどが渇きにくい季節。でも、体の水分は夏と同じように失われています。",
       "seoTitle": "冬バテ・秋バテの原因は水分不足とたんぱく質不足？ コンビニや簡単レシピでとれる組み合わせ例",
       "seoDescription": "季節の変わり目から冬にかけて疲れやすい方へ。冬はのどが渇きにくく、気づかないうちに水分が不足しがちです。体を支えるたんぱく質も、手軽な食事では不足しやすくなります。こまめな水分補給のコツと、ゆで卵・サラダチキン・豆腐・缶詰・スープなどを使ったコンビニでもできる組み合わせ例を医師が解説します。",
@@ -20593,7 +20593,7 @@ export const generatedPosts: BlogPost[] = [
     "related": [
       {
         "slug": "shippu-i-arenai",
-        "ja": "湿布でも、胃が荒れることがある",
+        "ja": "湿布の貼りすぎで、胃が荒れることがある",
         "en": "Is a pain patch always safe? Why patches can upset your stomach, and how to use them properly"
       },
       {
@@ -20921,7 +20921,7 @@ export const generatedPosts: BlogPost[] = [
     "ja": {
       "category": "健康・予防の話",
       "subcategory": "胃腸・消化器",
-      "title": "湿布でも、胃が荒れることがある",
+      "title": "湿布の貼りすぎで、胃が荒れることがある",
       "excerpt": "胃に触れない湿布でも、胃が荒れることがあります。カギは「血液」です。",
       "seoTitle": "湿布で胃が荒れる？ 貼り薬の痛み止めが胃に届く仕組みと、枚数・飲み薬との併用・強い湿布の注意点",
       "seoDescription": "「飲み薬は胃に悪いから湿布にしている」という方へ。湿布の痛み止めの成分は皮ふから血液に入り、胃を守るバリアを弱めることがあります。ふつうの湿布を1〜2枚なら負担は少ないものの、何枚も貼る、飲み薬の痛み止めと一緒に使う、体の中まで効かせるタイプの貼り薬を使うときは注意が必要です。消化器外科医が解説します。",
@@ -21975,7 +21975,7 @@ export const generatedPosts: BlogPost[] = [
       },
       {
         "slug": "fuyu-bate-suibun-tanpaku",
-        "ja": "冬のだるさは、水分とたんぱく質で防ぐ",
+        "ja": "冬のだるさ、水分とたんぱく質は足りていますか",
         "en": "More tired since it got cold? Water and protein for winter fatigue — easy fixes, even from the convenience store"
       }
     ]
@@ -22214,7 +22214,7 @@ export const generatedPosts: BlogPost[] = [
       },
       {
         "slug": "fuyu-bate-suibun-tanpaku",
-        "ja": "冬のだるさは、水分とたんぱく質で防ぐ",
+        "ja": "冬のだるさ、水分とたんぱく質は足りていますか",
         "en": "More tired since it got cold? Water and protein for winter fatigue — easy fixes, even from the convenience store"
       }
     ]
@@ -22445,7 +22445,7 @@ export const generatedPosts: BlogPost[] = [
       },
       {
         "slug": "shippu-i-arenai",
-        "ja": "湿布でも、胃が荒れることがある",
+        "ja": "湿布の貼りすぎで、胃が荒れることがある",
         "en": "Is a pain patch always safe? Why patches can upset your stomach, and how to use them properly"
       }
     ],
@@ -23187,12 +23187,12 @@ export const generatedPosts: BlogPost[] = [
     "related": [
       {
         "slug": "hada-are-shokumotsu-allergy",
-        "ja": "食物アレルギーの入り口は、口より肌だった",
+        "ja": "食物アレルギーの入り口は、口より肌のことが多い",
         "en": "Does food allergy start in the skin, not the mouth? — Before baby food, get the skin smooth"
       },
       {
         "slug": "ige-yousei-taberu",
-        "ja": "血液検査で「陽性」でも、食べられることがある",
+        "ja": "アレルギーの血液検査で「陽性」。いつも食べている物も、やめるべき？",
         "en": "A \"positive\" allergy blood test: should my child stop eating that food? — What matters more than the number"
       },
       {
@@ -23235,7 +23235,7 @@ export const generatedPosts: BlogPost[] = [
     "ja": {
       "category": "健康・予防の話",
       "subcategory": "子どもの健康",
-      "title": "食物アレルギーの入り口は、口より肌だった",
+      "title": "食物アレルギーの入り口は、口より肌のことが多い",
       "excerpt": "食べてもいない食べ物に、なぜ検査で反応が出るのでしょう。答えは、赤ちゃんの肌にありました。",
       "seoTitle": "食物アレルギーは肌荒れから？ 経皮感作の仕組みと、離乳食の前にできる赤ちゃんのスキンケア",
       "seoDescription": "食物アレルギーは、湿しんで荒れた肌から食べ物の成分が入ることで起こりやすくなります（経皮感作）。昔と今の考え方の違い、口から入ると味方・肌から入ると敵になる仕組み、離乳食の前に肌を整えるスキンケアを医師が解説します。",
@@ -23470,7 +23470,7 @@ export const generatedPosts: BlogPost[] = [
     "ja": {
       "category": "健康・予防の話",
       "subcategory": "子どもの健康",
-      "title": "血液検査で「陽性」でも、食べられることがある",
+      "title": "アレルギーの血液検査で「陽性」。いつも食べている物も、やめるべき？",
       "excerpt": "毎日おいしく食べていた小麦。検査の結果を見たとたん、食べさせるのが怖くなっていませんか。",
       "seoTitle": "アレルギー検査（IgE抗体）で陽性でも食べられる？ 陽性と食物アレルギーの違いと、自己判断で除去しない理由",
       "seoDescription": "血液検査でIgE抗体が陽性でも、食べて症状が出なければ食物アレルギーとは限りません。検査で分かること・分からないこと、食べられている物を除くとかえって治りにくくなる理由、結果を見たときの相談の仕方を医師が解説します。",
@@ -23979,7 +23979,7 @@ export const generatedPosts: BlogPost[] = [
       },
       {
         "slug": "hada-are-shokumotsu-allergy",
-        "ja": "食物アレルギーの入り口は、口より肌だった",
+        "ja": "食物アレルギーの入り口は、口より肌のことが多い",
         "en": "Does food allergy start in the skin, not the mouth? — Before baby food, get the skin smooth"
       },
       {
@@ -24225,7 +24225,7 @@ export const generatedPosts: BlogPost[] = [
     "related": [
       {
         "slug": "hada-are-shokumotsu-allergy",
-        "ja": "食物アレルギーの入り口は、口より肌だった",
+        "ja": "食物アレルギーの入り口は、口より肌のことが多い",
         "en": "Does food allergy start in the skin, not the mouth? — Before baby food, get the skin smooth"
       },
       {
@@ -24476,7 +24476,7 @@ export const generatedPosts: BlogPost[] = [
     "related": [
       {
         "slug": "ige-yousei-taberu",
-        "ja": "血液検査で「陽性」でも、食べられることがある",
+        "ja": "アレルギーの血液検査で「陽性」。いつも食べている物も、やめるべき？",
         "en": "A \"positive\" allergy blood test: should my child stop eating that food? — What matters more than the number"
       },
       {
@@ -24753,7 +24753,7 @@ export const generatedPosts: BlogPost[] = [
       },
       {
         "slug": "ige-yousei-taberu",
-        "ja": "血液検査で「陽性」でも、食べられることがある",
+        "ja": "アレルギーの血液検査で「陽性」。いつも食べている物も、やめるべき？",
         "en": "A \"positive\" allergy blood test: should my child stop eating that food? — What matters more than the number"
       }
     ]
@@ -25281,7 +25281,7 @@ export const generatedPosts: BlogPost[] = [
     "related": [
       {
         "slug": "ige-yousei-taberu",
-        "ja": "血液検査で「陽性」でも、食べられることがある",
+        "ja": "アレルギーの血液検査で「陽性」。いつも食べている物も、やめるべき？",
         "en": "A \"positive\" allergy blood test: should my child stop eating that food? — What matters more than the number"
       },
       {
@@ -27389,7 +27389,7 @@ export const generatedUpcoming: UpcomingPost[] = [
     "slug": "female-hair-loss-collection-tips",
     "date": "2027.01.10",
     "ja": {
-      "title": "「最近、髪が減った気がする」。その直感は、たいてい正しい",
+      "title": "「最近、髪が減った気がする」。その直感は、大切なサインかもしれません",
       "excerpt": "「気のせいですよ」と言われても、自分の髪のことは自分がいちばん知っています。",
       "subcategory": "髪・皮膚"
     },

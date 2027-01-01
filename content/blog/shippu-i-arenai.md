@@ -5,7 +5,7 @@ category_ja: 健康・予防の話
 category_en: Health and prevention
 subcategory_ja: 胃腸・消化器
 subcategory_en: Stomach & digestion
-title_ja: "湿布でも、胃が荒れることがある"
+title_ja: "湿布の貼りすぎで、胃が荒れることがある"
 title_en: "Is a pain patch always safe? Why patches can upset your stomach, and how to use them properly"
 excerpt_ja: "胃に触れない湿布でも、胃が荒れることがあります。カギは「血液」です。"
 excerpt_en: "Even a patch that never touches your stomach can irritate it. The key is your bloodstream."

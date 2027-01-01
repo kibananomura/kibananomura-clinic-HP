@@ -5,7 +5,7 @@ category_ja: 健康・予防の話
 category_en: Health and prevention
 subcategory_ja: 肺・呼吸器・アレルギー
 subcategory_en: Lungs, breathing & allergies
-title_ja: "結核菌の仲間による肺の病気「肺NTM症」は、人にうつる？"
+title_ja: "結核菌の仲間の肺の病気「肺NTM症」。人にはうつりません"
 title_en: A lingering cough or a “shadow” on your checkup — what is pulmonary NTM (MAC) disease? Causes, symptoms, and “Is it contagious?”
 excerpt_ja: 「肺NTM症って結核の仲間？家族にうつる？」——健診で影を指摘されて不安な方へ。先にお伝えすると、この病気は人から人へはうつりません。
 excerpt_en: “Is pulmonary NTM a kind of tuberculosis? Can my family catch it?” If a checkup found a shadow on your lungs, here's the reassuring first answer — it doesn't spread from person to person.

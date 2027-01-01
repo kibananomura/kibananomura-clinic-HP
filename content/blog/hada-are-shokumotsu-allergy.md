@@ -5,7 +5,7 @@ category_ja: 健康・予防の話
 category_en: Health and prevention
 subcategory_ja: 子どもの健康
 subcategory_en: Children's health
-title_ja: "食物アレルギーの入り口は、口より肌だった"
+title_ja: "食物アレルギーの入り口は、口より肌のことが多い"
 title_en: "Does food allergy start in the skin, not the mouth? — Before baby food, get the skin smooth"
 excerpt_ja: "食べてもいない食べ物に、なぜ検査で反応が出るのでしょう。答えは、赤ちゃんの肌にありました。"
 excerpt_en: "How can a baby test positive to a food they've never eaten? The answer lies in their skin."

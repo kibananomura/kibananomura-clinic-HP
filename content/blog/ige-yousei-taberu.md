@@ -5,7 +5,7 @@ category_ja: 健康・予防の話
 category_en: Health and prevention
 subcategory_ja: 子どもの健康
 subcategory_en: Children's health
-title_ja: "血液検査で「陽性」でも、食べられることがある"
+title_ja: "アレルギーの血液検査で「陽性」。いつも食べている物も、やめるべき？"
 title_en: "A \"positive\" allergy blood test: should my child stop eating that food? — What matters more than the number"
 excerpt_ja: "毎日おいしく食べていた小麦。検査の結果を見たとたん、食べさせるのが怖くなっていませんか。"
 excerpt_en: "Your child has eaten bread happily every day. Then a test result made you afraid to serve it."

@@ -492,7 +492,7 @@ const ja: SiteDict = {
       },
       {
         title: "受付から診察までの流れ",
-        body: "予約の方も、予約なしで来られた方も受け付けます。問診が済んで準備が整った方から、先に診察室に入っていただき、医師がうかがう形にする予定です。スマホでの問診が難しい方は、診察室でスタッフがお手伝いします。",
+        body: "予約の方も、予約なしで来られた方も受け付ける予定です。問診が済んで準備が整った方から、先に診察室に入っていただき、医師がうかがいます。問診の入力は、診察室でスタッフがお手伝いすることもできます。",
       },
       {
         title: "地元の医師が、長く診続ける",
@@ -1477,7 +1477,7 @@ const en: SiteDict = {
       },
       {
         title: "From reception to your consultation",
-        body: "You can book a time or simply walk in. Once your questionnaire is done and you are ready, we plan to show you into an exam room first, and the doctor will come to you. If filling in the questionnaire on a smartphone is hard, our staff will help you in the exam room.",
+        body: "You will be able to book a time or simply walk in. Once your questionnaire is done and you are ready, we plan to show you into an exam room first, and the doctor will come to you. Our staff can also help you fill in the questionnaire in the exam room.",
       },
       {
         title: "A local doctor who keeps caring, long-term",
