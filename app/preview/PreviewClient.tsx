@@ -170,7 +170,7 @@ function TodayStatus() {
     const t = setInterval(() => setNow(new Date()), 60_000);
     return () => clearInterval(t);
   }, []);
-  if (!now) return <div className="-mt-4 relative z-10 h-[420px] rounded-2xl bg-white shadow-card" />;
+  if (!now) return <div className="-mt-4 relative z-10 h-[330px] rounded-2xl bg-white shadow-card" />;
   const t = now.getHours() * 60 + now.getMinutes();
   const slots = slotsOf(now.getDay());
   const open = slots.find((s) => t >= s.open && t <= s.last);
@@ -218,10 +218,10 @@ function Crowd() {
   const groups = 4; // 見本の数字
   const level = 1; // 目安の分け方（仮）：0〜2組＝空いている、3〜5組＝ふつう、6組以上＝混んでいる。開所前に所長と決める
   return (
-    <div className="mt-3 border-t border-ink/10 pt-3">
-      <p className="flex items-baseline justify-between text-xs font-bold text-ink/50">
-        いまの混み具合<span className="rounded-full bg-ink/10 px-2 py-0.5 text-[10px] text-ink/60">見本の数字</span>
-      </p>
+    <div className="relative mt-3 overflow-hidden border-t border-ink/10 pt-3">
+      {/* 見本のしるし：本番と同じ見た目のまま、背景に薄く SAMPLE（2027-01-01 所長） */}
+      <span aria-hidden className="pointer-events-none absolute inset-0 flex select-none items-center justify-center text-6xl font-black tracking-widest text-ink/[0.07] -rotate-12">SAMPLE</span>
+      <p className="text-xs font-bold text-ink/50">いまの混み具合</p>
       <p className="mt-1 text-base">
         診療所内で待っている方 <b className="text-2xl text-primary-dark">{groups}</b> 組
       </p>
@@ -230,14 +230,12 @@ function Crowd() {
           <span key={l} className={`rounded-full py-1 ${i === level ? "bg-primary text-white" : "bg-[#f4f8f5] text-ink/40"}`}>{l}</span>
         ))}
       </div>
-      <p className="mt-2 text-[11px] leading-relaxed text-ink/60">開所後は、受付の実際の数字を出します（いまは見本）。熱のある方は数に入れません。</p>
-      <p className="mt-1 text-[11px] leading-relaxed text-ink/60">
-        熱のある方と、そうでない方は、駐車場から診察までの動線を分けます。
-        <Link href="/blog/kansen-dousen-bunri" className="font-bold text-primary underline underline-offset-2">動線について</Link>
+      <p className="mt-2 text-[11px] leading-relaxed text-ink/60">
+        受付の実際の数字です。熱のある方は入りません（<Link href="/blog/kansen-dousen-bunri" className="font-bold text-primary underline underline-offset-2">動線を分けています</Link>）。
+        <br />
+        具合が悪いときは、混んでいても遠慮なくお越しください。
       </p>
-      <p className="mt-1 text-[11px] leading-relaxed text-ink/60">熱のある方は、来所前にWeb予約の発熱の方用の枠からご予約ください（空いている時間が分かります）。</p>
-      <p className="mt-1 text-[11px] font-bold leading-relaxed text-ink/70">具合が悪いときは、混んでいても遠慮なくお越しください。急な強い症状は119番へ。</p>
-      <Link href="/preview/phone" className="mt-2 flex items-center justify-between rounded-xl bg-[#f4f8f5] px-3 py-2.5 text-sm font-bold text-primary-dark">
+      <Link href="/preview/phone" className="relative mt-2 flex items-center justify-between rounded-xl bg-[#f4f8f5] px-3 py-2.5 text-sm font-bold text-primary-dark">
         番号をお持ちの方：呼び出し状況を見る <span aria-hidden>›</span>
       </Link>
     </div>
