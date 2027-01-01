@@ -3,8 +3,8 @@ date: 2026.10.07
 cover: /blog/kansen-dousen-bunri.jpg
 category_ja: 診療所づくり
 category_en: Building the clinic
-title_ja: 発熱の方の動線を、他の患者さんと完全に分けている理由
-title_en: Why we keep patients with a fever completely separate from everyone else
+title_ja: 発熱の方の動線を、他の患者さんと分けている理由
+title_en: Why we keep patients with a fever on a separate route from everyone else
 excerpt_ja: 「熱があるとき、病院に行くこと自体が怖い」。その不安に、当診療所は建物の設計段階から向き合っています。駐車場から診療所内の動線まで、理由をお話しします。
 excerpt_en: Going to the clinic itself feels scary when you have a fever — we took that worry seriously from the very first stage of designing this building.
 seo_description_ja: "木花のむら診療所は、熱のある方の動線をほかの患者さんと分けています。駐車場の発熱専用の4台分、車の中での診察や検体の採取、専用の屋外トイレなど、建物の設計段階から感染対策を組み込んだ理由を所長が説明します。"

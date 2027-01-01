@@ -4359,7 +4359,7 @@ export const generatedPosts: BlogPost[] = [
     "coverHeight": 900,
     "ja": {
       "category": "診療所づくり",
-      "title": "発熱の方の動線を、他の患者さんと完全に分けている理由",
+      "title": "発熱の方の動線を、他の患者さんと分けている理由",
       "excerpt": "「熱があるとき、病院に行くこと自体が怖い」。その不安に、当診療所は建物の設計段階から向き合っています。駐車場から診療所内の動線まで、理由をお話しします。",
       "seoDescription": "木花のむら診療所は、熱のある方の動線をほかの患者さんと分けています。駐車場の発熱専用の4台分、車の中での診察や検体の採取、専用の屋外トイレなど、建物の設計段階から感染対策を組み込んだ理由を所長が説明します。",
       "body": [
@@ -4423,7 +4423,7 @@ export const generatedPosts: BlogPost[] = [
     },
     "en": {
       "category": "Building the clinic",
-      "title": "Why we keep patients with a fever completely separate from everyone else",
+      "title": "Why we keep patients with a fever on a separate route from everyone else",
       "excerpt": "Going to the clinic itself feels scary when you have a fever — we took that worry seriously from the very first stage of designing this building.",
       "seoDescription": "Kibana Nomura Clinic keeps patients with fever on a separate route from everyone else: four dedicated parking spaces, exams and sample collection from your car, and a separate outdoor restroom. The director explains why infection control was built in from the design stage.",
       "body": [
@@ -5344,8 +5344,8 @@ export const generatedPosts: BlogPost[] = [
       },
       {
         "slug": "kansen-dousen-bunri",
-        "ja": "発熱の方の動線を、他の患者さんと完全に分けている理由",
-        "en": "Why we keep patients with a fever completely separate from everyone else"
+        "ja": "発熱の方の動線を、他の患者さんと分けている理由",
+        "en": "Why we keep patients with a fever on a separate route from everyone else"
       }
     ]
   },
@@ -9361,8 +9361,8 @@ export const generatedPosts: BlogPost[] = [
       },
       {
         "slug": "kansen-dousen-bunri",
-        "ja": "発熱の方の動線を、他の患者さんと完全に分けている理由",
-        "en": "Why we keep patients with a fever completely separate from everyone else"
+        "ja": "発熱の方の動線を、他の患者さんと分けている理由",
+        "en": "Why we keep patients with a fever on a separate route from everyone else"
       }
     ]
   },
