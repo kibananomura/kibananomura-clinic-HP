@@ -812,6 +812,7 @@ export const COMMON_EMPLOYMENT_TERMS = {
       { label: "社会保険", value: "社会保険完備（健康保険・厚生年金・雇用保険・労災保険 ※パートは勤務時間に応じて法定通り加入）" },
       { label: "通勤手当", value: "規定支給（燃費×通勤距離〈Googleマップ上の経路距離〉×勤務日数で算出、月額上限10,000円（案））" },
       { label: "福利厚生", value: "制服貸与、スタッフルーム完備予定" },
+      { label: "受動喫煙の防止", value: "敷地内禁煙（建物の中・駐車場を含め、敷地の中ではたばこを吸えません）" },
     ],
   },
   en: {
@@ -831,6 +832,7 @@ export const COMMON_EMPLOYMENT_TERMS = {
       { label: "Social insurance", value: "Full social insurance (health, pension, employment, workers' comp; part-time staff enrolled per statutory thresholds based on hours worked)" },
       { label: "Commuting allowance", value: "Paid per policy (calculated as vehicle fuel efficiency × commuting distance via Google Maps × working days, capped at JPY 10,000/month (tentative))" },
       { label: "Benefits", value: "Uniforms provided, staff room planned" },
+      { label: "Secondhand smoke", value: "Smoke-free premises (no smoking anywhere on site, including inside the building and the parking lot)" },
     ],
   },
 } as const;
