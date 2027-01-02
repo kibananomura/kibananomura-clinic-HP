@@ -23,9 +23,9 @@ export default function Director({ withPortrait = true }: { withPortrait?: boole
           {/* 写真の列を右の文章と同じ高さまで伸ばし、その中で写真がついてくる（下に大きな空白を作らない） */}
           {withPortrait && (
           <FadeIn className="lg:self-stretch">
-            <div className="relative mx-auto w-full max-w-md lg:sticky lg:top-36 lg:max-w-none">
+            <div className="relative mx-auto w-full max-w-[280px] sm:max-w-xs lg:sticky lg:top-36 lg:max-w-sm">
               <Blossom className="absolute -left-3 -top-3 z-10 h-12 w-12 opacity-90" />
-              <div className="relative aspect-[4/5] w-full overflow-hidden rounded-4xl shadow-soft">
+              <div className="relative aspect-square w-full overflow-hidden rounded-4xl shadow-soft">
                 <Image
                   src="/director.png"
                   alt={t.director.portraitAria}

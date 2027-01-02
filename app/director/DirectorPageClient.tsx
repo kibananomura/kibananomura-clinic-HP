@@ -24,7 +24,7 @@ export default function DirectorPageClient() {
         <div className="container-page relative">
           <div className="mx-auto grid max-w-5xl items-center gap-8 md:grid-cols-[2fr_3fr]">
             <FadeIn>
-              <div className="relative mx-auto aspect-[4/5] w-full max-w-xs overflow-hidden rounded-4xl shadow-soft">
+              <div className="relative mx-auto aspect-square w-full max-w-[280px] sm:max-w-xs overflow-hidden rounded-4xl shadow-soft">
                 <Image src="/director.png" alt={d.portraitAria} fill priority sizes="(max-width: 768px) 80vw, 30vw" className="object-cover object-top" />
               </div>
             </FadeIn>
