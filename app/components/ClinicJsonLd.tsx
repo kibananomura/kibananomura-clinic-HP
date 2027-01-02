@@ -83,6 +83,9 @@ export default function ClinicJsonLd() {
     alternateName: [...BRAND.ja.alternateNames],
     description: SITE_SEO.description,
     url: BASE_URL,
+    // 検索結果で使ってほしい画像は診療所のロゴ（所長の顔写真を出さない。2027-01-02 所長指示）
+    logo: `${BASE_URL}/logo.png`,
+    image: `${BASE_URL}/og-image.png`,
     // 同じ診療所の公式アカウント（検索エンジン向け）
     sameAs: [FACEBOOK_URL, LINE_URL, INSTAGRAM_URL, YOUTUBE_URL].filter(Boolean),
     address: {

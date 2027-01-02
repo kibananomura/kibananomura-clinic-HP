@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "所長 野村信介（医師）｜木花のむら診療所",
     url: `${BASE_URL}/director`,
-    images: ["/director.png"],
+    images: ["/og-image.png"], // SNSで共有したときも顔写真でなくロゴ（2027-01-02 所長指示）
   },
 };
 
@@ -24,7 +24,6 @@ const personJsonLd = {
   alternateName: ["野村 信介", "のむら しんすけ", "Shinsuke Nomura"],
   jobTitle: "所長",
   url: `${BASE_URL}/director`,
-  image: `${BASE_URL}/director.png`,
   medicalSpecialty: ["Surgery", "Gastroenterology"],
   alumniOf: { "@type": "CollegeOrUniversity", name: "防衛医科大学校" },
   hasCredential: [
