@@ -146,6 +146,7 @@ export const BLOG_TAGS: Record<string, BlogTags> = {
 
   // 男性の健康（日付未定）
   "loh-chiryo": { ja: ["男性更年期", "LOH症候群"], en: ["Male menopause", "LOH syndrome"] },
+  "henzutsu-hajimari-nou": { ja: ["片頭痛", "頭痛", "肩こり", "痛み止め"], en: ["Migraine", "Headache", "Stiff shoulders", "Painkillers"] },
   "loh-kizuki": { ja: ["男性更年期", "LOH症候群", "疲れ"], en: ["Male menopause", "LOH syndrome", "Fatigue"] },
 };
 

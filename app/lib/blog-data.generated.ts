@@ -16596,7 +16596,7 @@ export const generatedPosts: BlogPost[] = [
   {
     "slug": "hashiru-wakibara-itami",
     "date": "2026.11.23",
-    "updated": "2027.01.03",
+    "updated": "2027.01.02",
     "cover": "/blog/hashiru-wakibara-itami.jpg",
     "coverVersion": "97590a06",
     "coverWidth": 1600,
@@ -20314,6 +20314,13 @@ export const generatedPosts: BlogPost[] = [
         "slug": "me-kata-kubi-reset",
         "ja": "スマホで重くなった目と首と肩に、1日5分のリセット",
         "en": "Eyes, neck and shoulders heavy from screens? A 5-minute daily reset — no need to be perfect"
+      }
+    ],
+    "upcoming": [
+      {
+        "slug": "henzutsu-hajimari-nou",
+        "ja": "片頭痛の始まりは、血管より脳にある",
+        "en": "Migraine begins in the brain, more than in the blood vessels"
       }
     ]
   },
@@ -27779,6 +27786,20 @@ export const generatedUpcoming: UpcomingPost[] = [
       "title": "Kampo for dizziness on standing is chosen by constitution — cautions with over-the-counter Kampo",
       "excerpt": "Have you ever stood in a pharmacy looking for “Kampo for dizziness,” unsure which one to pick?",
       "subcategory": "Sleep & rest"
+    }
+  },
+  {
+    "slug": "henzutsu-hajimari-nou",
+    "date": "2027.01.20",
+    "ja": {
+      "title": "片頭痛の始まりは、血管より脳にある",
+      "excerpt": "「血管が広がって、ズキズキする」。そう聞いてきた方に、ここ20年ほどで変わった片頭痛の考え方をお伝えします。",
+      "subcategory": "頭痛・脳神経"
+    },
+    "en": {
+      "title": "Migraine begins in the brain, more than in the blood vessels",
+      "excerpt": "\"The blood vessels widen, and it throbs.\" If that is what you have heard, here is how our understanding of migraine has changed over the past 20 years.",
+      "subcategory": "Headache & nerves"
     }
   }
 ];

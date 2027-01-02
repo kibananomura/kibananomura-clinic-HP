@@ -40,6 +40,7 @@ const SUBCATEGORY_ORDER: { ja: string; en: string }[] = [
   { ja: "糖尿病・生活習慣病", en: "Diabetes & lifestyle diseases" },
   { ja: "食事・運動", en: "Diet & exercise" },
   { ja: "睡眠・休養", en: "Sleep & rest" },
+  { ja: "頭痛・脳神経", en: "Headache & nerves" },
   { ja: "健診・検査", en: "Checkups & tests" },
   { ja: "髪・皮膚", en: "Hair & skin" },
   { ja: "足・腰・けが", en: "Feet, back & injuries" },
