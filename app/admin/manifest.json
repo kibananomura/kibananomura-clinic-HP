@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T23:21:59.767Z",
+  "generatedAt": "2027-01-02T06:32:31.051Z",
   "categories": [
     {
       "label": "労務規程一式（就業規則・賃金規程・各種規程）",
@@ -171,7 +171,7 @@
           "modified": "2026-10-19"
         },
         {
-          "name": "木花のむら診療所_就業規則案_改訂版_20261015",
+          "name": "木花のむら総合診療所_就業規則案_改訂版_20261015",
           "url": "/admin-docs/work-rules-draft/%E6%9C%A8%E8%8A%B1%E3%81%AE%E3%82%80%E3%82%89%E7%B7%8F%E5%90%88%E8%A8%BA%E7%99%82%E6%89%80_%E5%B0%B1%E6%A5%AD%E8%A6%8F%E5%89%87%E6%A1%88_%E6%94%B9%E8%A8%82%E7%89%88_20261015.pdf",
           "blobUrl": "https://ck8huzl3ywaclnro.private.blob.vercel-storage.com/work-rules-draft/%E6%9C%A8%E8%8A%B1%E3%81%AE%E3%82%80%E3%82%89%E7%B7%8F%E5%90%88%E8%A8%BA%E7%99%82%E6%89%80_%E5%B0%B1%E6%A5%AD%E8%A6%8F%E5%89%87%E6%A1%88_%E6%94%B9%E8%A8%82%E7%89%88_20261015.pdf",
           "htmlUrl": null,
@@ -219,13 +219,13 @@
       "order": 5,
       "files": [
         {
-          "name": "木花のむら診療所_採用面接質問チェックシート_20261016",
-          "url": "/admin-docs/interview-checklist/%E6%9C%A8%E8%8A%B1%E3%81%AE%E3%82%80%E3%82%89%E8%A8%BA%E7%99%82%E6%89%80_%E6%8E%A1%E7%94%A8%E9%9D%A2%E6%8E%A5%E8%B3%AA%E5%95%8F%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF%E3%82%B7%E3%83%BC%E3%83%88_20261016.pdf",
-          "blobUrl": "https://ck8huzl3ywaclnro.private.blob.vercel-storage.com/interview-checklist/%E6%9C%A8%E8%8A%B1%E3%81%AE%E3%82%80%E3%82%89%E8%A8%BA%E7%99%82%E6%89%80_%E6%8E%A1%E7%94%A8%E9%9D%A2%E6%8E%A5%E8%B3%AA%E5%95%8F%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF%E3%82%B7%E3%83%BC%E3%83%88_20261016.pdf",
-          "htmlUrl": "/admin-docs/interview-checklist/%E6%9C%A8%E8%8A%B1%E3%81%AE%E3%82%80%E3%82%89%E8%A8%BA%E7%99%82%E6%89%80_%E6%8E%A1%E7%94%A8%E9%9D%A2%E6%8E%A5%E8%B3%AA%E5%95%8F%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF%E3%82%B7%E3%83%BC%E3%83%88_20261016.html",
-          "blobHtmlUrl": "https://ck8huzl3ywaclnro.private.blob.vercel-storage.com/interview-checklist/%E6%9C%A8%E8%8A%B1%E3%81%AE%E3%82%80%E3%82%89%E8%A8%BA%E7%99%82%E6%89%80_%E6%8E%A1%E7%94%A8%E9%9D%A2%E6%8E%A5%E8%B3%AA%E5%95%8F%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF%E3%82%B7%E3%83%BC%E3%83%88_20261016.html",
-          "sizeKB": 1377,
-          "modified": "2026-10-19"
+          "name": "木花のむら診療所_採用面接質問チェックシート_20261202",
+          "url": "/admin-docs/interview-checklist/%E6%9C%A8%E8%8A%B1%E3%81%AE%E3%82%80%E3%82%89%E8%A8%BA%E7%99%82%E6%89%80_%E6%8E%A1%E7%94%A8%E9%9D%A2%E6%8E%A5%E8%B3%AA%E5%95%8F%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF%E3%82%B7%E3%83%BC%E3%83%88_20261202.pdf",
+          "blobUrl": "https://ck8huzl3ywaclnro.private.blob.vercel-storage.com/interview-checklist/%E6%9C%A8%E8%8A%B1%E3%81%AE%E3%82%80%E3%82%89%E8%A8%BA%E7%99%82%E6%89%80_%E6%8E%A1%E7%94%A8%E9%9D%A2%E6%8E%A5%E8%B3%AA%E5%95%8F%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF%E3%82%B7%E3%83%BC%E3%83%88_20261202.pdf",
+          "htmlUrl": "/admin-docs/interview-checklist/%E6%9C%A8%E8%8A%B1%E3%81%AE%E3%82%80%E3%82%89%E8%A8%BA%E7%99%82%E6%89%80_%E6%8E%A1%E7%94%A8%E9%9D%A2%E6%8E%A5%E8%B3%AA%E5%95%8F%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF%E3%82%B7%E3%83%BC%E3%83%88_20261202.html",
+          "blobHtmlUrl": "https://ck8huzl3ywaclnro.private.blob.vercel-storage.com/interview-checklist/%E6%9C%A8%E8%8A%B1%E3%81%AE%E3%82%80%E3%82%89%E8%A8%BA%E7%99%82%E6%89%80_%E6%8E%A1%E7%94%A8%E9%9D%A2%E6%8E%A5%E8%B3%AA%E5%95%8F%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF%E3%82%B7%E3%83%BC%E3%83%88_20261202.html",
+          "sizeKB": 1452,
+          "modified": "2026-12-02"
         },
         {
           "name": "【過去版】木花のむら診療所_採用面接質問チェックシート_20260929",
@@ -235,6 +235,15 @@
           "blobHtmlUrl": null,
           "sizeKB": 845,
           "modified": "2026-09-29"
+        },
+        {
+          "name": "【過去版】木花のむら診療所_採用面接質問チェックシート_20261016",
+          "url": "/admin-docs/interview-checklist/%E6%9C%A8%E8%8A%B1%E3%81%AE%E3%82%80%E3%82%89%E8%A8%BA%E7%99%82%E6%89%80_%E6%8E%A1%E7%94%A8%E9%9D%A2%E6%8E%A5%E8%B3%AA%E5%95%8F%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF%E3%82%B7%E3%83%BC%E3%83%88_20261016.pdf",
+          "blobUrl": "https://ck8huzl3ywaclnro.private.blob.vercel-storage.com/interview-checklist/%E6%9C%A8%E8%8A%B1%E3%81%AE%E3%82%80%E3%82%89%E8%A8%BA%E7%99%82%E6%89%80_%E6%8E%A1%E7%94%A8%E9%9D%A2%E6%8E%A5%E8%B3%AA%E5%95%8F%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF%E3%82%B7%E3%83%BC%E3%83%88_20261016.pdf",
+          "htmlUrl": "/admin-docs/interview-checklist/%E6%9C%A8%E8%8A%B1%E3%81%AE%E3%82%80%E3%82%89%E8%A8%BA%E7%99%82%E6%89%80_%E6%8E%A1%E7%94%A8%E9%9D%A2%E6%8E%A5%E8%B3%AA%E5%95%8F%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF%E3%82%B7%E3%83%BC%E3%83%88_20261016.html",
+          "blobHtmlUrl": "https://ck8huzl3ywaclnro.private.blob.vercel-storage.com/interview-checklist/%E6%9C%A8%E8%8A%B1%E3%81%AE%E3%82%80%E3%82%89%E8%A8%BA%E7%99%82%E6%89%80_%E6%8E%A1%E7%94%A8%E9%9D%A2%E6%8E%A5%E8%B3%AA%E5%95%8F%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF%E3%82%B7%E3%83%BC%E3%83%88_20261016.html",
+          "sizeKB": 1377,
+          "modified": "2026-10-19"
         }
       ]
     },
@@ -263,8 +272,8 @@
           "blobUrl": "https://ck8huzl3ywaclnro.private.blob.vercel-storage.com/pre-opening-training/00_%E7%90%86%E5%BF%B5%E3%81%AE%E4%BD%93%E7%B3%BB%E3%81%A8%E8%A1%8C%E5%8B%95%E6%8C%87%E9%87%9D.pdf",
           "htmlUrl": "/admin-docs/pre-opening-training/00_%E7%90%86%E5%BF%B5%E3%81%AE%E4%BD%93%E7%B3%BB%E3%81%A8%E8%A1%8C%E5%8B%95%E6%8C%87%E9%87%9D.html",
           "blobHtmlUrl": "https://ck8huzl3ywaclnro.private.blob.vercel-storage.com/pre-opening-training/00_%E7%90%86%E5%BF%B5%E3%81%AE%E4%BD%93%E7%B3%BB%E3%81%A8%E8%A1%8C%E5%8B%95%E6%8C%87%E9%87%9D.html",
-          "sizeKB": 2462,
-          "modified": "2026-11-26"
+          "sizeKB": 2496,
+          "modified": "2026-12-23"
         },
         {
           "name": "01_研修カリキュラム",
@@ -272,8 +281,8 @@
           "blobUrl": "https://ck8huzl3ywaclnro.private.blob.vercel-storage.com/pre-opening-training/01_%E7%A0%94%E4%BF%AE%E3%82%AB%E3%83%AA%E3%82%AD%E3%83%A5%E3%83%A9%E3%83%A0.pdf",
           "htmlUrl": "/admin-docs/pre-opening-training/01_%E7%A0%94%E4%BF%AE%E3%82%AB%E3%83%AA%E3%82%AD%E3%83%A5%E3%83%A9%E3%83%A0.html",
           "blobHtmlUrl": "https://ck8huzl3ywaclnro.private.blob.vercel-storage.com/pre-opening-training/01_%E7%A0%94%E4%BF%AE%E3%82%AB%E3%83%AA%E3%82%AD%E3%83%A5%E3%83%A9%E3%83%A0.html",
-          "sizeKB": 841,
-          "modified": "2026-12-01"
+          "sizeKB": 1055,
+          "modified": "2027-01-02"
         },
         {
           "name": "02_研修スケジュール",
@@ -281,8 +290,8 @@
           "blobUrl": "https://ck8huzl3ywaclnro.private.blob.vercel-storage.com/pre-opening-training/02_%E7%A0%94%E4%BF%AE%E3%82%B9%E3%82%B1%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB.pdf",
           "htmlUrl": "/admin-docs/pre-opening-training/02_%E7%A0%94%E4%BF%AE%E3%82%B9%E3%82%B1%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB.html",
           "blobHtmlUrl": "https://ck8huzl3ywaclnro.private.blob.vercel-storage.com/pre-opening-training/02_%E7%A0%94%E4%BF%AE%E3%82%B9%E3%82%B1%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB.html",
-          "sizeKB": 685,
-          "modified": "2026-12-01"
+          "sizeKB": 1037,
+          "modified": "2027-01-02"
         },
         {
           "name": "10_T-01_医師は医師にしかできないことに集中する",
@@ -290,8 +299,8 @@
           "blobUrl": "https://ck8huzl3ywaclnro.private.blob.vercel-storage.com/pre-opening-training/10_T-01_%E5%8C%BB%E5%B8%AB%E3%81%AF%E5%8C%BB%E5%B8%AB%E3%81%AB%E3%81%97%E3%81%8B%E3%81%A7%E3%81%8D%E3%81%AA%E3%81%84%E3%81%93%E3%81%A8%E3%81%AB%E9%9B%86%E4%B8%AD%E3%81%99%E3%82%8B.pdf",
           "htmlUrl": "/admin-docs/pre-opening-training/10_T-01_%E5%8C%BB%E5%B8%AB%E3%81%AF%E5%8C%BB%E5%B8%AB%E3%81%AB%E3%81%97%E3%81%8B%E3%81%A7%E3%81%8D%E3%81%AA%E3%81%84%E3%81%93%E3%81%A8%E3%81%AB%E9%9B%86%E4%B8%AD%E3%81%99%E3%82%8B.html",
           "blobHtmlUrl": "https://ck8huzl3ywaclnro.private.blob.vercel-storage.com/pre-opening-training/10_T-01_%E5%8C%BB%E5%B8%AB%E3%81%AF%E5%8C%BB%E5%B8%AB%E3%81%AB%E3%81%97%E3%81%8B%E3%81%A7%E3%81%8D%E3%81%AA%E3%81%84%E3%81%93%E3%81%A8%E3%81%AB%E9%9B%86%E4%B8%AD%E3%81%99%E3%82%8B.html",
-          "sizeKB": 994,
-          "modified": "2026-11-21"
+          "sizeKB": 1140,
+          "modified": "2026-12-23"
         },
         {
           "name": "10_T-02_全員でつくるラポール",
@@ -299,8 +308,8 @@
           "blobUrl": "https://ck8huzl3ywaclnro.private.blob.vercel-storage.com/pre-opening-training/10_T-02_%E5%85%A8%E5%93%A1%E3%81%A7%E3%81%A4%E3%81%8F%E3%82%8B%E3%83%A9%E3%83%9D%E3%83%BC%E3%83%AB.pdf",
           "htmlUrl": "/admin-docs/pre-opening-training/10_T-02_%E5%85%A8%E5%93%A1%E3%81%A7%E3%81%A4%E3%81%8F%E3%82%8B%E3%83%A9%E3%83%9D%E3%83%BC%E3%83%AB.html",
           "blobHtmlUrl": "https://ck8huzl3ywaclnro.private.blob.vercel-storage.com/pre-opening-training/10_T-02_%E5%85%A8%E5%93%A1%E3%81%A7%E3%81%A4%E3%81%8F%E3%82%8B%E3%83%A9%E3%83%9D%E3%83%BC%E3%83%AB.html",
-          "sizeKB": 579,
-          "modified": "2026-11-21"
+          "sizeKB": 581,
+          "modified": "2026-12-23"
         },
         {
           "name": "10_T-03_売上と利益は感謝と信頼の対価",
@@ -308,8 +317,8 @@
           "blobUrl": "https://ck8huzl3ywaclnro.private.blob.vercel-storage.com/pre-opening-training/10_T-03_%E5%A3%B2%E4%B8%8A%E3%81%A8%E5%88%A9%E7%9B%8A%E3%81%AF%E6%84%9F%E8%AC%9D%E3%81%A8%E4%BF%A1%E9%A0%BC%E3%81%AE%E5%AF%BE%E4%BE%A1.pdf",
           "htmlUrl": "/admin-docs/pre-opening-training/10_T-03_%E5%A3%B2%E4%B8%8A%E3%81%A8%E5%88%A9%E7%9B%8A%E3%81%AF%E6%84%9F%E8%AC%9D%E3%81%A8%E4%BF%A1%E9%A0%BC%E3%81%AE%E5%AF%BE%E4%BE%A1.html",
           "blobHtmlUrl": "https://ck8huzl3ywaclnro.private.blob.vercel-storage.com/pre-opening-training/10_T-03_%E5%A3%B2%E4%B8%8A%E3%81%A8%E5%88%A9%E7%9B%8A%E3%81%AF%E6%84%9F%E8%AC%9D%E3%81%A8%E4%BF%A1%E9%A0%BC%E3%81%AE%E5%AF%BE%E4%BE%A1.html",
-          "sizeKB": 630,
-          "modified": "2026-11-18"
+          "sizeKB": 634,
+          "modified": "2026-12-31"
         },
         {
           "name": "10_T-04_自分の家族ならどうするか",
@@ -317,8 +326,8 @@
           "blobUrl": "https://ck8huzl3ywaclnro.private.blob.vercel-storage.com/pre-opening-training/10_T-04_%E8%87%AA%E5%88%86%E3%81%AE%E5%AE%B6%E6%97%8F%E3%81%AA%E3%82%89%E3%81%A9%E3%81%86%E3%81%99%E3%82%8B%E3%81%8B.pdf",
           "htmlUrl": "/admin-docs/pre-opening-training/10_T-04_%E8%87%AA%E5%88%86%E3%81%AE%E5%AE%B6%E6%97%8F%E3%81%AA%E3%82%89%E3%81%A9%E3%81%86%E3%81%99%E3%82%8B%E3%81%8B.html",
           "blobHtmlUrl": "https://ck8huzl3ywaclnro.private.blob.vercel-storage.com/pre-opening-training/10_T-04_%E8%87%AA%E5%88%86%E3%81%AE%E5%AE%B6%E6%97%8F%E3%81%AA%E3%82%89%E3%81%A9%E3%81%86%E3%81%99%E3%82%8B%E3%81%8B.html",
-          "sizeKB": 555,
-          "modified": "2026-11-12"
+          "sizeKB": 554,
+          "modified": "2026-12-10"
         },
         {
           "name": "10_T-05_車で来る三世代の患者さん",
@@ -326,8 +335,8 @@
           "blobUrl": "https://ck8huzl3ywaclnro.private.blob.vercel-storage.com/pre-opening-training/10_T-05_%E8%BB%8A%E3%81%A7%E6%9D%A5%E3%82%8B%E4%B8%89%E4%B8%96%E4%BB%A3%E3%81%AE%E6%82%A3%E8%80%85%E3%81%95%E3%82%93.pdf",
           "htmlUrl": "/admin-docs/pre-opening-training/10_T-05_%E8%BB%8A%E3%81%A7%E6%9D%A5%E3%82%8B%E4%B8%89%E4%B8%96%E4%BB%A3%E3%81%AE%E6%82%A3%E8%80%85%E3%81%95%E3%82%93.html",
           "blobHtmlUrl": "https://ck8huzl3ywaclnro.private.blob.vercel-storage.com/pre-opening-training/10_T-05_%E8%BB%8A%E3%81%A7%E6%9D%A5%E3%82%8B%E4%B8%89%E4%B8%96%E4%BB%A3%E3%81%AE%E6%82%A3%E8%80%85%E3%81%95%E3%82%93.html",
-          "sizeKB": 515,
-          "modified": "2026-11-12"
+          "sizeKB": 513,
+          "modified": "2026-12-10"
         },
         {
           "name": "10_T-06_ミッション・ビジョン実践ガイド（クレド）",
@@ -335,8 +344,8 @@
           "blobUrl": "https://ck8huzl3ywaclnro.private.blob.vercel-storage.com/pre-opening-training/10_T-06_%E3%83%9F%E3%83%83%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%BB%E3%83%93%E3%82%B8%E3%83%A7%E3%83%B3%E5%AE%9F%E8%B7%B5%E3%82%AC%E3%82%A4%E3%83%89%EF%BC%88%E3%82%AF%E3%83%AC%E3%83%89%EF%BC%89.pdf",
           "htmlUrl": "/admin-docs/pre-opening-training/10_T-06_%E3%83%9F%E3%83%83%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%BB%E3%83%93%E3%82%B8%E3%83%A7%E3%83%B3%E5%AE%9F%E8%B7%B5%E3%82%AC%E3%82%A4%E3%83%89%EF%BC%88%E3%82%AF%E3%83%AC%E3%83%89%EF%BC%89.html",
           "blobHtmlUrl": "https://ck8huzl3ywaclnro.private.blob.vercel-storage.com/pre-opening-training/10_T-06_%E3%83%9F%E3%83%83%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%BB%E3%83%93%E3%82%B8%E3%83%A7%E3%83%B3%E5%AE%9F%E8%B7%B5%E3%82%AC%E3%82%A4%E3%83%89%EF%BC%88%E3%82%AF%E3%83%AC%E3%83%89%EF%BC%89.html",
-          "sizeKB": 1053,
-          "modified": "2026-11-26"
+          "sizeKB": 1061,
+          "modified": "2026-12-31"
         },
         {
           "name": "10_T-07_レセプトは全員で見る経営の道具",
@@ -344,8 +353,8 @@
           "blobUrl": "https://ck8huzl3ywaclnro.private.blob.vercel-storage.com/pre-opening-training/10_T-07_%E3%83%AC%E3%82%BB%E3%83%97%E3%83%88%E3%81%AF%E5%85%A8%E5%93%A1%E3%81%A7%E8%A6%8B%E3%82%8B%E7%B5%8C%E5%96%B6%E3%81%AE%E9%81%93%E5%85%B7.pdf",
           "htmlUrl": "/admin-docs/pre-opening-training/10_T-07_%E3%83%AC%E3%82%BB%E3%83%97%E3%83%88%E3%81%AF%E5%85%A8%E5%93%A1%E3%81%A7%E8%A6%8B%E3%82%8B%E7%B5%8C%E5%96%B6%E3%81%AE%E9%81%93%E5%85%B7.html",
           "blobHtmlUrl": "https://ck8huzl3ywaclnro.private.blob.vercel-storage.com/pre-opening-training/10_T-07_%E3%83%AC%E3%82%BB%E3%83%97%E3%83%88%E3%81%AF%E5%85%A8%E5%93%A1%E3%81%A7%E8%A6%8B%E3%82%8B%E7%B5%8C%E5%96%B6%E3%81%AE%E9%81%93%E5%85%B7.html",
-          "sizeKB": 2209,
-          "modified": "2026-11-18"
+          "sizeKB": 2207,
+          "modified": "2026-12-10"
         },
         {
           "name": "10_T-08-01_training_slides（伴走型の行動変容支援）",
@@ -353,8 +362,8 @@
           "blobUrl": "https://ck8huzl3ywaclnro.private.blob.vercel-storage.com/pre-opening-training/10_T-08-01_training_slides%EF%BC%88%E4%BC%B4%E8%B5%B0%E5%9E%8B%E3%81%AE%E8%A1%8C%E5%8B%95%E5%A4%89%E5%AE%B9%E6%94%AF%E6%8F%B4%EF%BC%89.pdf",
           "htmlUrl": "/admin-docs/pre-opening-training/10_T-08-01_training_slides%EF%BC%88%E4%BC%B4%E8%B5%B0%E5%9E%8B%E3%81%AE%E8%A1%8C%E5%8B%95%E5%A4%89%E5%AE%B9%E6%94%AF%E6%8F%B4%EF%BC%89.html",
           "blobHtmlUrl": "https://ck8huzl3ywaclnro.private.blob.vercel-storage.com/pre-opening-training/10_T-08-01_training_slides%EF%BC%88%E4%BC%B4%E8%B5%B0%E5%9E%8B%E3%81%AE%E8%A1%8C%E5%8B%95%E5%A4%89%E5%AE%B9%E6%94%AF%E6%8F%B4%EF%BC%89.html",
-          "sizeKB": 2491,
-          "modified": "2026-11-21"
+          "sizeKB": 2488,
+          "modified": "2026-12-10"
         },
         {
           "name": "10_T-08-02_pocket_manual（伴走型の行動変容支援）",
@@ -363,7 +372,7 @@
           "htmlUrl": "/admin-docs/pre-opening-training/10_T-08-02_pocket_manual%EF%BC%88%E4%BC%B4%E8%B5%B0%E5%9E%8B%E3%81%AE%E8%A1%8C%E5%8B%95%E5%A4%89%E5%AE%B9%E6%94%AF%E6%8F%B4%EF%BC%89.html",
           "blobHtmlUrl": "https://ck8huzl3ywaclnro.private.blob.vercel-storage.com/pre-opening-training/10_T-08-02_pocket_manual%EF%BC%88%E4%BC%B4%E8%B5%B0%E5%9E%8B%E3%81%AE%E8%A1%8C%E5%8B%95%E5%A4%89%E5%AE%B9%E6%94%AF%E6%8F%B4%EF%BC%89.html",
           "sizeKB": 580,
-          "modified": "2026-11-21"
+          "modified": "2026-12-23"
         },
         {
           "name": "10_T-08-03_roleplay_scenarios（伴走型の行動変容支援）",
@@ -371,8 +380,8 @@
           "blobUrl": "https://ck8huzl3ywaclnro.private.blob.vercel-storage.com/pre-opening-training/10_T-08-03_roleplay_scenarios%EF%BC%88%E4%BC%B4%E8%B5%B0%E5%9E%8B%E3%81%AE%E8%A1%8C%E5%8B%95%E5%A4%89%E5%AE%B9%E6%94%AF%E6%8F%B4%EF%BC%89.pdf",
           "htmlUrl": "/admin-docs/pre-opening-training/10_T-08-03_roleplay_scenarios%EF%BC%88%E4%BC%B4%E8%B5%B0%E5%9E%8B%E3%81%AE%E8%A1%8C%E5%8B%95%E5%A4%89%E5%AE%B9%E6%94%AF%E6%8F%B4%EF%BC%89.html",
           "blobHtmlUrl": "https://ck8huzl3ywaclnro.private.blob.vercel-storage.com/pre-opening-training/10_T-08-03_roleplay_scenarios%EF%BC%88%E4%BC%B4%E8%B5%B0%E5%9E%8B%E3%81%AE%E8%A1%8C%E5%8B%95%E5%A4%89%E5%AE%B9%E6%94%AF%E6%8F%B4%EF%BC%89.html",
-          "sizeKB": 862,
-          "modified": "2026-11-21"
+          "sizeKB": 861,
+          "modified": "2026-12-10"
         },
         {
           "name": "10_T-09_相談しやすい職場の約束と相談の流れ",
@@ -380,8 +389,8 @@
           "blobUrl": "https://ck8huzl3ywaclnro.private.blob.vercel-storage.com/pre-opening-training/10_T-09_%E7%9B%B8%E8%AB%87%E3%81%97%E3%82%84%E3%81%99%E3%81%84%E8%81%B7%E5%A0%B4%E3%81%AE%E7%B4%84%E6%9D%9F%E3%81%A8%E7%9B%B8%E8%AB%87%E3%81%AE%E6%B5%81%E3%82%8C.pdf",
           "htmlUrl": "/admin-docs/pre-opening-training/10_T-09_%E7%9B%B8%E8%AB%87%E3%81%97%E3%82%84%E3%81%99%E3%81%84%E8%81%B7%E5%A0%B4%E3%81%AE%E7%B4%84%E6%9D%9F%E3%81%A8%E7%9B%B8%E8%AB%87%E3%81%AE%E6%B5%81%E3%82%8C.html",
           "blobHtmlUrl": "https://ck8huzl3ywaclnro.private.blob.vercel-storage.com/pre-opening-training/10_T-09_%E7%9B%B8%E8%AB%87%E3%81%97%E3%82%84%E3%81%99%E3%81%84%E8%81%B7%E5%A0%B4%E3%81%AE%E7%B4%84%E6%9D%9F%E3%81%A8%E7%9B%B8%E8%AB%87%E3%81%AE%E6%B5%81%E3%82%8C.html",
-          "sizeKB": 714,
-          "modified": "2026-11-26"
+          "sizeKB": 713,
+          "modified": "2026-12-10"
         },
         {
           "name": "10_T-10-01_受付会計研修第1回_全体の流れとステップアップ",
@@ -389,8 +398,8 @@
           "blobUrl": "https://ck8huzl3ywaclnro.private.blob.vercel-storage.com/pre-opening-training/10_T-10-01_%E5%8F%97%E4%BB%98%E4%BC%9A%E8%A8%88%E7%A0%94%E4%BF%AE%E7%AC%AC1%E5%9B%9E_%E5%85%A8%E4%BD%93%E3%81%AE%E6%B5%81%E3%82%8C%E3%81%A8%E3%82%B9%E3%83%86%E3%83%83%E3%83%97%E3%82%A2%E3%83%83%E3%83%97.pdf",
           "htmlUrl": "/admin-docs/pre-opening-training/10_T-10-01_%E5%8F%97%E4%BB%98%E4%BC%9A%E8%A8%88%E7%A0%94%E4%BF%AE%E7%AC%AC1%E5%9B%9E_%E5%85%A8%E4%BD%93%E3%81%AE%E6%B5%81%E3%82%8C%E3%81%A8%E3%82%B9%E3%83%86%E3%83%83%E3%83%97%E3%82%A2%E3%83%83%E3%83%97.html",
           "blobHtmlUrl": "https://ck8huzl3ywaclnro.private.blob.vercel-storage.com/pre-opening-training/10_T-10-01_%E5%8F%97%E4%BB%98%E4%BC%9A%E8%A8%88%E7%A0%94%E4%BF%AE%E7%AC%AC1%E5%9B%9E_%E5%85%A8%E4%BD%93%E3%81%AE%E6%B5%81%E3%82%8C%E3%81%A8%E3%82%B9%E3%83%86%E3%83%83%E3%83%97%E3%82%A2%E3%83%83%E3%83%97.html",
-          "sizeKB": 953,
-          "modified": "2026-12-01"
+          "sizeKB": 955,
+          "modified": "2026-12-23"
         },
         {
           "name": "10_T-10-02_受付会計研修第2回_保険証・マイナ保険証・公費の確認",
@@ -398,8 +407,8 @@
           "blobUrl": "https://ck8huzl3ywaclnro.private.blob.vercel-storage.com/pre-opening-training/10_T-10-02_%E5%8F%97%E4%BB%98%E4%BC%9A%E8%A8%88%E7%A0%94%E4%BF%AE%E7%AC%AC2%E5%9B%9E_%E4%BF%9D%E9%99%BA%E8%A8%BC%E3%83%BB%E3%83%9E%E3%82%A4%E3%83%8A%E4%BF%9D%E9%99%BA%E8%A8%BC%E3%83%BB%E5%85%AC%E8%B2%BB%E3%81%AE%E7%A2%BA%E8%AA%8D.pdf",
           "htmlUrl": "/admin-docs/pre-opening-training/10_T-10-02_%E5%8F%97%E4%BB%98%E4%BC%9A%E8%A8%88%E7%A0%94%E4%BF%AE%E7%AC%AC2%E5%9B%9E_%E4%BF%9D%E9%99%BA%E8%A8%BC%E3%83%BB%E3%83%9E%E3%82%A4%E3%83%8A%E4%BF%9D%E9%99%BA%E8%A8%BC%E3%83%BB%E5%85%AC%E8%B2%BB%E3%81%AE%E7%A2%BA%E8%AA%8D.html",
           "blobHtmlUrl": "https://ck8huzl3ywaclnro.private.blob.vercel-storage.com/pre-opening-training/10_T-10-02_%E5%8F%97%E4%BB%98%E4%BC%9A%E8%A8%88%E7%A0%94%E4%BF%AE%E7%AC%AC2%E5%9B%9E_%E4%BF%9D%E9%99%BA%E8%A8%BC%E3%83%BB%E3%83%9E%E3%82%A4%E3%83%8A%E4%BF%9D%E9%99%BA%E8%A8%BC%E3%83%BB%E5%85%AC%E8%B2%BB%E3%81%AE%E7%A2%BA%E8%AA%8D.html",
-          "sizeKB": 1072,
-          "modified": "2026-12-01"
+          "sizeKB": 1070,
+          "modified": "2026-12-10"
         },
         {
           "name": "10_T-10-03_受付会計研修第3回_電話（IVRy）と予約なし・発熱の方の案内",
@@ -407,8 +416,8 @@
           "blobUrl": "https://ck8huzl3ywaclnro.private.blob.vercel-storage.com/pre-opening-training/10_T-10-03_%E5%8F%97%E4%BB%98%E4%BC%9A%E8%A8%88%E7%A0%94%E4%BF%AE%E7%AC%AC3%E5%9B%9E_%E9%9B%BB%E8%A9%B1%EF%BC%88IVRy%EF%BC%89%E3%81%A8%E4%BA%88%E7%B4%84%E3%81%AA%E3%81%97%E3%83%BB%E7%99%BA%E7%86%B1%E3%81%AE%E6%96%B9%E3%81%AE%E6%A1%88%E5%86%85.pdf",
           "htmlUrl": "/admin-docs/pre-opening-training/10_T-10-03_%E5%8F%97%E4%BB%98%E4%BC%9A%E8%A8%88%E7%A0%94%E4%BF%AE%E7%AC%AC3%E5%9B%9E_%E9%9B%BB%E8%A9%B1%EF%BC%88IVRy%EF%BC%89%E3%81%A8%E4%BA%88%E7%B4%84%E3%81%AA%E3%81%97%E3%83%BB%E7%99%BA%E7%86%B1%E3%81%AE%E6%96%B9%E3%81%AE%E6%A1%88%E5%86%85.html",
           "blobHtmlUrl": "https://ck8huzl3ywaclnro.private.blob.vercel-storage.com/pre-opening-training/10_T-10-03_%E5%8F%97%E4%BB%98%E4%BC%9A%E8%A8%88%E7%A0%94%E4%BF%AE%E7%AC%AC3%E5%9B%9E_%E9%9B%BB%E8%A9%B1%EF%BC%88IVRy%EF%BC%89%E3%81%A8%E4%BA%88%E7%B4%84%E3%81%AA%E3%81%97%E3%83%BB%E7%99%BA%E7%86%B1%E3%81%AE%E6%96%B9%E3%81%AE%E6%A1%88%E5%86%85.html",
-          "sizeKB": 2207,
-          "modified": "2026-12-01"
+          "sizeKB": 2352,
+          "modified": "2026-12-31"
         },
         {
           "name": "10_T-10-04_受付会計研修第4回_会計・セミセルフレジと算定確認・レセプト補助の第一歩",
@@ -416,8 +425,8 @@
           "blobUrl": "https://ck8huzl3ywaclnro.private.blob.vercel-storage.com/pre-opening-training/10_T-10-04_%E5%8F%97%E4%BB%98%E4%BC%9A%E8%A8%88%E7%A0%94%E4%BF%AE%E7%AC%AC4%E5%9B%9E_%E4%BC%9A%E8%A8%88%E3%83%BB%E3%82%BB%E3%83%9F%E3%82%BB%E3%83%AB%E3%83%95%E3%83%AC%E3%82%B8%E3%81%A8%E7%AE%97%E5%AE%9A%E7%A2%BA%E8%AA%8D%E3%83%BB%E3%83%AC%E3%82%BB%E3%83%97%E3%83%88%E8%A3%9C%E5%8A%A9%E3%81%AE%E7%AC%AC%E4%B8%80%E6%AD%A9.pdf",
           "htmlUrl": "/admin-docs/pre-opening-training/10_T-10-04_%E5%8F%97%E4%BB%98%E4%BC%9A%E8%A8%88%E7%A0%94%E4%BF%AE%E7%AC%AC4%E5%9B%9E_%E4%BC%9A%E8%A8%88%E3%83%BB%E3%82%BB%E3%83%9F%E3%82%BB%E3%83%AB%E3%83%95%E3%83%AC%E3%82%B8%E3%81%A8%E7%AE%97%E5%AE%9A%E7%A2%BA%E8%AA%8D%E3%83%BB%E3%83%AC%E3%82%BB%E3%83%97%E3%83%88%E8%A3%9C%E5%8A%A9%E3%81%AE%E7%AC%AC%E4%B8%80%E6%AD%A9.html",
           "blobHtmlUrl": "https://ck8huzl3ywaclnro.private.blob.vercel-storage.com/pre-opening-training/10_T-10-04_%E5%8F%97%E4%BB%98%E4%BC%9A%E8%A8%88%E7%A0%94%E4%BF%AE%E7%AC%AC4%E5%9B%9E_%E4%BC%9A%E8%A8%88%E3%83%BB%E3%82%BB%E3%83%9F%E3%82%BB%E3%83%AB%E3%83%95%E3%83%AC%E3%82%B8%E3%81%A8%E7%AE%97%E5%AE%9A%E7%A2%BA%E8%AA%8D%E3%83%BB%E3%83%AC%E3%82%BB%E3%83%97%E3%83%88%E8%A3%9C%E5%8A%A9%E3%81%AE%E7%AC%AC%E4%B8%80%E6%AD%A9.html",
-          "sizeKB": 2270,
-          "modified": "2026-12-01"
+          "sizeKB": 2283,
+          "modified": "2026-12-31"
         },
         {
           "name": "10_T-10-05_受付会計研修第5回_実践ロールプレイ台本",
@@ -425,8 +434,8 @@
           "blobUrl": "https://ck8huzl3ywaclnro.private.blob.vercel-storage.com/pre-opening-training/10_T-10-05_%E5%8F%97%E4%BB%98%E4%BC%9A%E8%A8%88%E7%A0%94%E4%BF%AE%E7%AC%AC5%E5%9B%9E_%E5%AE%9F%E8%B7%B5%E3%83%AD%E3%83%BC%E3%83%AB%E3%83%97%E3%83%AC%E3%82%A4%E5%8F%B0%E6%9C%AC.pdf",
           "htmlUrl": "/admin-docs/pre-opening-training/10_T-10-05_%E5%8F%97%E4%BB%98%E4%BC%9A%E8%A8%88%E7%A0%94%E4%BF%AE%E7%AC%AC5%E5%9B%9E_%E5%AE%9F%E8%B7%B5%E3%83%AD%E3%83%BC%E3%83%AB%E3%83%97%E3%83%AC%E3%82%A4%E5%8F%B0%E6%9C%AC.html",
           "blobHtmlUrl": "https://ck8huzl3ywaclnro.private.blob.vercel-storage.com/pre-opening-training/10_T-10-05_%E5%8F%97%E4%BB%98%E4%BC%9A%E8%A8%88%E7%A0%94%E4%BF%AE%E7%AC%AC5%E5%9B%9E_%E5%AE%9F%E8%B7%B5%E3%83%AD%E3%83%BC%E3%83%AB%E3%83%97%E3%83%AC%E3%82%A4%E5%8F%B0%E6%9C%AC.html",
-          "sizeKB": 854,
-          "modified": "2026-12-01"
+          "sizeKB": 877,
+          "modified": "2026-12-31"
         },
         {
           "name": "10_T-10-06_受付会計研修_エスカレーション基準と段階チェックリスト（ラミネート用）",
@@ -434,8 +443,8 @@
           "blobUrl": "https://ck8huzl3ywaclnro.private.blob.vercel-storage.com/pre-opening-training/10_T-10-06_%E5%8F%97%E4%BB%98%E4%BC%9A%E8%A8%88%E7%A0%94%E4%BF%AE_%E3%82%A8%E3%82%B9%E3%82%AB%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E5%9F%BA%E6%BA%96%E3%81%A8%E6%AE%B5%E9%9A%8E%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%88%EF%BC%88%E3%83%A9%E3%83%9F%E3%83%8D%E3%83%BC%E3%83%88%E7%94%A8%EF%BC%89.pdf",
           "htmlUrl": "/admin-docs/pre-opening-training/10_T-10-06_%E5%8F%97%E4%BB%98%E4%BC%9A%E8%A8%88%E7%A0%94%E4%BF%AE_%E3%82%A8%E3%82%B9%E3%82%AB%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E5%9F%BA%E6%BA%96%E3%81%A8%E6%AE%B5%E9%9A%8E%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%88%EF%BC%88%E3%83%A9%E3%83%9F%E3%83%8D%E3%83%BC%E3%83%88%E7%94%A8%EF%BC%89.html",
           "blobHtmlUrl": "https://ck8huzl3ywaclnro.private.blob.vercel-storage.com/pre-opening-training/10_T-10-06_%E5%8F%97%E4%BB%98%E4%BC%9A%E8%A8%88%E7%A0%94%E4%BF%AE_%E3%82%A8%E3%82%B9%E3%82%AB%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E5%9F%BA%E6%BA%96%E3%81%A8%E6%AE%B5%E9%9A%8E%E3%83%81%E3%82%A7%E3%83%83%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%88%EF%BC%88%E3%83%A9%E3%83%9F%E3%83%8D%E3%83%BC%E3%83%88%E7%94%A8%EF%BC%89.html",
-          "sizeKB": 460,
-          "modified": "2026-12-01"
+          "sizeKB": 498,
+          "modified": "2026-12-31"
         },
         {
           "name": "10_T-11-01_受付会計_ステップ1_基本導線と窓口・会計の操作",
@@ -443,8 +452,8 @@
           "blobUrl": "https://ck8huzl3ywaclnro.private.blob.vercel-storage.com/pre-opening-training/10_T-11-01_%E5%8F%97%E4%BB%98%E4%BC%9A%E8%A8%88_%E3%82%B9%E3%83%86%E3%83%83%E3%83%971_%E5%9F%BA%E6%9C%AC%E5%B0%8E%E7%B7%9A%E3%81%A8%E7%AA%93%E5%8F%A3%E3%83%BB%E4%BC%9A%E8%A8%88%E3%81%AE%E6%93%8D%E4%BD%9C.pdf",
           "htmlUrl": "/admin-docs/pre-opening-training/10_T-11-01_%E5%8F%97%E4%BB%98%E4%BC%9A%E8%A8%88_%E3%82%B9%E3%83%86%E3%83%83%E3%83%971_%E5%9F%BA%E6%9C%AC%E5%B0%8E%E7%B7%9A%E3%81%A8%E7%AA%93%E5%8F%A3%E3%83%BB%E4%BC%9A%E8%A8%88%E3%81%AE%E6%93%8D%E4%BD%9C.html",
           "blobHtmlUrl": "https://ck8huzl3ywaclnro.private.blob.vercel-storage.com/pre-opening-training/10_T-11-01_%E5%8F%97%E4%BB%98%E4%BC%9A%E8%A8%88_%E3%82%B9%E3%83%86%E3%83%83%E3%83%971_%E5%9F%BA%E6%9C%AC%E5%B0%8E%E7%B7%9A%E3%81%A8%E7%AA%93%E5%8F%A3%E3%83%BB%E4%BC%9A%E8%A8%88%E3%81%AE%E6%93%8D%E4%BD%9C.html",
-          "sizeKB": 1174,
-          "modified": "2026-12-01"
+          "sizeKB": 1193,
+          "modified": "2026-12-31"
         },
         {
           "name": "10_T-11-02_受付会計_ステップ2_いつもと違うときの対応と日次会計の一次確認",
@@ -452,8 +461,8 @@
           "blobUrl": "https://ck8huzl3ywaclnro.private.blob.vercel-storage.com/pre-opening-training/10_T-11-02_%E5%8F%97%E4%BB%98%E4%BC%9A%E8%A8%88_%E3%82%B9%E3%83%86%E3%83%83%E3%83%972_%E3%81%84%E3%81%A4%E3%82%82%E3%81%A8%E9%81%95%E3%81%86%E3%81%A8%E3%81%8D%E3%81%AE%E5%AF%BE%E5%BF%9C%E3%81%A8%E6%97%A5%E6%AC%A1%E4%BC%9A%E8%A8%88%E3%81%AE%E4%B8%80%E6%AC%A1%E7%A2%BA%E8%AA%8D.pdf",
           "htmlUrl": "/admin-docs/pre-opening-training/10_T-11-02_%E5%8F%97%E4%BB%98%E4%BC%9A%E8%A8%88_%E3%82%B9%E3%83%86%E3%83%83%E3%83%972_%E3%81%84%E3%81%A4%E3%82%82%E3%81%A8%E9%81%95%E3%81%86%E3%81%A8%E3%81%8D%E3%81%AE%E5%AF%BE%E5%BF%9C%E3%81%A8%E6%97%A5%E6%AC%A1%E4%BC%9A%E8%A8%88%E3%81%AE%E4%B8%80%E6%AC%A1%E7%A2%BA%E8%AA%8D.html",
           "blobHtmlUrl": "https://ck8huzl3ywaclnro.private.blob.vercel-storage.com/pre-opening-training/10_T-11-02_%E5%8F%97%E4%BB%98%E4%BC%9A%E8%A8%88_%E3%82%B9%E3%83%86%E3%83%83%E3%83%972_%E3%81%84%E3%81%A4%E3%82%82%E3%81%A8%E9%81%95%E3%81%86%E3%81%A8%E3%81%8D%E3%81%AE%E5%AF%BE%E5%BF%9C%E3%81%A8%E6%97%A5%E6%AC%A1%E4%BC%9A%E8%A8%88%E3%81%AE%E4%B8%80%E6%AC%A1%E7%A2%BA%E8%AA%8D.html",
-          "sizeKB": 1079,
-          "modified": "2026-12-01"
+          "sizeKB": 1111,
+          "modified": "2026-12-31"
         },
         {
           "name": "10_T-11-03_受付会計_ステップ3_レセプト点検の補助と独り立ち",
@@ -461,8 +470,8 @@
           "blobUrl": "https://ck8huzl3ywaclnro.private.blob.vercel-storage.com/pre-opening-training/10_T-11-03_%E5%8F%97%E4%BB%98%E4%BC%9A%E8%A8%88_%E3%82%B9%E3%83%86%E3%83%83%E3%83%973_%E3%83%AC%E3%82%BB%E3%83%97%E3%83%88%E7%82%B9%E6%A4%9C%E3%81%AE%E8%A3%9C%E5%8A%A9%E3%81%A8%E7%8B%AC%E3%82%8A%E7%AB%8B%E3%81%A1.pdf",
           "htmlUrl": "/admin-docs/pre-opening-training/10_T-11-03_%E5%8F%97%E4%BB%98%E4%BC%9A%E8%A8%88_%E3%82%B9%E3%83%86%E3%83%83%E3%83%973_%E3%83%AC%E3%82%BB%E3%83%97%E3%83%88%E7%82%B9%E6%A4%9C%E3%81%AE%E8%A3%9C%E5%8A%A9%E3%81%A8%E7%8B%AC%E3%82%8A%E7%AB%8B%E3%81%A1.html",
           "blobHtmlUrl": "https://ck8huzl3ywaclnro.private.blob.vercel-storage.com/pre-opening-training/10_T-11-03_%E5%8F%97%E4%BB%98%E4%BC%9A%E8%A8%88_%E3%82%B9%E3%83%86%E3%83%83%E3%83%973_%E3%83%AC%E3%82%BB%E3%83%97%E3%83%88%E7%82%B9%E6%A4%9C%E3%81%AE%E8%A3%9C%E5%8A%A9%E3%81%A8%E7%8B%AC%E3%82%8A%E7%AB%8B%E3%81%A1.html",
-          "sizeKB": 1171,
-          "modified": "2026-12-01"
+          "sizeKB": 1246,
+          "modified": "2026-12-23"
         },
         {
           "name": "10_T-11-04_受付会計_巻末付録_これだけは覚える暗記シート（ラミネート用）",
@@ -470,8 +479,98 @@
           "blobUrl": "https://ck8huzl3ywaclnro.private.blob.vercel-storage.com/pre-opening-training/10_T-11-04_%E5%8F%97%E4%BB%98%E4%BC%9A%E8%A8%88_%E5%B7%BB%E6%9C%AB%E4%BB%98%E9%8C%B2_%E3%81%93%E3%82%8C%E3%81%A0%E3%81%91%E3%81%AF%E8%A6%9A%E3%81%88%E3%82%8B%E6%9A%97%E8%A8%98%E3%82%B7%E3%83%BC%E3%83%88%EF%BC%88%E3%83%A9%E3%83%9F%E3%83%8D%E3%83%BC%E3%83%88%E7%94%A8%EF%BC%89.pdf",
           "htmlUrl": "/admin-docs/pre-opening-training/10_T-11-04_%E5%8F%97%E4%BB%98%E4%BC%9A%E8%A8%88_%E5%B7%BB%E6%9C%AB%E4%BB%98%E9%8C%B2_%E3%81%93%E3%82%8C%E3%81%A0%E3%81%91%E3%81%AF%E8%A6%9A%E3%81%88%E3%82%8B%E6%9A%97%E8%A8%98%E3%82%B7%E3%83%BC%E3%83%88%EF%BC%88%E3%83%A9%E3%83%9F%E3%83%8D%E3%83%BC%E3%83%88%E7%94%A8%EF%BC%89.html",
           "blobHtmlUrl": "https://ck8huzl3ywaclnro.private.blob.vercel-storage.com/pre-opening-training/10_T-11-04_%E5%8F%97%E4%BB%98%E4%BC%9A%E8%A8%88_%E5%B7%BB%E6%9C%AB%E4%BB%98%E9%8C%B2_%E3%81%93%E3%82%8C%E3%81%A0%E3%81%91%E3%81%AF%E8%A6%9A%E3%81%88%E3%82%8B%E6%9A%97%E8%A8%98%E3%82%B7%E3%83%BC%E3%83%88%EF%BC%88%E3%83%A9%E3%83%9F%E3%83%8D%E3%83%BC%E3%83%88%E7%94%A8%EF%BC%89.html",
-          "sizeKB": 782,
-          "modified": "2026-12-01"
+          "sizeKB": 798,
+          "modified": "2026-12-31"
+        },
+        {
+          "name": "10_T-12_ピロリ菌3次除菌（自費）服用中の電話の振り分け表",
+          "url": "/admin-docs/pre-opening-training/10_T-12_%E3%83%94%E3%83%AD%E3%83%AA%E8%8F%8C3%E6%AC%A1%E9%99%A4%E8%8F%8C%EF%BC%88%E8%87%AA%E8%B2%BB%EF%BC%89%E6%9C%8D%E7%94%A8%E4%B8%AD%E3%81%AE%E9%9B%BB%E8%A9%B1%E3%81%AE%E6%8C%AF%E3%82%8A%E5%88%86%E3%81%91%E8%A1%A8.pdf",
+          "blobUrl": "https://ck8huzl3ywaclnro.private.blob.vercel-storage.com/pre-opening-training/10_T-12_%E3%83%94%E3%83%AD%E3%83%AA%E8%8F%8C3%E6%AC%A1%E9%99%A4%E8%8F%8C%EF%BC%88%E8%87%AA%E8%B2%BB%EF%BC%89%E6%9C%8D%E7%94%A8%E4%B8%AD%E3%81%AE%E9%9B%BB%E8%A9%B1%E3%81%AE%E6%8C%AF%E3%82%8A%E5%88%86%E3%81%91%E8%A1%A8.pdf",
+          "htmlUrl": "/admin-docs/pre-opening-training/10_T-12_%E3%83%94%E3%83%AD%E3%83%AA%E8%8F%8C3%E6%AC%A1%E9%99%A4%E8%8F%8C%EF%BC%88%E8%87%AA%E8%B2%BB%EF%BC%89%E6%9C%8D%E7%94%A8%E4%B8%AD%E3%81%AE%E9%9B%BB%E8%A9%B1%E3%81%AE%E6%8C%AF%E3%82%8A%E5%88%86%E3%81%91%E8%A1%A8.html",
+          "blobHtmlUrl": "https://ck8huzl3ywaclnro.private.blob.vercel-storage.com/pre-opening-training/10_T-12_%E3%83%94%E3%83%AD%E3%83%AA%E8%8F%8C3%E6%AC%A1%E9%99%A4%E8%8F%8C%EF%BC%88%E8%87%AA%E8%B2%BB%EF%BC%89%E6%9C%8D%E7%94%A8%E4%B8%AD%E3%81%AE%E9%9B%BB%E8%A9%B1%E3%81%AE%E6%8C%AF%E3%82%8A%E5%88%86%E3%81%91%E8%A1%A8.html",
+          "sizeKB": 2314,
+          "modified": "2026-12-16"
+        },
+        {
+          "name": "10_T-13_予習用_当診療所で算定する加算・評価料・管理料の用語集",
+          "url": "/admin-docs/pre-opening-training/10_T-13_%E4%BA%88%E7%BF%92%E7%94%A8_%E5%BD%93%E8%A8%BA%E7%99%82%E6%89%80%E3%81%A7%E7%AE%97%E5%AE%9A%E3%81%99%E3%82%8B%E5%8A%A0%E7%AE%97%E3%83%BB%E8%A9%95%E4%BE%A1%E6%96%99%E3%83%BB%E7%AE%A1%E7%90%86%E6%96%99%E3%81%AE%E7%94%A8%E8%AA%9E%E9%9B%86.pdf",
+          "blobUrl": "https://ck8huzl3ywaclnro.private.blob.vercel-storage.com/pre-opening-training/10_T-13_%E4%BA%88%E7%BF%92%E7%94%A8_%E5%BD%93%E8%A8%BA%E7%99%82%E6%89%80%E3%81%A7%E7%AE%97%E5%AE%9A%E3%81%99%E3%82%8B%E5%8A%A0%E7%AE%97%E3%83%BB%E8%A9%95%E4%BE%A1%E6%96%99%E3%83%BB%E7%AE%A1%E7%90%86%E6%96%99%E3%81%AE%E7%94%A8%E8%AA%9E%E9%9B%86.pdf",
+          "htmlUrl": "/admin-docs/pre-opening-training/10_T-13_%E4%BA%88%E7%BF%92%E7%94%A8_%E5%BD%93%E8%A8%BA%E7%99%82%E6%89%80%E3%81%A7%E7%AE%97%E5%AE%9A%E3%81%99%E3%82%8B%E5%8A%A0%E7%AE%97%E3%83%BB%E8%A9%95%E4%BE%A1%E6%96%99%E3%83%BB%E7%AE%A1%E7%90%86%E6%96%99%E3%81%AE%E7%94%A8%E8%AA%9E%E9%9B%86.html",
+          "blobHtmlUrl": "https://ck8huzl3ywaclnro.private.blob.vercel-storage.com/pre-opening-training/10_T-13_%E4%BA%88%E7%BF%92%E7%94%A8_%E5%BD%93%E8%A8%BA%E7%99%82%E6%89%80%E3%81%A7%E7%AE%97%E5%AE%9A%E3%81%99%E3%82%8B%E5%8A%A0%E7%AE%97%E3%83%BB%E8%A9%95%E4%BE%A1%E6%96%99%E3%83%BB%E7%AE%A1%E7%90%86%E6%96%99%E3%81%AE%E7%94%A8%E8%AA%9E%E9%9B%86.html",
+          "sizeKB": 2488,
+          "modified": "2026-12-16"
+        },
+        {
+          "name": "10_T-14_ドリル_算定の予習20問（場面で考える）",
+          "url": "/admin-docs/pre-opening-training/10_T-14_%E3%83%89%E3%83%AA%E3%83%AB_%E7%AE%97%E5%AE%9A%E3%81%AE%E4%BA%88%E7%BF%9220%E5%95%8F%EF%BC%88%E5%A0%B4%E9%9D%A2%E3%81%A7%E8%80%83%E3%81%88%E3%82%8B%EF%BC%89.pdf",
+          "blobUrl": "https://ck8huzl3ywaclnro.private.blob.vercel-storage.com/pre-opening-training/10_T-14_%E3%83%89%E3%83%AA%E3%83%AB_%E7%AE%97%E5%AE%9A%E3%81%AE%E4%BA%88%E7%BF%9220%E5%95%8F%EF%BC%88%E5%A0%B4%E9%9D%A2%E3%81%A7%E8%80%83%E3%81%88%E3%82%8B%EF%BC%89.pdf",
+          "htmlUrl": "/admin-docs/pre-opening-training/10_T-14_%E3%83%89%E3%83%AA%E3%83%AB_%E7%AE%97%E5%AE%9A%E3%81%AE%E4%BA%88%E7%BF%9220%E5%95%8F%EF%BC%88%E5%A0%B4%E9%9D%A2%E3%81%A7%E8%80%83%E3%81%88%E3%82%8B%EF%BC%89.html",
+          "blobHtmlUrl": "https://ck8huzl3ywaclnro.private.blob.vercel-storage.com/pre-opening-training/10_T-14_%E3%83%89%E3%83%AA%E3%83%AB_%E7%AE%97%E5%AE%9A%E3%81%AE%E4%BA%88%E7%BF%9220%E5%95%8F%EF%BC%88%E5%A0%B4%E9%9D%A2%E3%81%A7%E8%80%83%E3%81%88%E3%82%8B%EF%BC%89.html",
+          "sizeKB": 1204,
+          "modified": "2026-12-16"
+        },
+        {
+          "name": "10_T-15_判断の物差し（草案）",
+          "url": "/admin-docs/pre-opening-training/10_T-15_%E5%88%A4%E6%96%AD%E3%81%AE%E7%89%A9%E5%B7%AE%E3%81%97%EF%BC%88%E8%8D%89%E6%A1%88%EF%BC%89.pdf",
+          "blobUrl": "https://ck8huzl3ywaclnro.private.blob.vercel-storage.com/pre-opening-training/10_T-15_%E5%88%A4%E6%96%AD%E3%81%AE%E7%89%A9%E5%B7%AE%E3%81%97%EF%BC%88%E8%8D%89%E6%A1%88%EF%BC%89.pdf",
+          "htmlUrl": "/admin-docs/pre-opening-training/10_T-15_%E5%88%A4%E6%96%AD%E3%81%AE%E7%89%A9%E5%B7%AE%E3%81%97%EF%BC%88%E8%8D%89%E6%A1%88%EF%BC%89.html",
+          "blobHtmlUrl": "https://ck8huzl3ywaclnro.private.blob.vercel-storage.com/pre-opening-training/10_T-15_%E5%88%A4%E6%96%AD%E3%81%AE%E7%89%A9%E5%B7%AE%E3%81%97%EF%BC%88%E8%8D%89%E6%A1%88%EF%BC%89.html",
+          "sizeKB": 1459,
+          "modified": "2026-12-23"
+        },
+        {
+          "name": "10_T-16_決まりを「できた／できていない」で分かる形にする",
+          "url": "/admin-docs/pre-opening-training/10_T-16_%E6%B1%BA%E3%81%BE%E3%82%8A%E3%82%92%E3%80%8C%E3%81%A7%E3%81%8D%E3%81%9F%EF%BC%8F%E3%81%A7%E3%81%8D%E3%81%A6%E3%81%84%E3%81%AA%E3%81%84%E3%80%8D%E3%81%A7%E5%88%86%E3%81%8B%E3%82%8B%E5%BD%A2%E3%81%AB%E3%81%99%E3%82%8B.pdf",
+          "blobUrl": "https://ck8huzl3ywaclnro.private.blob.vercel-storage.com/pre-opening-training/10_T-16_%E6%B1%BA%E3%81%BE%E3%82%8A%E3%82%92%E3%80%8C%E3%81%A7%E3%81%8D%E3%81%9F%EF%BC%8F%E3%81%A7%E3%81%8D%E3%81%A6%E3%81%84%E3%81%AA%E3%81%84%E3%80%8D%E3%81%A7%E5%88%86%E3%81%8B%E3%82%8B%E5%BD%A2%E3%81%AB%E3%81%99%E3%82%8B.pdf",
+          "htmlUrl": "/admin-docs/pre-opening-training/10_T-16_%E6%B1%BA%E3%81%BE%E3%82%8A%E3%82%92%E3%80%8C%E3%81%A7%E3%81%8D%E3%81%9F%EF%BC%8F%E3%81%A7%E3%81%8D%E3%81%A6%E3%81%84%E3%81%AA%E3%81%84%E3%80%8D%E3%81%A7%E5%88%86%E3%81%8B%E3%82%8B%E5%BD%A2%E3%81%AB%E3%81%99%E3%82%8B.html",
+          "blobHtmlUrl": "https://ck8huzl3ywaclnro.private.blob.vercel-storage.com/pre-opening-training/10_T-16_%E6%B1%BA%E3%81%BE%E3%82%8A%E3%82%92%E3%80%8C%E3%81%A7%E3%81%8D%E3%81%9F%EF%BC%8F%E3%81%A7%E3%81%8D%E3%81%A6%E3%81%84%E3%81%AA%E3%81%84%E3%80%8D%E3%81%A7%E5%88%86%E3%81%8B%E3%82%8B%E5%BD%A2%E3%81%AB%E3%81%99%E3%82%8B.html",
+          "sizeKB": 1087,
+          "modified": "2026-12-31"
+        },
+        {
+          "name": "10_T-17_性暴力の被害が疑われる方への対応と相談窓口へのつなぎ方",
+          "url": "/admin-docs/pre-opening-training/10_T-17_%E6%80%A7%E6%9A%B4%E5%8A%9B%E3%81%AE%E8%A2%AB%E5%AE%B3%E3%81%8C%E7%96%91%E3%82%8F%E3%82%8C%E3%82%8B%E6%96%B9%E3%81%B8%E3%81%AE%E5%AF%BE%E5%BF%9C%E3%81%A8%E7%9B%B8%E8%AB%87%E7%AA%93%E5%8F%A3%E3%81%B8%E3%81%AE%E3%81%A4%E3%81%AA%E3%81%8E%E6%96%B9.pdf",
+          "blobUrl": "https://ck8huzl3ywaclnro.private.blob.vercel-storage.com/pre-opening-training/10_T-17_%E6%80%A7%E6%9A%B4%E5%8A%9B%E3%81%AE%E8%A2%AB%E5%AE%B3%E3%81%8C%E7%96%91%E3%82%8F%E3%82%8C%E3%82%8B%E6%96%B9%E3%81%B8%E3%81%AE%E5%AF%BE%E5%BF%9C%E3%81%A8%E7%9B%B8%E8%AB%87%E7%AA%93%E5%8F%A3%E3%81%B8%E3%81%AE%E3%81%A4%E3%81%AA%E3%81%8E%E6%96%B9.pdf",
+          "htmlUrl": "/admin-docs/pre-opening-training/10_T-17_%E6%80%A7%E6%9A%B4%E5%8A%9B%E3%81%AE%E8%A2%AB%E5%AE%B3%E3%81%8C%E7%96%91%E3%82%8F%E3%82%8C%E3%82%8B%E6%96%B9%E3%81%B8%E3%81%AE%E5%AF%BE%E5%BF%9C%E3%81%A8%E7%9B%B8%E8%AB%87%E7%AA%93%E5%8F%A3%E3%81%B8%E3%81%AE%E3%81%A4%E3%81%AA%E3%81%8E%E6%96%B9.html",
+          "blobHtmlUrl": "https://ck8huzl3ywaclnro.private.blob.vercel-storage.com/pre-opening-training/10_T-17_%E6%80%A7%E6%9A%B4%E5%8A%9B%E3%81%AE%E8%A2%AB%E5%AE%B3%E3%81%8C%E7%96%91%E3%82%8F%E3%82%8C%E3%82%8B%E6%96%B9%E3%81%B8%E3%81%AE%E5%AF%BE%E5%BF%9C%E3%81%A8%E7%9B%B8%E8%AB%87%E7%AA%93%E5%8F%A3%E3%81%B8%E3%81%AE%E3%81%A4%E3%81%AA%E3%81%8E%E6%96%B9.html",
+          "sizeKB": 1236,
+          "modified": "2026-12-31"
+        },
+        {
+          "name": "10_T-18_案内の行き違いを防ぎ、同じことをくり返さない",
+          "url": "/admin-docs/pre-opening-training/10_T-18_%E6%A1%88%E5%86%85%E3%81%AE%E8%A1%8C%E3%81%8D%E9%81%95%E3%81%84%E3%82%92%E9%98%B2%E3%81%8E%E3%80%81%E5%90%8C%E3%81%98%E3%81%93%E3%81%A8%E3%82%92%E3%81%8F%E3%82%8A%E8%BF%94%E3%81%95%E3%81%AA%E3%81%84.pdf",
+          "blobUrl": "https://ck8huzl3ywaclnro.private.blob.vercel-storage.com/pre-opening-training/10_T-18_%E6%A1%88%E5%86%85%E3%81%AE%E8%A1%8C%E3%81%8D%E9%81%95%E3%81%84%E3%82%92%E9%98%B2%E3%81%8E%E3%80%81%E5%90%8C%E3%81%98%E3%81%93%E3%81%A8%E3%82%92%E3%81%8F%E3%82%8A%E8%BF%94%E3%81%95%E3%81%AA%E3%81%84.pdf",
+          "htmlUrl": "/admin-docs/pre-opening-training/10_T-18_%E6%A1%88%E5%86%85%E3%81%AE%E8%A1%8C%E3%81%8D%E9%81%95%E3%81%84%E3%82%92%E9%98%B2%E3%81%8E%E3%80%81%E5%90%8C%E3%81%98%E3%81%93%E3%81%A8%E3%82%92%E3%81%8F%E3%82%8A%E8%BF%94%E3%81%95%E3%81%AA%E3%81%84.html",
+          "blobHtmlUrl": "https://ck8huzl3ywaclnro.private.blob.vercel-storage.com/pre-opening-training/10_T-18_%E6%A1%88%E5%86%85%E3%81%AE%E8%A1%8C%E3%81%8D%E9%81%95%E3%81%84%E3%82%92%E9%98%B2%E3%81%8E%E3%80%81%E5%90%8C%E3%81%98%E3%81%93%E3%81%A8%E3%82%92%E3%81%8F%E3%82%8A%E8%BF%94%E3%81%95%E3%81%AA%E3%81%84.html",
+          "sizeKB": 985,
+          "modified": "2026-12-31"
+        },
+        {
+          "name": "10_T-19_窓口負担の目安の早見表",
+          "url": "/admin-docs/pre-opening-training/10_T-19_%E7%AA%93%E5%8F%A3%E8%B2%A0%E6%8B%85%E3%81%AE%E7%9B%AE%E5%AE%89%E3%81%AE%E6%97%A9%E8%A6%8B%E8%A1%A8.pdf",
+          "blobUrl": "https://ck8huzl3ywaclnro.private.blob.vercel-storage.com/pre-opening-training/10_T-19_%E7%AA%93%E5%8F%A3%E8%B2%A0%E6%8B%85%E3%81%AE%E7%9B%AE%E5%AE%89%E3%81%AE%E6%97%A9%E8%A6%8B%E8%A1%A8.pdf",
+          "htmlUrl": "/admin-docs/pre-opening-training/10_T-19_%E7%AA%93%E5%8F%A3%E8%B2%A0%E6%8B%85%E3%81%AE%E7%9B%AE%E5%AE%89%E3%81%AE%E6%97%A9%E8%A6%8B%E8%A1%A8.html",
+          "blobHtmlUrl": "https://ck8huzl3ywaclnro.private.blob.vercel-storage.com/pre-opening-training/10_T-19_%E7%AA%93%E5%8F%A3%E8%B2%A0%E6%8B%85%E3%81%AE%E7%9B%AE%E5%AE%89%E3%81%AE%E6%97%A9%E8%A6%8B%E8%A1%A8.html",
+          "sizeKB": 1406,
+          "modified": "2026-12-31"
+        },
+        {
+          "name": "10_T-20_わたしが思う、この診療所のあるわけ",
+          "url": "/admin-docs/pre-opening-training/10_T-20_%E3%82%8F%E3%81%9F%E3%81%97%E3%81%8C%E6%80%9D%E3%81%86%E3%80%81%E3%81%93%E3%81%AE%E8%A8%BA%E7%99%82%E6%89%80%E3%81%AE%E3%81%82%E3%82%8B%E3%82%8F%E3%81%91.pdf",
+          "blobUrl": "https://ck8huzl3ywaclnro.private.blob.vercel-storage.com/pre-opening-training/10_T-20_%E3%82%8F%E3%81%9F%E3%81%97%E3%81%8C%E6%80%9D%E3%81%86%E3%80%81%E3%81%93%E3%81%AE%E8%A8%BA%E7%99%82%E6%89%80%E3%81%AE%E3%81%82%E3%82%8B%E3%82%8F%E3%81%91.pdf",
+          "htmlUrl": "/admin-docs/pre-opening-training/10_T-20_%E3%82%8F%E3%81%9F%E3%81%97%E3%81%8C%E6%80%9D%E3%81%86%E3%80%81%E3%81%93%E3%81%AE%E8%A8%BA%E7%99%82%E6%89%80%E3%81%AE%E3%81%82%E3%82%8B%E3%82%8F%E3%81%91.html",
+          "blobHtmlUrl": "https://ck8huzl3ywaclnro.private.blob.vercel-storage.com/pre-opening-training/10_T-20_%E3%82%8F%E3%81%9F%E3%81%97%E3%81%8C%E6%80%9D%E3%81%86%E3%80%81%E3%81%93%E3%81%AE%E8%A8%BA%E7%99%82%E6%89%80%E3%81%AE%E3%81%82%E3%82%8B%E3%82%8F%E3%81%91.html",
+          "sizeKB": 756,
+          "modified": "2026-12-31"
+        },
+        {
+          "name": "10_T-21_当診療所のペーパーレス（減らす紙・残す紙）",
+          "url": "/admin-docs/pre-opening-training/10_T-21_%E5%BD%93%E8%A8%BA%E7%99%82%E6%89%80%E3%81%AE%E3%83%9A%E3%83%BC%E3%83%91%E3%83%BC%E3%83%AC%E3%82%B9%EF%BC%88%E6%B8%9B%E3%82%89%E3%81%99%E7%B4%99%E3%83%BB%E6%AE%8B%E3%81%99%E7%B4%99%EF%BC%89.pdf",
+          "blobUrl": "https://ck8huzl3ywaclnro.private.blob.vercel-storage.com/pre-opening-training/10_T-21_%E5%BD%93%E8%A8%BA%E7%99%82%E6%89%80%E3%81%AE%E3%83%9A%E3%83%BC%E3%83%91%E3%83%BC%E3%83%AC%E3%82%B9%EF%BC%88%E6%B8%9B%E3%82%89%E3%81%99%E7%B4%99%E3%83%BB%E6%AE%8B%E3%81%99%E7%B4%99%EF%BC%89.pdf",
+          "htmlUrl": "/admin-docs/pre-opening-training/10_T-21_%E5%BD%93%E8%A8%BA%E7%99%82%E6%89%80%E3%81%AE%E3%83%9A%E3%83%BC%E3%83%91%E3%83%BC%E3%83%AC%E3%82%B9%EF%BC%88%E6%B8%9B%E3%82%89%E3%81%99%E7%B4%99%E3%83%BB%E6%AE%8B%E3%81%99%E7%B4%99%EF%BC%89.html",
+          "blobHtmlUrl": "https://ck8huzl3ywaclnro.private.blob.vercel-storage.com/pre-opening-training/10_T-21_%E5%BD%93%E8%A8%BA%E7%99%82%E6%89%80%E3%81%AE%E3%83%9A%E3%83%BC%E3%83%91%E3%83%BC%E3%83%AC%E3%82%B9%EF%BC%88%E6%B8%9B%E3%82%89%E3%81%99%E7%B4%99%E3%83%BB%E6%AE%8B%E3%81%99%E7%B4%99%EF%BC%89.html",
+          "sizeKB": 2275,
+          "modified": "2027-01-02"
         }
       ]
     },
@@ -486,7 +585,7 @@
           "htmlUrl": "/admin-docs/pre-opening-training-takeout/%E6%8C%81%E3%81%A1%E5%87%BA%E3%81%97%E7%B0%BF.html",
           "blobHtmlUrl": "https://ck8huzl3ywaclnro.private.blob.vercel-storage.com/pre-opening-training-takeout/%E6%8C%81%E3%81%A1%E5%87%BA%E3%81%97%E7%B0%BF.html",
           "sizeKB": 130,
-          "modified": "2026-12-01"
+          "modified": "2027-01-02"
         },
         {
           "name": "職員研修ノート_持ち出し版",
@@ -494,8 +593,8 @@
           "blobUrl": "https://ck8huzl3ywaclnro.private.blob.vercel-storage.com/pre-opening-training-takeout/%E8%81%B7%E5%93%A1%E7%A0%94%E4%BF%AE%E3%83%8E%E3%83%BC%E3%83%88_%E6%8C%81%E3%81%A1%E5%87%BA%E3%81%97%E7%89%88.pdf",
           "htmlUrl": "/admin-docs/pre-opening-training-takeout/%E8%81%B7%E5%93%A1%E7%A0%94%E4%BF%AE%E3%83%8E%E3%83%BC%E3%83%88_%E6%8C%81%E3%81%A1%E5%87%BA%E3%81%97%E7%89%88.html",
           "blobHtmlUrl": "https://ck8huzl3ywaclnro.private.blob.vercel-storage.com/pre-opening-training-takeout/%E8%81%B7%E5%93%A1%E7%A0%94%E4%BF%AE%E3%83%8E%E3%83%BC%E3%83%88_%E6%8C%81%E3%81%A1%E5%87%BA%E3%81%97%E7%89%88.html",
-          "sizeKB": 4639,
-          "modified": "2026-12-01"
+          "sizeKB": 6984,
+          "modified": "2027-01-02"
         }
       ]
     },
@@ -885,7 +984,7 @@
           "modified": "2026-09-25"
         },
         {
-          "name": "木花のむら診療所 設計予算書",
+          "name": "木花のむら総合診療所 設計予算書",
           "url": "/admin-docs/aao-budget/%E6%9C%A8%E8%8A%B1%E3%81%AE%E3%82%80%E3%82%89%E7%B7%8F%E5%90%88%E8%A8%BA%E7%99%82%E6%89%80%20%E8%A8%AD%E8%A8%88%E4%BA%88%E7%AE%97%E6%9B%B8.pdf",
           "blobUrl": "https://ck8huzl3ywaclnro.private.blob.vercel-storage.com/aao-budget/%E6%9C%A8%E8%8A%B1%E3%81%AE%E3%82%80%E3%82%89%E7%B7%8F%E5%90%88%E8%A8%BA%E7%99%82%E6%89%80%20%E8%A8%AD%E8%A8%88%E4%BA%88%E7%AE%97%E6%9B%B8.pdf",
           "htmlUrl": null,
