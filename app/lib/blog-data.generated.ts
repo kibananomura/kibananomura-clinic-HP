@@ -3870,6 +3870,11 @@ export const generatedPosts: BlogPost[] = [
         "en": "My blood pressure is normal now — so why do I still need to take my medicine? — the difference between “cured” and “held steady by medicine”"
       },
       {
+        "slug": "kouatsu-kusuri-fueru",
+        "ja": "血圧の薬が増えても、「悪くなった」とは限りません",
+        "en": "More blood pressure medicine doesn't always mean you're getting worse"
+      },
+      {
         "slug": "koureisha-ketsuatsu-mokuhyou",
         "ja": "年をとったら、血圧は少し高めでいい？",
         "en": "Is slightly high blood pressure fine as you get older? — For those worried that lowering it will make them unsteady"
@@ -3878,13 +3883,6 @@ export const generatedPosts: BlogPost[] = [
         "slug": "shita-no-ketsuatsu",
         "ja": "「上はいいのに、下だけ下がらない」のはなぜ？〜上の血圧と下の血圧、表しているものが違います〜",
         "en": "“My top number is fine, so why won't the bottom one come down?” — the two numbers measure different things"
-      }
-    ],
-    "upcoming": [
-      {
-        "slug": "kouatsu-kusuri-fueru",
-        "ja": "血圧の薬が増えても、「悪くなった」とは限りません",
-        "en": "More blood pressure medicine doesn't always mean you're getting worse"
       }
     ]
   },
@@ -12166,21 +12164,21 @@ export const generatedPosts: BlogPost[] = [
         "en": "My blood pressure is running low — is it okay to cut back on medication?"
       },
       {
-        "slug": "seikatsu-shukanbyo-gokai",
-        "ja": "「生活習慣病」のレッテルで、ご自身を責めないでください",
-        "en": "Please don't blame yourself for the label \"lifestyle disease\""
+        "slug": "kouatsu-kusuri-fueru",
+        "ja": "血圧の薬が増えても、「悪くなった」とは限りません",
+        "en": "More blood pressure medicine doesn't always mean you're getting worse"
       }
     ],
     "upcoming": [
       {
-        "slug": "kouatsu-kusuri-fueru",
-        "ja": "血圧の薬が増えても、「悪くなった」とは限りません",
-        "en": "More blood pressure medicine doesn't always mean you're getting worse"
-      },
-      {
         "slug": "itamidome-mainichi-kazoku",
         "ja": "実家の薬の袋に、毎日の痛み止めを見つけたら",
         "en": "If you find daily painkillers in your parent's medicine bag"
+      },
+      {
+        "slug": "drug-induced-hair-loss",
+        "ja": "抜け毛が気になっても、お薬は自分でやめないで",
+        "en": "Worried about hair loss? Don't stop your medicine on your own"
       }
     ]
   },
@@ -26771,6 +26769,11 @@ export const generatedPosts: BlogPost[] = [
         "en": "Blood pressure in your 40s and 50s starts with “130” and one morning reading"
       },
       {
+        "slug": "kouatsu-kusuri-fueru",
+        "ja": "血圧の薬が増えても、「悪くなった」とは限りません",
+        "en": "More blood pressure medicine doesn't always mean you're getting worse"
+      },
+      {
         "slug": "kouatsu-genryou-fuan",
         "ja": "血圧が低いけれど、お薬を減らしても大丈夫？〜減量の目安とよくある不安〜",
         "en": "My blood pressure is running low — is it okay to cut back on medication?"
@@ -26779,18 +26782,6 @@ export const generatedPosts: BlogPost[] = [
         "slug": "kouatsu-kusuri-tsuzukeru",
         "ja": "血圧はもう正常なのに、どうして薬を飲み続けるの？〜「治った」と「薬が支えている」の違い〜",
         "en": "My blood pressure is normal now — so why do I still need to take my medicine? — the difference between “cured” and “held steady by medicine”"
-      },
-      {
-        "slug": "shita-no-ketsuatsu",
-        "ja": "「上はいいのに、下だけ下がらない」のはなぜ？〜上の血圧と下の血圧、表しているものが違います〜",
-        "en": "“My top number is fine, so why won't the bottom one come down?” — the two numbers measure different things"
-      }
-    ],
-    "upcoming": [
-      {
-        "slug": "kouatsu-kusuri-fueru",
-        "ja": "血圧の薬が増えても、「悪くなった」とは限りません",
-        "en": "More blood pressure medicine doesn't always mean you're getting worse"
       }
     ]
   },
@@ -27269,24 +27260,249 @@ export const generatedPosts: BlogPost[] = [
         "en": "Parents and blood pressure: once you notice, try measuring at home"
       }
     ]
+  },
+  {
+    "slug": "kouatsu-kusuri-fueru",
+    "date": "2027.01.02",
+    "cover": "/blog/kouatsu-kusuri-fueru.jpg",
+    "coverVersion": "45d2a406",
+    "coverWidth": 1600,
+    "coverHeight": 900,
+    "sources": [
+      {
+        "label": "日本高血圧学会「高血圧管理・治療ガイドライン2025」",
+        "url": "https://www.jpnsh.jp/guideline.html"
+      },
+      {
+        "label": "Mindsガイドラインライブラリ「高血圧管理・治療ガイドライン2025」（目次：併用療法・配合剤・減量と中止）",
+        "url": "https://minds.jcqhc.or.jp/summary/c00890/"
+      },
+      {
+        "label": "日本高血圧学会「高血圧の10のファクト〜国民の皆さんへ〜」",
+        "url": "https://www.jpnsh.jp/10_facts.html"
+      }
+    ],
+    "ja": {
+      "category": "健康・予防の話",
+      "subcategory": "血圧",
+      "title": "血圧の薬が増えても、「悪くなった」とは限りません",
+      "excerpt": "「薬が増える＝悪くなっている」。そう思って、ひそかに落ちこんでいませんか？",
+      "seoTitle": "降圧薬を飲んでも血圧が下がらない？ 薬が2種類に増えるのはなぜ｜併用療法・配合剤の考え方と、自己判断でやめない大切さ",
+      "seoDescription": "血圧の薬を飲んでいるのに目標に届かないのは、薬が効いていないから？ 2種類以上の薬を組み合わせる理由、1錠にまとめた配合剤、生活習慣との組み合わせ、次の受診を待たずに相談したいサインを医師が解説します。",
+      "body": [
+        {
+          "kind": "text",
+          "text": "「先生、薬をちゃんと飲んでいるのに、どうしてまだ目標に届かないんでしょう」「また1種類増えるんですか……」。医師として外来に立つなかで、何度も聞いてきた言葉です。きちんと続けているのに結果が出ないと、がっかりしますよね。薬が増えると聞けば、「悪くなっているのでは」と不安になるのも当然です。"
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/kouatsu-kusuri-fueru-1.jpg",
+          "caption": "薬が増えるのは「悪化」ではありません。",
+          "alt": "血圧の薬と血圧計を並べたイメージの図",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "kind": "text",
+          "text": "でも、ここで知っておいていただきたいことがあります。**薬が増えるのは負けではなく、血管を守るための作戦が増えるということ**なのです。"
+        },
+        {
+          "kind": "text",
+          "text": "### 血圧には、いくつもの「しくみ」が関わっている"
+        },
+        {
+          "kind": "text",
+          "text": "血圧は、ひとつの原因だけで決まるものではありません。"
+        },
+        {
+          "kind": "text",
+          "text": "- 血管がぎゅっと縮む力\n- 体の中にたまった塩分と水分の量\n- 血圧を上げるホルモンの働き"
+        },
+        {
+          "kind": "text",
+          "text": "血圧の薬は、種類ごとに主に効く「しくみ」が違います。そのため、1種類の量を増やしていくよりも、**違う種類を組み合わせたほうが、ほどよく下がり、副作用も出にくい**ことが多いのです。新しいガイドライン（JSH2025）でも、薬を組み合わせる「併用療法」の利点や組み合わせ方がまとめられており、目標に届くまでに2種類以上が必要になる方は少なくありません。"
+        },
+        {
+          "kind": "text",
+          "text": "目標に届かないとき、医師はまず「本当に薬が足りないのか」を確かめます。飲み忘れや飲む時間のずれ、塩分の多い食事、寝不足、ほかの薬の影響、測り方のくせ。こうしたことが原因なら、薬を増やさなくても下がることがあります。まれに、ホルモンの病気など、血圧を上げる別の原因が見つかることもあります。"
+        },
+        {
+          "kind": "text",
+          "text": "「錠数が増えるのはイヤだな」という方には、2種類の成分を1錠にまとめた**配合剤**という選択肢もあります。"
+        },
+        {
+          "kind": "text",
+          "text": "そして、薬と同じくらい大切なのが生活習慣です。減塩、体重、お酒、運動、睡眠。こうした見直しは、薬の効きを助ける「もう一つの作戦」です。どれか一つで頑張るのではなく、**薬と暮らしの両方から少しずつ**が基本です。"
+        },
+        {
+          "kind": "text",
+          "text": "### 日々の小さな変化を見逃さないために"
+        },
+        {
+          "kind": "text",
+          "text": "血圧は、季節や体調、仕事の忙しさで変わります。冬は上がりやすく、夏は下がりやすい。寝不足が続いた週は高め、ということもあります。だからこそ、"
+        },
+        {
+          "kind": "text",
+          "text": "- 朝と夜、家で測った血圧を記録する\n- 「ふらつく」「むくむ」「眠れない」など、体の変化も一言メモする\n- 受診のときに、その記録を一緒に見る"
+        },
+        {
+          "kind": "text",
+          "text": "という積み重ねが、無理のない調整につながります。お薬を長めにまとめて出してもらっていて受診の間隔が空く方ほど、記録が大切な橋渡しになります。"
+        },
+        {
+          "kind": "text",
+          "text": "### 自己判断でやめない、減らさない"
+        },
+        {
+          "kind": "text",
+          "text": "「下がったからもういいかな」「増えるのがイヤだから1錠飛ばそう」。気持ちは分かりますが、自己判断で薬をやめたり減らしたりすると、血圧が急に上がってしまうことがあります。薬の種類によっては、急にやめるとどうきなどが出やすいものもあります。減らすときも、医師と相談しながら少しずつが安全です。次のようなときは、**次の受診を待たずに**相談してください。"
+        },
+        {
+          "kind": "text",
+          "text": "- 家で測った上の血圧が100を切る日が続く、立ちくらみやふらつきがある\n- 足のむくみ、空せきが続くなど、薬を始めてから気になる変化がある\n- ほかの科で痛み止めなど新しい薬が出た（血圧の薬との組み合わせに注意が必要なものがあります）\n- 家の血圧が160以上の日が続く"
+        },
+        {
+          "kind": "text",
+          "text": "### 所長からのメッセージ"
+        },
+        {
+          "kind": "text",
+          "text": "血圧の治療は、一回で正解を当てるものではなく、その方のペースや暮らしに合わせて少しずつ形を整えていくものだと考えています。「薬が増えた」ではなく「作戦が一つ増えた」。そう受け止めていただけたらうれしいです。"
+        },
+        {
+          "kind": "text",
+          "text": "気になることがあれば、記録を持ってかかりつけ医などにご相談ください（2027年10月の開所後は、当診療所でもお受けします）。お薬をやめられる場合の考え方は「[血圧はもう正常なのに、どうして薬を飲み続けるの？](/blog/kouatsu-kusuri-tsuzukeru)」、高血圧については「[高血圧](/diseases/hypertension)」のページもご覧ください。"
+        }
+      ]
+    },
+    "en": {
+      "category": "Health and prevention",
+      "subcategory": "Blood pressure",
+      "title": "More blood pressure medicine doesn't always mean you're getting worse",
+      "excerpt": "\"More medicine means I'm getting worse.\" Is that thought quietly getting you down?",
+      "seoTitle": "Blood pressure not coming down on medication? Why a second medicine is added — combination therapy, combination pills, and not stopping on your own",
+      "seoDescription": "Is your blood pressure medicine not working if you haven't reached the target? A doctor explains why two or more medicines are often combined, single-pill combinations, pairing with lifestyle changes, and signs to talk to your doctor before the next visit.",
+      "body": [
+        {
+          "kind": "text",
+          "text": "\"Doctor, I take my medicine faithfully — why haven't I reached the target yet?\" \"Another one is being added...\" In my years seeing patients, I've heard these words many times. It's discouraging when you keep at it and the results don't come. And hearing that your medicine will increase, it's only natural to worry that you're getting worse."
+        },
+        {
+          "kind": "image",
+          "src": "/blog/figs/kouatsu-kusuri-fueru-1.jpg",
+          "caption": "Taking more medicine does not mean you have gotten worse.",
+          "alt": "Illustration of blood pressure medicines and a blood pressure cuff side by side",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "kind": "text",
+          "text": "But here's something I'd like you to know: **adding medicine isn't a defeat — it means adding another strategy to protect your blood vessels.**"
+        },
+        {
+          "kind": "text",
+          "text": "### Blood pressure involves several \"mechanisms\""
+        },
+        {
+          "kind": "text",
+          "text": "Blood pressure isn't determined by just one cause."
+        },
+        {
+          "kind": "text",
+          "text": "- How tightly blood vessels constrict\n- How much salt and water the body is holding\n- The action of hormones that raise blood pressure"
+        },
+        {
+          "kind": "text",
+          "text": "Each type of blood pressure medicine works mainly on a different mechanism. So rather than raising the dose of one type, **combining different types often lowers blood pressure more smoothly with fewer side effects**. Japan's new guideline (JSH2025) also summarizes the benefits of combination therapy and how to combine medicines, and it's not unusual to need two or more types to reach the target."
+        },
+        {
+          "kind": "text",
+          "text": "When the target isn't reached, a doctor first checks whether the medicine is really insufficient. Missed doses or shifting dose times, salty meals, poor sleep, effects of other medicines, habits in how you measure: if these are the cause, blood pressure may come down without adding medicine. Occasionally, another cause that raises blood pressure, such as a hormone disorder, is found."
+        },
+        {
+          "kind": "text",
+          "text": "If you'd rather not take more pills, there's also the option of a **combination pill**, with two ingredients in one tablet."
+        },
+        {
+          "kind": "text",
+          "text": "Lifestyle matters just as much as medicine. Salt, weight, alcohol, exercise, sleep: these changes are \"another strategy\" that helps medicine work. The basic approach isn't to rely on any one thing, but to make **small changes on both fronts — medicine and daily life**."
+        },
+        {
+          "kind": "text",
+          "text": "### Not missing small day-to-day changes"
+        },
+        {
+          "kind": "text",
+          "text": "Blood pressure changes with the seasons, your health and how busy work is. It tends to rise in winter and fall in summer. A week of poor sleep may bring higher readings. That's why steady habits like these lead to gentle adjustments:"
+        },
+        {
+          "kind": "text",
+          "text": "- Record your morning and evening home readings\n- Jot down physical changes too, like \"unsteady,\" \"swollen\" or \"can't sleep\"\n- Look at those records together at your visit"
+        },
+        {
+          "kind": "text",
+          "text": "If you receive longer prescriptions and visits are spaced far apart, your records become an especially important bridge."
+        },
+        {
+          "kind": "text",
+          "text": "### Don't stop or cut back on your own"
+        },
+        {
+          "kind": "text",
+          "text": "\"It's down, so maybe I'm done.\" \"I don't want more, so I'll skip one.\" I understand the feeling, but stopping or reducing medicine on your own can make blood pressure rise suddenly. Some types of medicine can cause palpitations and other symptoms if stopped abruptly. Even when cutting back, it's safest to go gradually with your doctor. In situations like these, please talk to your doctor **without waiting for your next visit**:"
+        },
+        {
+          "kind": "text",
+          "text": "- Home systolic readings stay below 100, or you feel lightheaded or unsteady\n- You notice changes since starting medicine, such as swollen legs or a dry cough that won't go away\n- Another department has prescribed a new medicine such as a painkiller (some combinations with blood pressure medicine need care)\n- Home readings of 160 or higher continue"
+        },
+        {
+          "kind": "text",
+          "text": "### A message from the director"
+        },
+        {
+          "kind": "text",
+          "text": "I see blood pressure treatment not as guessing the right answer in one try, but as gradually shaping it to fit each person's pace and life. Not \"my medicine increased\" but \"we added one more strategy.\" I'd be glad if you could see it that way."
+        },
+        {
+          "kind": "text",
+          "text": "If something concerns you, please bring your records and talk with your regular doctor (after we open in October 2027, we'll be glad to help here too). For when medicine might be stopped, see \"[My blood pressure is normal now — why keep taking medicine?](/blog/kouatsu-kusuri-tsuzukeru)\", and for more on high blood pressure, see our \"[High blood pressure](/diseases/hypertension)\" page."
+        }
+      ]
+    },
+    "related": [
+      {
+        "slug": "kouatsu-kusuri-tsuzukeru",
+        "ja": "血圧はもう正常なのに、どうして薬を飲み続けるの？〜「治った」と「薬が支えている」の違い〜",
+        "en": "My blood pressure is normal now — so why do I still need to take my medicine? — the difference between “cured” and “held steady by medicine”"
+      },
+      {
+        "slug": "kouatsu-genryou-fuan",
+        "ja": "血圧が低いけれど、お薬を減らしても大丈夫？〜減量の目安とよくある不安〜",
+        "en": "My blood pressure is running low — is it okay to cut back on medication?"
+      },
+      {
+        "slug": "koureisha-ketsuatsu-mokuhyou",
+        "ja": "年をとったら、血圧は少し高めでいい？",
+        "en": "Is slightly high blood pressure fine as you get older? — For those worried that lowering it will make them unsteady"
+      }
+    ],
+    "upcoming": [
+      {
+        "slug": "ketsuatsu-tashizan-kintore",
+        "ja": "血圧のために、減らすだけでなく足す食卓",
+        "en": "Add, don't just cut — table habits for blood pressure, and strength training at home"
+      },
+      {
+        "slug": "katei-ketsuatsu-issho-ni",
+        "ja": "「家では低い日もあるんです」。その記録、ぜひ見せてください",
+        "en": "“It's sometimes low at home” — please bring that record to the exam room"
+      }
+    ]
   }
 ];
 
 export const generatedUpcoming: UpcomingPost[] = [
-  {
-    "slug": "kouatsu-kusuri-fueru",
-    "date": "2027.01.02",
-    "ja": {
-      "title": "血圧の薬が増えても、「悪くなった」とは限りません",
-      "excerpt": "「薬が増える＝悪くなっている」。そう思って、ひそかに落ちこんでいませんか？",
-      "subcategory": "血圧"
-    },
-    "en": {
-      "title": "More blood pressure medicine doesn't always mean you're getting worse",
-      "excerpt": "\"More medicine means I'm getting worse.\" Is that thought quietly getting you down?",
-      "subcategory": "Blood pressure"
-    }
-  },
   {
     "slug": "ketsuatsu-tashizan-kintore",
     "date": "2027.01.03",
