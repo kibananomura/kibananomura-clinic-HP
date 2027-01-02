@@ -7,10 +7,15 @@ title_ja: カルテを探し回らない職場にします
 title_en: "A workplace where no one hunts for charts"
 excerpt_ja: 書き写し、探し物、紙の整理。その時間を、患者さんと向き合う時間に回したいと考えています。
 excerpt_en: Copying, searching, sorting paper. We want to turn that time into time with patients.
-seo_title_ja: "紙を使わない診療所で働くということ｜看護師・医療事務の仕事はどう変わる？"
-seo_title_en: "Working at a paper-free clinic: what changes for nurses and medical office staff"
-seo_description_ja: "木花のむら診療所（2027年10月1日開所予定）は「紙を使わない診療所」を目指します。電子カルテと画面での共有で、書き写しや探し物を減らし、職員にやさしい職場にする理由と、紙を残す場面を所長が説明します。"
-seo_description_en: "Kibana Nomura Clinic (opening October 1, 2027) aims to be paper-free. The director explains how electronic records and shared screens cut copying and searching to make a kinder workplace for staff, and where paper stays."
+seo_title_ja: "ペーパーレスの診療所で働くということ｜紙を減らすと看護師・医療事務の仕事はどう変わる？"
+seo_title_en: "Working at a low-paper clinic: what changes for nurses and medical office staff"
+seo_description_ja: "木花のむら診療所（2027年10月1日開所予定）は、減らせる紙を減らし、手書きがよいものは残します。電子カルテで書き写しや探し物を減らし、職員にやさしい職場にする理由と、紙のまま残すものを所長が説明します。"
+seo_description_en: "Kibana Nomura Clinic (opening October 1, 2027) cuts the paper it can and keeps what works best by hand. The director explains how electronic records cut copying and searching to make a kinder workplace for staff, and what stays on paper."
+sources:
+  - label: "Abigail J. Sellen, Richard H. R. Harper『The Myth of the Paperless Office』（MIT Press、2002年）"
+    url: "https://www.microsoft.com/en-us/research/publication/myth-paperless-office/"
+  - label: "CNBC「What Jeff Bezos learned from requiring 6-page memos at Amazon」（2018年）"
+    url: "https://www.cnbc.com/2018/04/23/what-jeff-bezos-learned-from-requiring-6-page-memos-at-amazon.html"
 related: [kinri-no-aru-sekai, kibana-no-namae]
 ---
 
@@ -18,7 +23,7 @@ related: [kinri-no-aru-sekai, kibana-no-namae]
 
 午前の外来が終わるころ、机の上に問診票とメモが積み上がっている。カルテが1冊見つからず、棚の前を何往復もする。医療の現場で働いたことのある方なら、一度は経験があるのではないでしょうか。
 
-木花のむら診療所は、2027年10月1日の開所に向けて、**「紙を使わない診療所」を目指す**と決めました。いちばんの理由は、一緒に働く職員の手間を減らすためです。書き写しや探し物に使っていた時間を、患者さんと向き合う時間に回したいと考えています。
+木花のむら診療所は、2027年10月1日の開所に向けて、**減らせる紙は、思い切って減らす**と決めました。ただし、紙をすべてなくすわけではありません。手書きのほうがよいものは、ちゃんと残します。いちばんの理由は、一緒に働く職員の手間を減らすためです。書き写しや探し物に使っていた時間を、患者さんと向き合う時間に回したいと考えています。
 
 ### 紙がなくなると、何が変わるのか
 
@@ -29,7 +34,6 @@ related: [kinri-no-aru-sekai, kibana-no-namae]
 | **カルテの出し入れ** | 棚から出して戻す作業がない |
 | **問診票の書き写し** | 問診の内容を、そのまま画面で見る |
 | **検査の結果を探す** | 結果を画面で呼び出す |
-| **申し送りのメモ** | 気づいたことを画面で共有する |
 | **書類の保管と処分** | しまう場所と、細かく切って捨てる手間が減る |
 
 当診療所は、1日に50〜100名ほどの外来を想定しています。紙のカルテなら、その人数分の出し入れと書き写しが毎日あります。小さな手間でも、積み重なると、大きな時間になります。
@@ -50,9 +54,19 @@ related: [kinri-no-aru-sekai, kibana-no-namae]
 
 入力が難しい方がいらっしゃれば、職員がお手伝いします。裏側の手間が減っていれば、そのお手伝いに、あわてずに時間を使えます。
 
-### それでも紙を残す場面
+### 紙のまま残すもの
 
-すべてを紙なしにできるわけではありません。今の時点で、紙を残すと考えているのは次のような場面です。
+紙を減らそうとして、何でも画面に打ち込むようにすると、かえって手間が増えることがあります。当診療所では、**思いつきは手書き、整理と共有はデジタル**と考えています。
+
+- その場で書きとめるメモや付箋
+- 朝の打ち合わせのホワイトボード
+- 手順を確かめるチェックリスト
+
+あとで探す、書き写す、ほかの人と分け合う、しまっておく。そういうものは電子にします。その場で書いて、その場で使い終わるものは、紙のままで構いません。ただし、患者さんのお名前を書いたメモは、その日のうちに細かく切って捨てます。
+
+同じ考えの人は、世の中にたくさんいます。紙は持つ、並べる、書き込むがしやすいので、紙と電子を組み合わせて使うのがよい、と書いた本があります。また、大きな会社の会議で、配った文章を全員が読みながら余白にメモを書く、というやり方も知られています。
+
+ほかにも、次のような紙は残します。
 
 - 領収書
 - 紹介状・診断書・健診の結果など、ほかの場所に出していただく書類
@@ -61,13 +75,13 @@ related: [kinri-no-aru-sekai, kibana-no-namae]
 - 診療所内の掲示
 - 停電などで、機械が使えないとき
 
-紙がないと困る場面では、無理をせず紙を使います。紙をなくすこと自体が目的ではないからです。この一覧は、開所までの準備の中で見直していきます。
+紙をなくすこと自体が目的ではありません。この一覧は、開所までの準備の中で見直していきます。
 
 ### 最後に
 
 当診療所の合言葉は「患者さんもスタッフもみんなを笑顔にする診療所」です。患者さんの笑顔は、職員が安心して働ける職場があってはじめて生まれると考えています。
 
-書き写しや探し物に追われる毎日では、どうしても気持ちに余裕がなくなります。裏側の手間を徹底的に減らして、職員にやさしい職場にする。そうして生まれた時間と余裕を、患者さんのお話を聞くことや、ていねいに説明することに使う。それが、当診療所の「紙を使わない」です。
+書き写しや探し物に追われる毎日では、どうしても気持ちに余裕がなくなります。裏側の手間を徹底的に減らして、職員にやさしい職場にする。そうして生まれた時間と余裕を、患者さんのお話を聞くことや、ていねいに説明することに使う。それが、当診療所のペーパーレスです。
 
 看護師・医療事務のオープニングスタッフを募集しています。くわしくは[採用ページ](/careers)をご覧ください。
 
@@ -75,7 +89,7 @@ related: [kinri-no-aru-sekai, kibana-no-namae]
 
 By the end of a morning clinic, questionnaires and notes are piled up on the desk. One chart has gone missing, and you walk back and forth in front of the shelves. If you have worked in healthcare, you have probably been there.
 
-As we prepare to open on October 1, 2027, Kibana Nomura Clinic has decided to **aim to be a paper-free clinic**. The main reason is to cut the workload of the people who will work with us. We want to turn the time spent copying and searching into time spent with patients.
+As we prepare to open on October 1, 2027, Kibana Nomura Clinic has decided to **cut the paper we can, boldly**. But we are not getting rid of paper altogether. What works better by hand, we will keep. The main reason is to cut the workload of the people who will work with us. We want to turn the time spent copying and searching into time spent with patients.
 
 ### What changes without paper
 
@@ -86,7 +100,6 @@ We plan to use electronic medical records (records kept on a computer) and to vi
 | **Pulling and returning charts** | No charts to take from the shelf and put back |
 | **Copying questionnaires** | Questionnaire answers seen directly on screen |
 | **Searching for test results** | Results called up on screen |
-| **Handover notes** | Observations shared on screen |
 | **Storing and disposing of papers** | Less storage, less shredding |
 
 We expect around 50 to 100 outpatients a day. With paper charts, that means pulling, returning and copying for every one of them, every day. Small tasks add up to a lot of time.
@@ -107,9 +120,19 @@ Cutting paper happens behind the scenes. We will keep new steps for patients to 
 
 If a patient finds the input difficult, our staff will help. With less behind-the-scenes work, we can take that time without rushing.
 
-### Where we will still use paper
+### What stays on paper
 
-Not everything can be paper-free. At this point, we expect to keep paper in situations like these:
+If you try to cut paper by typing everything into a screen, the work can actually increase. Our rule of thumb is **ideas by hand, organizing and sharing in digital**.
+
+- Quick notes and sticky notes written on the spot
+- The whiteboard for the morning huddle
+- Checklists for confirming steps
+
+Anything you will search for later, copy, share with others or store goes digital. Anything you write and finish using on the spot can stay on paper. Notes with a patient's name on them, however, are shredded the same day.
+
+Many people think the same way. One book argues that paper is easy to hold, lay side by side and write on, so paper and digital tools should be used together. A well-known meeting style at a large company has everyone read a handed-out document and write notes in the margins.
+
+We will also keep paper for the following:
 
 - Receipts
 - Documents patients take elsewhere, such as referral letters, medical certificates and checkup results
@@ -118,12 +141,12 @@ Not everything can be paper-free. At this point, we expect to keep paper in situ
 - Notices posted inside the clinic
 - Times when machines cannot be used, such as a power outage
 
-Where paper is truly needed, we will use it without forcing things. Cutting paper is not a goal in itself. We will keep reviewing this list as we prepare.
+Cutting paper is not a goal in itself. We will keep reviewing this list as we prepare.
 
 ### In closing
 
 Our motto is "a clinic that brings smiles to everyone, patients and staff alike." We believe patients' smiles begin with a workplace where staff can work with peace of mind.
 
-When every day is spent copying and searching, it is hard to keep a calm, unhurried mind. By cutting that behind-the-scenes work as far as we can, we want to make this a kind workplace for our staff, and then spend the time and calm it creates on listening to patients and explaining things carefully. That is what "paper-free" means to us.
+When every day is spent copying and searching, it is hard to keep a calm, unhurried mind. By cutting that behind-the-scenes work as far as we can, we want to make this a kind workplace for our staff, and then spend the time and calm it creates on listening to patients and explaining things carefully. That is what going paperless means to us.
 
 We are recruiting nurses and medical office staff as opening staff. Please see our [careers page](/careers) for details.
