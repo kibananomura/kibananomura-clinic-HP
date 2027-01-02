@@ -3,58 +3,61 @@ date: 未定（所長が本文を確認してから日付を入れる）
 cover: /blog/paperless-sengen.jpg
 category_ja: 診療所づくり
 category_en: Building the clinic
-title_ja: 「紙を使わない診療所」を目指します。患者さんにお願いすることは増やさずに
-title_en: "We aim to be a paper-free clinic — without asking anything more of our patients"
-excerpt_ja: 病院から帰ると、かばんの中が紙でいっぱい。そんな経験はありませんか。当診療所が裏側の紙をなくすと決めた理由をお話しします。
-excerpt_en: “Ever come home from a clinic with your bag full of paper?” Here is why we decided to cut paper behind the scenes.
-seo_title_ja: "ペーパーレスの診療所とは？ 紙をなくすのは裏側だけ｜患者さんの受診の仕方は変わりません"
-seo_title_en: "What is a paper-free clinic? We cut paper only behind the scenes — the way you visit stays the same"
-seo_description_ja: "木花のむら診療所（2027年10月1日開所予定）は「紙を使わない診療所」を目指します。紙をなくすのは記録や連絡など診療所の裏側で、患者さんに新しい操作をお願いするものではありません。その理由と、紙を残す場面を所長が説明します。"
-seo_description_en: "Kibana Nomura Clinic (opening October 1, 2027) aims to be paper-free. We cut paper behind the scenes, in records and communication, not by asking patients to learn new steps. The director explains why, and where paper stays."
-related: [kansen-dousen-bunri, kibana-no-namae]
+title_ja: カルテを探し回らない職場にします
+title_en: "A workplace where no one hunts for charts"
+excerpt_ja: 書き写し、探し物、紙の整理。その時間を、患者さんと向き合う時間に回したいと考えています。
+excerpt_en: Copying, searching, sorting paper. We want to turn that time into time with patients.
+seo_title_ja: "紙を使わない診療所で働くということ｜看護師・医療事務の仕事はどう変わる？"
+seo_title_en: "Working at a paper-free clinic: what changes for nurses and medical office staff"
+seo_description_ja: "木花のむら診療所（2027年10月1日開所予定）は「紙を使わない診療所」を目指します。電子カルテと画面での共有で、書き写しや探し物を減らし、職員にやさしい職場にする理由と、紙を残す場面を所長が説明します。"
+seo_description_en: "Kibana Nomura Clinic (opening October 1, 2027) aims to be paper-free. The director explains how electronic records and shared screens cut copying and searching to make a kinder workplace for staff, and where paper stays."
+related: [kinri-no-aru-sekai, kibana-no-namae]
 ---
 
 ## ja
 
-診察券、問診票、検査の結果、領収書、お薬の説明書。病院から帰ると、かばんの中が紙でいっぱいになっていた、という経験はありませんか。体調が悪いときに、名前や住所、今までの病気を何枚もの紙に書くのは、それだけでひと仕事です。
+午前の外来が終わるころ、机の上に問診票とメモが積み上がっている。カルテが1冊見つからず、棚の前を何往復もする。医療の現場で働いたことのある方なら、一度は経験があるのではないでしょうか。
 
-木花のむら診療所は、2027年10月1日の開所に向けて、**「紙を使わない診療所」を目指す**と決めました。ただし、紙をなくすのは、記録や連絡といった診療所の裏側です。患者さんに新しい操作をお願いすることは、できるだけ増やしません。
+木花のむら診療所は、2027年10月1日の開所に向けて、**「紙を使わない診療所」を目指す**と決めました。いちばんの理由は、一緒に働く職員の手間を減らすためです。書き写しや探し物に使っていた時間を、患者さんと向き合う時間に回したいと考えています。
 
-このあと、こんな順番でお話しします。
+### 紙がなくなると、何が変わるのか
 
-- 裏側の紙をなくすと、何が変わるのか
-- 患者さんの受診の仕方は、変わりません
-- それでも紙を残す場面
-- 最後に
+当診療所では、カルテを電子カルテ（パソコンで記録するカルテ）にし、CTやレントゲンの画像も画面で見られるようにする予定です。受付・看護師・医師が、同じ情報を同じ時間に見られるようになります。
 
-### 裏側の紙をなくすと、何が変わるのか
+| 紙の職場でよくあること | 当診療所で目指す形 |
+|---|---|
+| **カルテの出し入れ** | 棚から出して戻す作業がない |
+| **問診票の書き写し** | 問診の内容を、そのまま画面で見る |
+| **検査の結果を探す** | 結果を画面で呼び出す |
+| **申し送りのメモ** | 気づいたことを画面で共有する |
+| **書類の保管と処分** | しまう場所と、細かく切って捨てる手間が減る |
 
-診療所の中では、毎日たくさんの紙が行き来します。手書きの問診票をカルテに書き写す、検査の結果を探してめくる、ほかの職員に伝えるためにメモを渡す。どれも大切な仕事ですが、書き写すたびに時間がかかり、書き間違いが起きることもあります。
+当診療所は、1日に50〜100名ほどの外来を想定しています。紙のカルテなら、その人数分の出し入れと書き写しが毎日あります。小さな手間でも、積み重なると、大きな時間になります。
 
-当診療所では、カルテを電子カルテ（パソコンで記録するカルテ）にし、CTやレントゲンの画像も画面で見られるようにする予定です。問診の内容や検査の結果が、診察室でも受付でも同じ画面で見られれば、紙を探したり書き写したりする手間がなくなります。
+書き写すたびに時間がかかり、書き間違いが起きることもあります。人の注意力には限りがあるので、「気をつけて写す」より「写さなくてよい」仕組みのほうが、間違いを減らせると考えています。
 
-紙のカルテなら、棚から探して出し、診察が終われば元に戻す作業が、毎日何十回もあります。電子カルテなら、その作業そのものがありません。受付・看護師・医師が同じ情報を同時に見られるので、「あの紙、どこにある？」と職員どうしで探し回ることもなくなります。
+もうひとつは、個人情報です。お名前や病気のことが書かれた紙を、机の上や書類の山の中に残さないこと。紙が少なければ、置き忘れやなくしものも起きにくくなります。大事な紙をなくしたのでは、という心配が減るのは、働く人にとっても大きいと思います。
 
-また、マイナ保険証をお使いの方が同意してくだされば、ほかの医療機関で出されたお薬の情報なども画面で確かめられます。お薬手帳を忘れた日でも、飲み合わせを確かめやすくなります。
+### パソコンの操作は、研修でお伝えします
 
-もうひとつの理由は、個人情報です。お名前や病気のことが書かれた紙を、机の上や書類の山の中に残さないこと。紙が少なければ、それだけ置き忘れや紛失も起きにくくなります。
+「機械は苦手で…」という方もいらっしゃると思います。電子カルテやレセプト（保険の請求書）の操作は、開所前の研修でひとつずつお伝えします。医療事務が未経験の方も歓迎しています。
 
-### 患者さんの受診の仕方は、変わりません
+最初は誰でも慣れません。全員が同期のオープニングスタッフなので、分からないところは一緒に確かめながら覚えていけばよいと考えています。
 
-裏側を効率化するのは、診療所の中の話です。患者さんは、これまでどおり、そのまま来所していただいて大丈夫です。お話をうかがって記録に残すのは、私たち職員の仕事です。わからないことがあれば、受付で遠慮なくお声かけください。
+### 患者さんに、無理はお願いしません
 
-スマホをお使いの方は、来所の前に問診を入力したり、お車の中で呼び出し番号を確かめたりすることもできるようにする予定です。ただ、これは便利に使いたい方のための選べる道具で、使わなければ受診できない、というものではありません。
+紙をなくすのは、診療所の裏側の話です。患者さんに新しい操作をお願いすることは、できるだけ増やしません。スマホでの予約や問診は、使いたい方のための道具で、使わなければ受診できない、というものではありません。
 
-テクノロジーは、人に寄り添うための道具です。機械に合わせていただくのではなく、私たちが患者さんに合わせます。
+入力が難しい方がいらっしゃれば、職員がお手伝いします。裏側の手間が減っていれば、そのお手伝いに、あわてずに時間を使えます。
 
 ### それでも紙を残す場面
 
-すべてを紙なしにできるわけではありません。今の時点で、紙を残すと考えているのは、たとえば次のような場面です。
+すべてを紙なしにできるわけではありません。今の時点で、紙を残すと考えているのは次のような場面です。
 
 - 領収書
 - 紹介状・診断書・健診の結果など、ほかの場所に出していただく書類
 - 同意書（説明を聞いたうえで、同意していただく書類）
-- 処方箋の控え
+- 処方箋（電子処方箋に対応していない薬局へお出しするとき）
 - 診療所内の掲示
 - 停電などで、機械が使えないとき
 
@@ -64,51 +67,54 @@ related: [kansen-dousen-bunri, kibana-no-namae]
 
 当診療所の合言葉は「患者さんもスタッフもみんなを笑顔にする診療所」です。患者さんの笑顔は、職員が安心して働ける職場があってはじめて生まれると考えています。
 
-書き写しや探し物、紙の整理に追われる毎日では、どうしても気持ちに余裕がなくなります。裏側の手間を徹底的に減らして、職員にやさしい職場にする。そうして生まれた時間と余裕を、患者さんのお話を聞くことや、ていねいに説明することに使う。それが、当診療所の「紙を使わない」です。
+書き写しや探し物に追われる毎日では、どうしても気持ちに余裕がなくなります。裏側の手間を徹底的に減らして、職員にやさしい職場にする。そうして生まれた時間と余裕を、患者さんのお話を聞くことや、ていねいに説明することに使う。それが、当診療所の「紙を使わない」です。
 
-開所まで、準備はまだ続きます。決まったことは、このブログでお知らせしていきます。
+看護師・医療事務のオープニングスタッフを募集しています。くわしくは[採用ページ](/careers)をご覧ください。
 
 ## en
 
-ID card, questionnaire, test results, receipt, medicine leaflet. Have you ever come home from a clinic or hospital with your bag full of paper? When you are feeling unwell, writing your name, address and medical history on sheet after sheet is a chore in itself.
+By the end of a morning clinic, questionnaires and notes are piled up on the desk. One chart has gone missing, and you walk back and forth in front of the shelves. If you have worked in healthcare, you have probably been there.
 
-As we prepare to open on October 1, 2027, Kibana Nomura Clinic has decided to **aim to be a paper-free clinic**. But the paper we are cutting is behind the scenes, in records and communication. We will keep new steps for patients to a minimum.
+As we prepare to open on October 1, 2027, Kibana Nomura Clinic has decided to **aim to be a paper-free clinic**. The main reason is to cut the workload of the people who will work with us. We want to turn the time spent copying and searching into time spent with patients.
 
-Here is the order in which I will explain it:
+### What changes without paper
 
-- What changes when we cut paper behind the scenes
-- The way you visit stays the same
-- Where we will still use paper
-- In closing
+We plan to use electronic medical records (records kept on a computer) and to view CT and X-ray images on screen. Reception, nurses and doctors will be able to see the same information at the same time.
 
-### What changes when we cut paper behind the scenes
+| Common in paper-based workplaces | What we aim for |
+|---|---|
+| **Pulling and returning charts** | No charts to take from the shelf and put back |
+| **Copying questionnaires** | Questionnaire answers seen directly on screen |
+| **Searching for test results** | Results called up on screen |
+| **Handover notes** | Observations shared on screen |
+| **Storing and disposing of papers** | Less storage, less shredding |
 
-A lot of paper moves around inside a clinic every day. Staff copy handwritten questionnaires into the medical record, flip through files to find test results, and pass notes to one another. All of this matters, but every bit of copying takes time, and sometimes leads to mistakes.
+We expect around 50 to 100 outpatients a day. With paper charts, that means pulling, returning and copying for every one of them, every day. Small tasks add up to a lot of time.
 
-We plan to use electronic medical records (records kept on a computer) and to view CT and X-ray images on screen. When questionnaire answers and test results can be seen on the same screen in the exam room and at reception, the work of searching and copying disappears.
+Every bit of copying takes time, and sometimes leads to mistakes. Human attention has limits, so a system where you do not have to copy at all can prevent more mistakes than "copy carefully."
 
-With paper records, staff pull charts from the shelf and put them back after each visit, dozens of times a day. With electronic records, that work simply does not exist. Reception, nurses and doctors can see the same information at the same time, so no one has to go around asking, “Where is that piece of paper?”
+Another reason is personal information. We do not want papers showing patients' names or health problems left on desks or in piles of documents. Less paper means fewer chances for papers to be misplaced or lost. Worrying less about having lost an important sheet matters to staff, too.
 
-Also, if you use your My Number insurance card and give your consent, we can check on screen the medicines prescribed to you at other medical institutions. Even on a day you forget your medicine notebook, it becomes easier to check for drug interactions.
+### We will teach you the systems in training
 
-Another reason is personal information. We do not want papers showing your name or your health problems left on desks or in piles of documents. Less paper means fewer chances for papers to be misplaced or lost.
+Some of you may be thinking, "I'm not good with machines." We will teach you how to use the electronic records and the insurance claim (receipt) system step by step in training before we open. We welcome people with no medical office experience.
 
-### The way you visit stays the same
+Nobody is used to it at first. We will all start together as opening staff, so we can learn together, checking anything unclear as we go.
 
-Streamlining happens inside the clinic. As always, you are welcome to simply come in as you are. Listening to you and keeping the record is our staff's job. If anything is unclear, please feel free to ask at reception.
+### We won't ask patients to do more
 
-If you use a smartphone, you will also be able to fill in your questionnaire before you come or check your call number from your car. These are optional tools for those who find them handy; you do not need them to be seen.
+Cutting paper happens behind the scenes. We will keep new steps for patients to a minimum. Booking and questionnaires on a smartphone are tools for those who want to use them; you do not need them to be seen.
 
-Technology is a tool to stay close to people. We adjust to you, rather than asking you to adjust to machines.
+If a patient finds the input difficult, our staff will help. With less behind-the-scenes work, we can take that time without rushing.
 
 ### Where we will still use paper
 
 Not everything can be paper-free. At this point, we expect to keep paper in situations like these:
 
 - Receipts
-- Documents you take elsewhere, such as referral letters, medical certificates and checkup results
-- Consent forms (documents you sign after hearing an explanation)
-- Copies of prescriptions
+- Documents patients take elsewhere, such as referral letters, medical certificates and checkup results
+- Consent forms (documents signed after hearing an explanation)
+- Prescriptions, when the pharmacy does not accept electronic prescriptions
 - Notices posted inside the clinic
 - Times when machines cannot be used, such as a power outage
 
@@ -116,8 +122,8 @@ Where paper is truly needed, we will use it without forcing things. Cutting pape
 
 ### In closing
 
-Our motto is “a clinic that brings smiles to everyone, patients and staff alike.” We believe patients' smiles begin with a workplace where staff can work with peace of mind.
+Our motto is "a clinic that brings smiles to everyone, patients and staff alike." We believe patients' smiles begin with a workplace where staff can work with peace of mind.
 
-When every day is spent copying, searching and sorting paper, it is hard to keep a calm, unhurried mind. By cutting that behind-the-scenes work as far as we can, we want to make this a kind workplace for our staff, and then spend the time and calm it creates on listening to patients and explaining things carefully. That is what “paper-free” means to us.
+When every day is spent copying and searching, it is hard to keep a calm, unhurried mind. By cutting that behind-the-scenes work as far as we can, we want to make this a kind workplace for our staff, and then spend the time and calm it creates on listening to patients and explaining things carefully. That is what "paper-free" means to us.
 
-Our preparations continue until we open, and I will share what we decide here on this blog.
+We are recruiting nurses and medical office staff as opening staff. Please see our [careers page](/careers) for details.
