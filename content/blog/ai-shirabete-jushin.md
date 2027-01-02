@@ -1,10 +1,8 @@
 ---
 date: 2027.01.01
 cover: /blog/ai-shirabete-jushin.jpg
-category_ja: 健康・予防の話
-category_en: Health and prevention
-subcategory_ja: 血圧
-subcategory_en: Blood pressure
+category_ja: 診療で大切にしていること
+category_en: What I value in care
 title_ja: "「AIに聞いてきたんですが…」大歓迎です"
 title_en: "\"I asked an AI before coming...\" — Welcome! What to do in the exam room after looking up your blood pressure or medicine with AI"
 excerpt_ja: "AIの答えと医師の説明が違ったとき、どちらを信じればいいのでしょう。"

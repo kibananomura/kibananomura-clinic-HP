@@ -4772,6 +4772,11 @@ export const generatedPosts: BlogPost[] = [
     },
     "related": [
       {
+        "slug": "ai-shirabete-jushin",
+        "ja": "「AIに聞いてきたんですが…」大歓迎です",
+        "en": "\"I asked an AI before coming...\" — Welcome! What to do in the exam room after looking up your blood pressure or medicine with AI"
+      },
+      {
         "slug": "iryou-wo-wasurete-kuraseru",
         "ja": "「医療を忘れて暮らせる明日」を創る〜私たちが、この言葉にたどり着くまで〜",
         "en": "Creating “a tomorrow where you can live without thinking about medical care” — how we arrived at these words"
@@ -4780,11 +4785,6 @@ export const generatedPosts: BlogPost[] = [
         "slug": "shinsatsushitsu-no-chikara",
         "ja": "同じ言葉なのに、診察室だと心に届くのはなぜ？〜「場」が持つ、もうひとつの治療の力〜",
         "en": "Why do the same words reach you differently in the exam room? — the other healing power of a “place”"
-      },
-      {
-        "slug": "honne-ga-ienai",
-        "ja": "「もうやれることはやったのに」。その言葉、診察室で言っていいんです",
-        "en": "“I've already done everything I can” — it's okay to say that in the exam room"
       }
     ],
     "upcoming": [
@@ -4809,8 +4809,7 @@ export const generatedPosts: BlogPost[] = [
       }
     ],
     "ja": {
-      "category": "健康・予防の話",
-      "subcategory": "食事・運動",
+      "category": "診療で大切にしていること",
       "title": "生活習慣病の方の食事指導の実際",
       "excerpt": "「あれもこれも禁止されるのでは」——健診で数値を指摘された方の多くが、そう身構えています。私が細かい制限をおすすめしない理由と、代わりに伝えているたったひとつのコツをお話しします。",
       "seoDescription": "生活習慣病の食事指導、あれもこれも禁止されると身構えていませんか。細かく縛るほど続かない理由と、医師がすすめるたったひとつのコツ「毎日同じものを食べない」こと。料理ではなく食材や色を変えるだけでよい、続けやすい食事の工夫を紹介します。",
@@ -4894,8 +4893,7 @@ export const generatedPosts: BlogPost[] = [
       ]
     },
     "en": {
-      "category": "Health and prevention",
-      "subcategory": "Diet & exercise",
+      "category": "What I value in care",
       "title": "What diet guidance actually looks like for lifestyle-related conditions",
       "excerpt": "“Am I about to be told everything is off-limits?” — that's the look I see on so many patients' faces after a checkup. Here's why I don't hand out strict diet rules, and the one thing I ask instead.",
       "seoDescription": "Expecting a long list of banned foods for your lifestyle disease? A doctor explains why strict rules rarely last, and shares one simple tip: avoid eating the same things every day. Just vary your ingredients and colors, not whole recipes, for a diet you can keep up.",
@@ -27068,8 +27066,7 @@ export const generatedPosts: BlogPost[] = [
       }
     ],
     "ja": {
-      "category": "健康・予防の話",
-      "subcategory": "血圧",
+      "category": "診療で大切にしていること",
       "title": "「AIに聞いてきたんですが…」大歓迎です",
       "excerpt": "AIの答えと医師の説明が違ったとき、どちらを信じればいいのでしょう。",
       "seoTitle": "血圧や薬をAI（ChatGPTなど）で調べてもいい？｜AIの答えと医師の説明が違うときの考え方と、受診前の上手な使い方",
@@ -27158,8 +27155,7 @@ export const generatedPosts: BlogPost[] = [
       ]
     },
     "en": {
-      "category": "Health and prevention",
-      "subcategory": "Blood pressure",
+      "category": "What I value in care",
       "title": "\"I asked an AI before coming...\" — Welcome! What to do in the exam room after looking up your blood pressure or medicine with AI",
       "excerpt": "When the AI's answer and your doctor's explanation differ, which should you trust?",
       "seoTitle": "Is it okay to look up blood pressure or medicine with AI (like ChatGPT)? When AI and your doctor disagree, and how to use AI before a visit",
