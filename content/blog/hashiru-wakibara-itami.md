@@ -12,7 +12,7 @@ excerpt_en: "That stitch that made you slow to a walk in the school race? It was
 related: [tetsu-vitamin-c-ekiden, hosuu-5000, kaicho-mattan-en]
 seo_title_ja: 走ると脇腹が痛くなる理由は？ その場でできる対処法と、受診したほうがよいサイン
 seo_description_ja: 走ると脇腹（横腹）が痛くなる仕組みははっきりしていませんが、お腹の内側の膜（腹膜）への刺激や内臓の揺れが関係すると考えられています。ペースを落とす・息を長くはく・痛む側を軽く押さえるなど、その場でできる対処と予防のコツ、休んでも痛みが引かない・右下の痛みが続くなど受診を考えたいサインを医師が解説します。
-updated: 2026.12.20
+updated: 2027.01.03
 sources:
   - label: "Morton D, Callister R. Exercise-related transient abdominal pain (ETAP). Sports Med. 2015;45(1):23-35"
     url: "https://doi.org/10.1007/s40279-014-0245-z"
@@ -24,7 +24,13 @@ sources:
 
 久しぶりにジョギングをしたら、走り出して10分ほどで右のわき腹がチクチク、ギューッと痛くなった。子どものころ、持久走大会でお腹が痛くなって、みんなに抜かれながら歩いてしまった。そんな思い出がある方も多いのではないでしょうか。「体力が落ちたのかな」「何か悪い病気では」と心配になりますよね。
 
-先にお答えすると、**走ったときのわき腹の痛みの多くは、内臓の病気ではありません。急に増えた体の動きに、お腹の中の臓器や呼吸の筋肉がびっくりして起きる、一時的な反応です。** 運動不足や根性のせいだと、自分を責める必要はありません。
+先にお答えすると、**走ったときのわき腹の痛みの多くは、内臓の病気ではなく、一時的なものです。**
+
+- **なぜ痛む？**：着地のたびに肝臓などの内臓が揺れて、横隔膜（おうかくまく：呼吸で上下に動く筋肉）やお腹の内側の膜が引っ張られるためと考えられています。
+- **その場では？**：ペースを落として歩き、痛む側を軽く押さえて少し前かがみに。息を「フーッ」と長くはきます。多くは数分でおさまります。
+- **受診したほうがよいのは？**：休んでも痛みが引かないとき、お腹の右下の痛みが続くとき、熱・吐き気・冷や汗があるとき。胸の痛みや強い息苦しさがあるときは119番を。
+
+運動不足や根性のせいだと、自分を責める必要はありません。
 
 このあと、こんな順番でお話しします。
 
@@ -79,7 +85,13 @@ sources:
 
 You went for your first jog in ages, and about ten minutes in, your right side started to prick and then cramp. Or maybe you remember a school distance race where a pain in your side forced you to walk while everyone passed you. Many of us have been there. It's natural to wonder, "Am I just out of shape?" or "Could something be wrong inside?"
 
-Here's the short answer: **in most cases, a side stitch while running is not a sign of disease. It's a temporary reaction — your abdominal organs and breathing muscles being caught off guard by a sudden jump in movement.** It isn't about being unfit or lacking grit, and there's no need to blame yourself.
+Here's the short answer: **in most cases, a side stitch while running is not a sign of disease. It is temporary.**
+
+- **Why does it hurt?** With every footstrike, organs such as the liver bounce, which is thought to pull on the diaphragm (the muscle that moves up and down as you breathe) and the lining inside the abdomen.
+- **What to do on the spot:** Slow down and walk, press the sore side gently and lean forward a little, and breathe out long and slow. It usually settles within a few minutes.
+- **When to see a doctor:** If the pain does not ease with rest, if pain in the lower right abdomen continues, or if you have a fever, nausea or a cold sweat. For chest pain or severe shortness of breath, call an ambulance (119 in Japan).
+
+It isn't about being unfit or lacking grit, and there's no need to blame yourself.
 
 Here's what we'll cover:
 

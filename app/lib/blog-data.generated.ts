@@ -16598,7 +16598,7 @@ export const generatedPosts: BlogPost[] = [
   {
     "slug": "hashiru-wakibara-itami",
     "date": "2026.11.23",
-    "updated": "2026.12.20",
+    "updated": "2027.01.03",
     "cover": "/blog/hashiru-wakibara-itami.jpg",
     "coverVersion": "97590a06",
     "coverWidth": 1600,
@@ -16627,7 +16627,15 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "先にお答えすると、**走ったときのわき腹の痛みの多くは、内臓の病気ではありません。急に増えた体の動きに、お腹の中の臓器や呼吸の筋肉がびっくりして起きる、一時的な反応です。** 運動不足や根性のせいだと、自分を責める必要はありません。"
+          "text": "先にお答えすると、**走ったときのわき腹の痛みの多くは、内臓の病気ではなく、一時的なものです。**"
+        },
+        {
+          "kind": "text",
+          "text": "- **なぜ痛む？**：着地のたびに肝臓などの内臓が揺れて、横隔膜（おうかくまく：呼吸で上下に動く筋肉）やお腹の内側の膜が引っ張られるためと考えられています。\n- **その場では？**：ペースを落として歩き、痛む側を軽く押さえて少し前かがみに。息を「フーッ」と長くはきます。多くは数分でおさまります。\n- **受診したほうがよいのは？**：休んでも痛みが引かないとき、お腹の右下の痛みが続くとき、熱・吐き気・冷や汗があるとき。胸の痛みや強い息苦しさがあるときは119番を。"
+        },
+        {
+          "kind": "text",
+          "text": "運動不足や根性のせいだと、自分を責める必要はありません。"
         },
         {
           "kind": "text",
@@ -16715,7 +16723,15 @@ export const generatedPosts: BlogPost[] = [
         },
         {
           "kind": "text",
-          "text": "Here's the short answer: **in most cases, a side stitch while running is not a sign of disease. It's a temporary reaction — your abdominal organs and breathing muscles being caught off guard by a sudden jump in movement.** It isn't about being unfit or lacking grit, and there's no need to blame yourself."
+          "text": "Here's the short answer: **in most cases, a side stitch while running is not a sign of disease. It is temporary.**"
+        },
+        {
+          "kind": "text",
+          "text": "- **Why does it hurt?** With every footstrike, organs such as the liver bounce, which is thought to pull on the diaphragm (the muscle that moves up and down as you breathe) and the lining inside the abdomen.\n- **What to do on the spot:** Slow down and walk, press the sore side gently and lean forward a little, and breathe out long and slow. It usually settles within a few minutes.\n- **When to see a doctor:** If the pain does not ease with rest, if pain in the lower right abdomen continues, or if you have a fever, nausea or a cold sweat. For chest pain or severe shortness of breath, call an ambulance (119 in Japan)."
+        },
+        {
+          "kind": "text",
+          "text": "It isn't about being unfit or lacking grit, and there's no need to blame yourself."
         },
         {
           "kind": "text",
