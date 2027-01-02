@@ -2,14 +2,18 @@
 
 import BlogLineCta from "../../components/BlogLineCta";
 import BlogSurveyCta from "../../components/BlogSurveyCta";
-import BlogVoteCta from "../../components/BlogVoteCta";
+import BlogVoteCta, { type BlogVoteInfo } from "../../components/BlogVoteCta";
 import Link from "next/link";
 import Image from "next/image";
-import { notFound, useParams } from "next/navigation";
 import { SoftBlob } from "../../components/Decor";
 import BlogRichText from "../../components/BlogRichText";
 import { useSite } from "../../lib/site";
-import { getPost, getContent, getAdjacentPosts, getSeriesNumber, seriesLabel } from "../../lib/blog";
+import type { BlogPost } from "../../lib/blog";
+
+// ブログの全データを画面側に送らないよう、記事と前後の記事はサーバー（page.tsx）から受け取る（2027-01-02 表示を速くするため）
+export type AdjacentPost = { slug: string; ja: { title: string }; en: { title: string } };
+const getContent = <T extends { ja: unknown; en: unknown }>(p: T, lang: string) => (lang === "en" ? p.en : p.ja) as T["ja"];
+const seriesLabel = (n: number, lang: string) => (lang === "en" ? `Part ${n}` : `第${n}話`);
 import type { RelatedLink } from "../../lib/related-content";
 import { withWbr } from "../../lib/jp-break";
 import BlogRequestNote from "../../components/BlogRequestNote";
@@ -32,18 +36,23 @@ const KANSEN_ENTRY_POSTS = new Set([
   "kaze-taisho-ryoho",
 ]);
 
-export default function BlogArticle({ relatedDiseases = [] }: { relatedDiseases?: RelatedLink[] }) {
+export default function BlogArticle({
+  post,
+  prev,
+  next,
+  seriesNumber,
+  relatedDiseases = [],
+  vote,
+}: {
+  post: BlogPost;
+  prev?: AdjacentPost;
+  next?: AdjacentPost;
+  seriesNumber?: number;
+  relatedDiseases?: RelatedLink[];
+  vote?: BlogVoteInfo;
+}) {
   const { t, lang } = useSite();
-  const params = useParams();
-  const slug = String(params?.slug ?? "");
-  const post = getPost(slug);
-
-  if (!post) {
-    notFound();
-  }
-
   const c = getContent(post, lang);
-  const { prev, next } = getAdjacentPosts(post.slug);
 
   return (
     <article className="relative overflow-hidden bg-cream pb-24 page-top">
@@ -69,9 +78,9 @@ export default function BlogArticle({ relatedDiseases = [] }: { relatedDiseases?
             <span className="rounded-full bg-accent px-3 py-1 text-xs font-bold text-primary-dark">
               {c.category}
             </span>
-            {getSeriesNumber(post) && (
+            {seriesNumber && (
               <span className="rounded-full border border-primary/30 px-3 py-1 text-xs font-bold text-primary-dark/80">
-                {seriesLabel(getSeriesNumber(post)!, lang)}
+                {seriesLabel(seriesNumber, lang)}
               </span>
             )}
           </div>
@@ -317,7 +326,7 @@ export default function BlogArticle({ relatedDiseases = [] }: { relatedDiseases?
             </div>
           )}
 
-          {lang !== "en" && <BlogVoteCta slug={post.slug} className="mt-12" />}
+          {lang !== "en" && <BlogVoteCta slug={post.slug} vote={vote} className="mt-12" />}
 
           <BlogLineCta lang={lang === "en" ? "en" : "ja"} slug={post.slug} className="mt-12" />
 

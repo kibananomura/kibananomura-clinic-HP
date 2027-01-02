@@ -298,6 +298,20 @@ function MiniVideo({ lang }: { lang: keyof typeof MINI_VIDEO }) {
   const bigRef = useRef<HTMLVideoElement>(null);
   const [closed, setClosed] = useState(false);
   const [expanded, setExpanded] = useState(false);
+  // 動画（約1MB）は、ページの読み込みが終わって2秒たってから読み込む。それまでは静止画（poster）だけ（2027-01-02 スマホの表示を速くするため）
+  const [ready, setReady] = useState(false);
+  useEffect(() => {
+    let t: ReturnType<typeof setTimeout> | undefined;
+    const go = () => {
+      t = setTimeout(() => setReady(true), 2000);
+    };
+    if (document.readyState === "complete") go();
+    else window.addEventListener("load", go, { once: true });
+    return () => {
+      window.removeEventListener("load", go);
+      if (t) clearTimeout(t);
+    };
+  }, []);
   // サーバーでは出さず、ブラウザで「このタブで閉じていない」ときだけ出す
   const hiddenBefore = useSyncExternalStore(
     () => () => {},
@@ -309,14 +323,14 @@ function MiniVideo({ lang }: { lang: keyof typeof MINI_VIDEO }) {
   // 小窓：音なしでくり返し（動きを減らす設定の方には自動で再生しない）
   useEffect(() => {
     const v = ref.current;
-    if (hidden || !v) return;
+    if (hidden || !v || !ready) return;
     if (expanded) {
       v.pause();
       return;
     }
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     v.play().catch(() => {});
-  }, [hidden, expanded]);
+  }, [hidden, expanded, ready]);
 
   // 拡大中：音つきで最初から。Esc で戻る。うしろのページは動かさない
   useEffect(() => {
@@ -357,12 +371,12 @@ function MiniVideo({ lang }: { lang: keyof typeof MINI_VIDEO }) {
       <div className="relative h-[100px] w-14 shrink-0 overflow-hidden rounded-xl bg-ink/10 shadow-soft ring-2 ring-white sm:h-[142px] sm:w-20">
         <video
           ref={ref}
-          src={mv.src}
+          src={ready ? mv.src : undefined}
           poster={mv.poster}
           muted
           loop
           playsInline
-          preload="metadata"
+          preload="none"
           onClick={onOpen}
           className="h-full w-full cursor-pointer object-cover"
           aria-label={mv.open}

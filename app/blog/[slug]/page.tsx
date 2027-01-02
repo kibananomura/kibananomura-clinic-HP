@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
 import { BRAND } from "../../lib/brand";
 import { BASE_URL } from "../../lib/seo";
-import { getPost, getContent } from "../../lib/blog";
+import { notFound } from "next/navigation";
+import { currentRound, jaDate, showsVoteButton } from "../../lib/blog-vote";
+import { getPost, getContent, getAdjacentPosts, getSeriesNumber } from "../../lib/blog";
 import BlogArticleClient from "./BlogArticleClient";
 import BreadcrumbJsonLd from "../../components/BreadcrumbJsonLd";
 import ArticleJsonLd from "../../components/ArticleJsonLd";
@@ -49,7 +51,11 @@ export default async function BlogArticle({
 }) {
   const { slug } = await params;
   const post = getPost(slug);
-  const title = post ? getContent(post, "ja").title : slug;
+  if (!post) notFound();
+  const adj = getAdjacentPosts(post.slug);
+  const round = currentRound();
+  const vote = round && showsVoteButton(slug) ? { hasNext: round.candidates.length === 2, targetLabel: jaDate(round.targetDate) } : undefined;
+  const title = getContent(post, "ja").title;
   const relatedDiseases: RelatedLink[] = getRelatedDiseaseSlugs(slug).flatMap((diseaseSlug) => {
     const d = getDisease(diseaseSlug);
     return d ? [{ slug: d.slug, titleJa: d.title, titleEn: d.en?.title ?? d.title }] : [];
@@ -74,7 +80,14 @@ export default async function BlogArticle({
           sources={post.sources}
         />
       )}
-      <BlogArticleClient relatedDiseases={relatedDiseases} />
+      <BlogArticleClient
+        post={post}
+        prev={adj.prev && { slug: adj.prev.slug, ja: { title: adj.prev.ja.title }, en: { title: adj.prev.en.title } }}
+        next={adj.next && { slug: adj.next.slug, ja: { title: adj.next.ja.title }, en: { title: adj.next.en.title } }}
+        seriesNumber={getSeriesNumber(post)}
+        relatedDiseases={relatedDiseases}
+        vote={vote}
+      />
     </>
   );
 }

@@ -5,12 +5,18 @@ import FadeIn from "./FadeIn";
 import SectionHeading from "./SectionHeading";
 import { SoftBlob, Blossom } from "./Decor";
 import { useSite } from "../lib/site";
-import { posts, getContent } from "../lib/blog";
+// ブログの全データを画面側に送らないよう、記事はサーバー（app/page.tsx）から受け取る（2027-01-02 表示を速くするため）
+export type BlogTeaserItem = {
+  slug: string;
+  date: string;
+  ja: { category: string; title: string; excerpt: string };
+  en: { category: string; title: string; excerpt: string };
+};
 
-export default function BlogTeaser() {
+export default function BlogTeaser({ items }: { items: BlogTeaserItem[] }) {
   const { t, lang } = useSite();
   // 新着順（posts は日付の古い順）。更新の多さが伝わるよう4本
-  const latest = [...posts].reverse().slice(0, 4);
+  const latest = items;
 
   return (
     <section id="blog" className="section-pad relative overflow-hidden bg-cream">
@@ -28,7 +34,7 @@ export default function BlogTeaser() {
 
         <div className="mx-auto mt-10 grid max-w-4xl gap-6 sm:grid-cols-2">
           {latest.map((post, i) => {
-            const c = getContent(post, lang);
+            const c = lang === "en" ? post.en : post.ja;
             return (
               <FadeIn as="article" key={post.slug} delay={(i % 2) * 0.08}>
                 <Link
